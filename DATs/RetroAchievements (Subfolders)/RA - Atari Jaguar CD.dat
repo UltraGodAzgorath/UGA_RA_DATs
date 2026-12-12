@@ -5,8 +5,8 @@
 		<name>RA - Atari Jaguar CD</name>
 		<description>Atari Jaguar CD</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/77-atari-jaguar-cd/games</url>
 		<titlecount>18</titlecount>
@@ -159,7 +159,7 @@
 		<url>https://retroachievements.org/game/24462/hashes</url>
 	</game>
 
-	<game name="Homebrew/Home Run Derby!/Home Run Derby (World) (v1.0) (Aftermarket) (Unl) (MGNS8M)">
+	<game name="Homebrew/Home Run Derby/Home Run Derby (World) (v1.0) (Aftermarket) (Unl) (MGNS8M)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Home Run Derby (World) (v1.0) (Aftermarket) (Unl) (MGNS8M)</description>
@@ -167,7 +167,7 @@
 		<ra_hash>89C1DE1195D7F25BDA63875201445F25</ra_hash>
 		<url>https://retroachievements.org/game/26665/hashes</url>
 	</game>
-	<game name="Homebrew/Home Run Derby!/Home Run Derby (World) (v2.0) (Aftermarket) (Unl) (MGNS8M)">
+	<game name="Homebrew/Home Run Derby/Home Run Derby (World) (v2.0) (Aftermarket) (Unl) (MGNS8M)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Home Run Derby (World) (v2.0) (Aftermarket) (Unl) (MGNS8M)</description>

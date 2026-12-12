@@ -5,8 +5,8 @@
 		<name>RA - Uzebox</name>
 		<description>Uzebox</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/80-uzebox/games</url>
 		<titlecount>47</titlecount>
@@ -229,11 +229,11 @@
 		<url>https://retroachievements.org/game/24755/hashes</url>
 	</game>
 
-	<game name="Subset/Megatris - Arcade Edition (World) (v1.03-Bonus) (clymax) (Subset - Bonus)">
+	<game name="Subset/Megatris - Arcade Edition (World) (v1.03-Bonus) (clymax)">
 		<category></category>
 		<source>Lost Level Archive</source>
-		<description>Megatris - Arcade Edition (World) (v1.03-Bonus) (clymax) (Subset - Bonus)</description>
-		<rom name="Megatris - Arcade Edition (World) (v1.03-Bonus) (clymax) (Subset - Bonus).uze" size="59296" crc="57B9284C" md5="8e765bd046b2dee4e6876eb043d6a532" sha1="74971496fafd62139df3969c9c26c2331c18f993"/>
+		<description>Megatris - Arcade Edition (World) (v1.03-Bonus) (clymax)</description>
+		<rom name="Megatris - Arcade Edition (World) (v1.03-Bonus) (clymax).uze" size="59296" crc="57B9284C" md5="8e765bd046b2dee4e6876eb043d6a532" sha1="74971496fafd62139df3969c9c26c2331c18f993"/>
 		<ra_hash>8e765bd046b2dee4e6876eb043d6a532</ra_hash>
 		<url>https://retroachievements.org/game/28806/hashes</url>
 	</game>

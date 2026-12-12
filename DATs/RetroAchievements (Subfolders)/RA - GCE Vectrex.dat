@@ -5,28 +5,28 @@
 		<name>RA - GCE Vectrex</name>
 		<description>GCE Vectrex</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/46-vectrex/games</url>
 		<titlecount>35</titlecount>
 		<hashcount>38</hashcount>
 	</header>
 
+	<game name="Retail/3D Narrow Escape/3D Narrow Escape (2D Version) (v1983) (Fred Taft)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>3D Narrow Escape (2D Version) (v1983) (Fred Taft)</description>
+		<rom name="3D Narrow Escape (2D Version) (v1983) (Fred Taft).vec" size="7573" crc="1EDA284C" md5="5c5d5eeb71f51a6fdd4fa6c36e4b2801" sha1="34515c515f11afa2f57d4b03d5c213828158b3d5"/>
+		<ra_hash>5c5d5eeb71f51a6fdd4fa6c36e4b2801</ra_hash>
+		<url>https://retroachievements.org/game/8980/hashes</url>
+	</game>
 	<game name="Retail/3D Narrow Escape/3D Narrow Escape (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>3D Narrow Escape (USA)</description>
 		<rom name="3D Narrow Escape (USA).vec" size="8192" crc="050BD949" md5="f79c596a0205c5e7c427cdbbb1e16918" sha1="9e5d23cb7ef111394e1804e105b6dd277c062df6"/>
 		<ra_hash>f79c596a0205c5e7c427cdbbb1e16918</ra_hash>
-		<url>https://retroachievements.org/game/8980/hashes</url>
-	</game>
-	<game name="Retail/3D Narrow Escape/Narrow Escape (2-D Version by Fred Taft) (1983) (h1)">
-		<category></category>
-		<source>Unknown</source>
-		<description>Narrow Escape (2-D Version by Fred Taft) (1983) (h1)</description>
-		<rom name="Narrow Escape (2-D Version by Fred Taft) (1983) (h1).bin" size="7573" crc="1EDA284C" md5="5c5d5eeb71f51a6fdd4fa6c36e4b2801" sha1="34515c515f11afa2f57d4b03d5c213828158b3d5"/>
-		<ra_hash>5c5d5eeb71f51a6fdd4fa6c36e4b2801</ra_hash>
 		<url>https://retroachievements.org/game/8980/hashes</url>
 	</game>
 
@@ -335,7 +335,7 @@
 		<url>https://retroachievements.org/game/22998/hashes</url>
 	</game>
 
-	<game name="Retail/Web Wars/WebWarp (Europe)">
+	<game name="Retail/WebWarp/WebWarp (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>WebWarp (Europe)</description>
@@ -343,7 +343,7 @@
 		<ra_hash>a3e0f44454d4100b18493f1bd2485d8b</ra_hash>
 		<url>https://retroachievements.org/game/7017/hashes</url>
 	</game>
-	<game name="Retail/Web Wars/WebWars (USA)">
+	<game name="Retail/WebWarp/WebWars (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>WebWars (USA)</description>

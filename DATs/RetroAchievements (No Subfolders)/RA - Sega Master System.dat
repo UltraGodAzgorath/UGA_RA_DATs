@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Master System</name>
 		<description>Sega Master System</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/11-master-system/games</url>
-		<titlecount>240</titlecount>
-		<hashcount>240</hashcount>
+		<titlecount>242</titlecount>
+		<hashcount>242</hashcount>
 	</header>
 
 	<game name="(BIOS) Alex Kidd in Miracle World (USA, Europe, Brazil) (En)" cloneof="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)">
@@ -326,6 +326,16 @@
 		<rom name="Alex Kidd 3 - Curse in Miracle World (World) (Pt) (v1.1) (Aftermarket) (Unl).sms" size="524288" crc="7369853E" md5="7c8909766ceffe4cb2c823a165f27ceb" sha1="5a70cbf12d4a1af3e5e38a7fbab60251225049e0"/>
 		<ra_hash>7c8909766ceffe4cb2c823a165f27ceb</ra_hash>
 		<url>https://retroachievements.org/game/18048/hashes</url>
+	</game>
+
+	<game name="Alex Kidd in Miracle World - Duke Nukem Mod (v0.93) (tibone, Calindro)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Alex Kidd in Miracle World - Duke Nukem Mod (v0.93) (tibone, Calindro)</description>
+		<release name="Alex Kidd in Miracle World - Duke Nukem Mod (v0.93) (tibone, Calindro)" region="World"/>
+		<rom name="Alex Kidd in Miracle World - Duke Nukem Mod (v0.93) (tibone, Calindro).sms" size="524288" crc="EF2E6DBE" md5="41d129f589f4c459914d629c81e67c96" sha1="7abadec3b7e2916ce637860b74386f7906a8b58d"/>
+		<ra_hash>41d129f589f4c459914d629c81e67c96</ra_hash>
+		<url>https://retroachievements.org/game/32330/hashes</url>
 	</game>
 
 	<game name="Alex Kidd in Shinobi World (USA, Europe, Brazil) (En)">
@@ -1695,6 +1705,17 @@
 		<rom name="OutRun (World).sms" size="262144" crc="5589D8D2" md5="029ee92155247f8a282d63b8a6dd23c4" sha1="4f9b61b24f0d9fee0448cdbbe8fc05411dbb1102"/>
 		<ra_hash>029ee92155247f8a282d63b8a6dd23c4</ra_hash>
 		<url>https://retroachievements.org/game/10042/hashes</url>
+	</game>
+
+	<game name="Penguin Land (USA, Europe)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Penguin Land (USA, Europe)</description>
+		<release name="Penguin Land (USA, Europe)" region="USA"/>
+		<release name="Penguin Land (USA, Europe)" region="Europe"/>
+		<rom name="Penguin Land (USA, Europe).sms" size="131072" crc="F97E9875" md5="8ddec589f72cdcf2cd4caafb075ec8e4" sha1="8762239c339a084dfb8443cc38515301476bde28"/>
+		<ra_hash>8ddec589f72cdcf2cd4caafb075ec8e4</ra_hash>
+		<url>https://retroachievements.org/game/10323/hashes</url>
 	</game>
 
 	<game name="Phantasy Star (Brazil)" cloneof="Phantasy Star (USA, Europe) (En) (SMS Power) (1.02)">

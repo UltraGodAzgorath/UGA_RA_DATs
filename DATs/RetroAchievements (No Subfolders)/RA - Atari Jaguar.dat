@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Atari Jaguar</name>
 		<description>Atari Jaguar</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/17-atari-jaguar/games</url>
-		<titlecount>23</titlecount>
-		<hashcount>23</hashcount>
+		<titlecount>24</titlecount>
+		<hashcount>24</hashcount>
 	</header>
 
 	<game name="Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket)">
@@ -230,6 +230,16 @@
 		<rom name="Val d'Isere Skiing and Snowboarding (World).j64" size="2097152" crc="C9608717" md5="1f1145e1042b8cc062c417798392d251" sha1="02253d93eef375c8334f1f77a2d8b72fff7a94c6"/>
 		<ra_hash>1f1145e1042b8cc062c417798392d251</ra_hash>
 		<url>https://retroachievements.org/game/16917/hashes</url>
+	</game>
+
+	<game name="Wolfenstein 3D (World)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Wolfenstein 3D (World)</description>
+		<release name="Wolfenstein 3D (World)" region="World"/>
+		<rom name="Wolfenstein 3D (World).j64" size="2097152" crc="E91BD644" md5="3584cb83461c8666a3f28ea0c431a3db" sha1="ee553176f0a32683b517b84b12c6fae13c15c3d0"/>
+		<ra_hash>3584cb83461c8666a3f28ea0c431a3db</ra_hash>
+		<url>https://retroachievements.org/game/16920/hashes</url>
 	</game>
 
 	<game name="Zero 5 (World) (Aftermarket) (Unl)">

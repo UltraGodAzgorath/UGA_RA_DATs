@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Genesis</name>
 		<description>Sega Genesis</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/1-mega-drive-genesis/games</url>
-		<titlecount>944</titlecount>
-		<hashcount>944</hashcount>
+		<titlecount>955</titlecount>
+		<hashcount>955</hashcount>
 	</header>
 
 	<game name="16Bit Rhythm Land (Japan) (En) (Aftermarket) (Unl)">
@@ -288,12 +288,12 @@
 		<ra_hash>793b92cd4a66921db6ca4f582a690db5</ra_hash>
 		<url>https://retroachievements.org/game/14/hashes</url>
 	</game>
-	<game name="Alien 3 (USA, Europe) (Rev A) (Ru)" cloneof="Alien 3 (USA, Europe) (Rev A)">
+	<game name="Alien 3 (USA, Europe) (Rev A) (Ru) (v1.0) (Unknown)" cloneof="Alien 3 (USA, Europe) (Rev A)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Alien 3 (USA, Europe) (Rev A) (Ru)</description>
-		<release name="Alien 3 (USA, Europe) (Rev A) (Ru)" region="Russia"/>
-		<rom name="Alien 3 (USA, Europe) (Rev A) (Ru).md" size="1048576" crc="5BC412D4" md5="3189dec0eadd9a36b142ad12fbfe6cf8" sha1="81e64e256247b83da6e4e2cde0845777646dcfa5"/>
+		<description>Alien 3 (USA, Europe) (Rev A) (Ru) (v1.0) (Unknown)</description>
+		<release name="Alien 3 (USA, Europe) (Rev A) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Alien 3 (USA, Europe) (Rev A) (Ru) (v1.0) (Unknown).md" size="1048576" crc="5BC412D4" md5="3189dec0eadd9a36b142ad12fbfe6cf8" sha1="81e64e256247b83da6e4e2cde0845777646dcfa5"/>
 		<ra_hash>3189dec0eadd9a36b142ad12fbfe6cf8</ra_hash>
 		<url>https://retroachievements.org/game/14/hashes</url>
 	</game>
@@ -465,12 +465,12 @@
 		<ra_hash>ce0a42a75a9e374cf5092f34bf6927b7</ra_hash>
 		<url>https://retroachievements.org/game/63/hashes</url>
 	</game>
-	<game name="Animaniacs (USA) (Ru)" cloneof="Animaniacs (USA)">
+	<game name="Animaniacs (USA) (Ru) (v1.0) (Unknown)" cloneof="Animaniacs (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Animaniacs (USA) (Ru)</description>
-		<release name="Animaniacs (USA) (Ru)" region="Russia"/>
-		<rom name="Animaniacs (USA) (Ru).md" size="1048576" crc="EF503575" md5="9aebe4169f54e9596451e1f1fd440139" sha1="b79fdcfccc714c260cff17ea75fe6b9095da47ae"/>
+		<description>Animaniacs (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Animaniacs (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Animaniacs (USA) (Ru) (v1.0) (Unknown).md" size="1048576" crc="EF503575" md5="9aebe4169f54e9596451e1f1fd440139" sha1="b79fdcfccc714c260cff17ea75fe6b9095da47ae"/>
 		<ra_hash>9aebe4169f54e9596451e1f1fd440139</ra_hash>
 		<url>https://retroachievements.org/game/63/hashes</url>
 	</game>
@@ -495,12 +495,12 @@
 		<ra_hash>4916ade6b213b1f56864239db56fef0d</ra_hash>
 		<url>https://retroachievements.org/game/486/hashes</url>
 	</game>
-	<game name="Ariel the Little Mermaid (USA, Europe) (Ru)" cloneof="Ariel - The Little Mermaid (USA, Europe)">
+	<game name="Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown)" cloneof="Ariel - The Little Mermaid (USA, Europe)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Ariel the Little Mermaid (USA, Europe) (Ru)</description>
-		<release name="Ariel the Little Mermaid (USA, Europe) (Ru)" region="Russia"/>
-		<rom name="Ariel the Little Mermaid (USA, Europe) (Ru).md" size="655360" crc="7E9DDDC4" md5="5d3ef6589dfcea277b8f9d0980a47a33" sha1="d633be54e22c5c8288c35d32b3d10a8b22f3d733"/>
+		<description>Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown)</description>
+		<release name="Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown).md" size="655360" crc="7E9DDDC4" md5="5d3ef6589dfcea277b8f9d0980a47a33" sha1="d633be54e22c5c8288c35d32b3d10a8b22f3d733"/>
 		<ra_hash>5d3ef6589dfcea277b8f9d0980a47a33</ra_hash>
 		<url>https://retroachievements.org/game/486/hashes</url>
 	</game>
@@ -713,12 +713,12 @@
 		<ra_hash>5ae78355da64cf17755175e9cfe48405</ra_hash>
 		<url>https://retroachievements.org/game/45/hashes</url>
 	</game>
-	<game name="Batman - The Video Game (USA) (Ru)" cloneof="Batman - The Video Game (USA)">
+	<game name="Batman - The Video Game (USA) (Ru) (v1.0) (Unknown)" cloneof="Batman - The Video Game (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Batman - The Video Game (USA) (Ru)</description>
-		<release name="Batman - The Video Game (USA) (Ru)" region="Russia"/>
-		<rom name="Batman - The Video Game (USA) (Ru).md" size="524288" crc="EC59127B" md5="e7dcfa220f46e0a1593cfdeda115c9af" sha1="70892a581ee0e1db92037b0dc3d1b43d947e10c8"/>
+		<description>Batman - The Video Game (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Batman - The Video Game (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Batman - The Video Game (USA) (Ru) (v1.0) (Unknown).md" size="524288" crc="EC59127B" md5="e7dcfa220f46e0a1593cfdeda115c9af" sha1="70892a581ee0e1db92037b0dc3d1b43d947e10c8"/>
 		<ra_hash>e7dcfa220f46e0a1593cfdeda115c9af</ra_hash>
 		<url>https://retroachievements.org/game/45/hashes</url>
 	</game>
@@ -988,6 +988,30 @@
 		<url>https://retroachievements.org/game/1356/hashes</url>
 	</game>
 
+	<game name="Body Count (Brazil) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Body Count (Brazil) (En)</description>
+		<release name="Body Count (Brazil) (En)" region="Brazil"/>
+		<release name="Body Count (Brazil) (En)" region="English"/>
+		<rom name="Body Count (Brazil) (En).md" size="1048576" crc="649607D1" md5="6251cf2d9e84f5f2407fefb1e933b27a" sha1="d881a5281c619d3b80bc740a2783634818a8fc4c"/>
+		<ra_hash>6251cf2d9e84f5f2407fefb1e933b27a</ra_hash>
+		<url>https://retroachievements.org/game/564/hashes</url>
+	</game>
+	<game name="Body Count (Europe) (En,Fr,De,Es,It)" cloneof="Body Count (Brazil) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Body Count (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Body Count (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Body Count (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Body Count (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Body Count (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Body Count (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<rom name="Body Count (Europe) (En,Fr,De,Es,It).md" size="1048576" crc="3575A030" md5="5128015e3441f5bbc9f8a59d9cfbe76b" sha1="3098f3c7ea9e25bf86219d7ed0795bf363338714"/>
+		<ra_hash>5128015e3441f5bbc9f8a59d9cfbe76b</ra_hash>
+		<url>https://retroachievements.org/game/564/hashes</url>
+	</game>
+
 	<game name="Bomber (Brazil) (Ru) (Unknown)" cloneof="Bomber (USA) (Sega Gopher)">
 		<category>Unlicensed</category>
 		<source>No-Intro, RAPatches</source>
@@ -1136,12 +1160,12 @@
 		<ra_hash>6cb2871511f53a30996963f30839de75</ra_hash>
 		<url>https://retroachievements.org/game/47/hashes</url>
 	</game>
-	<game name="California Games (USA, Europe) (Pt)" cloneof="California Games (USA, Europe)">
+	<game name="California Games (USA, Europe) (Pt) (v1.0) (Unknown)" cloneof="California Games (USA, Europe)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>California Games (USA, Europe) (Pt)</description>
-		<release name="California Games (USA, Europe) (Pt)" region="Portugal"/>
-		<rom name="California Games (USA, Europe) (Pt).md" size="524288" crc="263ABE9E" md5="97b64e77be0033317d929c2da865977e" sha1="34ddd283078ea1dae9706595f0bba67656846271"/>
+		<description>California Games (USA, Europe) (Pt) (v1.0) (Unknown)</description>
+		<release name="California Games (USA, Europe) (Pt) (v1.0) (Unknown)" region="Portugal"/>
+		<rom name="California Games (USA, Europe) (Pt) (v1.0) (Unknown).md" size="524288" crc="263ABE9E" md5="97b64e77be0033317d929c2da865977e" sha1="34ddd283078ea1dae9706595f0bba67656846271"/>
 		<ra_hash>97b64e77be0033317d929c2da865977e</ra_hash>
 		<url>https://retroachievements.org/game/47/hashes</url>
 	</game>
@@ -1282,12 +1306,12 @@
 		<ra_hash>93cacc2d10b6176afa16e4d08ab6ee1c</ra_hash>
 		<url>https://retroachievements.org/game/4462/hashes</url>
 	</game>
-	<game name="Chase H.Q. II (USA) (Ru)" cloneof="Chase H.Q. II (USA)">
+	<game name="Chase H.Q. II (USA) (Ru) (v1.0) (Unknown)" cloneof="Chase H.Q. II (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Chase H.Q. II (USA) (Ru)</description>
-		<release name="Chase H.Q. II (USA) (Ru)" region="Russia"/>
-		<rom name="Chase H.Q. II (USA) (Ru).md" size="524288" crc="FC0DB7AC" md5="4d0899ee497d971e1b7b8e3d719c70c7" sha1="af2c7052e57b6947ec0056ee2c671091c00bf0e9"/>
+		<description>Chase H.Q. II (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Chase H.Q. II (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Chase H.Q. II (USA) (Ru) (v1.0) (Unknown).md" size="524288" crc="FC0DB7AC" md5="4d0899ee497d971e1b7b8e3d719c70c7" sha1="af2c7052e57b6947ec0056ee2c671091c00bf0e9"/>
 		<ra_hash>4d0899ee497d971e1b7b8e3d719c70c7</ra_hash>
 		<url>https://retroachievements.org/game/4462/hashes</url>
 	</game>
@@ -1425,15 +1449,6 @@
 		<ra_hash>7078e8018ded17f3ce4c70cc8bf74afc</ra_hash>
 		<url>https://retroachievements.org/game/53/hashes</url>
 	</game>
-	<game name="Comix Zone (USA) (Es)" cloneof="Comix Zone (USA)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Comix Zone (USA) (Es)</description>
-		<release name="Comix Zone (USA) (Es)" region="Spain"/>
-		<rom name="Comix Zone (USA) (Es).md" size="2097152" crc="9192F577" md5="7f121ad5e332cb76e861fd0dfefcc0d8" sha1="2ee1c4b52e5bd455b9043c18d06825105673abbd"/>
-		<ra_hash>7f121ad5e332cb76e861fd0dfefcc0d8</ra_hash>
-		<url>https://retroachievements.org/game/53/hashes</url>
-	</game>
 	<game name="Comix Zone (USA) (Es) (v0.90) (Kale)" cloneof="Comix Zone (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
@@ -1441,6 +1456,15 @@
 		<release name="Comix Zone (USA) (Es) (v0.90) (Kale)" region="Spain"/>
 		<rom name="Comix Zone (USA) (Es) (v0.90) (Kale).md" size="2097152" crc="CA4417C7" md5="38aff5287c05dba4c5bbd269a268bf22" sha1="5b82506d7b6751def7e943672c57977cd0081471"/>
 		<ra_hash>38aff5287c05dba4c5bbd269a268bf22</ra_hash>
+		<url>https://retroachievements.org/game/53/hashes</url>
+	</game>
+	<game name="Comix Zone (USA) (Es) (v1.0) (Unknown)" cloneof="Comix Zone (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Comix Zone (USA) (Es) (v1.0) (Unknown)</description>
+		<release name="Comix Zone (USA) (Es) (v1.0) (Unknown)" region="Spain"/>
+		<rom name="Comix Zone (USA) (Es) (v1.0) (Unknown).md" size="2097152" crc="9192F577" md5="7f121ad5e332cb76e861fd0dfefcc0d8" sha1="2ee1c4b52e5bd455b9043c18d06825105673abbd"/>
+		<ra_hash>7f121ad5e332cb76e861fd0dfefcc0d8</ra_hash>
 		<url>https://retroachievements.org/game/53/hashes</url>
 	</game>
 	<game name="Comix Zone (USA) (Pt) (2010) (joanad Nenhum)" cloneof="Comix Zone (USA)">
@@ -1452,31 +1476,31 @@
 		<ra_hash>393ac681c66051906cb15fdf12861caf</ra_hash>
 		<url>https://retroachievements.org/game/53/hashes</url>
 	</game>
-	<game name="Comix Zone (USA) (Ru)" cloneof="Comix Zone (USA)">
+	<game name="Comix Zone (USA) (Ru) (v1.0) (NewGame)" cloneof="Comix Zone (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Comix Zone (USA) (Ru)</description>
-		<release name="Comix Zone (USA) (Ru)" region="Russia"/>
-		<rom name="Comix Zone (USA) (Ru).md" size="2097152" crc="DFC5B8A2" md5="afefa6517e8ee35f2a5b5b42964f4295" sha1="c15d05bad6049bf1fc79a08e6d05b13c165642a4"/>
-		<ra_hash>afefa6517e8ee35f2a5b5b42964f4295</ra_hash>
-		<url>https://retroachievements.org/game/53/hashes</url>
-	</game>
-	<game name="Comix Zone (USA) (Ru) (NewGame)" cloneof="Comix Zone (USA)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Comix Zone (USA) (Ru) (NewGame)</description>
-		<release name="Comix Zone (USA) (Ru) (NewGame)" region="Russia"/>
-		<rom name="Comix Zone (USA) (Ru) (NewGame).md" size="2097152" crc="27D4D9A8" md5="f75ac0929ebdff0c208fe717cc482097" sha1="43f9c5b0eb009d9a0845b540bedb4ca1ef25f4a6"/>
+		<description>Comix Zone (USA) (Ru) (v1.0) (NewGame)</description>
+		<release name="Comix Zone (USA) (Ru) (v1.0) (NewGame)" region="Russia"/>
+		<rom name="Comix Zone (USA) (Ru) (v1.0) (NewGame).md" size="2097152" crc="27D4D9A8" md5="f75ac0929ebdff0c208fe717cc482097" sha1="43f9c5b0eb009d9a0845b540bedb4ca1ef25f4a6"/>
 		<ra_hash>f75ac0929ebdff0c208fe717cc482097</ra_hash>
 		<url>https://retroachievements.org/game/53/hashes</url>
 	</game>
-	<game name="Comix Zone (USA) (Ru) (Shedevr &amp; Pirates)" cloneof="Comix Zone (USA)">
+	<game name="Comix Zone (USA) (Ru) (v1.0) (Shedevr,Pirates)" cloneof="Comix Zone (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Comix Zone (USA) (Ru) (Shedevr &amp; Pirates)</description>
-		<release name="Comix Zone (USA) (Ru) (Shedevr &amp; Pirates)" region="Russia"/>
-		<rom name="Comix Zone (USA) (Ru) (Shedevr &amp; Pirates).md" size="2097152" crc="EA5C7FB0" md5="b09f105210f67e01bddaa9c371151f03" sha1="9cfdd1a39fbc68fc60b257f2ede7a1985c4cb6e8"/>
+		<description>Comix Zone (USA) (Ru) (v1.0) (Shedevr,Pirates)</description>
+		<release name="Comix Zone (USA) (Ru) (v1.0) (Shedevr,Pirates)" region="Russia"/>
+		<rom name="Comix Zone (USA) (Ru) (v1.0) (Shedevr,Pirates).md" size="2097152" crc="EA5C7FB0" md5="b09f105210f67e01bddaa9c371151f03" sha1="9cfdd1a39fbc68fc60b257f2ede7a1985c4cb6e8"/>
 		<ra_hash>b09f105210f67e01bddaa9c371151f03</ra_hash>
+		<url>https://retroachievements.org/game/53/hashes</url>
+	</game>
+	<game name="Comix Zone (USA) (Ru) (v1.0) (Unknown)" cloneof="Comix Zone (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Comix Zone (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Comix Zone (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Comix Zone (USA) (Ru) (v1.0) (Unknown).md" size="2097152" crc="DFC5B8A2" md5="afefa6517e8ee35f2a5b5b42964f4295" sha1="c15d05bad6049bf1fc79a08e6d05b13c165642a4"/>
+		<ra_hash>afefa6517e8ee35f2a5b5b42964f4295</ra_hash>
 		<url>https://retroachievements.org/game/53/hashes</url>
 	</game>
 	<game name="Comix Zone (USA) (Sega Smash Pack 2)" cloneof="Comix Zone (USA)">
@@ -1485,6 +1509,15 @@
 		<description>Comix Zone (USA) (Sega Smash Pack 2)</description>
 		<rom name="Comix Zone (USA) (Sega Smash Pack 2).md" size="2097152" crc="2BB02A7D" md5="5cc88fa866c76cb24c50ec7019daee7e" sha1="5dda903415f34fda6c28c9a7ccb6b15247c97f0f"/>
 		<ra_hash>5cc88fa866c76cb24c50ec7019daee7e</ra_hash>
+		<url>https://retroachievements.org/game/53/hashes</url>
+	</game>
+	<game name="Comix Zone (USA) (Uk) (v1.0) (Geekerboloid)" cloneof="Comix Zone (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Comix Zone (USA) (Uk) (v1.0) (Geekerboloid)</description>
+		<release name="Comix Zone (USA) (Uk) (v1.0) (Geekerboloid)" region="United Kingdom"/>
+		<rom name="Comix Zone (USA) (Uk) (v1.0) (Geekerboloid).md" size="2097152" crc="551ED0C2" md5="d3723b25873e9cdeb0920b92e4b31ef1" sha1="5806cdf82851f6bd6b8f367c0545b13befb9b57a"/>
+		<ra_hash>d3723b25873e9cdeb0920b92e4b31ef1</ra_hash>
 		<url>https://retroachievements.org/game/53/hashes</url>
 	</game>
 
@@ -1499,12 +1532,12 @@
 		<ra_hash>2bd30479556da5c310d8f2a1fe66e8fa</ra_hash>
 		<url>https://retroachievements.org/game/120/hashes</url>
 	</game>
-	<game name="Contra - Hard Corps (USA, Korea) (Fr)" cloneof="Contra - Hard Corps (USA, Korea) (En)">
+	<game name="Contra - Hard Corps (USA, Korea) (Fr) (v1.0) (Unknown)" cloneof="Contra - Hard Corps (USA, Korea) (En)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Contra - Hard Corps (USA, Korea) (Fr)</description>
-		<release name="Contra - Hard Corps (USA, Korea) (Fr)" region="France"/>
-		<rom name="Contra - Hard Corps (USA, Korea) (Fr).md" size="2097152" crc="DC73D329" md5="e7dbf0980a0cbbd5fd0eeb90f3f96fea" sha1="0ed49c88e64d0435a97e3ef2c6805f42025dceaa"/>
+		<description>Contra - Hard Corps (USA, Korea) (Fr) (v1.0) (Unknown)</description>
+		<release name="Contra - Hard Corps (USA, Korea) (Fr) (v1.0) (Unknown)" region="France"/>
+		<rom name="Contra - Hard Corps (USA, Korea) (Fr) (v1.0) (Unknown).md" size="2097152" crc="DC73D329" md5="e7dbf0980a0cbbd5fd0eeb90f3f96fea" sha1="0ed49c88e64d0435a97e3ef2c6805f42025dceaa"/>
 		<ra_hash>e7dbf0980a0cbbd5fd0eeb90f3f96fea</ra_hash>
 		<url>https://retroachievements.org/game/120/hashes</url>
 	</game>
@@ -1573,6 +1606,17 @@
 		<url>https://retroachievements.org/game/615/hashes</url>
 	</game>
 
+	<game name="Crue Ball - Heavy Metal Pinball (USA, Europe)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Crue Ball - Heavy Metal Pinball (USA, Europe)</description>
+		<release name="Crue Ball - Heavy Metal Pinball (USA, Europe)" region="USA"/>
+		<release name="Crue Ball - Heavy Metal Pinball (USA, Europe)" region="Europe"/>
+		<rom name="Crue Ball - Heavy Metal Pinball (USA, Europe).md" size="524288" crc="4B195FC0" md5="d062b85cbbd54f57de313d09e5c0bfec" sha1="f0c62f1beb4126d1d1d1b634d11fcd81f2723704"/>
+		<ra_hash>d062b85cbbd54f57de313d09e5c0bfec</ra_hash>
+		<url>https://retroachievements.org/game/6743/hashes</url>
+	</game>
+
 	<game name="Crusader of Centy (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -1582,30 +1626,30 @@
 		<ra_hash>4ead1c30202dbc10ad3e327f69770570</ra_hash>
 		<url>https://retroachievements.org/game/1438/hashes</url>
 	</game>
-	<game name="Crusader of Centy (USA) (Pt)" cloneof="Crusader of Centy (USA)">
+	<game name="Crusader of Centy (USA) (Pt) (v1.0) (Unknown)" cloneof="Crusader of Centy (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Crusader of Centy (USA) (Pt)</description>
-		<release name="Crusader of Centy (USA) (Pt)" region="Portugal"/>
-		<rom name="Crusader of Centy (USA) (Pt).md" size="2097152" crc="EA8D191E" md5="83cd070ca2c80be6bb57117a19ee203e" sha1="63aadf117e9d86cdb06582279fa7ef57dccb03bd"/>
+		<description>Crusader of Centy (USA) (Pt) (v1.0) (Unknown)</description>
+		<release name="Crusader of Centy (USA) (Pt) (v1.0) (Unknown)" region="Portugal"/>
+		<rom name="Crusader of Centy (USA) (Pt) (v1.0) (Unknown).md" size="2097152" crc="EA8D191E" md5="83cd070ca2c80be6bb57117a19ee203e" sha1="63aadf117e9d86cdb06582279fa7ef57dccb03bd"/>
 		<ra_hash>83cd070ca2c80be6bb57117a19ee203e</ra_hash>
 		<url>https://retroachievements.org/game/1438/hashes</url>
 	</game>
-	<game name="Crusader of Centy (USA) (Ru) (NewGame+Shedevr)" cloneof="Crusader of Centy (USA)">
+	<game name="Crusader of Centy (USA) (Ru) (v1.0) (NewGame+Shedevr)" cloneof="Crusader of Centy (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Crusader of Centy (USA) (Ru) (NewGame+Shedevr)</description>
-		<release name="Crusader of Centy (USA) (Ru) (NewGame+Shedevr)" region="Russia"/>
-		<rom name="Crusader of Centy (USA) (Ru) (NewGame+Shedevr).md" size="2097152" crc="082E8CD2" md5="dca77479caf56ced86cee5a670782b74" sha1="3b846fd1a9fc246559bb5116bef4e15a9728ace2"/>
+		<description>Crusader of Centy (USA) (Ru) (v1.0) (NewGame+Shedevr)</description>
+		<release name="Crusader of Centy (USA) (Ru) (v1.0) (NewGame+Shedevr)" region="Russia"/>
+		<rom name="Crusader of Centy (USA) (Ru) (v1.0) (NewGame+Shedevr).md" size="2097152" crc="082E8CD2" md5="dca77479caf56ced86cee5a670782b74" sha1="3b846fd1a9fc246559bb5116bef4e15a9728ace2"/>
 		<ra_hash>dca77479caf56ced86cee5a670782b74</ra_hash>
 		<url>https://retroachievements.org/game/1438/hashes</url>
 	</game>
-	<game name="Crusader of Centy (USA) (Ru) (Shedevr)" cloneof="Crusader of Centy (USA)">
+	<game name="Crusader of Centy (USA) (Ru) (v1.0) (Shedevr)" cloneof="Crusader of Centy (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Crusader of Centy (USA) (Ru) (Shedevr)</description>
-		<release name="Crusader of Centy (USA) (Ru) (Shedevr)" region="Russia"/>
-		<rom name="Crusader of Centy (USA) (Ru) (Shedevr).md" size="2097152" crc="7DF6A066" md5="c5cd8a2d316ec23b869122920e029c3b" sha1="8ec64dc410f1c8c905109cae558da9897d4b1994"/>
+		<description>Crusader of Centy (USA) (Ru) (v1.0) (Shedevr)</description>
+		<release name="Crusader of Centy (USA) (Ru) (v1.0) (Shedevr)" region="Russia"/>
+		<rom name="Crusader of Centy (USA) (Ru) (v1.0) (Shedevr).md" size="2097152" crc="7DF6A066" md5="c5cd8a2d316ec23b869122920e029c3b" sha1="8ec64dc410f1c8c905109cae558da9897d4b1994"/>
 		<ra_hash>c5cd8a2d316ec23b869122920e029c3b</ra_hash>
 		<url>https://retroachievements.org/game/1438/hashes</url>
 	</game>
@@ -1851,6 +1895,16 @@
 		<url>https://retroachievements.org/game/2382/hashes</url>
 	</game>
 
+	<game name="Death Duel (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Death Duel (USA)</description>
+		<release name="Death Duel (USA)" region="USA"/>
+		<rom name="Death Duel (USA).md" size="1048576" crc="A9804DCC" md5="2bd0bcddda80b6dac8be82dc7e3a3d76" sha1="21390cc3036047f3de4a58c5f41f588079b0e56f"/>
+		<ra_hash>2bd0bcddda80b6dac8be82dc7e3a3d76</ra_hash>
+		<url>https://retroachievements.org/game/2202/hashes</url>
+	</game>
+
 	<game name="DEcapAttack (USA, Europe, Korea) (En)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -2073,7 +2127,7 @@
 		<url>https://retroachievements.org/game/538/hashes</url>
 	</game>
 
-	<game name="Dr. Robotnik's Mean Bean Machine (Europe)" cloneof="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)">
+	<game name="Dr. Robotnik's Mean Bean Machine (Europe)" cloneof="Dr. Robotnik's Mean Bean Machine (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dr. Robotnik's Mean Bean Machine (Europe)</description>
@@ -2082,19 +2136,19 @@
 		<ra_hash>900edd585f9716cd2f8000791dc2b096</ra_hash>
 		<url>https://retroachievements.org/game/209/hashes</url>
 	</game>
-	<game name="Dr. Robotnik's Mean Bean Machine (USA)" cloneof="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)">
+	<game name="Dr. Robotnik's Mean Bean Machine (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dr. Robotnik's Mean Bean Machine (USA)</description>
+		<release name="Dr. Robotnik's Mean Bean Machine (USA)" region="USA"/>
 		<rom name="Dr. Robotnik's Mean Bean Machine (USA).md" size="1048576" crc="C7CA517F" md5="4d6bdac51d2f5969a91496142ea53232" sha1="aa6b60103fa92bc95fcc824bf1675e411627c8d3"/>
 		<ra_hash>4d6bdac51d2f5969a91496142ea53232</ra_hash>
 		<url>https://retroachievements.org/game/209/hashes</url>
 	</game>
-	<game name="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)">
+	<game name="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)" cloneof="Dr. Robotnik's Mean Bean Machine (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)</description>
-		<release name="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)" region="USA"/>
 		<release name="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort)" region="France"/>
 		<rom name="Dr. Robotnik's Mean Bean Machine (USA) (Fr) (v1.0) (Alb_A_Tort).md" size="1048576" crc="C01A3292" md5="661f63a3128f830ebbcd2c4117a37289" sha1="4f9c1bd1922c55262586748d7d2e8b4336509ebc"/>
 		<ra_hash>661f63a3128f830ebbcd2c4117a37289</ra_hash>
@@ -2180,12 +2234,12 @@
 		<ra_hash>d4df66f77d52718798ec07d350d3a3cd</ra_hash>
 		<url>https://retroachievements.org/game/4239/hashes</url>
 	</game>
-	<game name="Dune - The Battle for Arrakis (USA) (Ru)" cloneof="Dune - The Battle for Arrakis (USA)">
+	<game name="Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown)" cloneof="Dune - The Battle for Arrakis (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Dune - The Battle for Arrakis (USA) (Ru)</description>
-		<release name="Dune - The Battle for Arrakis (USA) (Ru)" region="Russia"/>
-		<rom name="Dune - The Battle for Arrakis (USA) (Ru).md" size="1048576" crc="CB9BC1E4" md5="1d664179b18b8497cddd03aa8a697420" sha1="7a7e3ec6aaeb3d8fbcfb779834565412252ce616"/>
+		<description>Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown).md" size="1048576" crc="CB9BC1E4" md5="1d664179b18b8497cddd03aa8a697420" sha1="7a7e3ec6aaeb3d8fbcfb779834565412252ce616"/>
 		<ra_hash>1d664179b18b8497cddd03aa8a697420</ra_hash>
 		<url>https://retroachievements.org/game/4239/hashes</url>
 	</game>
@@ -3032,15 +3086,6 @@
 		<ra_hash>3cda1e8bf2fc09e9a7595c2f3c32c1d6</ra_hash>
 		<url>https://retroachievements.org/game/87/hashes</url>
 	</game>
-	<game name="Golden Axe II (World) (Ru) (NewGame) (A)" cloneof="Golden Axe II (World) (Enhanced Colors) (v1.0) (Pyron)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Golden Axe II (World) (Ru) (NewGame) (A)</description>
-		<release name="Golden Axe II (World) (Ru) (NewGame) (A)" region="Russia"/>
-		<rom name="Golden Axe II (World) (Ru) (NewGame) (A).md" size="1048576" crc="1B924A7D" md5="2c03b499edcc327b6cb80e41950ac710" sha1="d58889037801d678134ea3e272f070f6bd2d6d0e"/>
-		<ra_hash>2c03b499edcc327b6cb80e41950ac710</ra_hash>
-		<url>https://retroachievements.org/game/87/hashes</url>
-	</game>
 
 	<game name="Golden Axe III (Europe) (Virtual Console)" cloneof="Golden Axe III (Japan) (En) (Ru) (Pirates)">
 		<category>Retail</category>
@@ -3069,6 +3114,16 @@
 		<rom name="Golden Axe III (Japan) (En) (Ru) (Pirates).md" size="1048576" crc="2C9A4F65" md5="17ae73b8bd1f9bbf2413b15deff83c01" sha1="40642275cae3fd9d3e7cc7e78f2067c0947c5cca"/>
 		<ra_hash>17ae73b8bd1f9bbf2413b15deff83c01</ra_hash>
 		<url>https://retroachievements.org/game/88/hashes</url>
+	</game>
+
+	<game name="Goofy's Hysterical History Tour (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Goofy's Hysterical History Tour (USA)</description>
+		<release name="Goofy's Hysterical History Tour (USA)" region="USA"/>
+		<rom name="Goofy's Hysterical History Tour (USA).md" size="1048576" crc="4E1CC833" md5="426471b87024c7b1e688fa8474390624" sha1="caaeebc269b3b68e2a279864c44d518976d67d8b"/>
+		<ra_hash>426471b87024c7b1e688fa8474390624</ra_hash>
+		<url>https://retroachievements.org/game/4284/hashes</url>
 	</game>
 
 	<game name="Gouketsuji Ichizoku (Japan)" cloneof="Gouketsuji Ichizoku (Japan) (Color Hack) (v1.0) (Dolsilwa)">
@@ -3731,6 +3786,15 @@
 		<ra_hash>6937a9617fa421be00cbd6407775da6a</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
+	<game name="Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka)" cloneof="Landstalker (USA) (Alternate Controls Patch) (v1.0) (MagicianLord)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka)</description>
+		<release name="Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka)" region="Russia"/>
+		<rom name="Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka).md" size="2097152" crc="4F702A70" md5="3ef80fe678f1765ff340ab78e884dc4b" sha1="a37ae7f24218aaf7887125dddc44ac78e37ffd91"/>
+		<ra_hash>3ef80fe678f1765ff340ab78e884dc4b</ra_hash>
+		<url>https://retroachievements.org/game/561/hashes</url>
+	</game>
 	<game name="Landstalker - Die Schatze von Konig Nolo (Germany)" cloneof="Landstalker (USA) (Alternate Controls Patch) (v1.0) (MagicianLord)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -4343,6 +4407,17 @@
 		<url>https://retroachievements.org/game/294/hashes</url>
 	</game>
 
+	<game name="Menacer - 6-Game Cartridge (USA, Europe)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Menacer - 6-Game Cartridge (USA, Europe)</description>
+		<release name="Menacer - 6-Game Cartridge (USA, Europe)" region="USA"/>
+		<release name="Menacer - 6-Game Cartridge (USA, Europe)" region="Europe"/>
+		<rom name="Menacer - 6-Game Cartridge (USA, Europe).md" size="1048576" crc="936B85F7" md5="87bf5af19eb663526ad00ecf7b0b923b" sha1="2357ed0b9da25e36f6a937c99ebc32729b8c10d2"/>
+		<ra_hash>87bf5af19eb663526ad00ecf7b0b923b</ra_hash>
+		<url>https://retroachievements.org/game/4354/hashes</url>
+	</game>
+
 	<game name="Mercs (World)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -4363,7 +4438,7 @@
 	</game>
 	<game name="Metal Gear (World) (v1.2) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
+		<source>No-Intro, itchio</source>
 		<description>Metal Gear (World) (v1.2) (Aftermarket) (Unl)</description>
 		<release name="Metal Gear (World) (v1.2) (Aftermarket) (Unl)" region="World"/>
 		<rom name="Metal Gear (World) (v1.2) (Aftermarket) (Unl).md" size="2097152" crc="68EC8C19" md5="dcdff0b1ab5f502a6550bdca7c018636" sha1="e2df7acc864bcf27bdb983559dd658120a11b624"/>
@@ -5266,12 +5341,12 @@
 		<ra_hash>436d74341ce1885c5151d49da4b202f3</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Phantasy Star IV (USA) (Fr) (Terminus)" cloneof="Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)">
+	<game name="Phantasy Star IV (USA) (Fr) (v1.0) (Terminus)" cloneof="Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Phantasy Star IV (USA) (Fr) (Terminus)</description>
-		<release name="Phantasy Star IV (USA) (Fr) (Terminus)" region="France"/>
-		<rom name="Phantasy Star IV (USA) (Fr) (Terminus).md" size="3145728" crc="9D3122D1" md5="a98b963b51368db77b12cf7ea6547b71" sha1="85437de1177080f0f0d18a444cf669687e3a2d91"/>
+		<description>Phantasy Star IV (USA) (Fr) (v1.0) (Terminus)</description>
+		<release name="Phantasy Star IV (USA) (Fr) (v1.0) (Terminus)" region="France"/>
+		<rom name="Phantasy Star IV (USA) (Fr) (v1.0) (Terminus).md" size="3145728" crc="9D3122D1" md5="a98b963b51368db77b12cf7ea6547b71" sha1="85437de1177080f0f0d18a444cf669687e3a2d91"/>
 		<ra_hash>a98b963b51368db77b12cf7ea6547b71</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
@@ -5309,12 +5384,12 @@
 		<ra_hash>d6cae47e928e55d52217dd80904e3ca9</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Phantasy Star IV (USA) (Pt)" cloneof="Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)">
+	<game name="Phantasy Star IV (USA) (Pt) (v1.0) (Unknown)" cloneof="Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Phantasy Star IV (USA) (Pt)</description>
-		<release name="Phantasy Star IV (USA) (Pt)" region="Portugal"/>
-		<rom name="Phantasy Star IV (USA) (Pt).md" size="3145728" crc="FB94E283" md5="19731c22e7f7b26e47f5d709afdf5059" sha1="828f2308028713770673e05bca75a99fdeac49df"/>
+		<description>Phantasy Star IV (USA) (Pt) (v1.0) (Unknown)</description>
+		<release name="Phantasy Star IV (USA) (Pt) (v1.0) (Unknown)" region="Portugal"/>
+		<rom name="Phantasy Star IV (USA) (Pt) (v1.0) (Unknown).md" size="3145728" crc="FB94E283" md5="19731c22e7f7b26e47f5d709afdf5059" sha1="828f2308028713770673e05bca75a99fdeac49df"/>
 		<ra_hash>19731c22e7f7b26e47f5d709afdf5059</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
@@ -5543,22 +5618,22 @@
 		<ra_hash>a942e336b5d2e9f962b289fc08b890c6</ra_hash>
 		<url>https://retroachievements.org/game/257/hashes</url>
 	</game>
-	<game name="Prince of Persia (USA) (Ru)" cloneof="Prince of Persia (USA)">
+	<game name="Prince of Persia (USA) (Ru) (v1.0) (Shedevr)" cloneof="Prince of Persia (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Prince of Persia (USA) (Ru)</description>
-		<release name="Prince of Persia (USA) (Ru)" region="Russia"/>
-		<rom name="Prince of Persia (USA) (Ru).md" size="1048576" crc="53445FE3" md5="f38cc831257d5e922b7f3c6e4fcb30d0" sha1="6753f127114dd57f2a38942a4c19204c87683457"/>
-		<ra_hash>f38cc831257d5e922b7f3c6e4fcb30d0</ra_hash>
+		<description>Prince of Persia (USA) (Ru) (v1.0) (Shedevr)</description>
+		<release name="Prince of Persia (USA) (Ru) (v1.0) (Shedevr)" region="Russia"/>
+		<rom name="Prince of Persia (USA) (Ru) (v1.0) (Shedevr).md" size="1048576" crc="5509EFDC" md5="c26686b07c35bfe08603deffa6a7abce" sha1="4ca074d2af565a045f00cec08a293b3e8b70d2c3"/>
+		<ra_hash>c26686b07c35bfe08603deffa6a7abce</ra_hash>
 		<url>https://retroachievements.org/game/257/hashes</url>
 	</game>
-	<game name="Prince of Persia (USA) (Ru) (Shedevr)" cloneof="Prince of Persia (USA)">
+	<game name="Prince of Persia (USA) (Ru) (v1.0) (Unknown)" cloneof="Prince of Persia (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Prince of Persia (USA) (Ru) (Shedevr)</description>
-		<release name="Prince of Persia (USA) (Ru) (Shedevr)" region="Russia"/>
-		<rom name="Prince of Persia (USA) (Ru) (Shedevr).md" size="1048576" crc="5509EFDC" md5="c26686b07c35bfe08603deffa6a7abce" sha1="4ca074d2af565a045f00cec08a293b3e8b70d2c3"/>
-		<ra_hash>c26686b07c35bfe08603deffa6a7abce</ra_hash>
+		<description>Prince of Persia (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Prince of Persia (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Prince of Persia (USA) (Ru) (v1.0) (Unknown).md" size="1048576" crc="53445FE3" md5="f38cc831257d5e922b7f3c6e4fcb30d0" sha1="6753f127114dd57f2a38942a4c19204c87683457"/>
+		<ra_hash>f38cc831257d5e922b7f3c6e4fcb30d0</ra_hash>
 		<url>https://retroachievements.org/game/257/hashes</url>
 	</game>
 
@@ -5649,7 +5724,7 @@
 		<url>https://retroachievements.org/game/164/hashes</url>
 	</game>
 
-	<game name="QuackShot Starring Donald Duck (World)" cloneof="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)">
+	<game name="QuackShot Starring Donald Duck (World)" cloneof="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>QuackShot Starring Donald Duck (World)</description>
@@ -5657,7 +5732,17 @@
 		<ra_hash>a184d044b122b73026b8f4f8fb6bc528</ra_hash>
 		<url>https://retroachievements.org/game/218/hashes</url>
 	</game>
-	<game name="QuackShot Starring Donald Duck (World) (Rev A)" cloneof="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)">
+	<game name="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)</description>
+		<release name="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)" region="World"/>
+		<release name="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)" region="France"/>
+		<rom name="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus).md" size="524288" crc="F47A026C" md5="768400efa2ed2eed0cd84b940e812458" sha1="1bad2a99da2d5f280c581fde48fd6b7d07152a79"/>
+		<ra_hash>768400efa2ed2eed0cd84b940e812458</ra_hash>
+		<url>https://retroachievements.org/game/218/hashes</url>
+	</game>
+	<game name="QuackShot Starring Donald Duck (World) (Rev A)" cloneof="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>QuackShot Starring Donald Duck (World) (Rev A)</description>
@@ -5665,22 +5750,12 @@
 		<ra_hash>ade4e47b0fbd329acaf36efc4f8d637d</ra_hash>
 		<url>https://retroachievements.org/game/218/hashes</url>
 	</game>
-	<game name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)">
+	<game name="QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO)" cloneof="QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)</description>
-		<release name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)" region="World"/>
-		<release name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)" region="France"/>
-		<rom name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus).md" size="524288" crc="F47A026C" md5="768400efa2ed2eed0cd84b940e812458" sha1="1bad2a99da2d5f280c581fde48fd6b7d07152a79"/>
-		<ra_hash>768400efa2ed2eed0cd84b940e812458</ra_hash>
-		<url>https://retroachievements.org/game/218/hashes</url>
-	</game>
-	<game name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Ru)" cloneof="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Fr) (v1.0) (Terminus)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Ru)</description>
-		<release name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Ru)" region="Russia"/>
-		<rom name="QuackShot Starring Donald Duck ~ QuackShot - I Love Donald Duck - Guruzia Ou no Hihou (World) (Ru).md" size="524288" crc="A9BF99C8" md5="eb6fcd984ae84668b3818590880fb262" sha1="ededeed87dfa0bc378f0102deba759f7e59a4250"/>
+		<description>QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO)</description>
+		<release name="QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO)" region="Russia"/>
+		<rom name="QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO).md" size="524288" crc="A9BF99C8" md5="eb6fcd984ae84668b3818590880fb262" sha1="ededeed87dfa0bc378f0102deba759f7e59a4250"/>
 		<ra_hash>eb6fcd984ae84668b3818590880fb262</ra_hash>
 		<url>https://retroachievements.org/game/218/hashes</url>
 	</game>
@@ -6260,7 +6335,7 @@
 		<url>https://retroachievements.org/game/621/hashes</url>
 	</game>
 
-	<game name="Shadow Dancer - The Secret of Shinobi (World)" cloneof="Shadow Dancer - The Secret of Shinobi (World) (Pt)">
+	<game name="Shadow Dancer - The Secret of Shinobi (World)" cloneof="Shadow Dancer - The Secret of Shinobi (World) (Pt) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Shadow Dancer - The Secret of Shinobi (World)</description>
@@ -6268,13 +6343,13 @@
 		<ra_hash>1f2a9f322e770be0a3cc2aabdf8bc575</ra_hash>
 		<url>https://retroachievements.org/game/98/hashes</url>
 	</game>
-	<game name="Shadow Dancer - The Secret of Shinobi (World) (Pt)">
+	<game name="Shadow Dancer - The Secret of Shinobi (World) (Pt) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shadow Dancer - The Secret of Shinobi (World) (Pt)</description>
-		<release name="Shadow Dancer - The Secret of Shinobi (World) (Pt)" region="World"/>
-		<release name="Shadow Dancer - The Secret of Shinobi (World) (Pt)" region="Portugal"/>
-		<rom name="Shadow Dancer - The Secret of Shinobi (World) (Pt).md" size="524288" crc="4EB29D22" md5="d46bb457b8fd20e5bf9991faf7fcfb15" sha1="b530bc74a9000a330a056e2fd00d914c834f53d6"/>
+		<description>Shadow Dancer - The Secret of Shinobi (World) (Pt) (v1.0) (Unknown)</description>
+		<release name="Shadow Dancer - The Secret of Shinobi (World) (Pt) (v1.0) (Unknown)" region="World"/>
+		<release name="Shadow Dancer - The Secret of Shinobi (World) (Pt) (v1.0) (Unknown)" region="Portugal"/>
+		<rom name="Shadow Dancer - The Secret of Shinobi (World) (Pt) (v1.0) (Unknown).md" size="524288" crc="4EB29D22" md5="d46bb457b8fd20e5bf9991faf7fcfb15" sha1="b530bc74a9000a330a056e2fd00d914c834f53d6"/>
 		<ra_hash>d46bb457b8fd20e5bf9991faf7fcfb15</ra_hash>
 		<url>https://retroachievements.org/game/98/hashes</url>
 	</game>
@@ -6300,6 +6375,24 @@
 		<url>https://retroachievements.org/game/16047/hashes</url>
 	</game>
 
+	<game name="Shadowrun (Defragged Core) (v1.0.1) (benfoxworthy)" cloneof="Shadowrun (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Shadowrun (Defragged Core) (v1.0.1) (benfoxworthy)</description>
+		<release name="Shadowrun (Defragged Core) (v1.0.1) (benfoxworthy)" region="World"/>
+		<rom name="Shadowrun (Defragged Core) (v1.0.1) (benfoxworthy).md" size="2097152" crc="AEAD1705" md5="634a2cd5fe883d6178b25679f690eb51" sha1="91d4da8ef0874817f66eeee9e509f4246cabc1b3"/>
+		<ra_hash>634a2cd5fe883d6178b25679f690eb51</ra_hash>
+		<url>https://retroachievements.org/game/4748/hashes</url>
+	</game>
+	<game name="Shadowrun (Defragged) (v1.0.1) (benfoxworthy)" cloneof="Shadowrun (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Shadowrun (Defragged) (v1.0.1) (benfoxworthy)</description>
+		<release name="Shadowrun (Defragged) (v1.0.1) (benfoxworthy)" region="World"/>
+		<rom name="Shadowrun (Defragged) (v1.0.1) (benfoxworthy).md" size="2097152" crc="25CEA8EA" md5="abec62958b0d115b366b808beb5b8da2" sha1="5c558a9c7481dab8a983cff15f6e5028aba04362"/>
+		<ra_hash>abec62958b0d115b366b808beb5b8da2</ra_hash>
+		<url>https://retroachievements.org/game/4748/hashes</url>
+	</game>
 	<game name="Shadowrun (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -6351,6 +6444,15 @@
 		<url>https://retroachievements.org/game/84/hashes</url>
 	</game>
 
+	<game name="Shining Force (U) (Ru) (Shedevr)" cloneof="Shining Force (USA) (Steam)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Shining Force (U) (Ru) (Shedevr)</description>
+		<release name="Shining Force (U) (Ru) (Shedevr)" region="Russia"/>
+		<rom name="Shining Force (U) (Ru) (Shedevr).md" size="2097152" crc="672C68E4" md5="4ada3f1cb2306565035a6a6ecbe915d5" sha1="c1a37204b509e9570633e9cb1f5411a6d1d7237b"/>
+		<ra_hash>4ada3f1cb2306565035a6a6ecbe915d5</ra_hash>
+		<url>https://retroachievements.org/game/65/hashes</url>
+	</game>
 	<game name="Shining Force (USA)" cloneof="Shining Force (USA) (Steam)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -6455,7 +6557,7 @@
 		<url>https://retroachievements.org/game/192/hashes</url>
 	</game>
 
-	<game name="Shinobi III - Return of the Ninja Master (Europe)" cloneof="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)">
+	<game name="Shinobi III - Return of the Ninja Master (Europe)" cloneof="Shinobi III - Return of the Ninja Master (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Shinobi III - Return of the Ninja Master (Europe)</description>
@@ -6464,34 +6566,34 @@
 		<ra_hash>5a8f7c6437d239690b4a15287d841c26</ra_hash>
 		<url>https://retroachievements.org/game/64/hashes</url>
 	</game>
-	<game name="Shinobi III - Return of the Ninja Master (USA)" cloneof="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)">
+	<game name="Shinobi III - Return of the Ninja Master (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Shinobi III - Return of the Ninja Master (USA)</description>
+		<release name="Shinobi III - Return of the Ninja Master (USA)" region="USA"/>
 		<rom name="Shinobi III - Return of the Ninja Master (USA).md" size="1048576" crc="5381506F" md5="691eeff9c5741724a8751ec0fa9cfbf0" sha1="1e07d7998e3048fcfba4238ae96496460e91b3a5"/>
 		<ra_hash>691eeff9c5741724a8751ec0fa9cfbf0</ra_hash>
 		<url>https://retroachievements.org/game/64/hashes</url>
 	</game>
-	<game name="Shinobi III - Return of the Ninja Master (USA) (Pt) (Rigues)" cloneof="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)">
+	<game name="Shinobi III - Return of the Ninja Master (USA) (Pt) (v1.0) (Rigues)" cloneof="Shinobi III - Return of the Ninja Master (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shinobi III - Return of the Ninja Master (USA) (Pt) (Rigues)</description>
-		<release name="Shinobi III - Return of the Ninja Master (USA) (Pt) (Rigues)" region="Portugal"/>
-		<rom name="Shinobi III - Return of the Ninja Master (USA) (Pt) (Rigues).md" size="1048576" crc="5C095276" md5="c3dbe1d6d1cf04d87d57277dfc8d2ac9" sha1="f87c6418e9d424f9dbdadddaf6433f478bed5989"/>
+		<description>Shinobi III - Return of the Ninja Master (USA) (Pt) (v1.0) (Rigues)</description>
+		<release name="Shinobi III - Return of the Ninja Master (USA) (Pt) (v1.0) (Rigues)" region="Portugal"/>
+		<rom name="Shinobi III - Return of the Ninja Master (USA) (Pt) (v1.0) (Rigues).md" size="1048576" crc="5C095276" md5="c3dbe1d6d1cf04d87d57277dfc8d2ac9" sha1="f87c6418e9d424f9dbdadddaf6433f478bed5989"/>
 		<ra_hash>c3dbe1d6d1cf04d87d57277dfc8d2ac9</ra_hash>
 		<url>https://retroachievements.org/game/64/hashes</url>
 	</game>
-	<game name="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)">
+	<game name="Shinobi III - Return of the Ninja Master (USA) (Ru) (v1.0) (NewGame)" cloneof="Shinobi III - Return of the Ninja Master (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)</description>
-		<release name="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)" region="USA"/>
-		<release name="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)" region="Russia"/>
-		<rom name="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame).md" size="1048576" crc="F8E12313" md5="bcedff37eb20ea289bd3b7e4f4de84a6" sha1="83a5311940099d8dec1f02b4353fc937c45f5689"/>
+		<description>Shinobi III - Return of the Ninja Master (USA) (Ru) (v1.0) (NewGame)</description>
+		<release name="Shinobi III - Return of the Ninja Master (USA) (Ru) (v1.0) (NewGame)" region="Russia"/>
+		<rom name="Shinobi III - Return of the Ninja Master (USA) (Ru) (v1.0) (NewGame).md" size="1048576" crc="F8E12313" md5="bcedff37eb20ea289bd3b7e4f4de84a6" sha1="83a5311940099d8dec1f02b4353fc937c45f5689"/>
 		<ra_hash>bcedff37eb20ea289bd3b7e4f4de84a6</ra_hash>
 		<url>https://retroachievements.org/game/64/hashes</url>
 	</game>
-	<game name="Super Shinobi II, The (Japan, Korea) (Ja)" cloneof="Shinobi III - Return of the Ninja Master (USA) (Ru) (NewGame)">
+	<game name="Super Shinobi II, The (Japan, Korea) (Ja)" cloneof="Shinobi III - Return of the Ninja Master (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Super Shinobi II, The (Japan, Korea) (Ja)</description>
@@ -6906,6 +7008,16 @@
 		<url>https://retroachievements.org/game/16270/hashes</url>
 	</game>
 
+	<game name="Sonic 1 - Sonic the Hedgehog KawariNo (v1.2) (MrLordSith)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Sonic 1 - Sonic the Hedgehog KawariNo (v1.2) (MrLordSith)</description>
+		<release name="Sonic 1 - Sonic the Hedgehog KawariNo (v1.2) (MrLordSith)" region="World"/>
+		<rom name="Sonic 1 - Sonic the Hedgehog KawariNo (v1.2) (MrLordSith).md" size="1236962" crc="B83AD4E9" md5="1da6acf19c226a61da44b755ff0fa714" sha1="11c2113cc743b0ce098d88903199856071217d39"/>
+		<ra_hash>1da6acf19c226a61da44b755ff0fa714</ra_hash>
+		<url>https://retroachievements.org/game/20591/hashes</url>
+	</game>
+
 	<game name="Sonic 1 - Sonic Winter Adventures (Final) (vladkcomper)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -6934,6 +7046,16 @@
 		<rom name="Sonic 1 - The Next Level (SHC 2015) (MarkeyJester).md" size="3964388" crc="327872DB" md5="49284bb223c94e843af70b4f93cb7e96" sha1="da0dd5446bfc4a048bd9deaca28d0dfa90cbb338"/>
 		<ra_hash>49284bb223c94e843af70b4f93cb7e96</ra_hash>
 		<url>https://retroachievements.org/game/30900/hashes</url>
+	</game>
+
+	<game name="Sonic 1 - Untitled Short Anniversary Sonic the Hedgehog Hack (v1.0) (PeanutNoceda)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Sonic 1 - Untitled Short Anniversary Sonic the Hedgehog Hack (v1.0) (PeanutNoceda)</description>
+		<release name="Sonic 1 - Untitled Short Anniversary Sonic the Hedgehog Hack (v1.0) (PeanutNoceda)" region="World"/>
+		<rom name="Sonic 1 - Untitled Short Anniversary Sonic the Hedgehog Hack (v1.0) (PeanutNoceda).md" size="1054009" crc="5F5236D1" md5="8f6b5619ccaf3fa00ffafa8e96db5705" sha1="e6d69113ba5d8d731837c9d0d80ad1b57c80167a"/>
+		<ra_hash>8f6b5619ccaf3fa00ffafa8e96db5705</ra_hash>
+		<url>https://retroachievements.org/game/37813/hashes</url>
 	</game>
 
 	<game name="Sonic 1 - Yakuza 1 Kiwami (Carlos Iagnecz)">
@@ -7546,15 +7668,6 @@
 		<url>https://retroachievements.org/game/349/hashes</url>
 	</game>
 
-	<game name="Splatterhouse 2 (Europe)" cloneof="Splatterhouse 2 (USA)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Splatterhouse 2 (Europe)</description>
-		<release name="Splatterhouse 2 (Europe)" region="Europe"/>
-		<rom name="Splatterhouse 2 (Europe).md" size="1048576" crc="2559E03C" md5="e82c84434552a2f4d0db073b23cf669c" sha1="e01940808006a346b8711a74fbfa173ec872624f"/>
-		<ra_hash>e82c84434552a2f4d0db073b23cf669c</ra_hash>
-		<url>https://retroachievements.org/game/66/hashes</url>
-	</game>
 	<game name="Splatterhouse 2 (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -7562,15 +7675,6 @@
 		<release name="Splatterhouse 2 (USA)" region="USA"/>
 		<rom name="Splatterhouse 2 (USA).md" size="1048576" crc="2D1766E9" md5="d0d14e031b6a62c733414e1039a51df3" sha1="59ec19ec442989d2738c055b9290661661d13f8f"/>
 		<ra_hash>d0d14e031b6a62c733414e1039a51df3</ra_hash>
-		<url>https://retroachievements.org/game/66/hashes</url>
-	</game>
-	<game name="Splatterhouse Part 2 (Japan)" cloneof="Splatterhouse 2 (USA)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Splatterhouse Part 2 (Japan)</description>
-		<release name="Splatterhouse Part 2 (Japan)" region="Japan"/>
-		<rom name="Splatterhouse Part 2 (Japan).md" size="1048576" crc="9FB70301" md5="ef2dc6223949eaf84f14e270874a5fff" sha1="0c33bb0cf3de11f52aec8d90283b831d9d7d37af"/>
-		<ra_hash>ef2dc6223949eaf84f14e270874a5fff</ra_hash>
 		<url>https://retroachievements.org/game/66/hashes</url>
 	</game>
 
@@ -7781,21 +7885,21 @@
 		<ra_hash>cb75d5a6919b61efe917bea5762c1cb7</ra_hash>
 		<url>https://retroachievements.org/game/3/hashes</url>
 	</game>
-	<game name="Streets of Rage 2 (USA) (Ru) (Shedevr)" cloneof="Streets of Rage 2 (USA)">
+	<game name="Streets of Rage 2 (USA) (Ru) (v1.0) (Shedevr)" cloneof="Streets of Rage 2 (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Streets of Rage 2 (USA) (Ru) (Shedevr)</description>
-		<release name="Streets of Rage 2 (USA) (Ru) (Shedevr)" region="Russia"/>
-		<rom name="Streets of Rage 2 (USA) (Ru) (Shedevr).md" size="2097152" crc="CE68C32A" md5="782c722ecc60d00456869563acba23e9" sha1="fafc5a47fc1f0c21edfe9b72d4cb9411301f60fd"/>
+		<description>Streets of Rage 2 (USA) (Ru) (v1.0) (Shedevr)</description>
+		<release name="Streets of Rage 2 (USA) (Ru) (v1.0) (Shedevr)" region="Russia"/>
+		<rom name="Streets of Rage 2 (USA) (Ru) (v1.0) (Shedevr).md" size="2097152" crc="CE68C32A" md5="782c722ecc60d00456869563acba23e9" sha1="fafc5a47fc1f0c21edfe9b72d4cb9411301f60fd"/>
 		<ra_hash>782c722ecc60d00456869563acba23e9</ra_hash>
 		<url>https://retroachievements.org/game/3/hashes</url>
 	</game>
-	<game name="Streets of Rage 2 (USA) (Ru) (Shedevr) (f1)" cloneof="Streets of Rage 2 (USA)">
+	<game name="Streets of Rage 2 (USA) (Ru) (v1.1) (Shedevr)" cloneof="Streets of Rage 2 (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Streets of Rage 2 (USA) (Ru) (Shedevr) (f1)</description>
-		<release name="Streets of Rage 2 (USA) (Ru) (Shedevr) (f1)" region="Russia"/>
-		<rom name="Streets of Rage 2 (USA) (Ru) (Shedevr) (f1).md" size="2097152" crc="C1603CB5" md5="f22b80a555d989119286ab5bc9bd0a24" sha1="42f986b13b15e8637ad68b9ce4f8d25445d6fbbd"/>
+		<description>Streets of Rage 2 (USA) (Ru) (v1.1) (Shedevr)</description>
+		<release name="Streets of Rage 2 (USA) (Ru) (v1.1) (Shedevr)" region="Russia"/>
+		<rom name="Streets of Rage 2 (USA) (Ru) (v1.1) (Shedevr).md" size="2097152" crc="C1603CB5" md5="f22b80a555d989119286ab5bc9bd0a24" sha1="42f986b13b15e8637ad68b9ce4f8d25445d6fbbd"/>
 		<ra_hash>f22b80a555d989119286ab5bc9bd0a24</ra_hash>
 		<url>https://retroachievements.org/game/3/hashes</url>
 	</game>
@@ -8284,13 +8388,13 @@
 		<ra_hash>d55083fb5a014db1c8692e1545309fc7</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (NewGame)" cloneof="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
+	<game name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)" cloneof="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (NewGame)</description>
-		<release name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (NewGame)" region="Europe"/>
-		<release name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (NewGame)" region="Russia"/>
-		<rom name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (NewGame).md" size="1048576" crc="B906059D" md5="8ceb57cd66031c30e86698975d99893d" sha1="021b3a96f7b7103678e3efcd173464c11bb2a2a4"/>
+		<description>Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)</description>
+		<release name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)" region="Europe"/>
+		<release name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)" region="Russia"/>
+		<rom name="Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame).md" size="1048576" crc="B906059D" md5="8ceb57cd66031c30e86698975d99893d" sha1="021b3a96f7b7103678e3efcd173464c11bb2a2a4"/>
 		<ra_hash>8ceb57cd66031c30e86698975d99893d</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
@@ -8312,21 +8416,21 @@
 		<ra_hash>30ede62c8efe3e046e5409758b091eb6</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99)" cloneof="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
+	<game name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown)" cloneof="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99)</description>
-		<release name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99)" region="Germany"/>
-		<rom name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99).md" size="1048576" crc="40D0AE73" md5="5ff6046c2a265ddbad9f244ac393c584" sha1="4041faa14d963dc2df58f271fa65ee0c318da9de"/>
+		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown)</description>
+		<release name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown)" region="Germany"/>
+		<rom name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown).md" size="1048576" crc="40D0AE73" md5="5ff6046c2a265ddbad9f244ac393c584" sha1="4041faa14d963dc2df58f271fa65ee0c318da9de"/>
 		<ra_hash>5ff6046c2a265ddbad9f244ac393c584</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru)" cloneof="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
+	<game name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown)" cloneof="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru)</description>
-		<release name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru)" region="Russia"/>
-		<rom name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru).md" size="1048576" crc="5E29698E" md5="42240e0313fda6a10ac864718990d40d" sha1="474e65472eff4d3c93d5b5c1cd5425b47d01c901"/>
+		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown).md" size="1048576" crc="5E29698E" md5="42240e0313fda6a10ac864718990d40d" sha1="474e65472eff4d3c93d5b5c1cd5425b47d01c901"/>
 		<ra_hash>42240e0313fda6a10ac864718990d40d</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
@@ -8481,6 +8585,16 @@
 		<url>https://retroachievements.org/game/649/hashes</url>
 	</game>
 
+	<game name="Time Killers (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Time Killers (USA)</description>
+		<release name="Time Killers (USA)" region="USA"/>
+		<rom name="Time Killers (USA).md" size="2097152" crc="4B5F52AC" md5="54c4482886c06d78c4a1356168d47c71" sha1="91b2dd5463261ca240c4977f58d9c8fd7e770624"/>
+		<ra_hash>54c4482886c06d78c4a1356168d47c71</ra_hash>
+		<url>https://retroachievements.org/game/4473/hashes</url>
+	</game>
+
 	<game name="Time Trax (USA) (Proto)">
 		<category>Prototype</category>
 		<source>No-Intro</source>
@@ -8523,12 +8637,12 @@
 		<ra_hash>4831cb1b067887a086467ec51653af48</ra_hash>
 		<url>https://retroachievements.org/game/42/hashes</url>
 	</game>
-	<game name="Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru)" cloneof="Tiny Toon Adventures - Buster's Hidden Treasure (USA)">
+	<game name="Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru) (v1.0) (Unknown)" cloneof="Tiny Toon Adventures - Buster's Hidden Treasure (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru)</description>
-		<release name="Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru)" region="Russia"/>
-		<rom name="Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru).md" size="524288" crc="C6A1C567" md5="7dd096a7a4122544b0d5da1a2b29ee3c" sha1="f0a0dd5e7baf93ad2c1323b65e922f1b0a580f6f"/>
+		<description>Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Tiny Toon Adventures - Buster's Hidden Treasure (USA) (Ru) (v1.0) (Unknown).md" size="524288" crc="C6A1C567" md5="7dd096a7a4122544b0d5da1a2b29ee3c" sha1="f0a0dd5e7baf93ad2c1323b65e922f1b0a580f6f"/>
 		<ra_hash>7dd096a7a4122544b0d5da1a2b29ee3c</ra_hash>
 		<url>https://retroachievements.org/game/42/hashes</url>
 	</game>

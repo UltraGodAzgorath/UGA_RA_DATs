@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Bandai WonderSwan</name>
 		<description>Bandai WonderSwan</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/53-wonderswan/games</url>
-		<titlecount>58</titlecount>
-		<hashcount>75</hashcount>
+		<titlecount>60</titlecount>
+		<hashcount>79</hashcount>
 	</header>
 
 	<game name="Atop the Witch's Tower (World) (v1.1) (Aftermarket) (Unl)">
@@ -520,6 +520,16 @@
 		<url>https://retroachievements.org/game/17830/hashes</url>
 	</game>
 
+	<game name="Puzzle Bobble (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Puzzle Bobble (Japan)</description>
+		<release name="Puzzle Bobble (Japan)" region="Japan"/>
+		<rom name="Puzzle Bobble (Japan).ws" size="1048576" crc="F504CD84" md5="cf5e9f022baadd1ed9b0a9e88b503e95" sha1="fdb8e9f37a4b097350b7c5b1b8ee381ca51dc0b6"/>
+		<ra_hash>cf5e9f022baadd1ed9b0a9e88b503e95</ra_hash>
+		<url>https://retroachievements.org/game/17754/hashes</url>
+	</game>
+
 	<game name="Rainbow Islands - Putty's Party (Japan)" cloneof="Rainbow Islands - Putty's Party (Japan) (En) (1.0) (USC)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -695,6 +705,34 @@
 		<rom name="Turntablist - DJ Battle (Japan).ws" size="4194304" crc="0D5171F0" md5="144b29a9997c016fb4b2bb05e3965cfe" sha1="858f1f57b5522a1701cc8a0abae43cec948e26a6"/>
 		<ra_hash>144b29a9997c016fb4b2bb05e3965cfe</ra_hash>
 		<url>https://retroachievements.org/game/19382/hashes</url>
+	</game>
+
+	<game name="Wild Card (Japan)" cloneof="Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Wild Card (Japan)</description>
+		<release name="Wild Card (Japan)" region="Japan"/>
+		<rom name="Wild Card (Japan).wsc" size="2097152" crc="D9401F0A" md5="3da84c8d458cb9ef07b923dadb209990" sha1="ea878a485a20abd5251065fd66e82d9d8b8a669d"/>
+		<ra_hash>3da84c8d458cb9ef07b923dadb209990</ra_hash>
+		<url>https://retroachievements.org/game/15583/hashes</url>
+	</game>
+	<game name="Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)</description>
+		<release name="Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)" region="English"/>
+		<rom name="Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure).wsc" size="2097152" crc="C9AEDC76" md5="159072569d498e66a147930e5ac411b2" sha1="c0b741d2fb24a21e715b2613515fbc3d8c7aa9de"/>
+		<ra_hash>159072569d498e66a147930e5ac411b2</ra_hash>
+		<url>https://retroachievements.org/game/15583/hashes</url>
+	</game>
+	<game name="Wild Card (Japan) (T-En by maskofsin v0.55) (i)" cloneof="Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Wild Card (Japan) (T-En by maskofsin v0.55) (i)</description>
+		<release name="Wild Card (Japan) (T-En by maskofsin v0.55) (i)" region="Japan"/>
+		<rom name="Wild Card (Japan) [T-En by maskofsin v0.55] [i].wsc" size="2097152" crc="47F88B19" md5="65f05c0ae99b50d0d7b981ba2b03deb9" sha1="2599e5dff6bfd485b86b9dceb5d18d0d51d64531"/>
+		<ra_hash>65f05c0ae99b50d0d7b981ba2b03deb9</ra_hash>
+		<url>https://retroachievements.org/game/15583/hashes</url>
 	</game>
 
 	<game name="Wizardry Scenario 1 (Japan) (En) (v1.1) (WonderGate Unlock) (v1.0) (Justin Gibbins)">

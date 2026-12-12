@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo DSi</name>
 		<description>Nintendo DSi</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/78-nintendo-dsi/games</url>
-		<titlecount>81</titlecount>
-		<hashcount>81</hashcount>
+		<titlecount>82</titlecount>
+		<hashcount>82</hashcount>
 	</header>
 
 	<game name="1001 Blockbusters (Europe)">
@@ -241,6 +241,16 @@
 		<rom name="Bloons TD 4 (USA).nds" size="7064576" crc="88E11699" md5="b4fe096cfa6077566f9d6e4cc8860069" sha1="5afc7e2323fd0bcc28ca9aae437f8b8c7efbb7a2"/>
 		<ra_hash>02c77141174b9239e92c964d9e1a740a</ra_hash>
 		<url>https://retroachievements.org/game/22319/hashes</url>
+	</game>
+
+	<game name="Bomberman Blitz (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Bomberman Blitz (USA)</description>
+		<release name="Bomberman Blitz (USA)" region="USA"/>
+		<rom name="Bomberman Blitz (USA).nds" size="6325248" crc="880D972E" md5="b500301f503318f4967166fd1f10406c" sha1="7c609c4f395f0cf6c43bd52b5f0ac54efee2890f"/>
+		<ra_hash>29ad2e3ea16bd002ea62569dc452387a</ra_hash>
+		<url>https://retroachievements.org/game/22372/hashes</url>
 	</game>
 
 	<game name="Cave Story (USA)">

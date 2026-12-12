@@ -5,8 +5,8 @@
 		<name>RA - Emerson Arcadia 2001</name>
 		<description>Emerson Arcadia 2001</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/73-arcadia-2001/games</url>
 		<titlecount>33</titlecount>
@@ -148,7 +148,7 @@
 		<url>https://retroachievements.org/game/24924/hashes</url>
 	</game>
 
-	<game name="Retail/Jump Bug - Happy Bug/Jump Bug (1982) (UA) (DE)">
+	<game name="Retail/Jump Bug/Jump Bug (1982) (UA) (DE)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Jump Bug (1982) (UA) (DE)</description>
@@ -156,7 +156,7 @@
 		<ra_hash>6f2cfbf3c07d1b096f096fc8a763e500</ra_hash>
 		<url>https://retroachievements.org/game/21597/hashes</url>
 	</game>
-	<game name="Retail/Jump Bug - Happy Bug/Jump Bug (Europe)">
+	<game name="Retail/Jump Bug/Jump Bug (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Jump Bug (Europe)</description>
@@ -192,7 +192,7 @@
 		<url>https://retroachievements.org/game/24688/hashes</url>
 	</game>
 
-	<game name="Retail/Nibblemen - Super Gobbler/Nibblemen (Europe)">
+	<game name="Retail/Nibblemen/Nibblemen (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Nibblemen (Europe)</description>
@@ -200,7 +200,7 @@
 		<ra_hash>8439bf67c48282bcb5ad1894610eec86</ra_hash>
 		<url>https://retroachievements.org/game/21601/hashes</url>
 	</game>
-	<game name="Retail/Nibblemen - Super Gobbler/Super Gobbler (Europe)">
+	<game name="Retail/Nibblemen/Super Gobbler (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Gobbler (Europe)</description>

@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
-		<titlecount>956</titlecount>
-		<hashcount>1242</hashcount>
+		<titlecount>973</titlecount>
+		<hashcount>1266</hashcount>
 	</header>
 
 	<machine name="007 - Agent Under Fire (USA)" cloneof="007 - Agent Under Fire (USA) (Widescreen + 60fps Driving) (v1.0) (Souzooka)">
@@ -414,6 +414,16 @@
 		<url>https://retroachievements.org/game/20546/hashes</url>
 	</machine>
 
+	<machine name="Alone in the Dark (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Alone in the Dark (USA)</description>
+		<release name="Alone in the Dark (USA)" region="USA"/>
+		<disk name="Alone in the Dark (USA).chd" sha1="9fd5a71c4caa68f3297e278f054302607dd1ac10"/>
+		<ra_hash>f0639ee18fd0cf61c335b63544a5e49b</ra_hash>
+		<url>https://retroachievements.org/game/19226/hashes</url>
+	</machine>
+
 	<machine name="Amplitude (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -656,12 +666,12 @@
 		<url>https://retroachievements.org/game/22599/hashes</url>
 	</machine>
 
-	<machine name="Asterix at the Olympic Games (Europe) (En,Fr,De,Es,It)" cloneof="Asterix aux Jeux Olympiques (France) (En,Fr,De,Es,It,Nl)">
+	<machine name="Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl)" cloneof="Asterix aux Jeux Olympiques (France) (En,Fr,De,Es,It,Nl)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Asterix at the Olympic Games (Europe) (En,Fr,De,Es,It)</description>
-		<release name="Asterix at the Olympic Games (Europe) (En,Fr,De,Es,It)" region="Europe"/>
-		<disk name="Asterix at the Olympic Games (Europe) (En,Fr,De,Es,It).chd" sha1="0082f8966c0ffd5aa4a4a5b9d6c6e7f58249aae0"/>
+		<description>Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl)</description>
+		<release name="Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl)" region="Europe"/>
+		<disk name="Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl).chd" sha1="0082f8966c0ffd5aa4a4a5b9d6c6e7f58249aae0"/>
 		<ra_hash>635a2a6d3ae4e926ec7f3980497d9442</ra_hash>
 		<url>https://retroachievements.org/game/22598/hashes</url>
 	</machine>
@@ -1089,6 +1099,25 @@
 		<url>https://retroachievements.org/game/19731/hashes</url>
 	</machine>
 
+	<machine name="Bomberman Land 3 (Japan)" cloneof="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Bomberman Land 3 (Japan)</description>
+		<release name="Bomberman Land 3 (Japan)" region="Japan"/>
+		<disk name="Bomberman Land 3 (Japan).chd" sha1="2b73debad0d8476e29f0a6744ca075e241ba6ff3"/>
+		<ra_hash>31463563074dc4e8bb9368b41fdd5e67</ra_hash>
+		<url>https://retroachievements.org/game/25247/hashes</url>
+	</machine>
+	<machine name="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti)">
+		<category>Retail</category>
+		<source>Redump, Lost Level Archive</source>
+		<description>Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti)</description>
+		<release name="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti)" region="English"/>
+		<disk name="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti).chd" sha1="7eb060442c693b74f11273e04c50bbe8b0690b8d"/>
+		<ra_hash>8fcf82e594833f62cefc7d2d095e284b</ra_hash>
+		<url>https://retroachievements.org/game/25247/hashes</url>
+	</machine>
+
 	<machine name="Bouncer, The (USA) (En,Ja)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -1132,6 +1161,16 @@
 		<disk name="Britney's Dance Beat (USA).chd" sha1="f9336329e129f02b6e4afa2ad2f3d57d407f3e24"/>
 		<ra_hash>c63cc1fe21fbf30becdd60dbf17b3a5a</ra_hash>
 		<url>https://retroachievements.org/game/21481/hashes</url>
+	</machine>
+
+	<machine name="Brothers in Arms - Earned in Blood (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Brothers in Arms - Earned in Blood (USA)</description>
+		<release name="Brothers in Arms - Earned in Blood (USA)" region="USA"/>
+		<disk name="Brothers in Arms - Earned in Blood (USA).chd" sha1="303e1c06f2d593cc565e7f7ae9f50c53e4241445"/>
+		<ra_hash>164ec6f90806268cb33b12495e40f2ce</ra_hash>
+		<url>https://retroachievements.org/game/27680/hashes</url>
 	</machine>
 
 	<machine name="Brothers in Arms - Road to Hill 30 (USA)">
@@ -1241,6 +1280,16 @@
 		<disk name="Cabela's Big Game Hunter 2005 Adventures (USA).chd" sha1="b1b7ec9ba41bb96987f733197c83c4c161ba6db9"/>
 		<ra_hash>07ff8c5f32a63fe0ec0d3d3831eae49d</ra_hash>
 		<url>https://retroachievements.org/game/20558/hashes</url>
+	</machine>
+
+	<machine name="Cabela's Legendary Adventures (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Cabela's Legendary Adventures (USA)</description>
+		<release name="Cabela's Legendary Adventures (USA)" region="USA"/>
+		<disk name="Cabela's Legendary Adventures (USA).chd" sha1="680d4b7c01e23d927b429ba9d219594f4e201a82"/>
+		<ra_hash>eaa479e20f3af5630cc645c0b1121335</ra_hash>
+		<url>https://retroachievements.org/game/30757/hashes</url>
 	</machine>
 
 	<machine name="Call of Duty - Finest Hour 2.02 (USA)">
@@ -1420,12 +1469,12 @@
 		<url>https://retroachievements.org/game/21672/hashes</url>
 	</machine>
 
-	<machine name="Champions - Return to Arms (USA) (v2.00)">
+	<machine name="Champions - Return to Arms (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Champions - Return to Arms (USA) (v2.00)</description>
-		<release name="Champions - Return to Arms (USA) (v2.00)" region="USA"/>
-		<disk name="Champions - Return to Arms (USA) (v2.00).chd" sha1="77d1f292db9063b87d3938fe2b1900b81a16894e"/>
+		<description>Champions - Return to Arms (USA)</description>
+		<release name="Champions - Return to Arms (USA)" region="USA"/>
+		<disk name="Champions - Return to Arms (USA).chd" sha1="77d1f292db9063b87d3938fe2b1900b81a16894e"/>
 		<ra_hash>d5b77f98b4dc0b58687070e1f721ca42</ra_hash>
 		<url>https://retroachievements.org/game/21700/hashes</url>
 	</machine>
@@ -1931,12 +1980,12 @@
 		<url>https://retroachievements.org/game/1304/hashes</url>
 	</machine>
 
-	<machine name="Dark Cloud 2 (USA) (v2.00)">
+	<machine name="Dark Cloud 2 (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Dark Cloud 2 (USA) (v2.00)</description>
-		<release name="Dark Cloud 2 (USA) (v2.00)" region="USA"/>
-		<disk name="Dark Cloud 2 (USA) (v2.00).chd" sha1="ce5b7a07a14ac20d41f7d96e3f46da94b5433e2a"/>
+		<description>Dark Cloud 2 (USA)</description>
+		<release name="Dark Cloud 2 (USA)" region="USA"/>
+		<disk name="Dark Cloud 2 (USA).chd" sha1="ce5b7a07a14ac20d41f7d96e3f46da94b5433e2a"/>
 		<ra_hash>dee71e9f5411f4839bf4dc5879a3e528</ra_hash>
 		<url>https://retroachievements.org/game/1308/hashes</url>
 	</machine>
@@ -2651,6 +2700,16 @@
 		<url>https://retroachievements.org/game/20633/hashes</url>
 	</machine>
 
+	<machine name="Disney-Pixar Monsters, Inc. (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Disney-Pixar Monsters, Inc. (USA)</description>
+		<release name="Disney-Pixar Monsters, Inc. (USA)" region="USA"/>
+		<disk name="Disney-Pixar Monsters, Inc. (USA).chd" sha1="30fb720244f436dd52aa9ac566a1cb1f26f0d71b"/>
+		<ra_hash>66b60a3587a575790307c0f39706e162</ra_hash>
+		<url>https://retroachievements.org/game/21521/hashes</url>
+	</machine>
+
 	<machine name="Disney-Pixar Monsters, Inc. - Scare Island (Europe)" cloneof="Pixar Monsters, Inc. - Scare Island (Europe) (Widescreen) (v1.0) (Souzooka)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -3305,13 +3364,21 @@
 		<url>https://retroachievements.org/game/20722/hashes</url>
 	</machine>
 
-	<machine name="Dynasty Warriors 3 - Xtreme Legends (USA)">
+	<machine name="Dynasty Warriors 3 - Xtreme Legends (USA)" cloneof="Dynasty Warriors 3 - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Dynasty Warriors 3 - Xtreme Legends (USA)</description>
-		<release name="Dynasty Warriors 3 - Xtreme Legends (USA)" region="USA"/>
 		<disk name="Dynasty Warriors 3 - Xtreme Legends (USA).chd" sha1="6aba476ad0dbabf0d1afc266ff60549864b22b6e"/>
 		<ra_hash>cad5e43ebaee5907dc9e2159b775d100</ra_hash>
+		<url>https://retroachievements.org/game/20783/hashes</url>
+	</machine>
+	<machine name="Dynasty Warriors 3 - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Dynasty Warriors 3 - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)</description>
+		<release name="Dynasty Warriors 3 - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)" region="USA"/>
+		<disk name="Dynasty Warriors 3 - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink).chd" sha1="cb01c6de08cb27206d2256fb8d83bc9126c0a48d"/>
+		<ra_hash>69b213505d7671403d722c5a52024db3</ra_hash>
 		<url>https://retroachievements.org/game/20783/hashes</url>
 	</machine>
 
@@ -3967,12 +4034,12 @@
 		<url>https://retroachievements.org/game/20529/hashes</url>
 	</machine>
 
-	<machine name="Final Fantasy XII International - Zodiac Job System (English v0.23)">
+	<machine name="Final Fantasy XII International - Zodiac Job System (Japan) (En) (v0.23) (ffgriever)">
 		<category>Retail</category>
 		<source>Redump, RAPatches, rhdn</source>
-		<description>Final Fantasy XII International - Zodiac Job System (English v0.23)</description>
-		<release name="Final Fantasy XII International - Zodiac Job System (English v0.23)" region="World"/>
-		<disk name="Final Fantasy XII International - Zodiac Job System (English v0.23).chd" sha1="e237691e74806c65a8ee7aba829091c36ab11775"/>
+		<description>Final Fantasy XII International - Zodiac Job System (Japan) (En) (v0.23) (ffgriever)</description>
+		<release name="Final Fantasy XII International - Zodiac Job System (Japan) (En) (v0.23) (ffgriever)" region="English"/>
+		<disk name="Final Fantasy XII International - Zodiac Job System (Japan) (En) (v0.23) (ffgriever).chd" sha1="e237691e74806c65a8ee7aba829091c36ab11775"/>
 		<ra_hash>c94fe75c82561518dacce74f15e077de</ra_hash>
 		<url>https://retroachievements.org/game/5803/hashes</url>
 	</machine>
@@ -4680,7 +4747,7 @@
 		<url>https://retroachievements.org/game/2830/hashes</url>
 	</machine>
 
-	<machine name="Gran Turismo 4 (Europe, Australia) (En,Fr,De,Es,It)" cloneof="Gran Turismo 4 (USA) (v2.00)">
+	<machine name="Gran Turismo 4 (Europe, Australia) (En,Fr,De,Es,It)" cloneof="Gran Turismo 4 (USA) (v1.01) (v2.00)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Gran Turismo 4 (Europe, Australia) (En,Fr,De,Es,It)</description>
@@ -4695,12 +4762,12 @@
 		<ra_hash>211e0fb211bd6caeeb99065c62eca521</ra_hash>
 		<url>https://retroachievements.org/game/20580/hashes</url>
 	</machine>
-	<machine name="Gran Turismo 4 (USA) (v2.00)">
+	<machine name="Gran Turismo 4 (USA) (v1.01) (v2.00)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Gran Turismo 4 (USA) (v2.00)</description>
-		<release name="Gran Turismo 4 (USA) (v2.00)" region="USA"/>
-		<disk name="Gran Turismo 4 (USA) (v2.00).chd" sha1="34e11360365c90bc3b7e97ecdae1f7715630dc5e"/>
+		<description>Gran Turismo 4 (USA) (v1.01) (v2.00)</description>
+		<release name="Gran Turismo 4 (USA) (v1.01) (v2.00)" region="USA"/>
+		<disk name="Gran Turismo 4 (USA) (v1.01) (v2.00).chd" sha1="34e11360365c90bc3b7e97ecdae1f7715630dc5e"/>
 		<ra_hash>b7e2e47572f4163a216ea85eed3c6c63</ra_hash>
 		<url>https://retroachievements.org/game/20580/hashes</url>
 	</machine>
@@ -4816,12 +4883,12 @@
 		<url>https://retroachievements.org/game/22090/hashes</url>
 	</machine>
 
-	<machine name="Grand Theft Auto - Vice City (USA) (v4.00)">
+	<machine name="Grand Theft Auto - Vice City (USA) (v3.00)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Grand Theft Auto - Vice City (USA) (v4.00)</description>
-		<release name="Grand Theft Auto - Vice City (USA) (v4.00)" region="USA"/>
-		<disk name="Grand Theft Auto - Vice City (USA) (v4.00).chd" sha1="cdd981a3c80d992dda7e3f69ffb73bdd13970588"/>
+		<description>Grand Theft Auto - Vice City (USA) (v3.00)</description>
+		<release name="Grand Theft Auto - Vice City (USA) (v3.00)" region="USA"/>
+		<disk name="Grand Theft Auto - Vice City (USA) (v3.00).chd" sha1="cdd981a3c80d992dda7e3f69ffb73bdd13970588"/>
 		<ra_hash>d1957288756ba9b96d3bc501f66981a4</ra_hash>
 		<url>https://retroachievements.org/game/2739/hashes</url>
 	</machine>
@@ -6401,16 +6468,6 @@
 		<url>https://retroachievements.org/game/2781/hashes</url>
 	</machine>
 
-	<machine name="Kingdom Hearts II - Final Remix (Subset - Level 1 Critical Mode)">
-		<category>Subset</category>
-		<source>Redump, RAPatches</source>
-		<description>Kingdom Hearts II - Final Remix (Subset - Level 1 Critical Mode)</description>
-		<release name="Kingdom Hearts II - Final Remix (Subset - Level 1 Critical Mode)" region="World"/>
-		<disk name="Kingdom Hearts II - Final Remix (Subset - Level 1 Critical Mode).chd" sha1="f296203261b0814b10daa5be731271e103fa3ae8"/>
-		<ra_hash>93b1d189f27c9e162d69b619dadc2c8d</ra_hash>
-		<url>https://retroachievements.org/game/25083/hashes</url>
-	</machine>
-
 	<machine name="Kinnikuman - Muscle Grand Prix 2 - Tokumori (Japan)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -6548,6 +6605,21 @@
 		<disk name="Legend of Herkules (Europe) (En,De).chd" sha1="1bfe4004f19991d20a2fddbf4a95dec4891a6af4"/>
 		<ra_hash>2300e0546c9d15ad289df7334ffd9464</ra_hash>
 		<url>https://retroachievements.org/game/32985/hashes</url>
+	</machine>
+
+	<machine name="Legend of Kay (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Legend of Kay (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<disk name="Legend of Kay (Europe) (En,Fr,De,Es,It).chd" sha1="2ba2caf030c05f176f48c7f03d369bb53d93c458"/>
+		<ra_hash>eb6277b1a51d4681fe90804d721d935e</ra_hash>
+		<url>https://retroachievements.org/game/19260/hashes</url>
 	</machine>
 
 	<machine name="Legend of Spyro, The - A New Beginning (USA)">
@@ -6910,12 +6982,12 @@
 		<ra_hash>7b812aecc0e09ea99e98e7d51037fac6</ra_hash>
 		<url>https://retroachievements.org/game/3007/hashes</url>
 	</machine>
-	<machine name="Manhunt (USA) (Ru) (NoData)" cloneof="Manhunt (USA)">
+	<machine name="Manhunt (USA) (Ru) (v1.0) (NoData)" cloneof="Manhunt (USA)">
 		<category>Retail</category>
 		<source>Redump, Lost Level Archive</source>
-		<description>Manhunt (USA) (Ru) (NoData)</description>
-		<release name="Manhunt (USA) (Ru) (NoData)" region="Russia"/>
-		<disk name="Manhunt (USA) (Ru) (NoData).chd" sha1="abc4e2fe71e7316abe674b8364fa3d0f3a65ce90"/>
+		<description>Manhunt (USA) (Ru) (v1.0) (NoData)</description>
+		<release name="Manhunt (USA) (Ru) (v1.0) (NoData)" region="Russia"/>
+		<disk name="Manhunt (USA) (Ru) (v1.0) (NoData).chd" sha1="abc4e2fe71e7316abe674b8364fa3d0f3a65ce90"/>
 		<ra_hash>30dea2245c78c9eb131340db78a1b22d</ra_hash>
 		<url>https://retroachievements.org/game/3007/hashes</url>
 	</machine>
@@ -7475,14 +7547,6 @@
 		<ra_hash>52c9595d023cde1a88a4bcd86d20e052</ra_hash>
 		<url>https://retroachievements.org/game/23926/hashes</url>
 	</machine>
-	<machine name="Monster Hunter G (Japan) (En) (Remix v13) (Amaillo) (MHGPlus) (vFinal QuestFix2) (Yuzucchi)" cloneof="Monster Hunter G (Japan) (En) (Remix v13) (Amaillo)">
-		<category>Retail</category>
-		<source>Redump, RAPatches</source>
-		<description>Monster Hunter G (Japan) (En) (Remix v13) (Amaillo) (MHGPlus) (vFinal QuestFix2) (Yuzucchi)</description>
-		<disk name="Monster Hunter G (Japan) (En) (Remix v13) (Amaillo) (MHGPlus) (vFinal QuestFix2) (Yuzucchi).chd" sha1="eecd1a0152647deab026f5cee8a0dbbbf4e637dd"/>
-		<ra_hash>565ade0e68991e0910763145a18b80a9</ra_hash>
-		<url>https://retroachievements.org/game/23926/hashes</url>
-	</machine>
 	<machine name="Monster Hunter G (Japan) (En) (Remix v15) (Amaillo)" cloneof="Monster Hunter G (Japan) (En) (Remix v13) (Amaillo)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
@@ -7625,6 +7689,16 @@
 		<url>https://retroachievements.org/game/20741/hashes</url>
 	</machine>
 
+	<machine name="MVP Baseball 2003 (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>MVP Baseball 2003 (USA)</description>
+		<release name="MVP Baseball 2003 (USA)" region="USA"/>
+		<disk name="MVP Baseball 2003 (USA).chd" sha1="17de60f07e6d66db845a6aedb99187dfa10f3426"/>
+		<ra_hash>2e22fc0ca4a1d5f0bdc1bc8f55eda33f</ra_hash>
+		<url>https://retroachievements.org/game/26668/hashes</url>
+	</machine>
+
 	<machine name="Myth Makers - Trixie in Toyland (Europe)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -7737,6 +7811,16 @@
 		<disk name="Naruto Shippuden - Ultimate Ninja 5 (Europe) (Pt) (60FPS) (v9.0) (Bit.Raiden, ZMath3us).chd" sha1="0486440e8c9b6ae76c769fac6b3b14c6bf0ff8fe"/>
 		<ra_hash>318e876f9bef89766d4b5018629f0594</ra_hash>
 		<url>https://retroachievements.org/game/21485/hashes</url>
+	</machine>
+
+	<machine name="NBA 2K12 (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>NBA 2K12 (USA)</description>
+		<release name="NBA 2K12 (USA)" region="USA"/>
+		<disk name="NBA 2K12 (USA).chd" sha1="7ae39fe5f92ea1c4e31686310ade202a4d7823f8"/>
+		<ra_hash>997691a74d0fbf90720e151ba2ec205c</ra_hash>
+		<url>https://retroachievements.org/game/31500/hashes</url>
 	</machine>
 
 	<machine name="NBA Street Vol. 2 (USA)">
@@ -8453,6 +8537,50 @@
 		<url>https://retroachievements.org/game/3008/hashes</url>
 	</machine>
 
+	<machine name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)</description>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)" region="Europe"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)" region="Netherlands"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)" region="Sweden"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)" region="Russia"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)" region="English"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)" region="Turkey"/>
+		<disk name="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr).chd" sha1="67b8569cd284af7a24e67bc76b634ed6303e6abc"/>
+		<ra_hash>9b8eec0f5ed737dc9771873f8817e741</ra_hash>
+		<url>https://retroachievements.org/game/24986/hashes</url>
+	</machine>
+	<machine name="PES 2014 - Pro Evolution Soccer (Europe) (Es,Pt)" cloneof="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>PES 2014 - Pro Evolution Soccer (Europe) (Es,Pt)</description>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (Es,Pt)" region="Spain"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (Es,Pt)" region="Portugal"/>
+		<disk name="PES 2014 - Pro Evolution Soccer (Europe) (Es,Pt).chd" sha1="ba881c9bee207af82cffe85b95f5fc475575a4ff"/>
+		<ra_hash>8f50d85eb0ecb8b7086e1107b9047fe0</ra_hash>
+		<url>https://retroachievements.org/game/24986/hashes</url>
+	</machine>
+	<machine name="PES 2014 - Pro Evolution Soccer (Europe) (Fr,De)" cloneof="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>PES 2014 - Pro Evolution Soccer (Europe) (Fr,De)</description>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (Fr,De)" region="France"/>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (Fr,De)" region="Germany"/>
+		<disk name="PES 2014 - Pro Evolution Soccer (Europe) (Fr,De).chd" sha1="9ab2094b64a156a0e40b2f0d2f47d5011e4db5fe"/>
+		<ra_hash>cf7608efa497e29112f7d6412bd653f2</ra_hash>
+		<url>https://retroachievements.org/game/24986/hashes</url>
+	</machine>
+	<machine name="PES 2014 - Pro Evolution Soccer (Europe) (It,El)" cloneof="PES 2014 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>PES 2014 - Pro Evolution Soccer (Europe) (It,El)</description>
+		<release name="PES 2014 - Pro Evolution Soccer (Europe) (It,El)" region="Italy"/>
+		<disk name="PES 2014 - Pro Evolution Soccer (Europe) (It,El).chd" sha1="e640d5d4243813b445304d2df141dc23a6271b62"/>
+		<ra_hash>516cc0957f43c4a8f22973acfaae707e</ra_hash>
+		<url>https://retroachievements.org/game/24986/hashes</url>
+	</machine>
+
 	<machine name="Peter Jackson's King Kong - The Official Game of the Movie (USA) (En,Fr,Es)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -8495,6 +8623,33 @@
 		<disk name="Petz - Dogz 2 (USA).chd" sha1="a1cb87055b06fb69294166f671d42003e44a9dcb"/>
 		<ra_hash>f01fcc9cf28cab06945bad61692616bc</ra_hash>
 		<url>https://retroachievements.org/game/21954/hashes</url>
+	</machine>
+
+	<machine name="Phantasy Star Generation-1 (Japan) (En) (v2.1) (Kyence)" cloneof="Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Phantasy Star Generation-1 (Japan) (En) (v2.1) (Kyence)</description>
+		<disk name="Phantasy Star Generation-1 (Japan) (En) (v2.1) (Kyence).chd" sha1="db9259bdd6eb2a5652f4b140852c7fd7797673ca"/>
+		<ra_hash>cfc5dea7bf49314ba8d0228d14ab807d</ra_hash>
+		<url>https://retroachievements.org/game/19337/hashes</url>
+	</machine>
+	<machine name="Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)</description>
+		<release name="Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)" region="English"/>
+		<disk name="Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence).chd" sha1="e11f3d55014f91f33f44113e103f54e5b2267ffa"/>
+		<ra_hash>66f2bc095cdb1c56c5e8930a254295df</ra_hash>
+		<url>https://retroachievements.org/game/19337/hashes</url>
+	</machine>
+	<machine name="Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan)" cloneof="Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan)</description>
+		<release name="Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan)" region="Japan"/>
+		<disk name="Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan).chd" sha1="15fc0663fd10796ba9a46381a64dc7b0c9b7a704"/>
+		<ra_hash>cda6e1fb1399da6511f799e6102c1f1f</ra_hash>
+		<url>https://retroachievements.org/game/19337/hashes</url>
 	</machine>
 
 	<machine name="Phantasy Star Universe (USA)">
@@ -8600,16 +8755,6 @@
 		<disk name="Pool Paradise - International Edition (Europe) (En,Fr,De,Es,It).chd" sha1="6d8eba95ba3277b30c2d2c964cd753ace7342d20"/>
 		<ra_hash>5225d0df0545790b8321bb050763d6d6</ra_hash>
 		<url>https://retroachievements.org/game/26093/hashes</url>
-	</machine>
-
-	<machine name="Pop'n Music 14 - Fever! (Subset - Bonus)">
-		<category>Subset</category>
-		<source>Redump, RAPatches</source>
-		<description>Pop'n Music 14 - Fever! (Subset - Bonus)</description>
-		<release name="Pop'n Music 14 - Fever! (Subset - Bonus)" region="World"/>
-		<disk name="Pop'n Music 14 - Fever! (Subset - Bonus).iso" sha1="d55845086114f969f91e6ba940a0295b861f7338"/>
-		<ra_hash>2b5a84b99cc83f95564ff0fc5cfc61a0</ra_hash>
-		<url>https://retroachievements.org/game/28324/hashes</url>
 	</machine>
 
 	<machine name="Pop'n Music 14 - Fever! (Japan)">
@@ -9223,6 +9368,16 @@
 		<url>https://retroachievements.org/game/44529/hashes</url>
 	</machine>
 
+	<machine name="Resident Evil 4 - The True Face of Hell (Hack)">
+		<category>Hack</category>
+		<source>Lost Level Archive</source>
+		<description>Resident Evil 4 - The True Face of Hell (Hack)</description>
+		<release name="Resident Evil 4 - The True Face of Hell (Hack)" region="World"/>
+		<disk name="Resident Evil 4 - The True Face of Hell (Hack).chd" sha1="42db498a5b58344b8c747f0dfc102d673ce75047"/>
+		<ra_hash>b9f17c768a24ababdfe1a9c14cde5aae</ra_hash>
+		<url>https://retroachievements.org/game/45256/hashes</url>
+	</machine>
+
 	<machine name="Resident Evil 4 - The Xfile Edition (v1.0) (Closep Up)">
 		<category>Hack</category>
 		<source>Redump, Lost Level Archive</source>
@@ -9530,14 +9685,40 @@
 		<url>https://retroachievements.org/game/22611/hashes</url>
 	</machine>
 
-	<machine name="Samurai Warriors - Xtreme Legends (USA)">
+	<machine name="Samurai Warriors - Xtreme Legends (USA)" cloneof="Samurai Warriors - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Samurai Warriors - Xtreme Legends (USA)</description>
-		<release name="Samurai Warriors - Xtreme Legends (USA)" region="USA"/>
 		<disk name="Samurai Warriors - Xtreme Legends (USA).chd" sha1="4efd5f14e721b854b67a8242a9aec0510f069d47"/>
 		<ra_hash>324890497a89db000636d3d305fded16</ra_hash>
 		<url>https://retroachievements.org/game/20790/hashes</url>
+	</machine>
+	<machine name="Samurai Warriors - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Samurai Warriors - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)</description>
+		<release name="Samurai Warriors - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink)" region="USA"/>
+		<disk name="Samurai Warriors - Xtreme Legends (USA) (No Import) (Senzaki-Kinglink).chd" sha1="b340002b8d34d1e31f2374674e1a4842c213bb8c"/>
+		<ra_hash>e16b5fffeae4160c05371eb44bd5dc3c</ra_hash>
+		<url>https://retroachievements.org/game/20790/hashes</url>
+	</machine>
+
+	<machine name="Samurai Warriors 2 (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Samurai Warriors 2 (USA)</description>
+		<release name="Samurai Warriors 2 (USA)" region="USA"/>
+		<disk name="Samurai Warriors 2 (USA).chd" sha1="a129618c62036a08345b72ca4acdc2832f26556d"/>
+		<ra_hash>9c24fd84fd34f3c1b286be7f811e1a10</ra_hash>
+		<url>https://retroachievements.org/game/20791/hashes</url>
+	</machine>
+	<machine name="Samurai Warriors 2 - Xtreme Legends (USA)" cloneof="Samurai Warriors 2 (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Samurai Warriors 2 - Xtreme Legends (USA)</description>
+		<disk name="Samurai Warriors 2 - Xtreme Legends (USA).chd" sha1="7e4aeb586c579ab8ad51edf5eef6057e1d3c6968"/>
+		<ra_hash>754c8c52d0725a9efaacfd1e4bda7059</ra_hash>
+		<url>https://retroachievements.org/game/20791/hashes</url>
 	</machine>
 
 	<machine name="Samurai Western (USA)">
@@ -11257,6 +11438,30 @@
 		<url>https://retroachievements.org/game/21988/hashes</url>
 	</machine>
 
+	<machine name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" cloneof="Super Monkey Ball Adventure (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<disk name="Super Monkey Ball Adventure (Europe) (En,Fr,De,Es,It).chd" sha1="4a7fa76205b096fe287280a818edcc2408189961"/>
+		<ra_hash>39f026768d619f2e1af084130fc40204</ra_hash>
+		<url>https://retroachievements.org/game/21141/hashes</url>
+	</machine>
+	<machine name="Super Monkey Ball Adventure (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Super Monkey Ball Adventure (USA)</description>
+		<release name="Super Monkey Ball Adventure (USA)" region="USA"/>
+		<disk name="Super Monkey Ball Adventure (USA).chd" sha1="ceab73ec7540481d967e5c3fcfc0debba019ee2e"/>
+		<ra_hash>9ba37b39940f2c1e8503be0d7746f185</ra_hash>
+		<url>https://retroachievements.org/game/21141/hashes</url>
+	</machine>
+
 	<machine name="Super Monkey Ball Deluxe (USA)" cloneof="Super Monkey Ball Deluxe (USA) (Widescreen) (v1.0) (Souzooka)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -11349,6 +11554,24 @@
 		<url>https://retroachievements.org/game/19384/hashes</url>
 	</machine>
 
+	<machine name="Taiko no Tatsujin - Appare Sandaime (Japan)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Taiko no Tatsujin - Appare Sandaime (Japan)</description>
+		<release name="Taiko no Tatsujin - Appare Sandaime (Japan)" region="Japan"/>
+		<disk name="Taiko no Tatsujin - Appare Sandaime (Japan).chd" sha1="c74831070e264d8204cf69dda41b5deed0fe4876"/>
+		<ra_hash>d65f67b3d87d0b1d24bf5917c4e36c89</ra_hash>
+		<url>https://retroachievements.org/game/19387/hashes</url>
+	</machine>
+	<machine name="Taiko no Tatsujin - Appare Sandaime (Japan) (Tatacon Doukon Set)" cloneof="Taiko no Tatsujin - Appare Sandaime (Japan)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Taiko no Tatsujin - Appare Sandaime (Japan) (Tatacon Doukon Set)</description>
+		<disk name="Taiko no Tatsujin - Appare Sandaime (Japan) (Tatacon Doukon Set).chd" sha1="145a86f6a2f544ca398508756cfa2d75b21a810a"/>
+		<ra_hash>d5276422c058860161b946e4c89b8caa</ra_hash>
+		<url>https://retroachievements.org/game/19387/hashes</url>
+	</machine>
+
 	<machine name="Taiko no Tatsujin - Taiko Drum Master (Japan)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -11375,6 +11598,25 @@
 		<disk name="Taiko no Tatsujin - Waku Waku Anime Matsuri (Japan).chd" sha1="06ceb1a259977c5002684419b3f759c8fcd0f41c"/>
 		<ra_hash>ae962d418284e3cc13b379103b76d9ec</ra_hash>
 		<url>https://retroachievements.org/game/20510/hashes</url>
+	</machine>
+
+	<machine name="Tak and the Power of Juju (USA)" cloneof="Tak and the Power of Juju (USA) (v1.0) (60fps) (Souzooka)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Tak and the Power of Juju (USA)</description>
+		<disk name="Tak and the Power of Juju (USA).chd" sha1="9e8495730830885e702daaf3b0197619bcad736b"/>
+		<ra_hash>d0a9dc7e127f3de54faeadafbf119658</ra_hash>
+		<url>https://retroachievements.org/game/19205/hashes</url>
+	</machine>
+	<machine name="Tak and the Power of Juju (USA) (v1.0) (60fps) (Souzooka)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Tak and the Power of Juju (USA) (v1.0) (60fps) (Souzooka)</description>
+		<release name="Tak and the Power of Juju (USA) (v1.0) (60fps) (Souzooka)" region="USA"/>
+		<release name="Tak and the Power of Juju (USA) (v1.0) (60fps) (Souzooka)" region="60FPS"/>
+		<disk name="Tak and the Power of Juju (USA) (v1.0) (60fps) (Souzooka).chd" sha1="2517b7218535786ba6993023baddd4a5ab13f399"/>
+		<ra_hash>d04236f229b3db1302301448510d9663</ra_hash>
+		<url>https://retroachievements.org/game/19205/hashes</url>
 	</machine>
 
 	<machine name="Tales of Legendia (USA)">
@@ -12487,6 +12729,21 @@
 		<url>https://retroachievements.org/game/21184/hashes</url>
 	</machine>
 
+	<machine name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<disk name="Worms 4 - Mayhem (Europe) (En,Fr,De,Es,It).chd" sha1="a48f60ed7a06f146ada4e4a87cbd9552168f5b49"/>
+		<ra_hash>d476cb861d1d4127b3940695061dc1b8</ra_hash>
+		<url>https://retroachievements.org/game/20526/hashes</url>
+	</machine>
+
 	<machine name="WRC - Rally Evolved (Europe, Australia) (En,Fr,De,Es,It,Pt,No,Fi) (v2.00)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -12755,16 +13012,6 @@
 		<disk name="Ys III - Wanderers from Ys (Japan) (En) (v1.0) (Kaisaan).chd" sha1="2e1c596f70b3733135dc08a1ef04181407c43797"/>
 		<ra_hash>c0b0d0353d7826772a30b0d29f771803</ra_hash>
 		<url>https://retroachievements.org/game/9451/hashes</url>
-	</machine>
-
-	<machine name="Yu-Gi-Oh! Capsule Monster Coliseum (Specialty Subset - 1000 Monsters)">
-		<category>Specialty Subset</category>
-		<source>Redump, RAPatches</source>
-		<description>Yu-Gi-Oh! Capsule Monster Coliseum (Specialty Subset - 1000 Monsters)</description>
-		<release name="Yu-Gi-Oh! Capsule Monster Coliseum (Specialty Subset - 1000 Monsters)" region="World"/>
-		<disk name="Yu-Gi-Oh! Capsule Monster Coliseum (Specialty Subset - 1000 Monsters).chd" sha1="67ee6ebc6508f68bc2ad83d79d1f93225b4567a3"/>
-		<ra_hash>629857f74643aa9d338375848de4bca9</ra_hash>
-		<url>https://retroachievements.org/game/30937/hashes</url>
 	</machine>
 
 	<machine name="Yu-Gi-Oh! Capsule Monster Coliseum (USA)">

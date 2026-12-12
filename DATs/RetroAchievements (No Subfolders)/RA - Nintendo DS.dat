@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo DS</name>
 		<description>Nintendo DS</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/18-nintendo-ds/games</url>
-		<titlecount>854</titlecount>
-		<hashcount>854</hashcount>
+		<titlecount>882</titlecount>
+		<hashcount>882</hashcount>
 	</header>
 
 	<game name="10 (World) (v1.1 - Bugfix) (Aftermarket) (Unl)">
@@ -333,20 +333,20 @@
 		<url>https://retroachievements.org/game/32064/hashes</url>
 	</game>
 
-	<game name="AmericanPhyschoNoNitroFS">
+	<game name="American Psycho (World) (Aftermarket) (UncivWorldGuy)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
-		<description>AmericanPhyschoNoNitroFS</description>
-		<release name="AmericanPhyschoNoNitroFS" region="World"/>
-		<rom name="AmericanPhyschoNoNitroFS.nds" size="9717600" crc="9557E39F" md5="7d7ff03676076f2205f44a7fd4e3eb03" sha1="98a1626091ddeee3601d499078f549bfa8bdddad"/>
+		<source>itchio, Lost Level Archive</source>
+		<description>American Psycho (World) (Aftermarket) (UncivWorldGuy)</description>
+		<release name="American Psycho (World) (Aftermarket) (UncivWorldGuy)" region="World"/>
+		<rom name="American Psycho (World) (Aftermarket) (UncivWorldGuy).nds" size="9717600" crc="9557E39F" md5="7d7ff03676076f2205f44a7fd4e3eb03" sha1="98a1626091ddeee3601d499078f549bfa8bdddad"/>
 		<ra_hash>9e5cb3237df7358c29c1fd94fdf4ad09</ra_hash>
 		<url>https://retroachievements.org/game/42563/hashes</url>
 	</game>
-	<game name="AmericanPhyschoYesNitroFS" cloneof="AmericanPhyschoNoNitroFS">
+	<game name="American Psycho (World) (NitroFS) (Aftermarket) (UncivWorldGuy)" cloneof="American Psycho (World) (Aftermarket) (UncivWorldGuy)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
-		<description>AmericanPhyschoYesNitroFS</description>
-		<rom name="AmericanPhyschoYesNitroFS.nds" size="9793376" crc="F00CD1FF" md5="778c15626d1f87eaee4e6735cb8c80f4" sha1="26160e0e76ce43f47f3a05a91f62f0b7c59e5e53"/>
+		<source>itchio, Lost Level Archive</source>
+		<description>American Psycho (World) (NitroFS) (Aftermarket) (UncivWorldGuy)</description>
+		<rom name="American Psycho (World) (NitroFS) (Aftermarket) (UncivWorldGuy).nds" size="9793376" crc="F00CD1FF" md5="778c15626d1f87eaee4e6735cb8c80f4" sha1="26160e0e76ce43f47f3a05a91f62f0b7c59e5e53"/>
 		<ra_hash>49a49be916aec6e228e1de3129dd5b08</ra_hash>
 		<url>https://retroachievements.org/game/42563/hashes</url>
 	</game>
@@ -508,6 +508,21 @@
 		<rom name="Assassin's Creed II - Discovery (USA) (En,Fr,Es) (NDSi Enhanced).nds" size="67108864" crc="3B902942" md5="137c38312a41a11dff3bba10ad383019" sha1="66a04a7d73d193c716a9963246b2e7cd3362f6e1"/>
 		<ra_hash>78933bb9d50bed7451cc62b5cb876a9a</ra_hash>
 		<url>https://retroachievements.org/game/20363/hashes</url>
+	</game>
+
+	<game name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="B701BBB0" md5="a2c43d83903117cca2bcee0286014e07" sha1="cb813a3fed751e8c99ce0c3f1f7c3403965fa5ae"/>
+		<ra_hash>70648f0aea0e0cc5d50f8b7ec7c0d042</ra_hash>
+		<url>https://retroachievements.org/game/24035/hashes</url>
 	</game>
 
 	<game name="Au Pays des PooYoos - Activites d'Eveil (France)">
@@ -1357,12 +1372,12 @@
 		<ra_hash>9d45cdbb61f211198acce8d2baac379b</ra_hash>
 		<url>https://retroachievements.org/game/9407/hashes</url>
 	</game>
-	<game name="Castlevania - Portrait of Ruin (Europe) (Ru) (Fan Translation)" cloneof="Castlevania - Portrait of Ruin (Europe) (En,Fr,De,Es,It)">
+	<game name="Castlevania - Portrait of Ruin (Europe) (Ru) (v1.0) (Mouse)" cloneof="Castlevania - Portrait of Ruin (Europe) (En,Fr,De,Es,It)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Castlevania - Portrait of Ruin (Europe) (Ru) (Fan Translation)</description>
-		<release name="Castlevania - Portrait of Ruin (Europe) (Ru) (Fan Translation)" region="Russia"/>
-		<rom name="Castlevania - Portrait of Ruin (Europe) (Ru) (Fan Translation).nds" size="67108864" crc="9A395C17" md5="da2e7218bce9dc548227c174c35bc738" sha1="2839201bd657c173cfb6683dadb580d3872dfc41"/>
+		<description>Castlevania - Portrait of Ruin (Europe) (Ru) (v1.0) (Mouse)</description>
+		<release name="Castlevania - Portrait of Ruin (Europe) (Ru) (v1.0) (Mouse)" region="Russia"/>
+		<rom name="Castlevania - Portrait of Ruin (Europe) (Ru) (v1.0) (Mouse).nds" size="67108864" crc="9A395C17" md5="da2e7218bce9dc548227c174c35bc738" sha1="2839201bd657c173cfb6683dadb580d3872dfc41"/>
 		<ra_hash>327ffb71104c2290ab661d4556c56a4c</ra_hash>
 		<url>https://retroachievements.org/game/9407/hashes</url>
 	</game>
@@ -1565,6 +1580,20 @@
 		<url>https://retroachievements.org/game/17819/hashes</url>
 	</game>
 
+	<game name="Code Lyoko (Europe) (En,Fr,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Code Lyoko (Europe) (En,Fr,Es,It)</description>
+		<release name="Code Lyoko (Europe) (En,Fr,Es,It)" region="Europe"/>
+		<release name="Code Lyoko (Europe) (En,Fr,Es,It)" region="France"/>
+		<release name="Code Lyoko (Europe) (En,Fr,Es,It)" region="Italy"/>
+		<release name="Code Lyoko (Europe) (En,Fr,Es,It)" region="Spain"/>
+		<release name="Code Lyoko (Europe) (En,Fr,Es,It)" region="English"/>
+		<rom name="Code Lyoko (Europe) (En,Fr,Es,It).nds" size="67108864" crc="FE54E1E5" md5="1cbaecfd10c7452dbf889632db08c543" sha1="bf1f55dc1eedccc7f825e1dcdc8c7660bcc863ea"/>
+		<ra_hash>d25773718c103660e0d80777c47deb2b</ra_hash>
+		<url>https://retroachievements.org/game/25195/hashes</url>
+	</game>
+
 	<game name="Contact (Europe) (En,Fr,De,Es,It)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -1649,7 +1678,7 @@
 		<url>https://retroachievements.org/game/2091/hashes</url>
 	</game>
 
-	<game name="Coropata (Japan)" cloneof="Coropata (Japan) (En) (gbatemp)">
+	<game name="Coropata (Japan)" cloneof="Coropata (Japan) (En) (v1.0) (Demon Network)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Coropata (Japan)</description>
@@ -1658,12 +1687,12 @@
 		<ra_hash>4181a16ae96d3d503cd24286d5f1b106</ra_hash>
 		<url>https://retroachievements.org/game/15987/hashes</url>
 	</game>
-	<game name="Coropata (Japan) (En) (gbatemp)">
+	<game name="Coropata (Japan) (En) (v1.0) (Demon Network)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Coropata (Japan) (En) (gbatemp)</description>
-		<release name="Coropata (Japan) (En) (gbatemp)" region="English"/>
-		<rom name="Coropata (Japan) (En) (gbatemp).nds" size="9693448" crc="6F72A0EE" md5="e77199e7dd22d7330e1d0ff9c54684b6" sha1="809777ffc1f85b635afbbdafbdf4b25e78ec6640"/>
+		<description>Coropata (Japan) (En) (v1.0) (Demon Network)</description>
+		<release name="Coropata (Japan) (En) (v1.0) (Demon Network)" region="English"/>
+		<rom name="Coropata (Japan) (En) (v1.0) (Demon Network).nds" size="9693448" crc="6F72A0EE" md5="e77199e7dd22d7330e1d0ff9c54684b6" sha1="809777ffc1f85b635afbbdafbdf4b25e78ec6640"/>
 		<ra_hash>ffa2ea862b658d9d658c1c33ff9a1603</ra_hash>
 		<url>https://retroachievements.org/game/15987/hashes</url>
 	</game>
@@ -2026,11 +2055,11 @@
 		<ra_hash>6dc8a246ca81ea572729b82ffe6a2428</ra_hash>
 		<url>https://retroachievements.org/game/16155/hashes</url>
 	</game>
-	<game name="Digimon Story - Lost Evolution (Japan) (En)" cloneof="Digimon Story - Lost Evolution (Japan) (En) (v1.1) (Operation Decoded)">
+	<game name="Digimon Story - Lost Evolution (Japan) (En) (v1.0) (Unknown)" cloneof="Digimon Story - Lost Evolution (Japan) (En) (v1.1) (Operation Decoded)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Digimon Story - Lost Evolution (Japan) (En)</description>
-		<rom name="Digimon Story - Lost Evolution (Japan) (En).nds" size="67108864" crc="F9AD2754" md5="712fd6f9f36413842e81d6c45127a7ca" sha1="ef501dbed5f8c5f064093d177b48b0ec6126cb54"/>
+		<description>Digimon Story - Lost Evolution (Japan) (En) (v1.0) (Unknown)</description>
+		<rom name="Digimon Story - Lost Evolution (Japan) (En) (v1.0) (Unknown).nds" size="67108864" crc="F9AD2754" md5="712fd6f9f36413842e81d6c45127a7ca" sha1="ef501dbed5f8c5f064093d177b48b0ec6126cb54"/>
 		<ra_hash>daf7ddd0703a4cc599914538b7a47b38</ra_hash>
 		<url>https://retroachievements.org/game/16155/hashes</url>
 	</game>
@@ -2420,6 +2449,16 @@
 		<rom name="Dragon Quest Monsters - Joker 2 (Europe) (En,Fr,De,Es,It).nds" size="134217728" crc="7FFF3111" md5="f86b4ca34022ef77e734ac04c00ba577" sha1="513ac63c7d67211007da6ba7050b179dfafb362a"/>
 		<ra_hash>3653545393f5ef0be6be79e51c44ddb6</ra_hash>
 		<url>https://retroachievements.org/game/822/hashes</url>
+	</game>
+
+	<game name="Dragon Quest Monsters - Joker 2 - Professional (Japan) (En) (v1.3.4) (New Recipes) (Suffix fix) (Saneezore)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Dragon Quest Monsters - Joker 2 - Professional (Japan) (En) (v1.3.4) (New Recipes) (Suffix fix) (Saneezore)</description>
+		<release name="Dragon Quest Monsters - Joker 2 - Professional (Japan) (En) (v1.3.4) (New Recipes) (Suffix fix) (Saneezore)" region="English"/>
+		<rom name="Dragon Quest Monsters - Joker 2 - Professional (Japan) (En) (v1.3.4) (New Recipes) (Suffix fix) (Saneezore).nds" size="175953980" crc="6CBC1C92" md5="882bb7eab86e04963af3dc53060cd3e5" sha1="9ac4cabad2a95bd101fc500b4ca75c8781f2a5e2"/>
+		<ra_hash>655f13b8053b3a899ad57c7138af3073</ra_hash>
+		<url>https://retroachievements.org/game/31551/hashes</url>
 	</game>
 
 	<game name="Dragon Quest VI - Realms of Revelation (USA) (En,Fr,Es)">
@@ -2955,6 +2994,20 @@
 		<url>https://retroachievements.org/game/3110/hashes</url>
 	</game>
 
+	<game name="Gardenscapes (Europe) (En,Fr,De,Nl)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gardenscapes (Europe) (En,Fr,De,Nl)</description>
+		<release name="Gardenscapes (Europe) (En,Fr,De,Nl)" region="Europe"/>
+		<release name="Gardenscapes (Europe) (En,Fr,De,Nl)" region="France"/>
+		<release name="Gardenscapes (Europe) (En,Fr,De,Nl)" region="Germany"/>
+		<release name="Gardenscapes (Europe) (En,Fr,De,Nl)" region="Netherlands"/>
+		<release name="Gardenscapes (Europe) (En,Fr,De,Nl)" region="English"/>
+		<rom name="Gardenscapes (Europe) (En,Fr,De,Nl).nds" size="16777216" crc="438F6F38" md5="d949be49d93f1cc6624ac4b9c9967c25" sha1="3d23c2c307b66ca74b3c801ed6ab822d6cd2d7b7"/>
+		<ra_hash>0c6583b5f0275a8e54041180061b1798</ra_hash>
+		<url>https://retroachievements.org/game/25702/hashes</url>
+	</game>
+
 	<game name="Garfield's Fun Fest (Europe) (En,Fr,De,Es,It)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -3197,6 +3250,65 @@
 		<rom name="Gyakuten Kenji 2 (Japan) (En) (v2.0) (Auryn).nds" size="45165392" crc="A1B255CF" md5="3cf7bcf088149601d5a38742dd3da9ac" sha1="2456f96e7d5f47f05479bc743fd235765a8e8668"/>
 		<ra_hash>12b5a0b7711f8f37eaf8f17782742250</ra_hash>
 		<url>https://retroachievements.org/game/16297/hashes</url>
+	</game>
+
+	<game name="Gyakuten Saiban - Yomigaeru Gyakuten (Japan) (En,Ja)" cloneof="Phoenix Wright - Ace Attorney (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gyakuten Saiban - Yomigaeru Gyakuten (Japan) (En,Ja)</description>
+		<release name="Gyakuten Saiban - Yomigaeru Gyakuten (Japan) (En,Ja)" region="Japan"/>
+		<release name="Gyakuten Saiban - Yomigaeru Gyakuten (Japan) (En,Ja)" region="English"/>
+		<rom name="Gyakuten Saiban - Yomigaeru Gyakuten (Japan) (En,Ja).nds" size="67108864" crc="1C725545" md5="6ef03eb1598f05c1dc22c783a19925cd" sha1="056070f41424f4a7f1613edcc97f4118db01c186"/>
+		<ra_hash>d34f092074567d39c80a76f7bfd63c7d</ra_hash>
+		<url>https://retroachievements.org/game/12747/hashes</url>
+	</game>
+	<game name="Phoenix Wright - Ace Attorney (Europe) (De,Es,It)" cloneof="Phoenix Wright - Ace Attorney (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Phoenix Wright - Ace Attorney (Europe) (De,Es,It)</description>
+		<release name="Phoenix Wright - Ace Attorney (Europe) (De,Es,It)" region="Europe"/>
+		<release name="Phoenix Wright - Ace Attorney (Europe) (De,Es,It)" region="Germany"/>
+		<release name="Phoenix Wright - Ace Attorney (Europe) (De,Es,It)" region="Italy"/>
+		<release name="Phoenix Wright - Ace Attorney (Europe) (De,Es,It)" region="Spain"/>
+		<rom name="Phoenix Wright - Ace Attorney (Europe) (De,Es,It).nds" size="67108864" crc="80C7C813" md5="ee5cfec3e6ff87fcb9d1817b1193fea9" sha1="335a45d32c9177bb110cfe94d5daa37655df3c5c"/>
+		<ra_hash>2332914f6e3e15289fa2f04eb87f6018</ra_hash>
+		<url>https://retroachievements.org/game/12747/hashes</url>
+	</game>
+	<game name="Phoenix Wright - Ace Attorney (Europe) (En,Fr)" cloneof="Phoenix Wright - Ace Attorney (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Phoenix Wright - Ace Attorney (Europe) (En,Fr)</description>
+		<release name="Phoenix Wright - Ace Attorney (Europe) (En,Fr)" region="France"/>
+		<rom name="Phoenix Wright - Ace Attorney (Europe) (En,Fr).nds" size="67108864" crc="0DF2DEE2" md5="8db21ac227696cf27a2d23b7a940240a" sha1="5f4ba90675e1d44be3a9679076a697adf695e5d3"/>
+		<ra_hash>3ad398d68cac1c8897297d98010cd1de</ra_hash>
+		<url>https://retroachievements.org/game/12747/hashes</url>
+	</game>
+	<game name="Phoenix Wright - Ace Attorney (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Phoenix Wright - Ace Attorney (USA)</description>
+		<release name="Phoenix Wright - Ace Attorney (USA)" region="USA"/>
+		<rom name="Phoenix Wright - Ace Attorney (USA).nds" size="67108864" crc="BE5FB8D8" md5="6580f4f45f6378a08914a7784f93e7fe" sha1="0631d0cd418ac4f1cbc387a85303c8ad8b104d58"/>
+		<ra_hash>8ce06f66ab81444511bef20b3fe9c632</ra_hash>
+		<url>https://retroachievements.org/game/12747/hashes</url>
+	</game>
+	<game name="Phoenix Wright - Ace Attorney (USA) (Pt) (v1.0) (Jacutem Sabao)" cloneof="Phoenix Wright - Ace Attorney (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Phoenix Wright - Ace Attorney (USA) (Pt) (v1.0) (Jacutem Sabao)</description>
+		<release name="Phoenix Wright - Ace Attorney (USA) (Pt) (v1.0) (Jacutem Sabao)" region="Portugal"/>
+		<rom name="Phoenix Wright - Ace Attorney (USA) (Pt) (v1.0) (Jacutem Sabao).nds" size="58325276" crc="C2000E2E" md5="d81b1de2140b7c4eb1730aa6ca02c2ea" sha1="dfd86372c58b2dee4f94cb53e114cae874f61078"/>
+		<ra_hash>089a76f8205f3223996d03bfa1e329fc</ra_hash>
+		<url>https://retroachievements.org/game/12747/hashes</url>
+	</game>
+	<game name="Phoenix Wright - Ace Attorney (USA) (Ru) (v1.5.1) (Dant)" cloneof="Phoenix Wright - Ace Attorney (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Phoenix Wright - Ace Attorney (USA) (Ru) (v1.5.1) (Dant)</description>
+		<release name="Phoenix Wright - Ace Attorney (USA) (Ru) (v1.5.1) (Dant)" region="Russia"/>
+		<rom name="Phoenix Wright - Ace Attorney (USA) (Ru) (v1.5.1) (Dant).nds" size="57262052" crc="5D794F25" md5="79a9d787b9f65390980ab6e84a2dddbf" sha1="6e7030afd245b879e90c7cc9832b1b46eae90373"/>
+		<ra_hash>5f75c43289df5f1f884f0d8b25eba1d3</ra_hash>
+		<url>https://retroachievements.org/game/12747/hashes</url>
 	</game>
 
 	<game name="Hannah Montana - The Movie (USA)">
@@ -3480,6 +3592,16 @@
 		<url>https://retroachievements.org/game/18396/hashes</url>
 	</game>
 
+	<game name="iCarly - Groovy Foodie! (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>iCarly - Groovy Foodie! (USA)</description>
+		<release name="iCarly - Groovy Foodie! (USA)" region="USA"/>
+		<rom name="iCarly - Groovy Foodie! (USA).nds" size="33554432" crc="FE70E684" md5="e5aa12834189141fb64b4b03d2e2b1bd" sha1="be96ebd6195a172f395e543936f1212bd4957e05"/>
+		<ra_hash>c859c276193ded6aa25f26f99c9d21c1</ra_hash>
+		<url>https://retroachievements.org/game/18395/hashes</url>
+	</game>
+
 	<game name="Ikachan DS (World) (v0.1.1) (Aftermarket) (Unl) (tilderain)">
 		<category>Homebrew</category>
 		<source>Lost Level Archive</source>
@@ -3609,6 +3731,30 @@
 		<url>https://retroachievements.org/game/18823/hashes</url>
 	</game>
 
+	<game name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="Europe"/>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="France"/>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="Germany"/>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="Italy"/>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="Spain"/>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="Netherlands"/>
+		<release name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)" region="English"/>
+		<rom name="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl).nds" size="8388608" crc="849EB163" md5="9aa7cdae82e9cf987b0c4a5176bb9944" sha1="8ab927d1f413c8a972251832c0f8eab81d845e37"/>
+		<ra_hash>786aa8009e45166917649c6807b15d23</ra_hash>
+		<url>https://retroachievements.org/game/37624/hashes</url>
+	</game>
+	<game name="Jewel Master - Cradle of Persia (Europe) (En,Fr,Es,It)" cloneof="Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Jewel Master - Cradle of Persia (Europe) (En,Fr,Es,It)</description>
+		<rom name="Jewel Master - Cradle of Persia (Europe) (En,Fr,Es,It).nds" size="8388608" crc="2353E3F9" md5="38628bd196778bf8b8aaf83607f63cf0" sha1="db83ba420449036b343e906962a61424c6aab03c"/>
+		<ra_hash>60c939ab1fe07e5ae5635acd320490a7</ra_hash>
+		<url>https://retroachievements.org/game/37624/hashes</url>
+	</game>
+
 	<game name="Jigapix - Love is (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -3648,12 +3794,12 @@
 		<url>https://retroachievements.org/game/15427/hashes</url>
 	</game>
 
-	<game name="Jump Ultimate Stars (Japan) (En) (JUS Translation)">
+	<game name="Jump Ultimate Stars (Japan) (En) (20080305) (JUS Translation)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Jump Ultimate Stars (Japan) (En) (JUS Translation)</description>
-		<release name="Jump Ultimate Stars (Japan) (En) (JUS Translation)" region="English"/>
-		<rom name="Jump Ultimate Stars (Japan) (En) (JUS Translation).nds" size="65942936" crc="4CE9FB94" md5="703ea2867e1d5a56311f84951cf5e331" sha1="05b9ecd657843e56f48644032827641bf22d931a"/>
+		<description>Jump Ultimate Stars (Japan) (En) (20080305) (JUS Translation)</description>
+		<release name="Jump Ultimate Stars (Japan) (En) (20080305) (JUS Translation)" region="English"/>
+		<rom name="Jump Ultimate Stars (Japan) (En) (20080305) (JUS Translation).nds" size="65942936" crc="4CE9FB94" md5="703ea2867e1d5a56311f84951cf5e331" sha1="05b9ecd657843e56f48644032827641bf22d931a"/>
 		<ra_hash>678da3a077b2ceb562e6b831e1eae0b6</ra_hash>
 		<url>https://retroachievements.org/game/15428/hashes</url>
 	</game>
@@ -3856,6 +4002,21 @@
 		<rom name="Legacy of Ys - Books I &amp; II (USA).nds" size="134217728" crc="82AEB330" md5="6dc9df1bb30440450fbd56c9b1ece705" sha1="b2c922ac3e4de1549f67dfec7ec8527768905a4d"/>
 		<ra_hash>aed7a8e0605cd98b24c94f47ad581c38</ra_hash>
 		<url>https://retroachievements.org/game/9896/hashes</url>
+	</game>
+
+	<game name="Legend of Kay (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Legend of Kay (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Legend of Kay (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Legend of Kay (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="1059A815" md5="7143e11570cec746674aabe8b441e824" sha1="d280fca1de64b043e297240d9440fd4831737435"/>
+		<ra_hash>5f749a8104045f72f3584e8c8fe6b20e</ra_hash>
+		<url>https://retroachievements.org/game/5651/hashes</url>
 	</game>
 
 	<game name="Legend of Zelda, The - Phantom Hourglass (USA) (D-Pad Controls) (v1.0) (Greiga Master)">
@@ -4151,20 +4312,20 @@
 		<url>https://retroachievements.org/game/15355/hashes</url>
 	</game>
 
-	<game name="Level5 Premium - Gold (Japan) (Demo)">
-		<category>Subset</category>
+	<game name="Level5 Premium - Gold (Japan) (Demo) (Exclusive Subset - London Holiday)">
+		<category>Exclusive Subset</category>
 		<source>No-Intro</source>
-		<description>Level5 Premium - Gold (Japan) (Demo)</description>
-		<release name="Level5 Premium - Gold (Japan) (Demo)" region="Japan"/>
-		<rom name="Level5 Premium - Gold (Japan) (Demo).nds" size="67108864" crc="791549E0" md5="8cb544870ecf1f10b690fff2c2972e16" sha1="175bf32805325a97a6d30583c71a4304abd4b40b"/>
+		<description>Level5 Premium - Gold (Japan) (Demo) (Exclusive Subset - London Holiday)</description>
+		<release name="Level5 Premium - Gold (Japan) (Demo) (Exclusive Subset - London Holiday)" region="Japan"/>
+		<rom name="Level5 Premium - Gold (Japan) (Demo) (Exclusive Subset - London Holiday).nds" size="67108864" crc="791549E0" md5="8cb544870ecf1f10b690fff2c2972e16" sha1="175bf32805325a97a6d30583c71a4304abd4b40b"/>
 		<ra_hash>b2c859d9d4cfe2f1649f62f2f40c46cd</ra_hash>
 		<url>https://retroachievements.org/game/17587/hashes</url>
 	</game>
-	<game name="Level5 Premium - Silver (Japan) (Demo)" cloneof="Level5 Premium - Gold (Japan) (Demo)">
-		<category>Subset</category>
+	<game name="Level5 Premium - Silver (Japan) (Demo) (Exclusive Subset - London Holiday)" cloneof="Level5 Premium - Gold (Japan) (Demo) (Exclusive Subset - London Holiday)">
+		<category>Exclusive Subset</category>
 		<source>No-Intro</source>
-		<description>Level5 Premium - Silver (Japan) (Demo)</description>
-		<rom name="Level5 Premium - Silver (Japan) (Demo).nds" size="33554432" crc="5627B85F" md5="8e813ee130bd702c955481548b8bd287" sha1="2eff32a57e51e3e99e0a72518f511a8352154832"/>
+		<description>Level5 Premium - Silver (Japan) (Demo) (Exclusive Subset - London Holiday)</description>
+		<rom name="Level5 Premium - Silver (Japan) (Demo) (Exclusive Subset - London Holiday).nds" size="33554432" crc="5627B85F" md5="8e813ee130bd702c955481548b8bd287" sha1="2eff32a57e51e3e99e0a72518f511a8352154832"/>
 		<ra_hash>1dc7d130e52bc6eb7819a689325ef4a7</ra_hash>
 		<url>https://retroachievements.org/game/17587/hashes</url>
 	</game>
@@ -4435,6 +4596,16 @@
 		<rom name="Mario &amp; Luigi - Bowser's Inside Story (Europe) (En,Fr,De,Es,It).nds" size="134217728" crc="9C2F90A6" md5="3c2334e0dea72313d36b51a5418501f9" sha1="5f35bfbf79a0947740795dd770d99e8eea3ac85e"/>
 		<ra_hash>b128e8292f69780efffcdb3da03577e6</ra_hash>
 		<url>https://retroachievements.org/game/5323/hashes</url>
+	</game>
+
+	<game name="Mario &amp; Luigi - Bowser's Inside Story (Specialty Subset - Hard Mode)">
+		<category>Specialty Subset</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mario &amp; Luigi - Bowser's Inside Story (Specialty Subset - Hard Mode)</description>
+		<release name="Mario &amp; Luigi - Bowser's Inside Story (Specialty Subset - Hard Mode)" region="World"/>
+		<rom name="Mario &amp; Luigi - Bowser's Inside Story (Specialty Subset - Hard Mode).nds" size="94250632" crc="EB8AC61A" md5="227eb34e1c9774ca246e9c67e0f479f8" sha1="4725483fedbd930d7bfd4bed4fe3156a57745258"/>
+		<ra_hash>638cce58880a94c7fbd40473962ff5e9</ra_hash>
+		<url>https://retroachievements.org/game/42800/hashes</url>
 	</game>
 
 	<game name="Mario &amp; Luigi - Partners in Time (Europe) (En,Fr,De,Es,It)">
@@ -5525,12 +5696,12 @@
 		<ra_hash>9ee668c963762c942c5c94fe2ac73ed6</ra_hash>
 		<url>https://retroachievements.org/game/3871/hashes</url>
 	</game>
-	<game name="Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1)" cloneof="Ni no Kuni - Shikkoku no Madoushi (Japan) (En) (v1.0) (anjiera)">
+	<game name="Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1) (Unknown)" cloneof="Ni no Kuni - Shikkoku no Madoushi (Japan) (En) (v1.0) (anjiera)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1)</description>
-		<release name="Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1)" region="Russia"/>
-		<rom name="Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1).nds" size="536870912" crc="994898CB" md5="479e41e40c686932f8bf556d6a8ace75" sha1="62ca8bbb6ecb57ed61128c987c71065e81a09308"/>
+		<description>Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1) (Unknown)</description>
+		<release name="Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1) (Unknown)" region="Russia"/>
+		<rom name="Ni no Kuni - Shikkoku no Madoushi (Japan) (Ru) (v5.1) (Unknown).nds" size="536870912" crc="994898CB" md5="479e41e40c686932f8bf556d6a8ace75" sha1="62ca8bbb6ecb57ed61128c987c71065e81a09308"/>
 		<ra_hash>17ce8270dd7b147ba3bbe9ae85523d90</ra_hash>
 		<url>https://retroachievements.org/game/3871/hashes</url>
 	</game>
@@ -5659,6 +5830,16 @@
 		<rom name="NSMB - New Super Mario Bros. Deluxe! (v1.2) (gridatttack).nds" size="33554432" crc="97F4B327" md5="25d9fcb8306e2e1fe06b36e992be4d0f" sha1="685ab5bd6651b6c0d24dc13bd2576700e24daff5"/>
 		<ra_hash>079a90b7763cc7e5d61687cbdd21790e</ra_hash>
 		<url>https://retroachievements.org/game/17374/hashes</url>
+	</game>
+
+	<game name="Nyan Cat's Star Dodge (World) (v1.0) (Aftermarket) (rockleeace)">
+		<category>Homebrew</category>
+		<source>Lost Level Archive</source>
+		<description>Nyan Cat's Star Dodge (World) (v1.0) (Aftermarket) (rockleeace)</description>
+		<release name="Nyan Cat's Star Dodge (World) (v1.0) (Aftermarket) (rockleeace)" region="World"/>
+		<rom name="Nyan Cat's Star Dodge (World) (v1.0) (Aftermarket) (rockleeace).nds" size="2523316" crc="260F7448" md5="011a09ab6ee391aa8aa533e6a3292bca" sha1="59b3dcf7f7166b14caecb12262f77e01e49a38ee"/>
+		<ra_hash>b3235e58a242f0a4c7b43ced14395997</ra_hash>
+		<url>https://retroachievements.org/game/33741/hashes</url>
 	</game>
 
 	<game name="Okaeri! Chibi-Robo! - Happy Rich Oosouji! (Japan) (En) (v1.1) (Cjuub)">
@@ -5981,16 +6162,6 @@
 		<url>https://retroachievements.org/game/25929/hashes</url>
 	</game>
 
-	<game name="Phoenix Wright - Ace Attorney (USA)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Phoenix Wright - Ace Attorney (USA)</description>
-		<release name="Phoenix Wright - Ace Attorney (USA)" region="USA"/>
-		<rom name="Phoenix Wright - Ace Attorney (USA).nds" size="67108864" crc="BE5FB8D8" md5="6580f4f45f6378a08914a7784f93e7fe" sha1="0631d0cd418ac4f1cbc387a85303c8ad8b104d58"/>
-		<ra_hash>8ce06f66ab81444511bef20b3fe9c632</ra_hash>
-		<url>https://retroachievements.org/game/12747/hashes</url>
-	</game>
-
 	<game name="Phoenix Wright - Ace Attorney - Justice for All (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -6119,7 +6290,7 @@
 
 	<game name="PMDEoS - Pokemon Super Mystery Dungeon - Echoes of Yesterday (v1.1.1) (NoodleNiiue)">
 		<category>Hack</category>
-		<source>No-Intro</source>
+		<source>No-Intro, RAPatches</source>
 		<description>PMDEoS - Pokemon Super Mystery Dungeon - Echoes of Yesterday (v1.1.1) (NoodleNiiue)</description>
 		<release name="PMDEoS - Pokemon Super Mystery Dungeon - Echoes of Yesterday (v1.1.1) (NoodleNiiue)" region="World"/>
 		<rom name="PMDEoS - Pokemon Super Mystery Dungeon - Echoes of Yesterday (v1.1.1) (NoodleNiiue).nds" size="199634368" crc="370831B4" md5="cf40b0c6d83a68387040627137a0dc62" sha1="37f8bfe5004f115df36cdbe362d89ca2f41e064f"/>
@@ -6224,14 +6395,6 @@
 		<ra_hash>90b23a8fd1970afd923132bd485c3b92</ra_hash>
 		<url>https://retroachievements.org/game/7212/hashes</url>
 	</game>
-	<game name="Pokemon - Edicion Plata SoulSilver (Spain)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon - Edicion Plata SoulSilver (Spain)</description>
-		<rom name="Pokemon - Edicion Plata SoulSilver (Spain).nds" size="134217728" crc="50238ECB" md5="2fca31ec4858b74dd174d0c7bcc87dc6" sha1="beaae88bb1dc7d09de5f393a67ef0559bde508c8"/>
-		<ra_hash>e2c6eda71504be7e8ca6f5c77f0d253a</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
 	<game name="Pokemon - Goldene Edition HeartGold (Germany)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -6267,69 +6430,20 @@
 		<ra_hash>65fd53a63254efeaa50e7f2c40b46192</ra_hash>
 		<url>https://retroachievements.org/game/7212/hashes</url>
 	</game>
-	<game name="Pokemon - Silberne Edition SoulSilver (Germany)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon - Silberne Edition SoulSilver (Germany)</description>
-		<rom name="Pokemon - Silberne Edition SoulSilver (Germany).nds" size="134217728" crc="94E4A5B5" md5="7f128163a5aff6e67c67a8ec39242166" sha1="576cdb7eec728c49aed85b9dd7e1e084ba1f08f9"/>
-		<ra_hash>1051ea6f1d599812a8a382b2fa4b02b2</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
-	<game name="Pokemon - SoulSilver Version (Europe)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon - SoulSilver Version (Europe)</description>
-		<rom name="Pokemon - SoulSilver Version (Europe).nds" size="134217728" crc="968CDE08" md5="706a77bb5183a22b8436a46e38f2dd32" sha1="27a25c23aa1c0ecabe48a30a004b96c9dbc97730"/>
-		<ra_hash>e89a1c0c22f57a75a326f94c74044724</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
-	<game name="Pokemon - SoulSilver Version (USA, Australia)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon - SoulSilver Version (USA, Australia)</description>
-		<release name="Pokemon - SoulSilver Version (USA, Australia)" region="Australia"/>
-		<rom name="Pokemon - SoulSilver Version (USA, Australia).nds" size="134217728" crc="D8EA6090" md5="8a6c8888bed9e1dce952f840351b73f2" sha1="f8dc38ea20c17541a43b58c5e6d18c1732c7e582"/>
-		<ra_hash>dfce09d0d107abfd669156f6e867578f</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
-	<game name="Pokemon - SoulSilver Version (USA, Australia) (Uncapped Framerate)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Pokemon - SoulSilver Version (USA, Australia) (Uncapped Framerate)</description>
-		<rom name="Pokemon - SoulSilver Version (USA, Australia) (Uncapped Framerate).nds" size="134217728" crc="3F506BC8" md5="bb768cd344ea0f47c28825e91ca5be90" sha1="1ab12dae95a3f71c5e188fbb23f5c7f21ace3616"/>
-		<ra_hash>858ae67fc5047ed4a8f4b820c40a8266</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
-	<game name="Pokemon - Version Argent SoulSilver (France)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon - Version Argent SoulSilver (France)</description>
-		<release name="Pokemon - Version Argent SoulSilver (France)" region="France"/>
-		<rom name="Pokemon - Version Argent SoulSilver (France).nds" size="134217728" crc="36D0A539" md5="7aee270f3ce81ccf897badc2307b88a9" sha1="ba78f6fff3fc1e32aff8fcc4707a2da1ec996f7c"/>
-		<ra_hash>560f12c326c221fbbec8a395d4a62d91</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
 	<game name="Pokemon - Version Or HeartGold (France)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Version Or HeartGold (France)</description>
+		<release name="Pokemon - Version Or HeartGold (France)" region="France"/>
 		<rom name="Pokemon - Version Or HeartGold (France).nds" size="134217728" crc="533A6E55" md5="1f937c6376a25ff36358ca5819c83f5a" sha1="f09016569ee5dbac9dd0098d04927987c47645b9"/>
 		<ra_hash>73b5a0fbcffeb7719af184170e057d34</ra_hash>
-		<url>https://retroachievements.org/game/7212/hashes</url>
-	</game>
-	<game name="Pokemon - Versione Argento SoulSilver (Italy)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon - Versione Argento SoulSilver (Italy)</description>
-		<release name="Pokemon - Versione Argento SoulSilver (Italy)" region="Italy"/>
-		<rom name="Pokemon - Versione Argento SoulSilver (Italy).nds" size="134217728" crc="0041AE66" md5="84e670608d8d70da372a89c3a50f0ecd" sha1="e137acf711e0b14c297abf0254e5b4a9263338e7"/>
-		<ra_hash>c06cdec12d9aeb9a38fe9578638e5d55</ra_hash>
 		<url>https://retroachievements.org/game/7212/hashes</url>
 	</game>
 	<game name="Pokemon - Versione Oro HeartGold (Italy)" cloneof="Pokemon - HeartGold Version (USA) (Uncapped Framerate)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Versione Oro HeartGold (Italy)</description>
+		<release name="Pokemon - Versione Oro HeartGold (Italy)" region="Italy"/>
 		<rom name="Pokemon - Versione Oro HeartGold (Italy).nds" size="134217728" crc="2646AE79" md5="7aae450618f86f8d9e6f43aca52ac919" sha1="6b7f9bff57eb58bc8d6e48e9e5c370719458c721"/>
 		<ra_hash>eaffc2eaf15f9c6705cea3036bb7a3fa</ra_hash>
 		<url>https://retroachievements.org/game/7212/hashes</url>
@@ -6451,6 +6565,70 @@
 		<rom name="Pokemon - Versione Perla (Italy) (Rev 5).nds" size="67108864" crc="C6EACC7D" md5="fb1e480b92771a75eb9f97a36e938fd6" sha1="23c5695662e906d9d57ff6e0b3e7842b9e7a1b84"/>
 		<ra_hash>899e0c8ed9c9f8195e418a8b7ad072ff</ra_hash>
 		<url>https://retroachievements.org/game/25369/hashes</url>
+	</game>
+
+	<game name="Pokemon - Edicion Plata SoulSilver (Spain)" cloneof="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - Edicion Plata SoulSilver (Spain)</description>
+		<release name="Pokemon - Edicion Plata SoulSilver (Spain)" region="Spain"/>
+		<rom name="Pokemon - Edicion Plata SoulSilver (Spain).nds" size="134217728" crc="50238ECB" md5="2fca31ec4858b74dd174d0c7bcc87dc6" sha1="beaae88bb1dc7d09de5f393a67ef0559bde508c8"/>
+		<ra_hash>e2c6eda71504be7e8ca6f5c77f0d253a</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
+	</game>
+	<game name="Pokemon - Silberne Edition SoulSilver (Germany)" cloneof="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - Silberne Edition SoulSilver (Germany)</description>
+		<release name="Pokemon - Silberne Edition SoulSilver (Germany)" region="Germany"/>
+		<rom name="Pokemon - Silberne Edition SoulSilver (Germany).nds" size="134217728" crc="94E4A5B5" md5="7f128163a5aff6e67c67a8ec39242166" sha1="576cdb7eec728c49aed85b9dd7e1e084ba1f08f9"/>
+		<ra_hash>1051ea6f1d599812a8a382b2fa4b02b2</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
+	</game>
+	<game name="Pokemon - SoulSilver Version (Europe)" cloneof="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - SoulSilver Version (Europe)</description>
+		<release name="Pokemon - SoulSilver Version (Europe)" region="Europe"/>
+		<rom name="Pokemon - SoulSilver Version (Europe).nds" size="134217728" crc="968CDE08" md5="706a77bb5183a22b8436a46e38f2dd32" sha1="27a25c23aa1c0ecabe48a30a004b96c9dbc97730"/>
+		<ra_hash>e89a1c0c22f57a75a326f94c74044724</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
+	</game>
+	<game name="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - SoulSilver Version (USA, Australia)</description>
+		<release name="Pokemon - SoulSilver Version (USA, Australia)" region="USA"/>
+		<release name="Pokemon - SoulSilver Version (USA, Australia)" region="Australia"/>
+		<rom name="Pokemon - SoulSilver Version (USA, Australia).nds" size="134217728" crc="D8EA6090" md5="8a6c8888bed9e1dce952f840351b73f2" sha1="f8dc38ea20c17541a43b58c5e6d18c1732c7e582"/>
+		<ra_hash>dfce09d0d107abfd669156f6e867578f</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
+	</game>
+	<game name="Pokemon - SoulSilver Version (USA, Australia) (Uncapped Framerate)" cloneof="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - SoulSilver Version (USA, Australia) (Uncapped Framerate)</description>
+		<rom name="Pokemon - SoulSilver Version (USA, Australia) (Uncapped Framerate).nds" size="134217728" crc="3F506BC8" md5="bb768cd344ea0f47c28825e91ca5be90" sha1="1ab12dae95a3f71c5e188fbb23f5c7f21ace3616"/>
+		<ra_hash>858ae67fc5047ed4a8f4b820c40a8266</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
+	</game>
+	<game name="Pokemon - Version Argent SoulSilver (France)" cloneof="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - Version Argent SoulSilver (France)</description>
+		<release name="Pokemon - Version Argent SoulSilver (France)" region="France"/>
+		<rom name="Pokemon - Version Argent SoulSilver (France).nds" size="134217728" crc="36D0A539" md5="7aee270f3ce81ccf897badc2307b88a9" sha1="ba78f6fff3fc1e32aff8fcc4707a2da1ec996f7c"/>
+		<ra_hash>560f12c326c221fbbec8a395d4a62d91</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
+	</game>
+	<game name="Pokemon - Versione Argento SoulSilver (Italy)" cloneof="Pokemon - SoulSilver Version (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - Versione Argento SoulSilver (Italy)</description>
+		<release name="Pokemon - Versione Argento SoulSilver (Italy)" region="Italy"/>
+		<rom name="Pokemon - Versione Argento SoulSilver (Italy).nds" size="134217728" crc="0041AE66" md5="84e670608d8d70da372a89c3a50f0ecd" sha1="e137acf711e0b14c297abf0254e5b4a9263338e7"/>
+		<ra_hash>c06cdec12d9aeb9a38fe9578638e5d55</ra_hash>
+		<url>https://retroachievements.org/game/39076/hashes</url>
 	</game>
 
 	<game name="Pokemon - Platinum Version (USA)" cloneof="Pokemon - Platinum Version (USA) (Rev 1) (Speedup, 30FPS)">
@@ -6985,6 +7163,15 @@
 		<ra_hash>f28bde56e92db8e033febeda8508819d</ra_hash>
 		<url>https://retroachievements.org/game/9831/hashes</url>
 	</game>
+	<game name="Professeur Layton et le Destin Perdu (France)" cloneof="Professor Layton and the Lost Future (Europe, Australia)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Professeur Layton et le Destin Perdu (France)</description>
+		<release name="Professeur Layton et le Destin Perdu (France)" region="France"/>
+		<rom name="Professeur Layton et le Destin Perdu (France).nds" size="268435456" crc="F6EC27A4" md5="a12af71d0faaa750b8d05feba72ae701" sha1="7440cc48d0d86bf8a62137fb02d799054579b02b"/>
+		<ra_hash>7c133c8019512228e88152836f68033b</ra_hash>
+		<url>https://retroachievements.org/game/9831/hashes</url>
+	</game>
 	<game name="Professor Layton and the Lost Future (Europe, Australia)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -7139,6 +7326,15 @@
 		<ra_hash>e8f6f07eb7138aec4d75492b3511dc03</ra_hash>
 		<url>https://retroachievements.org/game/9518/hashes</url>
 	</game>
+	<game name="Professor Layton and the Curious Village (Europe) (En,Fr,De,Es,It) (PtBr) (v1.0) (M5)" cloneof="Professor Layton and the Curious Village (USA, Australia)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Professor Layton and the Curious Village (Europe) (En,Fr,De,Es,It) (PtBr) (v1.0) (M5)</description>
+		<release name="Professor Layton and the Curious Village (Europe) (En,Fr,De,Es,It) (PtBr) (v1.0) (M5)" region="Brazil"/>
+		<rom name="Professor Layton and the Curious Village (Europe) (En,Fr,De,Es,It) (PtBr) (v1.0) (M5).nds" size="134217728" crc="20C06007" md5="c50aa3ea91bfa38bd427e1c638f2b0a3" sha1="cf5fd519a630b128dfe2aea56ed49420bc6977a8"/>
+		<ra_hash>112d2025dc9979f8c28254a87b15a8ae</ra_hash>
+		<url>https://retroachievements.org/game/9518/hashes</url>
+	</game>
 	<game name="Professor Layton and the Curious Village (USA, Australia)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -7164,6 +7360,16 @@
 		<rom name="Project Rub (Europe) (En,Ja,Fr,De,Es,It).nds" size="33554432" crc="1915C4BB" md5="b7554aeea466856a0d816e67fcd4022e" sha1="ca052a5ab6593b22a00864d7a27abeb69a117548"/>
 		<ra_hash>7ff1cd87e15b520b99081777fcfee919</ra_hash>
 		<url>https://retroachievements.org/game/9524/hashes</url>
+	</game>
+
+	<game name="Purr Pals (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Purr Pals (USA)</description>
+		<release name="Purr Pals (USA)" region="USA"/>
+		<rom name="Purr Pals (USA).nds" size="67108864" crc="63CAC63F" md5="c0db7431ea304d7cd751290a306f59d5" sha1="bd180ef455fd7895395547ac140fcc81efd119c8"/>
+		<ra_hash>604d3dddd4b6faf313e71bce288c7abd</ra_hash>
+		<url>https://retroachievements.org/game/17456/hashes</url>
 	</game>
 
 	<game name="Puyo Puyo 7 (Japan)" cloneof="Puyo Puyo 7 (Japan) (En) (v1.0) (PuyoNexus)">
@@ -7404,12 +7610,12 @@
 		<ra_hash>aabe32cc33b3e445268889b9f3eef2ca</ra_hash>
 		<url>https://retroachievements.org/game/16274/hashes</url>
 	</game>
-	<game name="Resident Evil - Deadly Silence (USA) (Pt)" cloneof="Resident Evil - Deadly Silence (USA)">
+	<game name="Resident Evil - Deadly Silence (USA) (Pt) (v1.0) (Unknown)" cloneof="Resident Evil - Deadly Silence (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Resident Evil - Deadly Silence (USA) (Pt)</description>
-		<release name="Resident Evil - Deadly Silence (USA) (Pt)" region="Portugal"/>
-		<rom name="Resident Evil - Deadly Silence (USA) (Pt).nds" size="128542728" crc="2EB3355D" md5="ada48e6f1095fe5ba2b2311a29fd3083" sha1="2d1034c4d3671d8dfcbb728ad669398b978ef3ce"/>
+		<description>Resident Evil - Deadly Silence (USA) (Pt) (v1.0) (Unknown)</description>
+		<release name="Resident Evil - Deadly Silence (USA) (Pt) (v1.0) (Unknown)" region="Portugal"/>
+		<rom name="Resident Evil - Deadly Silence (USA) (Pt) (v1.0) (Unknown).nds" size="128542728" crc="2EB3355D" md5="ada48e6f1095fe5ba2b2311a29fd3083" sha1="2d1034c4d3671d8dfcbb728ad669398b978ef3ce"/>
 		<ra_hash>4cbbf76efc85b7fb97c1bd95bfca9386</ra_hash>
 		<url>https://retroachievements.org/game/16274/hashes</url>
 	</game>
@@ -7745,6 +7951,16 @@
 		<url>https://retroachievements.org/game/14705/hashes</url>
 	</game>
 
+	<game name="Shin Megami Tensei - Devil Survivor (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Shin Megami Tensei - Devil Survivor (USA)</description>
+		<release name="Shin Megami Tensei - Devil Survivor (USA)" region="USA"/>
+		<rom name="Shin Megami Tensei - Devil Survivor (USA).nds" size="67108864" crc="B771BBC4" md5="0df89957c83cf8023855acdec618a441" sha1="20a16088f0f1b67a11dd93a5a1976a702f8eaef7"/>
+		<ra_hash>b1973d0016b4a6f1d5ae5734d5faec1c</ra_hash>
+		<url>https://retroachievements.org/game/7285/hashes</url>
+	</game>
+
 	<game name="Shin Megami Tensei - Devil Survivor 2 (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -7895,6 +8111,16 @@
 		<rom name="SimAnimals (Korea) (En,Ko).nds" size="134217728" crc="900E1CB3" md5="e8fa907aab2797dd59d7b9f470dc05ac" sha1="1b8ac4b46db56c1f928aeef92be3ca6182323430"/>
 		<ra_hash>8a3314958cb107a92de35ed597479cbb</ra_hash>
 		<url>https://retroachievements.org/game/27151/hashes</url>
+	</game>
+
+	<game name="Simpsons Game, The (Europe)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Simpsons Game, The (Europe)</description>
+		<release name="Simpsons Game, The (Europe)" region="Europe"/>
+		<rom name="Simpsons Game, The (Europe).nds" size="134217728" crc="3C1A58F1" md5="11415a94bd6e59cdf1cfeaed01d46eba" sha1="64aa5f7ac470d7299840058aa52827a53e23c25d"/>
+		<ra_hash>0685d8887e2d50bc7d93f168133a9229</ra_hash>
+		<url>https://retroachievements.org/game/22515/hashes</url>
 	</game>
 
 	<game name="Sims 2, The (USA) (En,Fr,De,Es,It)">
@@ -8525,11 +8751,26 @@
 		<url>https://retroachievements.org/game/16575/hashes</url>
 	</game>
 
-	<game name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)">
+	<game name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="Europe"/>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="France"/>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="Germany"/>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="Italy"/>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="Spain"/>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="Netherlands"/>
+		<release name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)" region="English"/>
+		<rom name="Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl).nds" size="67108864" crc="E231B00B" md5="afe72dce984d3b9e988c0c56891da66e" sha1="255c554ab4959fc5d12455df9ef0c55fba98f9c7"/>
+		<ra_hash>cf6a8cedfa3b58faabdbc7fdfde311b3</ra_hash>
+		<url>https://retroachievements.org/game/30978/hashes</url>
+	</game>
+
+	<game name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)" cloneof="Spider-Man - Shattered Dimensions (Europe) (Touch Mini-Game Removal QoL) (v1.0.2) (MarkDarkness)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)</description>
-		<release name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)" region="Europe"/>
 		<release name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)" region="France"/>
 		<release name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)" region="Germany"/>
 		<release name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)" region="Italy"/>
@@ -8537,6 +8778,15 @@
 		<release name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It)" region="English"/>
 		<rom name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="1D82AEEF" md5="64f6c3d017fc5f61eb3740ce2fd8a2a7" sha1="b09b7540e93292c8a7bdcc7e45a6b945470f34a3"/>
 		<ra_hash>8803a3e61affccb37931fbed06805ec5</ra_hash>
+		<url>https://retroachievements.org/game/1409/hashes</url>
+	</game>
+	<game name="Spider-Man - Shattered Dimensions (Europe) (Touch Mini-Game Removal QoL) (v1.0.2) (MarkDarkness)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Spider-Man - Shattered Dimensions (Europe) (Touch Mini-Game Removal QoL) (v1.0.2) (MarkDarkness)</description>
+		<release name="Spider-Man - Shattered Dimensions (Europe) (Touch Mini-Game Removal QoL) (v1.0.2) (MarkDarkness)" region="Europe"/>
+		<rom name="Spider-Man - Shattered Dimensions (Europe) (Touch Mini-Game Removal QoL) (v1.0.2) (MarkDarkness).nds" size="67108864" crc="5394E1B2" md5="67175050496f85afce80a7d849e61deb" sha1="1fd41e90cbd2379016f6a32a01809f9e4cbf4899"/>
+		<ra_hash>c2ecf344fb55bfe939babf0339825ff5</ra_hash>
 		<url>https://retroachievements.org/game/1409/hashes</url>
 	</game>
 
@@ -8571,6 +8821,21 @@
 		<rom name="SpongeBob SquarePants - Plankton's Robotic Revenge (Europe) (En,Fr,De,Es,It,Nl,Sv).nds" size="67108864" crc="F9A68794" md5="b5d3a285e7d2341ece9d29d960b5ee5a" sha1="d9c1de39cf0fb6d8ff8b15111d4b49be826bf5cd"/>
 		<ra_hash>aa0908085de2f8959ebed915e490d7bb</ra_hash>
 		<url>https://retroachievements.org/game/16576/hashes</url>
+	</game>
+
+	<game name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)</description>
+		<release name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="0BEEDAF4" md5="1a43f9a758e6539cc131f877abcad56a" sha1="774e76b990a7612123199398e6561821db1bb5af"/>
+		<ra_hash>aaf4bfae3eb67d8ac5bcfd048ba7a4cc</ra_hash>
+		<url>https://retroachievements.org/game/27284/hashes</url>
 	</game>
 
 	<game name="SpongeBob's Atlantis SquarePantis (USA)">
@@ -8713,6 +8978,22 @@
 		<rom name="Stitch Jam (USA).nds" size="67108864" crc="8D3653BF" md5="afab16a41bc48203221763d154adbe96" sha1="55b9bbc775d25540a0b7b8ed97fcbb28ac3bbea1"/>
 		<ra_hash>8e605ca9edd2250b263e228d07eca197</ra_hash>
 		<url>https://retroachievements.org/game/16685/hashes</url>
+	</game>
+
+	<game name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)</description>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="Europe"/>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="France"/>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="Germany"/>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="Italy"/>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="Spain"/>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="Netherlands"/>
+		<release name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b)" region="English"/>
+		<rom name="Sudoku Ball Detective (Europe) (En,Fr,De,Es,It,Nl) (b).nds" size="8388608" crc="CCFE92EB" md5="cb2eced590459c27f8373f09b3408f1a" sha1="c809d83d6754738ccc509f62b7dc483efd6dd0c7"/>
+		<ra_hash>92d8a81828bf4a6df04fb7671d3fa3cb</ra_hash>
+		<url>https://retroachievements.org/game/15397/hashes</url>
 	</game>
 
 	<game name="Sudoku Gridmaster (USA)">
@@ -9053,21 +9334,19 @@
 		<url>https://retroachievements.org/game/18635/hashes</url>
 	</game>
 
-	<game name="Time Hollow (Europe) (En,Fr,De,Es,It)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (Europe) (En,Fr,De,Es,It)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Time Hollow (Europe) (En,Fr,De,Es,It)</description>
 		<release name="Time Hollow (Europe) (En,Fr,De,Es,It)" region="Europe"/>
-		<release name="Time Hollow (Europe) (En,Fr,De,Es,It)" region="France"/>
 		<release name="Time Hollow (Europe) (En,Fr,De,Es,It)" region="Germany"/>
 		<release name="Time Hollow (Europe) (En,Fr,De,Es,It)" region="Italy"/>
 		<release name="Time Hollow (Europe) (En,Fr,De,Es,It)" region="Spain"/>
-		<release name="Time Hollow (Europe) (En,Fr,De,Es,It)" region="English"/>
 		<rom name="Time Hollow (Europe) (En,Fr,De,Es,It).nds" size="134217728" crc="59179759" md5="a814464dd3289b9b87b93fa278d127ba" sha1="9a5af43987b76a18d20ff2db768297813b144bbf"/>
 		<ra_hash>1ea4fa84b56abe236617b556b3215edb</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow (Europe) (Pl) (v1.00) (mteam)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (Europe) (Pl) (v1.00) (mteam)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Time Hollow (Europe) (Pl) (v1.00) (mteam)</description>
@@ -9076,7 +9355,7 @@
 		<ra_hash>0d5471b9bc48aa7964ba985a2b6066a7</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow (USA) (En,Fr)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (USA) (En,Fr)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Time Hollow (USA) (En,Fr)</description>
@@ -9084,15 +9363,18 @@
 		<ra_hash>82b6ae3adb9cf16d9407bc5efd7076d5</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow (USA) (En,Fr) (Undub)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Time Hollow (USA) (En,Fr) (Undub)</description>
-		<rom name="Time Hollow (USA) (En,Fr) (Undub).nds" size="131280820" crc="D6791102" md5="2bd9fd9bc499c2f56c86357a83bb7384" sha1="ea20dd25697ee18f1f9cac4724f3bdeb223e127a"/>
+		<source>No-Intro, RAPatches</source>
+		<description>Time Hollow (USA) (En,Fr) (Undub) (Unknown)</description>
+		<release name="Time Hollow (USA) (En,Fr) (Undub) (Unknown)" region="USA"/>
+		<release name="Time Hollow (USA) (En,Fr) (Undub) (Unknown)" region="France"/>
+		<release name="Time Hollow (USA) (En,Fr) (Undub) (Unknown)" region="English"/>
+		<rom name="Time Hollow (USA) (En,Fr) (Undub) (Unknown).nds" size="131280820" crc="D6791102" md5="2bd9fd9bc499c2f56c86357a83bb7384" sha1="ea20dd25697ee18f1f9cac4724f3bdeb223e127a"/>
 		<ra_hash>e4430e4d7d61c3c639ef18199fcedaf7</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow (USA) (Pl) (v1.00) (mteam)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (USA) (Pl) (v1.00) (mteam)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Time Hollow (USA) (Pl) (v1.00) (mteam)</description>
@@ -9100,7 +9382,7 @@
 		<ra_hash>cc2ddbc5ab23f28f67f4be8d61753619</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow (USA) (Ru) (duckbill, ppska1)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (USA) (Ru) (duckbill, ppska1)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Time Hollow (USA) (Ru) (duckbill, ppska1)</description>
@@ -9109,17 +9391,16 @@
 		<ra_hash>6a069bc9b035d9be5dbb3a718b860c96</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Time Hollow (USA) (Zh) (Yuanli Hanhuazu)</description>
-		<release name="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)" region="USA"/>
 		<release name="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)" region="China"/>
 		<rom name="Time Hollow (USA) (Zh) (Yuanli Hanhuazu).nds" size="134217728" crc="321EA3B6" md5="a50587a2846eb41461f27727892ed1fd" sha1="9796cc8ef68de4565d9d30d0d12c45e81f7dec4f"/>
 		<ra_hash>fe32c986cfbbbd34f37f4fb0c534d51c</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow - Ubawareta Kako o Motomete (Japan)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow - Ubawareta Kako o Motomete (Japan)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Time Hollow - Ubawareta Kako o Motomete (Japan)</description>
@@ -9128,12 +9409,12 @@
 		<ra_hash>63952e13ab8f1fad96d889a30990cb6d</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
-	<game name="Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko)" cloneof="Time Hollow (USA) (Zh) (Yuanli Hanhuazu)">
+	<game name="Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko) (v1.0) (Unknown)" cloneof="Time Hollow (USA) (En,Fr) (Undub) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko)</description>
-		<release name="Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko)" region="Korea"/>
-		<rom name="Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko).nds" size="134217728" crc="FF9991BB" md5="ea33c8a14c16504e550efa4ae78a5a16" sha1="7ef1971b358b58c7681ceecb030b7159a464508c"/>
+		<description>Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko) (v1.0) (Unknown)</description>
+		<release name="Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko) (v1.0) (Unknown)" region="Korea"/>
+		<rom name="Time Hollow - Ubawareta Kako o Motomete (Japan) (Ko) (v1.0) (Unknown).nds" size="134217728" crc="FF9991BB" md5="ea33c8a14c16504e550efa4ae78a5a16" sha1="7ef1971b358b58c7681ceecb030b7159a464508c"/>
 		<ra_hash>a95c1fbf09ab594ffe5cced2a429384f</ra_hash>
 		<url>https://retroachievements.org/game/16624/hashes</url>
 	</game>
@@ -9232,6 +9513,21 @@
 		<url>https://retroachievements.org/game/17405/hashes</url>
 	</game>
 
+	<game name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Tony Hawk's Proving Ground (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="A9085E77" md5="21a5fe6ed8618b9ab4e78bde0983bb77" sha1="495dbb885d8c439d0b73f3f035dc29fa53576aac"/>
+		<ra_hash>aa6902d4341643be9ee896dc38cf4b9f</ra_hash>
+		<url>https://retroachievements.org/game/17406/hashes</url>
+	</game>
+
 	<game name="Touch Detective (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -9290,6 +9586,16 @@
 		<rom name="TrackMania Turbo (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="DAFDB6FE" md5="673212c6e98e90750e24c7772585e8d9" sha1="857b8f5f5ce9b91eaa04e35b99a591243672e51c"/>
 		<ra_hash>4526abf8b3344ec64a05879d49c67936</ra_hash>
 		<url>https://retroachievements.org/game/20897/hashes</url>
+	</game>
+
+	<game name="Transformers - Autobots (United Kingdom)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Transformers - Autobots (United Kingdom)</description>
+		<release name="Transformers - Autobots (United Kingdom)" region="United Kingdom"/>
+		<rom name="Transformers - Autobots (United Kingdom).nds" size="67108864" crc="33B102FD" md5="e7d90540d2b9db32fa833cfed3228660" sha1="132454351bfe372f7a45b7d609296fe935fd64f6"/>
+		<ra_hash>7fe1492f8e268aaf4dece668c4a4d323</ra_hash>
+		<url>https://retroachievements.org/game/15407/hashes</url>
 	</game>
 
 	<game name="Transformers - Decepticons (Europe)">
@@ -9596,6 +9902,28 @@
 		<rom name="Wizards of Waverly Place (Europe) (En,Fr,De,Es,It,Nl).nds" size="67108864" crc="CB59890D" md5="c41d89916851c2dde0233431657bd282" sha1="40fa4114f0d150e4fd31aeeefff339fbdace8a59"/>
 		<ra_hash>e0043057746b822639d3e4ba9c5d4738</ra_hash>
 		<url>https://retroachievements.org/game/18410/hashes</url>
+	</game>
+
+	<game name="Wizards of Waverly Place - Spellbound (Europe) (En,De,It)" cloneof="Wizards of Waverly Place - Spellbound (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Wizards of Waverly Place - Spellbound (Europe) (En,De,It)</description>
+		<release name="Wizards of Waverly Place - Spellbound (Europe) (En,De,It)" region="Europe"/>
+		<release name="Wizards of Waverly Place - Spellbound (Europe) (En,De,It)" region="Germany"/>
+		<release name="Wizards of Waverly Place - Spellbound (Europe) (En,De,It)" region="Italy"/>
+		<release name="Wizards of Waverly Place - Spellbound (Europe) (En,De,It)" region="English"/>
+		<rom name="Wizards of Waverly Place - Spellbound (Europe) (En,De,It).nds" size="33554432" crc="6783A03C" md5="4df5df3e6d1513fe302dec8a52c64eb6" sha1="b958410546dbd21c6d37afa33404d64add7a55bc"/>
+		<ra_hash>ea5e077a7876925a6198f00eef330b10</ra_hash>
+		<url>https://retroachievements.org/game/18411/hashes</url>
+	</game>
+	<game name="Wizards of Waverly Place - Spellbound (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Wizards of Waverly Place - Spellbound (USA)</description>
+		<release name="Wizards of Waverly Place - Spellbound (USA)" region="USA"/>
+		<rom name="Wizards of Waverly Place - Spellbound (USA).nds" size="33554432" crc="57A2D2DD" md5="c211d37a62a3a7426f1b7a352137a369" sha1="cdaab037a13378d1b2ddf142f0e9fdfb34638779"/>
+		<ra_hash>7c03e9c881c7cd025532ae745c8644e9</ra_hash>
+		<url>https://retroachievements.org/game/18411/hashes</url>
 	</game>
 
 	<game name="World Ends with You, The (USA)" cloneof="World Ends with You, The (USA) (Undub)">

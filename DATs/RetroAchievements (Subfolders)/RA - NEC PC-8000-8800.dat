@@ -5,8 +5,8 @@
 		<name>RA - NEC PC-8000-8800</name>
 		<description>NEC PC-8000-8800</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/47-nec-pc-8000-8800/games</url>
 		<titlecount>97</titlecount>
@@ -388,7 +388,7 @@
 		<url>https://retroachievements.org/game/13979/hashes</url>
 	</game>
 
-	<game name="Retail/Hydlide II - Shrine of Darkness/Hydlide II (Alt 2) (V1 mode)">
+	<game name="Retail/Hydlide II/Hydlide II (Alt 2) (V1 mode)">
 		<category></category>
 		<source>neokobe</source>
 		<description>Hydlide II (Alt 2) (V1 mode)</description>
@@ -396,7 +396,7 @@
 		<ra_hash>1fed914fd693b14dca4ea00026f72248</ra_hash>
 		<url>https://retroachievements.org/game/14243/hashes</url>
 	</game>
-	<game name="Retail/Hydlide II - Shrine of Darkness/Hydlide II (V1 mode)">
+	<game name="Retail/Hydlide II/Hydlide II (V1 mode)">
 		<category></category>
 		<source>neokobe</source>
 		<description>Hydlide II (V1 mode)</description>

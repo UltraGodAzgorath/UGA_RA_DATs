@@ -5,8 +5,8 @@
 		<name>RA - NEC TurboGrafx-16</name>
 		<description>NEC TurboGrafx-16</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/8-pc-engine-turbografx-16/games</url>
 		<titlecount>142</titlecount>
@@ -93,12 +93,20 @@
 		<url>https://retroachievements.org/game/13662/hashes</url>
 	</game>
 
-	<game name="Homebrew/Atlantean (World) (Aftermarket) (Unl)">
+	<game name="Homebrew/Atlantean/Atlantean (World) (Aftermarket) (Unl)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Atlantean (World) (Aftermarket) (Unl)</description>
 		<rom name="Atlantean (World) (Aftermarket) (Unl).pce" size="524288" crc="FDDC5814" md5="29abb6671fc4a4217473cd955cb76ae8" sha1="518341d715c8fb651edc1bacb2848dbb0acae097"/>
 		<ra_hash>29abb6671fc4a4217473cd955cb76ae8</ra_hash>
+		<url>https://retroachievements.org/game/18084/hashes</url>
+	</game>
+	<game name="Homebrew/Atlantean/Atlantean (World) (Itch.io) (Aftermarket) (Unl)">
+		<category>TurboGrafx-16</category>
+		<source>No-Intro</source>
+		<description>Atlantean (World) (Itch.io) (Aftermarket) (Unl)</description>
+		<rom name="Atlantean (World) (Itch.io) (Aftermarket) (Unl).pce" size="524288" crc="6448AE74" md5="f3f3b9579ba48f6f9d4dbf5bc1991363" sha1="e90014509556cd2ec26e4f875ed5e92bef6c6906"/>
+		<ra_hash>f3f3b9579ba48f6f9d4dbf5bc1991363</ra_hash>
 		<url>https://retroachievements.org/game/18084/hashes</url>
 	</game>
 
@@ -602,7 +610,7 @@
 		<url>https://retroachievements.org/game/7554/hashes</url>
 	</game>
 
-	<game name="Retail/Fushigi no Yume no Alice/Fushigi no Yume no Alice (English Translation) v1.0">
+	<game name="Retail/Fushigi no Yume no Alice (English Translation) v1.0/Fushigi no Yume no Alice (English Translation) v1.0">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Fushigi no Yume no Alice (English Translation) v1.0</description>
@@ -610,7 +618,7 @@
 		<ra_hash>4ed3f4820b238d5c1cb49dcaf24f382a</ra_hash>
 		<url>https://retroachievements.org/game/7193/hashes</url>
 	</game>
-	<game name="Retail/Fushigi no Yume no Alice/Fushigi no Yume no Alice (Japan)">
+	<game name="Retail/Fushigi no Yume no Alice (English Translation) v1.0/Fushigi no Yume no Alice (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Fushigi no Yume no Alice (Japan)</description>
@@ -628,7 +636,7 @@
 		<url>https://retroachievements.org/game/2298/hashes</url>
 	</game>
 
-	<game name="Retail/Gekibo - Gekisha Boy/Gekisha Boy (Japan)">
+	<game name="Retail/Gekisha Boy/Gekisha Boy (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Gekisha Boy (Japan)</description>
@@ -636,7 +644,7 @@
 		<ra_hash>355f281d002a139a05525264a28fb526</ra_hash>
 		<url>https://retroachievements.org/game/16374/hashes</url>
 	</game>
-	<game name="Retail/Gekibo - Gekisha Boy/Gekisha Boy (Japan) (En) (v1.0) (LaytonLoztew)">
+	<game name="Retail/Gekisha Boy/Gekisha Boy (Japan) (En) (v1.0) (LaytonLoztew)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Gekisha Boy (Japan) (En) (v1.0) (LaytonLoztew)</description>
@@ -663,7 +671,7 @@
 		<url>https://retroachievements.org/game/22765/hashes</url>
 	</game>
 
-	<game name="Retail/Samurai Ghost - Genpei Toumaden - Kan no Ni/Genpei Toumaden - Kan no Ni (Japan)">
+	<game name="Retail/Samurai-Ghost/Genpei Toumaden - Kan no Ni (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Genpei Toumaden - Kan no Ni (Japan)</description>
@@ -671,7 +679,7 @@
 		<ra_hash>f6b763e45180bd47a689d03890a82344</ra_hash>
 		<url>https://retroachievements.org/game/8465/hashes</url>
 	</game>
-	<game name="Retail/Samurai Ghost - Genpei Toumaden - Kan no Ni/Samurai-Ghost (USA)">
+	<game name="Retail/Genpei Toumaden - Kan no Ni/Samurai-Ghost (USA)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Samurai-Ghost (USA)</description>
@@ -743,7 +751,7 @@
 		<url>https://retroachievements.org/game/20488/hashes</url>
 	</game>
 
-	<game name="Retail/J.J. &amp; Jeff - Kato-chan Ken-chan/J.J. &amp; Jeff (USA)">
+	<game name="Retail/J.J. &amp; Jeff/J.J. &amp; Jeff (USA)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>J.J. &amp; Jeff (USA)</description>
@@ -751,7 +759,7 @@
 		<ra_hash>b614f91296aaed8afabd4f03f4ee40d1</ra_hash>
 		<url>https://retroachievements.org/game/7444/hashes</url>
 	</game>
-	<game name="Retail/J.J. &amp; Jeff - Kato-chan Ken-chan/Kato-chan Ken-chan (Japan)">
+	<game name="Retail/J.J. &amp; Jeff/Kato-chan Ken-chan (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Kato-chan Ken-chan (Japan)</description>
@@ -830,7 +838,7 @@
 		<url>https://retroachievements.org/game/18743/hashes</url>
 	</game>
 
-	<game name="Unlicensed/Lady Sword - Ryakudatsusareta 10-nin no Otome/Lady Sword (Japan) (En) (v1.0) (EsperKnight,filler,Grant Laughlin,Tomaitheous)">
+	<game name="Unlicensed/Lady Sword/Lady Sword (Japan) (En) (v1.0) (EsperKnight,filler,Grant Laughlin,Tomaitheous)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Lady Sword (Japan) (En) (v1.0) (EsperKnight,filler,Grant Laughlin,Tomaitheous)</description>
@@ -838,7 +846,7 @@
 		<ra_hash>6b56d548b740cdbbc2993b5a8f03ffd4</ra_hash>
 		<url>https://retroachievements.org/game/9565/hashes</url>
 	</game>
-	<game name="Unlicensed/Lady Sword - Ryakudatsusareta 10-nin no Otome/Lady Sword - Ryakudatsu Sareta 10-nin no Otome (Japan) (Unl)">
+	<game name="Unlicensed/Lady Sword/Lady Sword - Ryakudatsu Sareta 10-nin no Otome (Japan) (Unl)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Lady Sword - Ryakudatsu Sareta 10-nin no Otome (Japan) (Unl)</description>
@@ -865,7 +873,7 @@
 		<url>https://retroachievements.org/game/2304/hashes</url>
 	</game>
 
-	<game name="Retail/The Legendary Axe/Legendary Axe, The (USA)">
+	<game name="Retail/Legendary Axe, The/Legendary Axe, The (USA)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Legendary Axe, The (USA)</description>
@@ -873,7 +881,7 @@
 		<ra_hash>f69b506237ce7d05e7f839d2cc96ab5a</ra_hash>
 		<url>https://retroachievements.org/game/2305/hashes</url>
 	</game>
-	<game name="Retail/The Legendary Axe/Makyou Densetsu (Japan)">
+	<game name="Retail/Legendary Axe, The/Makyou Densetsu (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Makyou Densetsu (Japan)</description>
@@ -882,7 +890,7 @@
 		<url>https://retroachievements.org/game/2305/hashes</url>
 	</game>
 
-	<game name="Retail/Märchen Maze/Maerchen Maze (Japan)">
+	<game name="Retail/Maerchen Maze/Maerchen Maze (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Maerchen Maze (Japan)</description>
@@ -890,7 +898,7 @@
 		<ra_hash>887b9fa8296ff3c98839e11cc7039763</ra_hash>
 		<url>https://retroachievements.org/game/19923/hashes</url>
 	</game>
-	<game name="Retail/Märchen Maze/Maerchen Maze (Japan) (En) (v1.1) (MooZ &amp; Shubibiman)">
+	<game name="Retail/Maerchen Maze/Maerchen Maze (Japan) (En) (v1.1) (MooZ &amp; Shubibiman)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Maerchen Maze (Japan) (En) (v1.1) (MooZ &amp; Shubibiman)</description>
@@ -941,15 +949,6 @@
 		<rom name="Maria - PC Engine (World) (Aftermarket) (Unl).pce" size="492032" crc="E1F8D959" md5="79e74b94605e3842fe5958bc0e37cc3f" sha1="26850be8cec77f072082e91c200f552f788c11cd"/>
 		<ra_hash>79e74b94605e3842fe5958bc0e37cc3f</ra_hash>
 		<url>https://retroachievements.org/game/13669/hashes</url>
-	</game>
-
-	<game name="Subset/Mega Man 2 (Subset - Bonus)">
-		<category>TurboGrafx-16</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Mega Man 2 (Subset - Bonus)</description>
-		<rom name="Mega Man 2 (Subset - Bonus).pce" size="524288" crc="64C67A8F" md5="e68b97f12b236e7b827dc77f98d29cd5" sha1="a6ac4b848d3d0d168c22a1d9954d636c5528aaea"/>
-		<ra_hash>e68b97f12b236e7b827dc77f98d29cd5</ra_hash>
-		<url>https://retroachievements.org/game/18643/hashes</url>
 	</game>
 
 	<game name="Homebrew/Mega Man 2 (World) (v0.87) (Proto) (Aftermarket) (Unl)">
@@ -1128,7 +1127,7 @@
 		<ra_hash>a53f17bc3492e89c391e280e32397450</ra_hash>
 		<url>https://retroachievements.org/game/2319/hashes</url>
 	</game>
-	<game name="Retail/Psychosis/Psychosis (USA)">
+	<game name="Retail/Paranoia/Psychosis (USA)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Psychosis (USA)</description>
@@ -1199,7 +1198,7 @@
 		<url>https://retroachievements.org/game/2145/hashes</url>
 	</game>
 
-	<game name="Retail/Rabio Lepus Special - Rabbit Punch Special/Rabio Lepus Special (Japan)">
+	<game name="Retail/Rabio Lepus Special/Rabio Lepus Special (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Rabio Lepus Special (Japan)</description>
@@ -1207,7 +1206,7 @@
 		<ra_hash>4b942ff45a454222dd4ec1951e75a72c</ra_hash>
 		<url>https://retroachievements.org/game/8557/hashes</url>
 	</game>
-	<game name="Retail/Rabio Lepus Special - Rabbit Punch Special/Rabio Lepus Special (Japan) (En) (v1.0) (Diogo Ribeiro)">
+	<game name="Retail/Rabio Lepus Special/Rabio Lepus Special (Japan) (En) (v1.0) (Diogo Ribeiro)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Rabio Lepus Special (Japan) (En) (v1.0) (Diogo Ribeiro)</description>
@@ -1461,7 +1460,7 @@
 		<url>https://retroachievements.org/game/14467/hashes</url>
 	</game>
 
-	<game name="Retail/Druaga no Tou - The Tower of Druaga/Tower of Druaga, The (Japan)">
+	<game name="Retail/Tower of Druaga, The/Tower of Druaga, The (Japan)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro</source>
 		<description>Tower of Druaga, The (Japan)</description>
@@ -1469,7 +1468,7 @@
 		<ra_hash>df4fa7ddc1a4e8cc29dc67e700b2a55a</ra_hash>
 		<url>https://retroachievements.org/game/12826/hashes</url>
 	</game>
-	<game name="Retail/Druaga no Tou - The Tower of Druaga/Tower of Druaga, The (Japan) (En) (Procyon) (1.1)">
+	<game name="Retail/Tower of Druaga, The/Tower of Druaga, The (Japan) (En) (Procyon) (1.1)">
 		<category>TurboGrafx-16</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Tower of Druaga, The (Japan) (En) (Procyon) (1.1)</description>

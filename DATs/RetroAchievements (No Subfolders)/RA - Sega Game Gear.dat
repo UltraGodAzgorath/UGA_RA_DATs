@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Sega Game Gear</name>
 		<description>Sega Game Gear</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/15-game-gear/games</url>
 		<titlecount>195</titlecount>
@@ -1487,7 +1487,7 @@
 
 	<game name="Saeko-sensei no Oiroke Black Jack GG (Japan) (Deluxe)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
+		<source>Lost Level Archive</source>
 		<description>Saeko-sensei no Oiroke Black Jack GG (Japan) (Deluxe)</description>
 		<release name="Saeko-sensei no Oiroke Black Jack GG (Japan) (Deluxe)" region="Japan"/>
 		<rom name="Saeko-sensei no Oiroke Black Jack GG (Japan) (Deluxe).gg" size="262144" crc="19CB0C74" md5="117812c6c94a16081d0fd49aa8bd5b22" sha1="567fd4b0c559fd908479600d685d807a9901ee8f"/>

@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Famicom Disk System</name>
 		<description>Nintendo Famicom Disk System</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/81-famicom-disk-system/games</url>
-		<titlecount>60</titlecount>
-		<hashcount>60</hashcount>
+		<titlecount>151</titlecount>
+		<hashcount>151</hashcount>
 	</header>
 
 	<game name="11 in 1 Ball Series (1992) (-) (AS) (p)">
@@ -28,6 +28,16 @@
 		<rom name="Smash Ping Pong (Japan).fds" size="65500" crc="B235B657" md5="e6bf27adea0837055f82fc204d9fbf98" sha1="b3ffc3723f3d3bc1af9e8180145483c332f409e0"/>
 		<ra_hash>e6bf27adea0837055f82fc204d9fbf98</ra_hash>
 		<url>https://retroachievements.org/game/5550/hashes</url>
+	</game>
+
+	<game name="Adian no Tsue (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Adian no Tsue (Japan)</description>
+		<release name="Adian no Tsue (Japan)" region="Japan"/>
+		<rom name="Adian no Tsue (Japan).fds" size="131000" crc="DCC7A8D6" md5="2155652ba2ce18282705337d03b3f505" sha1="1db213b613d6706b5e97ea0f5aad9bd804793a96"/>
+		<ra_hash>2155652ba2ce18282705337d03b3f505</ra_hash>
+		<url>https://retroachievements.org/game/9777/hashes</url>
 	</game>
 
 	<game name="Ai Senshi Nicol (Japan)" cloneof="Ai Senshi Nicol (Japan) (FDS Conversion)">
@@ -158,6 +168,103 @@
 		<url>https://retroachievements.org/game/22889/hashes</url>
 	</game>
 
+	<game name="Balloon Fight (Japan) (En) (Proto)">
+		<category>Prototype</category>
+		<source>No-Intro</source>
+		<description>Balloon Fight (Japan) (En) (Proto)</description>
+		<release name="Balloon Fight (Japan) (En) (Proto)" region="English"/>
+		<rom name="Balloon Fight (Japan) (En) (Proto).fds" size="65500" crc="2724BA9A" md5="2a9d1a67279afbbcfb7ceae8c8dffc9b" sha1="ad714f59ae654c3b83ebc578d0ac3647e72f5b0b"/>
+		<ra_hash>2a9d1a67279afbbcfb7ceae8c8dffc9b</ra_hash>
+		<url>https://retroachievements.org/game/39033/hashes</url>
+	</game>
+
+	<game name="Baseball (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Baseball (Japan)</description>
+		<release name="Baseball (Japan)" region="Japan"/>
+		<rom name="Baseball (Japan).fds" size="65500" crc="23BD2653" md5="9c3adab712dc85876e0daa938d298493" sha1="443e74ebb6feeca4bc9d7c3edba2d7de019764b6"/>
+		<ra_hash>9c3adab712dc85876e0daa938d298493</ra_hash>
+		<url>https://retroachievements.org/game/38528/hashes</url>
+	</game>
+
+	<game name="Bio Miracle Bokutte Upa (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Bio Miracle Bokutte Upa (Japan)</description>
+		<release name="Bio Miracle Bokutte Upa (Japan)" region="Japan"/>
+		<rom name="Bio Miracle Bokutte Upa (Japan).fds" size="131000" crc="C57B947F" md5="57a1e7555064c2dbe3e2e6a82785d9f9" sha1="58db028d52c3a538c92881eafbc1c154e02f9241"/>
+		<ra_hash>57a1e7555064c2dbe3e2e6a82785d9f9</ra_hash>
+		<url>https://retroachievements.org/game/38973/hashes</url>
+	</game>
+
+	<game name="Bodyconquest I - Abakareshi Musumetachi (Japan) (Merged) (Unl) (En) (v1.0a) (DvD Translations)">
+		<category>Unlicensed</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Bodyconquest I - Abakareshi Musumetachi (Japan) (Merged) (Unl) (En) (v1.0a) (DvD Translations)</description>
+		<release name="Bodyconquest I - Abakareshi Musumetachi (Japan) (Merged) (Unl) (En) (v1.0a) (DvD Translations)" region="English"/>
+		<rom name="Bodyconquest I - Abakareshi Musumetachi (Japan) (Merged) (Unl) (En) (v1.0a) (DvD Translations).fds" size="262000" crc="8ED2FB01" md5="60d28d2fbbcc940cc8778ae366c26f57" sha1="858ae606254437451f08fcd84b44d5e00f81cb12"/>
+		<ra_hash>60d28d2fbbcc940cc8778ae366c26f57</ra_hash>
+		<url>https://retroachievements.org/game/27580/hashes</url>
+	</game>
+
+	<game name="Bomberman (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Bomberman (Japan) (Disk Writer)</description>
+		<release name="Bomberman (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Bomberman (Japan) (Disk Writer).fds" size="65500" crc="B84C2259" md5="bbac7232e938af706f1409b7d6ccb666" sha1="73eb98e8911773d2f193b7cbf15462272152376b"/>
+		<ra_hash>bbac7232e938af706f1409b7d6ccb666</ra_hash>
+		<url>https://retroachievements.org/game/38391/hashes</url>
+	</game>
+
+	<game name="Breeder (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Breeder (Japan)</description>
+		<release name="Breeder (Japan)" region="Japan"/>
+		<rom name="Breeder (Japan).fds" size="131000" crc="F8FC6D6E" md5="308a23c253729d9b3b98bed494878ab1" sha1="a764c7d5215e557d44f778d844ab2274f80d0c61"/>
+		<ra_hash>308a23c253729d9b3b98bed494878ab1</ra_hash>
+		<url>https://retroachievements.org/game/38974/hashes</url>
+	</game>
+
+	<game name="Clu Clu Land - Welcome to New Clu Clu Land" cloneof="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Clu Clu Land - Welcome to New Clu Clu Land</description>
+		<rom name="Clu Clu Land - Welcome to New Clu Clu Land.fds" size="65516" crc="E588C55E" md5="1f1ea7c7f84e95bc9d2b7db11b151b1d" sha1="674a6c47610133138578d20379de4b129c32f8e4"/>
+		<ra_hash>e10a918293ac1be7cbcbf436e2ffd989</ra_hash>
+		<url>https://retroachievements.org/game/14870/hashes</url>
+	</game>
+	<game name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)</description>
+		<release name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)" region="World"/>
+		<rom name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson).nes" size="65552" crc="68FF1E95" md5="0c4f98ace862feb863717ec925dbc6d7" sha1="2ed576992a0a262a1658623a41d46a8c84d94496"/>
+		<ra_hash>aee23ed9fbfef07510aa9530ef42febf</ra_hash>
+		<url>https://retroachievements.org/game/14870/hashes</url>
+	</game>
+
+	<game name="Dandy - Zeuon no Fukkatsu (Japan)" cloneof="Dandy - Zeuon No Fukkatsu (Japan) (En) (v1.0) (Stardust Crusaders)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Dandy - Zeuon no Fukkatsu (Japan)</description>
+		<release name="Dandy - Zeuon no Fukkatsu (Japan)" region="Japan"/>
+		<rom name="Dandy - Zeuon no Fukkatsu (Japan).fds" size="131000" crc="F027228E" md5="aa1c671d6b5d3d3bfbe114588578b524" sha1="51062cc3e4806b1b94662acea969ef49c7c8ffed"/>
+		<ra_hash>aa1c671d6b5d3d3bfbe114588578b524</ra_hash>
+		<url>https://retroachievements.org/game/26334/hashes</url>
+	</game>
+	<game name="Dandy - Zeuon No Fukkatsu (Japan) (En) (v1.0) (Stardust Crusaders)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dandy - Zeuon No Fukkatsu (Japan) (En) (v1.0) (Stardust Crusaders)</description>
+		<release name="Dandy - Zeuon No Fukkatsu (Japan) (En) (v1.0) (Stardust Crusaders)" region="English"/>
+		<rom name="Dandy - Zeuon No Fukkatsu (Japan) (En) (v1.0) (Stardust Crusaders).fds" size="131016" crc="5E0403E1" md5="b68f759da226311409ae6b9cb3c74cab" sha1="4df16bab884d1e5032265f7d0588b7c71cba7700"/>
+		<ra_hash>8050ef4616efb8c9cbc3e874f9d041ae</ra_hash>
+		<url>https://retroachievements.org/game/26334/hashes</url>
+	</game>
+
 	<game name="Dead Zone (Japan) (En) (v1.0) (Star Crusaders)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
@@ -166,6 +273,63 @@
 		<rom name="Dead Zone (Japan) (En) (v1.0) (Star Crusaders).fds" size="131000" crc="1BF2409A" md5="e16cdd604ed133405c3c48dc4f6453d6" sha1="70a1278a22e084759c33dfd2b85268d1ed96f87d"/>
 		<ra_hash>e16cdd604ed133405c3c48dc4f6453d6</ra_hash>
 		<url>https://retroachievements.org/game/14019/hashes</url>
+	</game>
+
+	<game name="Dig Dug (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Dig Dug (Japan) (Disk Writer)</description>
+		<release name="Dig Dug (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Dig Dug (Japan) (Disk Writer).fds" size="65500" crc="45D45F7F" md5="19d1c0e25237027ec23aa5aa27c5a194" sha1="364549540cb096d667488b5a9a853dbea1ed562a"/>
+		<ra_hash>19d1c0e25237027ec23aa5aa27c5a194</ra_hash>
+		<url>https://retroachievements.org/game/38243/hashes</url>
+	</game>
+
+	<game name="Dirty Pair - Project Eden (Japan)" cloneof="Dirty Pair - Project Eden (Japan) (En) (v1.01) (Stardust Crusaders)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Dirty Pair - Project Eden (Japan)</description>
+		<release name="Dirty Pair - Project Eden (Japan)" region="Japan"/>
+		<rom name="Dirty Pair - Project Eden (Japan).fds" size="131000" crc="5F0A149B" md5="3339fe118797d085a272f89578f83dd4" sha1="8710825437166a6c20687a9ca2d86eba5b28b26c"/>
+		<ra_hash>3339fe118797d085a272f89578f83dd4</ra_hash>
+		<url>https://retroachievements.org/game/6292/hashes</url>
+	</game>
+	<game name="Dirty Pair - Project Eden (Japan) (En) (v1.01) (Stardust Crusaders)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dirty Pair - Project Eden (Japan) (En) (v1.01) (Stardust Crusaders)</description>
+		<release name="Dirty Pair - Project Eden (Japan) (En) (v1.01) (Stardust Crusaders)" region="English"/>
+		<rom name="Dirty Pair - Project Eden (Japan) (En) (v1.01) (Stardust Crusaders).fds" size="131000" crc="D7D3D8A8" md5="d23375023baed2435d7fe1c192ce77ed" sha1="5b01f5dcd7145a5367d68eeaaf0d9dd7540fe0a5"/>
+		<ra_hash>d23375023baed2435d7fe1c192ce77ed</ra_hash>
+		<url>https://retroachievements.org/game/6292/hashes</url>
+	</game>
+	<game name="Dirty Pair - Project Eden (Japan) (Rev 1) (Disk Writer)" cloneof="Dirty Pair - Project Eden (Japan) (En) (v1.01) (Stardust Crusaders)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Dirty Pair - Project Eden (Japan) (Rev 1) (Disk Writer)</description>
+		<rom name="Dirty Pair - Project Eden (Japan) (Rev 1) (Disk Writer).fds" size="131000" crc="700627B9" md5="4722edf5caa94b134dbaf7d62b854283" sha1="711370b62338bd063aba8594bafe813eaecd65c8"/>
+		<ra_hash>4722edf5caa94b134dbaf7d62b854283</ra_hash>
+		<url>https://retroachievements.org/game/6292/hashes</url>
+	</game>
+
+	<game name="Donkey Kong (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Donkey Kong (Japan) (Disk Writer)</description>
+		<release name="Donkey Kong (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Donkey Kong (Japan) (Disk Writer).fds" size="65500" crc="1DDB8EF7" md5="d2f158ff4c710683d8efc7a4837c0599" sha1="e12212a43b728b614d8f574ec006b6ab94a7fe10"/>
+		<ra_hash>d2f158ff4c710683d8efc7a4837c0599</ra_hash>
+		<url>https://retroachievements.org/game/38388/hashes</url>
+	</game>
+
+	<game name="Donkey Kong Jr. (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Donkey Kong Jr. (Japan) (Disk Writer)</description>
+		<release name="Donkey Kong Jr. (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Donkey Kong Jr. (Japan) (Disk Writer).fds" size="65500" crc="90E16269" md5="f161d86682e4e36fa0c4f93d7556b4ed" sha1="efe78e0b68a1287b945290b24e6caabe5612a2e1"/>
+		<ra_hash>f161d86682e4e36fa0c4f93d7556b4ed</ra_hash>
+		<url>https://retroachievements.org/game/38389/hashes</url>
 	</game>
 
 	<game name="Dracula II - Noroi no Fuuin (Japan)" cloneof="Dracula II - Noroi no Fuuin (Japan) (En) (v1.0a) (BlackPaladin)">
@@ -207,6 +371,16 @@
 		<url>https://retroachievements.org/game/5094/hashes</url>
 	</game>
 
+	<game name="Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer)</description>
+		<release name="Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer).fds" size="131000" crc="94DE6CCB" md5="01da73e5e3c38627e73af19d219fb14a" sha1="e6c3c80e7dd9f173ee3013de99a2eb4b9b03f301"/>
+		<ra_hash>01da73e5e3c38627e73af19d219fb14a</ra_hash>
+		<url>https://retroachievements.org/game/5547/hashes</url>
+	</game>
+
 	<game name="Electrician (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -215,6 +389,25 @@
 		<rom name="Electrician (Japan).fds" size="131000" crc="2CA83DFB" md5="858c75bac6e034cee44afe665c23069f" sha1="da2027ea081a5abed68a92f5af5f9ad9d474c7aa"/>
 		<ra_hash>858c75bac6e034cee44afe665c23069f</ra_hash>
 		<url>https://retroachievements.org/game/13713/hashes</url>
+	</game>
+
+	<game name="Emi-chan no Moero Yakyuuken! (Japan) (En) (v0.99) (Spinner8)">
+		<category>Unlicensed</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Emi-chan no Moero Yakyuuken! (Japan) (En) (v0.99) (Spinner8)</description>
+		<release name="Emi-chan no Moero Yakyuuken! (Japan) (En) (v0.99) (Spinner8)" region="English"/>
+		<rom name="Emi-chan no Moero Yakyuuken! (Japan) (En) (v0.99) (Spinner8).fds" size="131000" crc="62307B21" md5="61db252f741bd27ab72dc4c9d15c9279" sha1="49596a25151fa6d8661833809d8eaaad2418645f"/>
+		<ra_hash>61db252f741bd27ab72dc4c9d15c9279</ra_hash>
+		<url>https://retroachievements.org/game/43566/hashes</url>
+	</game>
+	<game name="Emi-chan no Moero Yakyuuken! (Japan) (Unl)" cloneof="Emi-chan no Moero Yakyuuken! (Japan) (En) (v0.99) (Spinner8)">
+		<category>Unlicensed</category>
+		<source>No-Intro</source>
+		<description>Emi-chan no Moero Yakyuuken! (Japan) (Unl)</description>
+		<release name="Emi-chan no Moero Yakyuuken! (Japan) (Unl)" region="Japan"/>
+		<rom name="Emi-chan no Moero Yakyuuken! (Japan) (Unl).fds" size="131000" crc="13B688B4" md5="1abec9090440920265737a5b57992b38" sha1="c317500c50955daba14ec8cb71246d1fb9b1cb8f"/>
+		<ra_hash>1abec9090440920265737a5b57992b38</ra_hash>
+		<url>https://retroachievements.org/game/43566/hashes</url>
 	</game>
 
 	<game name="Esper Dream (Japan) (En) (v1.0) (Mute)">
@@ -236,6 +429,26 @@
 		<url>https://retroachievements.org/game/8737/hashes</url>
 	</game>
 
+	<game name="Exciting Basket (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Exciting Basket (Japan)</description>
+		<release name="Exciting Basket (Japan)" region="Japan"/>
+		<rom name="Exciting Basket (Japan).fds" size="131000" crc="96B5DCAE" md5="94648c0ba3e5af8d0dd75bc4843d8ae3" sha1="2bb87ccf77c37f5bc15d07bbe62e2ed347ca3007"/>
+		<ra_hash>94648c0ba3e5af8d0dd75bc4843d8ae3</ra_hash>
+		<url>https://retroachievements.org/game/38445/hashes</url>
+	</game>
+
+	<game name="Exciting Billiard (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Exciting Billiard (Japan)</description>
+		<release name="Exciting Billiard (Japan)" region="Japan"/>
+		<rom name="Exciting Billiard (Japan).fds" size="131000" crc="D6E57884" md5="9ed5f9577a941c770a82002ffb7a67a3" sha1="a3318f4d47a5a1ef7c82e9907eabcd389f006813"/>
+		<ra_hash>9ed5f9577a941c770a82002ffb7a67a3</ra_hash>
+		<url>https://retroachievements.org/game/38634/hashes</url>
+	</game>
+
 	<game name="Fairy Pinball - Yousei Tachi no Pinball (Japan) (Unl)">
 		<category>Unlicensed</category>
 		<source>No-Intro</source>
@@ -244,6 +457,94 @@
 		<rom name="Fairy Pinball - Yousei Tachi no Pinball (Japan) (Unl).fds" size="131000" crc="AC7ED005" md5="f8a81cbcea63fb0de0dc2cdeeb4b2a84" sha1="58e84c1bc6cfebf6e548e65f055c6b70e1fe9579"/>
 		<ra_hash>f8a81cbcea63fb0de0dc2cdeeb4b2a84</ra_hash>
 		<url>https://retroachievements.org/game/24823/hashes</url>
+	</game>
+
+	<game name="Falsion (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Falsion (Japan)</description>
+		<release name="Falsion (Japan)" region="Japan"/>
+		<rom name="Falsion (Japan).fds" size="131000" crc="5442C889" md5="e1c635b2a67f2e683db3d50b23d1f519" sha1="b81fe9f10fb19aff6e5303e7b0445e4399811791"/>
+		<ra_hash>e1c635b2a67f2e683db3d50b23d1f519</ra_hash>
+		<url>https://retroachievements.org/game/5264/hashes</url>
+	</game>
+
+	<game name="Famicom Grand Prix - F1 Race (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famicom Grand Prix - F1 Race (Japan)</description>
+		<release name="Famicom Grand Prix - F1 Race (Japan)" region="Japan"/>
+		<rom name="Famicom Grand Prix - F1 Race (Japan).fds" size="131000" crc="0CE9573B" md5="aea1094ea6d91e486f11f33da5117ec4" sha1="533322263a0c90e7113176f01afc116cce0a6854"/>
+		<ra_hash>aea1094ea6d91e486f11f33da5117ec4</ra_hash>
+		<url>https://retroachievements.org/game/5231/hashes</url>
+	</game>
+	<game name="Famicom Grand Prix - F1 Race (Japan) (DV 1) (Disk Writer)" cloneof="Famicom Grand Prix - F1 Race (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famicom Grand Prix - F1 Race (Japan) (DV 1) (Disk Writer)</description>
+		<rom name="Famicom Grand Prix - F1 Race (Japan) (DV 1) (Disk Writer).fds" size="131000" crc="81FADA11" md5="44936b51ebad3a715f8f2b226df9e7cb" sha1="90e035c85b823c405d38cd9bb06e848285e1349b"/>
+		<ra_hash>44936b51ebad3a715f8f2b226df9e7cb</ra_hash>
+		<url>https://retroachievements.org/game/5231/hashes</url>
+	</game>
+
+	<game name="Famimaga Disk Vol. 1 - Hong Kong (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famimaga Disk Vol. 1 - Hong Kong (Japan)</description>
+		<release name="Famimaga Disk Vol. 1 - Hong Kong (Japan)" region="Japan"/>
+		<rom name="Famimaga Disk Vol. 1 - Hong Kong (Japan).fds" size="65500" crc="31C155D8" md5="86f4a70b28bd7da547c8315197a4cfe8" sha1="b401fe92c86a0496a3f7247ba8738b69be120114"/>
+		<ra_hash>86f4a70b28bd7da547c8315197a4cfe8</ra_hash>
+		<url>https://retroachievements.org/game/38982/hashes</url>
+	</game>
+
+	<game name="Famimaga Disk Vol. 2 - Panic Space (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famimaga Disk Vol. 2 - Panic Space (Japan) (Disk Writer)</description>
+		<release name="Famimaga Disk Vol. 2 - Panic Space (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Famimaga Disk Vol. 2 - Panic Space (Japan) (Disk Writer).fds" size="131000" crc="A2EBBB2F" md5="03098a102c794338b7d17acc83cff9a0" sha1="fb1bb7cd9194f457eb40ba7638d720833fb5786b"/>
+		<ra_hash>03098a102c794338b7d17acc83cff9a0</ra_hash>
+		<url>https://retroachievements.org/game/38983/hashes</url>
+	</game>
+
+	<game name="Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer)</description>
+		<release name="Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer).fds" size="65500" crc="645B4C48" md5="5e19aa55c0a421cad21cd4c732961bfa" sha1="db3459dc067e2c6ce5d8a39d288804cb0d2f9c79"/>
+		<ra_hash>5e19aa55c0a421cad21cd4c732961bfa</ra_hash>
+		<url>https://retroachievements.org/game/16116/hashes</url>
+	</game>
+
+	<game name="Famimaga Disk Vol. 4 - Clocks (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famimaga Disk Vol. 4 - Clocks (Japan) (Disk Writer)</description>
+		<release name="Famimaga Disk Vol. 4 - Clocks (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Famimaga Disk Vol. 4 - Clocks (Japan) (Disk Writer).fds" size="65500" crc="135831C4" md5="f031c8428868ad84c6183f16de2e90f2" sha1="7669cbc31fa9360588d997790acb835e1bc07014"/>
+		<ra_hash>f031c8428868ad84c6183f16de2e90f2</ra_hash>
+		<url>https://retroachievements.org/game/38984/hashes</url>
+	</game>
+
+	<game name="Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (Disk Writer)</description>
+		<release name="Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (Disk Writer).fds" size="131000" crc="58D3A655" md5="689509a8c0340687b026e3c5bf09657b" sha1="b1cc1db5235381f1a33af7c42dded562be8f9c46"/>
+		<ra_hash>689509a8c0340687b026e3c5bf09657b</ra_hash>
+		<url>https://retroachievements.org/game/38529/hashes</url>
+	</game>
+
+	<game name="Famimaga Disk Vol. 6 - Janken Disk Jou (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Famimaga Disk Vol. 6 - Janken Disk Jou (Japan) (Disk Writer)</description>
+		<release name="Famimaga Disk Vol. 6 - Janken Disk Jou (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Famimaga Disk Vol. 6 - Janken Disk Jou (Japan) (Disk Writer).fds" size="131000" crc="958201D8" md5="638186d22ca0dc03a93d858df1b14e2f" sha1="a10379f7f02f97a90d6b165b09b8795a65105189"/>
+		<ra_hash>638186d22ca0dc03a93d858df1b14e2f</ra_hash>
+		<url>https://retroachievements.org/game/16117/hashes</url>
 	</game>
 
 	<game name="Final Command - Akai Yousai (Japan)">
@@ -256,6 +557,16 @@
 		<url>https://retroachievements.org/game/7187/hashes</url>
 	</game>
 
+	<game name="Fire Bam (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Fire Bam (Japan)</description>
+		<release name="Fire Bam (Japan)" region="Japan"/>
+		<rom name="Fire Bam (Japan).fds" size="131000" crc="744CD2F8" md5="736a9ca3edb290730fd00fe692d068fd" sha1="de4a306d2d4f7afffed64644aa1568959d1a959d"/>
+		<ra_hash>736a9ca3edb290730fd00fe692d068fd</ra_hash>
+		<url>https://retroachievements.org/game/5849/hashes</url>
+	</game>
+
 	<game name="Fire Rock (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -266,16 +577,7 @@
 		<url>https://retroachievements.org/game/5862/hashes</url>
 	</game>
 
-	<game name="Fuuun Shaolin Kyo (1987) (Jaleco)">
-		<category>Retail</category>
-		<source>Unknown</source>
-		<description>Fuuun Shaolin Kyo (1987) (Jaleco)</description>
-		<release name="Fuuun Shaolin Kyo (1987) (Jaleco)" region="World"/>
-		<rom name="Fuuun Shaolin Kyo (1987) (Jaleco).fds" size="131016" crc="6804DCD5" md5="0569408c8a032f142080694ca13c2fde" sha1="ef98e1fda655df37afa3e8760a91ba851b911e0c"/>
-		<ra_hash>d427e35917393f41f99819837fa2acca</ra_hash>
-		<url>https://retroachievements.org/game/5824/hashes</url>
-	</game>
-	<game name="Fuuun Shourin Ken (Japan)" cloneof="Fuuun Shaolin Kyo (1987) (Jaleco)">
+	<game name="Fuuun Shourin Ken (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Fuuun Shourin Ken (Japan)</description>
@@ -283,6 +585,152 @@
 		<rom name="Fuuun Shourin Ken (Japan).fds" size="131000" crc="620E0D98" md5="094dec7f7c8a6b82a7660b34362ee8b0" sha1="b59dbf8fdf64e03ec508c40fc8cb59670a6dbf53"/>
 		<ra_hash>094dec7f7c8a6b82a7660b34362ee8b0</ra_hash>
 		<url>https://retroachievements.org/game/5824/hashes</url>
+	</game>
+	<game name="Fuuun Shourin Ken (Japan) (Alt)" cloneof="Fuuun Shourin Ken (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Fuuun Shourin Ken (Japan) (Alt)</description>
+		<rom name="Fuuun Shourin Ken (Japan) (Alt).fds" size="131016" crc="6804DCD5" md5="0569408c8a032f142080694ca13c2fde" sha1="ef98e1fda655df37afa3e8760a91ba851b911e0c"/>
+		<ra_hash>d427e35917393f41f99819837fa2acca</ra_hash>
+		<url>https://retroachievements.org/game/5824/hashes</url>
+	</game>
+
+	<game name="Galaga (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Galaga (Japan) (Disk Writer)</description>
+		<release name="Galaga (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Galaga (Japan) (Disk Writer).fds" size="65500" crc="AB413401" md5="c9c41539fe24999fb75a90e32034af47" sha1="f9cd6ed88f26ca5d850ce6ca00c921b32bea0847"/>
+		<ra_hash>c9c41539fe24999fb75a90e32034af47</ra_hash>
+		<url>https://retroachievements.org/game/38244/hashes</url>
+	</game>
+
+	<game name="Golf (Japan)" cloneof="Golf (Japan) (Rev 2) (Possible Proto)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Golf (Japan)</description>
+		<rom name="Golf (Japan).fds" size="65500" crc="9AB768F5" md5="b61f0557bc844e25bfa389647babfff8" sha1="cdd113f54ce2e98e449c5c1848cf1a6f1745bbfc"/>
+		<ra_hash>b61f0557bc844e25bfa389647babfff8</ra_hash>
+		<url>https://retroachievements.org/game/38583/hashes</url>
+	</game>
+	<game name="Golf (Japan) (Rev 1)" cloneof="Golf (Japan) (Rev 2) (Possible Proto)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Golf (Japan) (Rev 1)</description>
+		<rom name="Golf (Japan) (Rev 1).fds" size="65500" crc="A9451981" md5="5518478491d4405d98298bc012da86a4" sha1="8e84f5cc553d9bb07480bc5f92cb42e2a031eaed"/>
+		<ra_hash>5518478491d4405d98298bc012da86a4</ra_hash>
+		<url>https://retroachievements.org/game/38583/hashes</url>
+	</game>
+	<game name="Golf (Japan) (Rev 2) (Possible Proto)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Golf (Japan) (Rev 2) (Possible Proto)</description>
+		<release name="Golf (Japan) (Rev 2) (Possible Proto)" region="Japan"/>
+		<rom name="Golf (Japan) (Rev 2) (Possible Proto).fds" size="65500" crc="04BBD0FC" md5="9e30b10fb1f5546e3e451964f8d603e7" sha1="95ec0d893417045dfc73042cb37841418e37a24d"/>
+		<ra_hash>9e30b10fb1f5546e3e451964f8d603e7</ra_hash>
+		<url>https://retroachievements.org/game/38583/hashes</url>
+	</game>
+
+	<game name="Green Beret (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Green Beret (Japan)</description>
+		<release name="Green Beret (Japan)" region="Japan"/>
+		<rom name="Green Beret (Japan).fds" size="131000" crc="D0916BB6" md5="7e0015d52386f1607eab919f5c1aba9a" sha1="bc83a2a26cdfc4cab97954371ae5c75f36f44993"/>
+		<ra_hash>7e0015d52386f1607eab919f5c1aba9a</ra_hash>
+		<url>https://retroachievements.org/game/38987/hashes</url>
+	</game>
+
+	<game name="Gun.Smoke (Japan)" cloneof="Gun.Smoke (Japan) (En) (v1.0) (Voodoo)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gun.Smoke (Japan)</description>
+		<release name="Gun.Smoke (Japan)" region="Japan"/>
+		<rom name="Gun.Smoke (Japan).fds" size="131000" crc="C6D3968A" md5="1900dbf7a3b329c5b84578341dd89d4d" sha1="e1d6d057c7551bc0e74b342a797c2733d4b861b1"/>
+		<ra_hash>1900dbf7a3b329c5b84578341dd89d4d</ra_hash>
+		<url>https://retroachievements.org/game/38444/hashes</url>
+	</game>
+	<game name="Gun.Smoke (Japan) (En) (v1.0) (Voodoo)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Gun.Smoke (Japan) (En) (v1.0) (Voodoo)</description>
+		<release name="Gun.Smoke (Japan) (En) (v1.0) (Voodoo)" region="English"/>
+		<rom name="Gun.Smoke (Japan) (En) (v1.0) (Voodoo).fds" size="131000" crc="91B03028" md5="44f79026879bf3b7b8dfdce76271830c" sha1="b4eaea5d74bade0b9758ff9c4f0e36e03cf839d9"/>
+		<ra_hash>44f79026879bf3b7b8dfdce76271830c</ra_hash>
+		<url>https://retroachievements.org/game/38444/hashes</url>
+	</game>
+	<game name="Gun.Smoke (Japan) (Uk) (v1.0) (Voodoo)" cloneof="Gun.Smoke (Japan) (En) (v1.0) (Voodoo)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Gun.Smoke (Japan) (Uk) (v1.0) (Voodoo)</description>
+		<release name="Gun.Smoke (Japan) (Uk) (v1.0) (Voodoo)" region="United Kingdom"/>
+		<rom name="Gun.Smoke (Japan) (Uk) (v1.0) (Voodoo).fds" size="131000" crc="B2B457E1" md5="32c6fef86a54f3981a2426760aa63af0" sha1="df435bdf417e250eeb1ad48a8e26320725c3adc4"/>
+		<ra_hash>32c6fef86a54f3981a2426760aa63af0</ra_hash>
+		<url>https://retroachievements.org/game/38444/hashes</url>
+	</game>
+
+	<game name="Gyruss (Japan)" cloneof="Gyruss (Japan) (En) (v1.01) (Cabal Translations)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gyruss (Japan)</description>
+		<release name="Gyruss (Japan)" region="Japan"/>
+		<rom name="Gyruss (Japan).fds" size="131000" crc="BFC78F7D" md5="feb7399972c2908687d2a39dfb646daf" sha1="7cac3f8a1963be84aa20888996922f0599797ebd"/>
+		<ra_hash>feb7399972c2908687d2a39dfb646daf</ra_hash>
+		<url>https://retroachievements.org/game/39038/hashes</url>
+	</game>
+	<game name="Gyruss (Japan) (En) (v1.01) (Cabal Translations)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Gyruss (Japan) (En) (v1.01) (Cabal Translations)</description>
+		<release name="Gyruss (Japan) (En) (v1.01) (Cabal Translations)" region="English"/>
+		<rom name="Gyruss (Japan) (En) (v1.01) (Cabal Translations).fds" size="131000" crc="FC58FAF6" md5="8ccd0d24c4237620bcc87ea8370914b1" sha1="2bc38fae171d3a278e84853c3253355fea7d0bd2"/>
+		<ra_hash>8ccd0d24c4237620bcc87ea8370914b1</ra_hash>
+		<url>https://retroachievements.org/game/39038/hashes</url>
+	</game>
+
+	<game name="Hao-kun no Fushigi na Tabi (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Hao-kun no Fushigi na Tabi (Japan)</description>
+		<release name="Hao-kun no Fushigi na Tabi (Japan)" region="Japan"/>
+		<rom name="Hao-kun no Fushigi na Tabi (Japan).fds" size="131000" crc="FD6BF87C" md5="95e3bf05a5908edf8e97d395fb45f8ea" sha1="28fc0a9b9bea9bd9b189c8512cd55c90bc276e18"/>
+		<ra_hash>95e3bf05a5908edf8e97d395fb45f8ea</ra_hash>
+		<url>https://retroachievements.org/game/4971/hashes</url>
+	</game>
+
+	<game name="Hikari Shinwa - Palthena no Kagami (Japan)" cloneof="Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Hikari Shinwa - Palthena no Kagami (Japan)</description>
+		<release name="Hikari Shinwa - Palthena no Kagami (Japan)" region="Japan"/>
+		<rom name="Hikari Shinwa - Palthena no Kagami (Japan).fds" size="131000" crc="76217563" md5="46132bd343de7b172a430526353e7943" sha1="3c3e9ada001961221013f2117d7c05350609ed18"/>
+		<ra_hash>46132bd343de7b172a430526353e7943</ra_hash>
+		<url>https://retroachievements.org/game/38246/hashes</url>
+	</game>
+	<game name="Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)" cloneof="Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)</description>
+		<rom name="Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1).fds" size="131000" crc="E7E6E77A" md5="e3761242b3be50c25c6837b203100f75" sha1="bd9c5b936338be350dd20ba3b6d25730429750c6"/>
+		<ra_hash>e3761242b3be50c25c6837b203100f75</ra_hash>
+		<url>https://retroachievements.org/game/38246/hashes</url>
+	</game>
+	<game name="Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)" cloneof="Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)</description>
+		<rom name="Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console).fds" size="131000" crc="B88D9BC2" md5="962c031a7611e3a682e1bd3988a1c2f4" sha1="42e38020df7176e20d0bb90c2b3cf33291bbde31"/>
+		<ra_hash>962c031a7611e3a682e1bd3988a1c2f4</ra_hash>
+		<url>https://retroachievements.org/game/38246/hashes</url>
+	</game>
+	<game name="Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)</description>
+		<release name="Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)" region="English"/>
+		<rom name="Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin).fds" size="131000" crc="78A03745" md5="6a7ff3bf94013496b2ae2da32e64a496" sha1="8faf292b7f0f840e4860d5bf398a44aefb700270"/>
+		<ra_hash>6a7ff3bf94013496b2ae2da32e64a496</ra_hash>
+		<url>https://retroachievements.org/game/38246/hashes</url>
 	</game>
 
 	<game name="Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (En) (v1.0) (FCandChill)">
@@ -293,6 +741,25 @@
 		<rom name="Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (En) (v1.0) (FCandChill).fds" size="131000" crc="772A6BCC" md5="18282fbfe1ebdf7061dbb8a8846db636" sha1="14d8ba1ed4deed5a753542c431e1dd607e0cc0c8"/>
 		<ra_hash>18282fbfe1ebdf7061dbb8a8846db636</ra_hash>
 		<url>https://retroachievements.org/game/14086/hashes</url>
+	</game>
+
+	<game name="Kaettekita Mario Bros. (Japan) (Disk Writer)" cloneof="Kaettekita Mario Bros. (Japan) (Disk Writer) (En) (v1.0) (FCandchill,Her-Saki)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Kaettekita Mario Bros. (Japan) (Disk Writer)</description>
+		<release name="Kaettekita Mario Bros. (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Kaettekita Mario Bros. (Japan) (Disk Writer).fds" size="131000" crc="4D5BFD77" md5="86dc38b22c2363178e5a0cd3d992b619" sha1="ae5941b4262d92e9c3254a86269a6fd56189a129"/>
+		<ra_hash>86dc38b22c2363178e5a0cd3d992b619</ra_hash>
+		<url>https://retroachievements.org/game/12851/hashes</url>
+	</game>
+	<game name="Kaettekita Mario Bros. (Japan) (Disk Writer) (En) (v1.0) (FCandchill,Her-Saki)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Kaettekita Mario Bros. (Japan) (Disk Writer) (En) (v1.0) (FCandchill,Her-Saki)</description>
+		<release name="Kaettekita Mario Bros. (Japan) (Disk Writer) (En) (v1.0) (FCandchill,Her-Saki)" region="English"/>
+		<rom name="Kaettekita Mario Bros. (Japan) (Disk Writer) (En) (v1.0) (FCandchill,Her-Saki).fds" size="131000" crc="C3C31D57" md5="418ebe055ae46cc07ec7ff48929e5025" sha1="2ba7c1e0cad9452beb113f97f272ca5d69c14311"/>
+		<ra_hash>418ebe055ae46cc07ec7ff48929e5025</ra_hash>
+		<url>https://retroachievements.org/game/12851/hashes</url>
 	</game>
 
 	<game name="Kalin no Tsurugi (Japan)" cloneof="Kalin no Tsurugi (Japan) (En) (v1.0) (KingMike,filler,satsu)">
@@ -314,6 +781,36 @@
 		<url>https://retroachievements.org/game/8752/hashes</url>
 	</game>
 
+	<game name="Kamen Rider Black - Taiketsu Shadow Moon (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Kamen Rider Black - Taiketsu Shadow Moon (Japan)</description>
+		<release name="Kamen Rider Black - Taiketsu Shadow Moon (Japan)" region="Japan"/>
+		<rom name="Kamen Rider Black - Taiketsu Shadow Moon (Japan).fds" size="131000" crc="566C6DDF" md5="0081176964e6409210ad0f3c4bb561a7" sha1="bfe8b644fab411216614381649f0bc84f8cccb46"/>
+		<ra_hash>0081176964e6409210ad0f3c4bb561a7</ra_hash>
+		<url>https://retroachievements.org/game/14234/hashes</url>
+	</game>
+
+	<game name="Kick and Run (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Kick and Run (Japan)</description>
+		<release name="Kick and Run (Japan)" region="Japan"/>
+		<rom name="Kick and Run (Japan).fds" size="131000" crc="E3D0DCFC" md5="d12f7bff55eca89bb54667c9bd68aab2" sha1="7f6f70759391b10936d295c36b2a56f10d9bbac6"/>
+		<ra_hash>d12f7bff55eca89bb54667c9bd68aab2</ra_hash>
+		<url>https://retroachievements.org/game/38994/hashes</url>
+	</game>
+
+	<game name="Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan)</description>
+		<release name="Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan)" region="Japan"/>
+		<rom name="Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan).fds" size="131000" crc="78A12D0A" md5="9d98e570ee44a676755971e3ed907bbc" sha1="73d42c954cb1b87c03d9d3ad47f983e00fcf5379"/>
+		<ra_hash>9d98e570ee44a676755971e3ed907bbc</ra_hash>
+		<url>https://retroachievements.org/game/38077/hashes</url>
+	</game>
+
 	<game name="Kinnikuman - Kinnikusei Oui Soudatsusen (Japan) (Rev 1) (Disk Writer)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -322,6 +819,25 @@
 		<rom name="Kinnikuman - Kinnikusei Oui Soudatsusen (Japan) (Rev 1) (Disk Writer).fds" size="131000" crc="39E05966" md5="e5237686150960dd8817bacb7fb34f9b" sha1="c05052aa34ade9b7b2f869cc582d0ea623947876"/>
 		<ra_hash>e5237686150960dd8817bacb7fb34f9b</ra_hash>
 		<url>https://retroachievements.org/game/33409/hashes</url>
+	</game>
+
+	<game name="Knight Lore - Majou no Ookami Otoko (Japan)" cloneof="Knight Lore - Majou no Ookami Otoko (Japan) (En) (v1.0) (Psyklax)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Knight Lore - Majou no Ookami Otoko (Japan)</description>
+		<release name="Knight Lore - Majou no Ookami Otoko (Japan)" region="Japan"/>
+		<rom name="Knight Lore - Majou no Ookami Otoko (Japan).fds" size="131000" crc="70E55476" md5="8f72ff90d8a70c7e94602e6979f463e5" sha1="f672554a637497098368f7e7397174574e6e6628"/>
+		<ra_hash>8f72ff90d8a70c7e94602e6979f463e5</ra_hash>
+		<url>https://retroachievements.org/game/7052/hashes</url>
+	</game>
+	<game name="Knight Lore - Majou no Ookami Otoko (Japan) (En) (v1.0) (Psyklax)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Knight Lore - Majou no Ookami Otoko (Japan) (En) (v1.0) (Psyklax)</description>
+		<release name="Knight Lore - Majou no Ookami Otoko (Japan) (En) (v1.0) (Psyklax)" region="English"/>
+		<rom name="Knight Lore - Majou no Ookami Otoko (Japan) (En) (v1.0) (Psyklax).fds" size="131000" crc="AF999F00" md5="b7074b09c0678fbfefaacd226587757a" sha1="50db240374dd28500748b12bf36722533e46a79e"/>
+		<ra_hash>b7074b09c0678fbfefaacd226587757a</ra_hash>
+		<url>https://retroachievements.org/game/7052/hashes</url>
 	</game>
 
 	<game name="Knight Move (Japan)" cloneof="Knight Move (Japan) (Rev 1) (Disk Writer)">
@@ -342,6 +858,26 @@
 		<url>https://retroachievements.org/game/14084/hashes</url>
 	</game>
 
+	<game name="Konamic Ice Hockey (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Konamic Ice Hockey (Japan)</description>
+		<release name="Konamic Ice Hockey (Japan)" region="Japan"/>
+		<rom name="Konamic Ice Hockey (Japan).fds" size="131000" crc="FEF5125F" md5="1794cd0f37280f8e2ccb5d79d381473f" sha1="7128d8bb30d6dcbbee41fd5c8d97e080836bbd9d"/>
+		<ra_hash>1794cd0f37280f8e2ccb5d79d381473f</ra_hash>
+		<url>https://retroachievements.org/game/38500/hashes</url>
+	</game>
+
+	<game name="Koneko Monogatari - The Adventures of Chatran (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Koneko Monogatari - The Adventures of Chatran (Japan)</description>
+		<release name="Koneko Monogatari - The Adventures of Chatran (Japan)" region="Japan"/>
+		<rom name="Koneko Monogatari - The Adventures of Chatran (Japan).fds" size="131000" crc="53A7A482" md5="af8a32bc2eeca242a12b23c46c305f06" sha1="572279ce975e9bf6114bc6e919e1820316022090"/>
+		<ra_hash>af8a32bc2eeca242a12b23c46c305f06</ra_hash>
+		<url>https://retroachievements.org/game/6821/hashes</url>
+	</game>
+
 	<game name="Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)" cloneof="Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (En) (v2.33) (Columbo)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -359,6 +895,98 @@
 		<rom name="Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (En) (v2.33) (Columbo).fds" size="131000" crc="359D3F2B" md5="e16495e3c8f726dcafa8e2ec0cd46507" sha1="cef65267509a198c1e40f478a3f00c9216d51ae7"/>
 		<ra_hash>e16495e3c8f726dcafa8e2ec0cd46507</ra_hash>
 		<url>https://retroachievements.org/game/6962/hashes</url>
+	</game>
+
+	<game name="Lutter (Japan) (Disk Writer)" cloneof="Lutter (Japan) (En) (v1.0) (Mute)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Lutter (Japan) (Disk Writer)</description>
+		<release name="Lutter (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Lutter (Japan) (Disk Writer).fds" size="131000" crc="89EF45DD" md5="b0f50985b8248ffe0a8d9a4052064638" sha1="18c20782f7225a2f47cd170a8134eef9b4d5aa44"/>
+		<ra_hash>b0f50985b8248ffe0a8d9a4052064638</ra_hash>
+		<url>https://retroachievements.org/game/38995/hashes</url>
+	</game>
+	<game name="Lutter (Japan) (En) (v1.0) (Mute)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Lutter (Japan) (En) (v1.0) (Mute)</description>
+		<release name="Lutter (Japan) (En) (v1.0) (Mute)" region="English"/>
+		<rom name="Lutter (Japan) (En) (v1.0) (Mute).fds" size="131000" crc="23D325E5" md5="843ae444508172d96097ec107ade4436" sha1="10c4547b5af6ba0055e31262a92db40389c22002"/>
+		<ra_hash>843ae444508172d96097ec107ade4436</ra_hash>
+		<url>https://retroachievements.org/game/38995/hashes</url>
+	</game>
+
+	<game name="Madou Senki - Deep Dungeon (Japan)" cloneof="Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Madou Senki - Deep Dungeon (Japan)</description>
+		<release name="Madou Senki - Deep Dungeon (Japan)" region="Japan"/>
+		<rom name="Madou Senki - Deep Dungeon (Japan).fds" size="131000" crc="56F522D8" md5="d8927b0fceef207487b6f4ddb9d87eab" sha1="ab207b80754ad078fa7ceb22d22f831898126d79"/>
+		<ra_hash>d8927b0fceef207487b6f4ddb9d87eab</ra_hash>
+		<url>https://retroachievements.org/game/32980/hashes</url>
+	</game>
+	<game name="Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)</description>
+		<release name="Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)" region="English"/>
+		<rom name="Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike).fds" size="131000" crc="99671024" md5="d3869ba43603aed4ef4951fad84e7235" sha1="89cc532908417143c63521f232d7890b14f7dc5b"/>
+		<ra_hash>d3869ba43603aed4ef4951fad84e7235</ra_hash>
+		<url>https://retroachievements.org/game/32980/hashes</url>
+	</game>
+	<game name="Madou Senki - Deep Dungeon (Japan) (Rev 1)" cloneof="Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Madou Senki - Deep Dungeon (Japan) (Rev 1)</description>
+		<rom name="Madou Senki - Deep Dungeon (Japan) (Rev 1).fds" size="131000" crc="F70173FB" md5="88d9ab9ed750e198c6d0696a5ddb1f1d" sha1="8cb17eaac59ba242a1c9d800598ed90caac59f07"/>
+		<ra_hash>88d9ab9ed750e198c6d0696a5ddb1f1d</ra_hash>
+		<url>https://retroachievements.org/game/32980/hashes</url>
+	</game>
+
+	<game name="Mahjong (Japan)" cloneof="Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Mahjong (Japan)</description>
+		<release name="Mahjong (Japan)" region="Japan"/>
+		<rom name="Mahjong (Japan).fds" size="65500" crc="9A8A4DBF" md5="a09d709abec2e0c96001d7f544f80763" sha1="615659bfea21919e11608031e8fe818a9e02d1e0"/>
+		<ra_hash>a09d709abec2e0c96001d7f544f80763</ra_hash>
+		<url>https://retroachievements.org/game/38610/hashes</url>
+	</game>
+	<game name="Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax)</description>
+		<release name="Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax)" region="English"/>
+		<rom name="Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax).fds" size="65500" crc="D504ABA7" md5="8cf6c12e8b44e750973fdf7859a3730c" sha1="99374a6bee4156fd05ac845200be0cd7182776d6"/>
+		<ra_hash>8cf6c12e8b44e750973fdf7859a3730c</ra_hash>
+		<url>https://retroachievements.org/game/38610/hashes</url>
+	</game>
+	<game name="Mahjong (Japan) (En) (Original Tiles) (v1.0) (Psyklax)" cloneof="Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mahjong (Japan) (En) (Original Tiles) (v1.0) (Psyklax)</description>
+		<rom name="Mahjong (Japan) (En) (Original Tiles) (v1.0) (Psyklax).fds" size="65500" crc="B97EE79D" md5="f4628e25312edcb4b4d696ee354547f7" sha1="cd0a0213deb043dcd5d0f22bfccfb73a578d00a4"/>
+		<ra_hash>f4628e25312edcb4b4d696ee354547f7</ra_hash>
+		<url>https://retroachievements.org/game/38610/hashes</url>
+	</game>
+
+	<game name="Meikyuu Jiin Dababa (Japan)" cloneof="Meikyuu Jiin Dababa (Japan) (En) (v1.0) (FlashPV)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Meikyuu Jiin Dababa (Japan)</description>
+		<release name="Meikyuu Jiin Dababa (Japan)" region="Japan"/>
+		<rom name="Meikyuu Jiin Dababa (Japan).fds" size="131000" crc="8B54D368" md5="d82b4ef601de5eee81b3d9543e0bf6af" sha1="a8be405f8cd5a0e2313f6a47af86601c25e00c0c"/>
+		<ra_hash>d82b4ef601de5eee81b3d9543e0bf6af</ra_hash>
+		<url>https://retroachievements.org/game/12854/hashes</url>
+	</game>
+	<game name="Meikyuu Jiin Dababa (Japan) (En) (v1.0) (FlashPV)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Meikyuu Jiin Dababa (Japan) (En) (v1.0) (FlashPV)</description>
+		<release name="Meikyuu Jiin Dababa (Japan) (En) (v1.0) (FlashPV)" region="English"/>
+		<rom name="Meikyuu Jiin Dababa (Japan) (En) (v1.0) (FlashPV).fds" size="131000" crc="4D13E6B7" md5="babd6f93100adda4cf28936e2bd86dff" sha1="7b07d031d8979a7dd26a2e682b1967df6681e90f"/>
+		<ra_hash>babd6f93100adda4cf28936e2bd86dff</ra_hash>
+		<url>https://retroachievements.org/game/12854/hashes</url>
 	</game>
 
 	<game name="Metroid (Japan) (Rev 1)" cloneof="Metroid (Japan) (Rev 3)">
@@ -425,6 +1053,16 @@
 		<url>https://retroachievements.org/game/24128/hashes</url>
 	</game>
 
+	<game name="Namida no Soukoban Special (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Namida no Soukoban Special (Japan)</description>
+		<release name="Namida no Soukoban Special (Japan)" region="Japan"/>
+		<rom name="Namida no Soukoban Special (Japan).fds" size="131000" crc="0C5B12D6" md5="97337c0e5abcd0223ec04ffe7eadba93" sha1="57ee44b79875980363942288d552a63b22d34412"/>
+		<ra_hash>97337c0e5abcd0223ec04ffe7eadba93</ra_hash>
+		<url>https://retroachievements.org/game/39000/hashes</url>
+	</game>
+
 	<game name="Nazo no Murasame Jou (Japan) (En) (Spinner8) (1.0)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
@@ -452,14 +1090,14 @@
 		<url>https://retroachievements.org/game/12855/hashes</url>
 	</game>
 
-	<game name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)</description>
-		<release name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)" region="World"/>
-		<rom name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson).nes" size="65552" crc="68FF1E95" md5="0c4f98ace862feb863717ec925dbc6d7" sha1="2ed576992a0a262a1658623a41d46a8c84d94496"/>
-		<ra_hash>aee23ed9fbfef07510aa9530ef42febf</ra_hash>
-		<url>https://retroachievements.org/game/14870/hashes</url>
+	<game name="NESert Golfing (World) (v1.1) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>No-Intro</source>
+		<description>NESert Golfing (World) (v1.1) (Aftermarket) (Unl)</description>
+		<release name="NESert Golfing (World) (v1.1) (Aftermarket) (Unl)" region="World"/>
+		<rom name="NESert Golfing (World) (v1.1) (Aftermarket) (Unl).fds" size="65500" crc="E9E99977" md5="c3af62f622aa9c46d30fdf84edf93de6" sha1="d84cc8a87a9f078318385632fe91f8b0d36add19"/>
+		<ra_hash>c3af62f622aa9c46d30fdf84edf93de6</ra_hash>
+		<url>https://retroachievements.org/game/46262/hashes</url>
 	</game>
 
 	<game name="Othello (Japan) (DV 2)">
@@ -492,6 +1130,16 @@
 		<url>https://retroachievements.org/game/38072/hashes</url>
 	</game>
 
+	<game name="Pinball (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pinball (Japan) (Disk Writer)</description>
+		<release name="Pinball (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Pinball (Japan) (Disk Writer).fds" size="65500" crc="18E50AD4" md5="6456efc70fefce18d61be2dff4a81106" sha1="57c7b8df378d39fa2e37ac3aa5755f9bf7799bb6"/>
+		<ra_hash>6456efc70fefce18d61be2dff4a81106</ra_hash>
+		<url>https://retroachievements.org/game/38448/hashes</url>
+	</game>
+
 	<game name="Putt Putt Golf (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -500,6 +1148,55 @@
 		<rom name="Putt Putt Golf (Japan).fds" size="131000" crc="98195A6A" md5="54b408cdfb25f73cb8b5d663b703856f" sha1="d2e55f03b358dd6536ab750835a4773550a7a013"/>
 		<ra_hash>54b408cdfb25f73cb8b5d663b703856f</ra_hash>
 		<url>https://retroachievements.org/game/8600/hashes</url>
+	</game>
+
+	<game name="Puzzle Boys (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Puzzle Boys (Japan) (Disk Writer)</description>
+		<release name="Puzzle Boys (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Puzzle Boys (Japan) (Disk Writer).fds" size="131000" crc="78F31548" md5="1790e6776a2196ea2db7ed8f4f840263" sha1="cdadfb996fa81f6ff83d3eb8904431dc2a01500b"/>
+		<ra_hash>1790e6776a2196ea2db7ed8f4f840263</ra_hash>
+		<url>https://retroachievements.org/game/4821/hashes</url>
+	</game>
+
+	<game name="Replicart (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Replicart (Japan)</description>
+		<release name="Replicart (Japan)" region="Japan"/>
+		<rom name="Replicart (Japan).fds" size="131000" crc="C374C9ED" md5="76ec00807b76ae276fd216ec80879dda" sha1="2fc98ed1b982c672f0ce9b0d8e04fb0a6781d97e"/>
+		<ra_hash>76ec00807b76ae276fd216ec80879dda</ra_hash>
+		<url>https://retroachievements.org/game/39015/hashes</url>
+	</game>
+
+	<game name="Samurai Sword (Japan)" cloneof="Samurai Sword (Japan) (En) (v1.0) (Mute)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Samurai Sword (Japan)</description>
+		<release name="Samurai Sword (Japan)" region="Japan"/>
+		<rom name="Samurai Sword (Japan).fds" size="131000" crc="DA2D8561" md5="10c49f3e6b9cefd4769c52e044aa7692" sha1="80cf0a44aed8545942d9e4f61bcf2c9fe60b1a44"/>
+		<ra_hash>10c49f3e6b9cefd4769c52e044aa7692</ra_hash>
+		<url>https://retroachievements.org/game/27833/hashes</url>
+	</game>
+	<game name="Samurai Sword (Japan) (En) (v1.0) (Mute)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Samurai Sword (Japan) (En) (v1.0) (Mute)</description>
+		<release name="Samurai Sword (Japan) (En) (v1.0) (Mute)" region="English"/>
+		<rom name="Samurai Sword (Japan) (En) (v1.0) (Mute).fds" size="131000" crc="C350746A" md5="b6bafd953b8bb8963539d9ef3447aed0" sha1="2303eae83922eac4bee59057160d35a57a8b3830"/>
+		<ra_hash>b6bafd953b8bb8963539d9ef3447aed0</ra_hash>
+		<url>https://retroachievements.org/game/27833/hashes</url>
+	</game>
+
+	<game name="Seiken Psychocalibur - Majuu no Mori Densetsu (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Seiken Psychocalibur - Majuu no Mori Densetsu (Japan)</description>
+		<release name="Seiken Psychocalibur - Majuu no Mori Densetsu (Japan)" region="Japan"/>
+		<rom name="Seiken Psychocalibur - Majuu no Mori Densetsu (Japan).fds" size="131000" crc="5CAC8BA1" md5="c07f699bf36ab4bb961f48f9cfac473e" sha1="ff53778f5df3015fa7b01012241620c678b7502f"/>
+		<ra_hash>c07f699bf36ab4bb961f48f9cfac473e</ra_hash>
+		<url>https://retroachievements.org/game/1703/hashes</url>
 	</game>
 
 	<game name="Sexy Invaders (1990) (Unl) (Super PIG)">
@@ -519,6 +1216,65 @@
 		<rom name="Sexy Invaders (Japan) (Unl).fds" size="131000" crc="413E49DA" md5="ff65350d6e949a28b83c65943ecb27a3" sha1="f5948681a77ba264842fff4e30272147f1e15711"/>
 		<ra_hash>ff65350d6e949a28b83c65943ecb27a3</ra_hash>
 		<url>https://retroachievements.org/game/14319/hashes</url>
+	</game>
+
+	<game name="Soccer (Japan) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Soccer (Japan) (En)</description>
+		<release name="Soccer (Japan) (En)" region="English"/>
+		<rom name="Soccer (Japan) (En).fds" size="65500" crc="638B6903" md5="2be4505173df2936b7992030ec4a38e5" sha1="cca20a3a0fec86b9295d61aef093741f3e248839"/>
+		<ra_hash>2be4505173df2936b7992030ec4a38e5</ra_hash>
+		<url>https://retroachievements.org/game/38584/hashes</url>
+	</game>
+
+	<game name="Solomon no Kagi (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Solomon no Kagi (Japan) (Disk Writer)</description>
+		<release name="Solomon no Kagi (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Solomon no Kagi (Japan) (Disk Writer).fds" size="65500" crc="9C2E3999" md5="cb0538f24eb64bda28bc8cc36cbd9b58" sha1="b06bff43fcceeeb789be73c96960e6947eeaf75f"/>
+		<ra_hash>cb0538f24eb64bda28bc8cc36cbd9b58</ra_hash>
+		<url>https://retroachievements.org/game/39020/hashes</url>
+	</game>
+
+	<game name="Suishou no Dragon (Japan)" cloneof="Suishou no Dragon (Japan) (En) (v1.0) (Mute)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Suishou no Dragon (Japan)</description>
+		<release name="Suishou no Dragon (Japan)" region="Japan"/>
+		<rom name="Suishou no Dragon (Japan).fds" size="131000" crc="6B56808B" md5="552c7310d3e27859667aab109305b75b" sha1="cd9f19a0721099601197c99b732cfe052ddf0543"/>
+		<ra_hash>552c7310d3e27859667aab109305b75b</ra_hash>
+		<url>https://retroachievements.org/game/14080/hashes</url>
+	</game>
+	<game name="Suishou no Dragon (Japan) (En) (v1.0) (Mute)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Suishou no Dragon (Japan) (En) (v1.0) (Mute)</description>
+		<release name="Suishou no Dragon (Japan) (En) (v1.0) (Mute)" region="English"/>
+		<rom name="Suishou no Dragon (Japan) (En) (v1.0) (Mute).fds" size="131000" crc="C61607B2" md5="0e7d4e355627cccce8ffe373b2c10ab1" sha1="e748b12c37a67c125626389df9bf9401fc3e20d8"/>
+		<ra_hash>0e7d4e355627cccce8ffe373b2c10ab1</ra_hash>
+		<url>https://retroachievements.org/game/14080/hashes</url>
+	</game>
+
+	<game name="Super Lode Runner (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Super Lode Runner (Japan)</description>
+		<release name="Super Lode Runner (Japan)" region="Japan"/>
+		<rom name="Super Lode Runner (Japan).fds" size="131000" crc="C5A7E32C" md5="922d882527e0007d1b48851aac665a7e" sha1="223963573327f8e189a20a689d0ddf6070645345"/>
+		<ra_hash>922d882527e0007d1b48851aac665a7e</ra_hash>
+		<url>https://retroachievements.org/game/5672/hashes</url>
+	</game>
+
+	<game name="Super Lode Runner II (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Super Lode Runner II (Japan) (Disk Writer)</description>
+		<release name="Super Lode Runner II (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Super Lode Runner II (Japan) (Disk Writer).fds" size="131000" crc="042C902B" md5="18c5674aaf15201ff32fe22e0b3b112b" sha1="567fb5457815bea1596369c4f1579b9aa26a38db"/>
+		<ra_hash>18c5674aaf15201ff32fe22e0b3b112b</ra_hash>
+		<url>https://retroachievements.org/game/5674/hashes</url>
 	</game>
 
 	<game name="Super Mario Bros. (Japan)">
@@ -541,6 +1297,55 @@
 		<url>https://retroachievements.org/game/5183/hashes</url>
 	</game>
 
+	<game name="Tama &amp; Friends - Sanchoume Daibouken (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Tama &amp; Friends - Sanchoume Daibouken (Japan)</description>
+		<release name="Tama &amp; Friends - Sanchoume Daibouken (Japan)" region="Japan"/>
+		<rom name="Tama &amp; Friends - Sanchoume Daibouken (Japan).fds" size="131000" crc="37CE763B" md5="1547c76d011f191b3ba98f4576c63dc5" sha1="ce1535766986ffc83bda6481f8b3110405bf0f0f"/>
+		<ra_hash>1547c76d011f191b3ba98f4576c63dc5</ra_hash>
+		<url>https://retroachievements.org/game/14082/hashes</url>
+	</game>
+
+	<game name="Tennis (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Tennis (Japan)</description>
+		<release name="Tennis (Japan)" region="Japan"/>
+		<rom name="Tennis (Japan).fds" size="65500" crc="E45BA8B2" md5="a4633a2572302cae0db034e34f6c909e" sha1="ac08d53ab452db6f4deccb6ec02f3f9c77b37fe3"/>
+		<ra_hash>a4633a2572302cae0db034e34f6c909e</ra_hash>
+		<url>https://retroachievements.org/game/38501/hashes</url>
+	</game>
+
+	<game name="Time Twist - Rekishi no Katasumi de... (Merged) (En) (starlight_world) (v1.1)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Time Twist - Rekishi no Katasumi de... (Merged) (En) (starlight_world) (v1.1)</description>
+		<release name="Time Twist - Rekishi no Katasumi de... (Merged) (En) (starlight_world) (v1.1)" region="English"/>
+		<rom name="Time Twist - Rekishi no Katasumi de... (Merged) (En) (starlight_world) (v1.1).fds" size="262000" crc="5FD591D7" md5="6a7a9a701516fcb7e803f02b6f3c5f32" sha1="c7e3026bede480ae277a1047699c88fdeed91f02"/>
+		<ra_hash>6a7a9a701516fcb7e803f02b6f3c5f32</ra_hash>
+		<url>https://retroachievements.org/game/14083/hashes</url>
+	</game>
+	<game name="Time Twist - Rekishi no Katasumi de... (Merged) (Japan)" cloneof="Time Twist - Rekishi no Katasumi de... (Merged) (En) (starlight_world) (v1.1)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Time Twist - Rekishi no Katasumi de... (Merged) (Japan)</description>
+		<release name="Time Twist - Rekishi no Katasumi de... (Merged) (Japan)" region="Japan"/>
+		<rom name="Time Twist - Rekishi no Katasumi de... (Merged) (Japan).fds" size="262000" crc="94A674C7" md5="0a5619fe24803474efa72861a5535a8b" sha1="d5532ee263f862cdd3a016276b4b3ca3dc90147e"/>
+		<ra_hash>0a5619fe24803474efa72861a5535a8b</ra_hash>
+		<url>https://retroachievements.org/game/14083/hashes</url>
+	</game>
+
+	<game name="Tobidase Daisakusen (Japan) (Famicom 3D System)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Tobidase Daisakusen (Japan) (Famicom 3D System)</description>
+		<release name="Tobidase Daisakusen (Japan) (Famicom 3D System)" region="Japan"/>
+		<rom name="Tobidase Daisakusen (Japan) (Famicom 3D System).fds" size="131000" crc="CAA25A7F" md5="73bb054ecb2b710a19d79467e99af80e" sha1="26cd51c5598677734bb936e82114564d9a7269e7"/>
+		<ra_hash>73bb054ecb2b710a19d79467e99af80e</ra_hash>
+		<url>https://retroachievements.org/game/39024/hashes</url>
+	</game>
+
 	<game name="Tonkachi Editor - Tonkachi Mario (I2-Aitsu)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -551,6 +1356,65 @@
 		<url>https://retroachievements.org/game/2109/hashes</url>
 	</game>
 
+	<game name="Volleyball (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Volleyball (Japan)</description>
+		<release name="Volleyball (Japan)" region="Japan"/>
+		<rom name="Volleyball (Japan).fds" size="65500" crc="F2040D16" md5="a1f9de6f87becf29d3fc0c7e5aa68ad6" sha1="fb2d7fe3866765ec34249a2853a592bd0dc2217d"/>
+		<ra_hash>a1f9de6f87becf29d3fc0c7e5aa68ad6</ra_hash>
+		<url>https://retroachievements.org/game/39032/hashes</url>
+	</game>
+
+	<game name="Vs. Excitebike (Japan) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Vs. Excitebike (Japan) (En)</description>
+		<release name="Vs. Excitebike (Japan) (En)" region="English"/>
+		<rom name="Vs. Excitebike (Japan) (En).fds" size="131000" crc="FEBE1841" md5="8681dd0370e520d52274ebd5dd7eac24" sha1="010f6dc860b0bae80e55c199b3206e95ec14e31f"/>
+		<ra_hash>8681dd0370e520d52274ebd5dd7eac24</ra_hash>
+		<url>https://retroachievements.org/game/14869/hashes</url>
+	</game>
+	<game name="Vs. Excitebike (Japan, USA) (En) (Virtual Console)" cloneof="Vs. Excitebike (Japan) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Vs. Excitebike (Japan, USA) (En) (Virtual Console)</description>
+		<release name="Vs. Excitebike (Japan, USA) (En) (Virtual Console)" region="USA"/>
+		<rom name="Vs. Excitebike (Japan, USA) (En) (Virtual Console).fds" size="131000" crc="A1A824BF" md5="d07f5f79e9fd1ccdd219637ee630aee6" sha1="080e960bc9c11dd0da378776ea776b456348bc6a"/>
+		<ra_hash>d07f5f79e9fd1ccdd219637ee630aee6</ra_hash>
+		<url>https://retroachievements.org/game/14869/hashes</url>
+	</game>
+
+	<game name="Winter Games (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Winter Games (Japan)</description>
+		<release name="Winter Games (Japan)" region="Japan"/>
+		<rom name="Winter Games (Japan).fds" size="131000" crc="4BF6E7BC" md5="b77dd9ab677fe8f081c406844108ea3d" sha1="e731294194baaee54468087e29b7a87150feea10"/>
+		<ra_hash>b77dd9ab677fe8f081c406844108ea3d</ra_hash>
+		<url>https://retroachievements.org/game/39029/hashes</url>
+	</game>
+
+	<game name="Wrecking Crew (Japan) (Disk Writer)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Wrecking Crew (Japan) (Disk Writer)</description>
+		<release name="Wrecking Crew (Japan) (Disk Writer)" region="Japan"/>
+		<rom name="Wrecking Crew (Japan) (Disk Writer).fds" size="65500" crc="68B88428" md5="468abbe42aba80d5859abdcfe6ea7995" sha1="8847d38111952c56b399f54fd622fcc395bf1752"/>
+		<ra_hash>468abbe42aba80d5859abdcfe6ea7995</ra_hash>
+		<url>https://retroachievements.org/game/38446/hashes</url>
+	</game>
+
+	<game name="Youkai Yashiki (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Youkai Yashiki (Japan)</description>
+		<release name="Youkai Yashiki (Japan)" region="Japan"/>
+		<rom name="Youkai Yashiki (Japan).fds" size="131000" crc="335EFCC9" md5="ed934f1d3db315a20d110470fd824940" sha1="00370bbd71d2c488dba788312f9cc0f23b626681"/>
+		<ra_hash>ed934f1d3db315a20d110470fd824940</ra_hash>
+		<url>https://retroachievements.org/game/2112/hashes</url>
+	</game>
+
 	<game name="Yume Koujou - Doki Doki Panic (Japan) (DV 2)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -559,6 +1423,16 @@
 		<rom name="Yume Koujou - Doki Doki Panic (Japan) (DV 2).fds" size="131000" crc="4096F677" md5="dde8a651a7a57d58f1a0e6ad576f99c5" sha1="138c6821ce826efd26c04c015ca6a1463ce21d87"/>
 		<ra_hash>dde8a651a7a57d58f1a0e6ad576f99c5</ra_hash>
 		<url>https://retroachievements.org/game/5819/hashes</url>
+	</game>
+
+	<game name="Yuu Maze (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Yuu Maze (Japan)</description>
+		<release name="Yuu Maze (Japan)" region="Japan"/>
+		<rom name="Yuu Maze (Japan).fds" size="131000" crc="7DB80E2B" md5="e01b342774822fb15ea1c4d684ee21dd" sha1="9ee5ce6176ea859ee56ca80518f0cfc40da791e0"/>
+		<ra_hash>e01b342774822fb15ea1c4d684ee21dd</ra_hash>
+		<url>https://retroachievements.org/game/39031/hashes</url>
 	</game>
 
 	<game name="Zelda no Densetsu - The Hyrule Fantasy (Japan) (Rev 1)" cloneof="Zelda no Densetsu - The Hyrule Fantasy (Japan) (Rev 1) (En) (v1.1) (Jordiway73)">

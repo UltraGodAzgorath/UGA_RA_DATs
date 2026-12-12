@@ -5,12 +5,12 @@
 		<name>RA - SNK Neo Geo Pocket</name>
 		<description>SNK Neo Geo Pocket</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/14-neo-geo-pocket/games</url>
-		<titlecount>42</titlecount>
-		<hashcount>55</hashcount>
+		<titlecount>43</titlecount>
+		<hashcount>56</hashcount>
 	</header>
 
 	<game name="Homebrew/Another Day in Hell (World) (v1.1) (Aftermarket) (Unl)">
@@ -85,7 +85,7 @@
 		<url>https://retroachievements.org/game/13712/hashes</url>
 	</game>
 
-	<game name="Retail/Dark Arms/Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)">
+	<game name="Retail/Dark Arms - Beast Buster 1999/Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)</description>
@@ -93,7 +93,7 @@
 		<ra_hash>4fb30b1b905ed1f975efb9a8fceb9a62</ra_hash>
 		<url>https://retroachievements.org/game/10297/hashes</url>
 	</game>
-	<game name="Retail/Dark Arms/Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt) (2)">
+	<game name="Retail/Dark Arms - Beast Buster 1999/Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt) (2)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt) (2)</description>
@@ -199,7 +199,7 @@
 		<url>https://retroachievements.org/game/14250/hashes</url>
 	</game>
 
-	<game name="Retail/The King of Fighters - Battle de Paradise/King of Fighters, The - Battle de Paradise (En) (v1.0) (marc_max, xenophile127)">
+	<game name="Retail/King of Fighters, The - Battle de Paradise/King of Fighters, The - Battle de Paradise (En) (v1.0) (marc_max, xenophile127)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>King of Fighters, The - Battle de Paradise (En) (v1.0) (marc_max, xenophile127)</description>
@@ -207,7 +207,7 @@
 		<ra_hash>b16a89f1787c83212b964e7fb570a060</ra_hash>
 		<url>https://retroachievements.org/game/32107/hashes</url>
 	</game>
-	<game name="Retail/The King of Fighters - Battle de Paradise/King of Fighters, The - Battle de Paradise (Japan)">
+	<game name="Retail/King of Fighters, The - Battle de Paradise/King of Fighters, The - Battle de Paradise (Japan)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>King of Fighters, The - Battle de Paradise (Japan)</description>
@@ -304,7 +304,7 @@
 		<ra_hash>9c73091689138179323ff48b279f8b1e</ra_hash>
 		<url>https://retroachievements.org/game/20405/hashes</url>
 	</game>
-	<game name="Retail/Nige-Ron-Pa/Nige-Ron-Pa (Japan) (En) (v0.9) (Loic)">
+	<game name="Retail/Nige-ron-pa/Nige-Ron-Pa (Japan) (En) (v0.9) (Loic)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Nige-Ron-Pa (Japan) (En) (v0.9) (Loic)</description>
@@ -374,7 +374,7 @@
 		<ra_hash>1ca3a6b4e23c51bdab70182c3406e73d</ra_hash>
 		<url>https://retroachievements.org/game/12895/hashes</url>
 	</game>
-	<game name="Retail/Rockman Battle &amp; Fighters/Rockman - Battle &amp; Fighters (Japan) (Alt)">
+	<game name="Retail/Rockman - Battle &amp; Fighters/Rockman - Battle &amp; Fighters (Japan) (Alt)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>Rockman - Battle &amp; Fighters (Japan) (Alt)</description>
@@ -382,13 +382,22 @@
 		<ra_hash>c71af75c76778b8a2d32a0c6f170736e</ra_hash>
 		<url>https://retroachievements.org/game/12895/hashes</url>
 	</game>
-	<game name="Retail/Rockman Battle &amp; Fighters/Rockman Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max)">
+	<game name="Retail/Rockman - Battle &amp; Fighters/Rockman Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Rockman Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max)</description>
 		<rom name="Rockman Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max).ngc" size="2097152" crc="65985356" md5="62ba425e8a32bb953dcf0dc36cdabbf2" sha1="2c93c45b5aeda0eba1ba66b0a56cba86e8f675b8"/>
 		<ra_hash>62ba425e8a32bb953dcf0dc36cdabbf2</ra_hash>
 		<url>https://retroachievements.org/game/12895/hashes</url>
+	</game>
+
+	<game name="Retail/Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)">
+		<category>Neo Geo Pocket</category>
+		<source>No-Intro</source>
+		<description>Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)</description>
+		<rom name="Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja).ngp" size="2097152" crc="32E4696A" md5="d13f954b2f1c703bdf857837c24e332e" sha1="2c6adfa69e7aeada7d4198b373436eee35b70d01"/>
+		<ra_hash>d13f954b2f1c703bdf857837c24e332e</ra_hash>
+		<url>https://retroachievements.org/game/27735/hashes</url>
 	</game>
 
 	<game name="Retail/Samurai Shodown! 2 - Pocket Fighting Series (World) (En,Ja)">
@@ -444,7 +453,7 @@
 		<url>https://retroachievements.org/game/14397/hashes</url>
 	</game>
 
-	<game name="Retail/SNK vs. Capcom - Card Fighters' Clash - Capcom and SNK Versions/SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe)">
+	<game name="Retail/SNK vs. Capcom - Card Fighters' Clash - Capcom Version/SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe)</description>
@@ -452,7 +461,7 @@
 		<ra_hash>3bcc1c9ef59a75e3c2e6b49be6b84bab</ra_hash>
 		<url>https://retroachievements.org/game/14395/hashes</url>
 	</game>
-	<game name="Retail/SNK vs. Capcom - Card Fighters' Clash - Capcom and SNK Versions/SNK vs. Capcom - Card Fighters' Clash - SNK Version (USA, Europe)">
+	<game name="Retail/SNK vs. Capcom - Card Fighters' Clash - Capcom Version/SNK vs. Capcom - Card Fighters' Clash - SNK Version (USA, Europe)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>SNK vs. Capcom - Card Fighters' Clash - SNK Version (USA, Europe)</description>
@@ -478,7 +487,7 @@
 		<url>https://retroachievements.org/game/10236/hashes</url>
 	</game>
 
-	<game name="Retail/Sonic the Hedgehog - Pocket Adventure/Sonic The Hedgehog - Pocket Adventure (World)">
+	<game name="Retail/Sonic The Hedgehog - Pocket Adventure/Sonic The Hedgehog - Pocket Adventure (World)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog - Pocket Adventure (World)</description>
@@ -486,7 +495,7 @@
 		<ra_hash>b8a899ae2b0f1dfa0db5417de745a51e</ra_hash>
 		<url>https://retroachievements.org/game/11719/hashes</url>
 	</game>
-	<game name="Retail/Sonic the Hedgehog - Pocket Adventure/Sonic The Hedgehog - Pocket Adventure (World) (En,Ja)">
+	<game name="Retail/Sonic The Hedgehog - Pocket Adventure/Sonic The Hedgehog - Pocket Adventure (World) (En,Ja)">
 		<category>Neo Geo Pocket Color</category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog - Pocket Adventure (World) (En,Ja)</description>

@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo GameCube</name>
 		<description>Nintendo GameCube</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/16-gamecube/games</url>
-		<titlecount>277</titlecount>
-		<hashcount>299</hashcount>
+		<titlecount>286</titlecount>
+		<hashcount>308</hashcount>
 	</header>
 
 	<game name="1080 Avalanche (USA)">
@@ -538,6 +538,21 @@
 		<url>https://retroachievements.org/game/28373/hashes</url>
 	</game>
 
+	<game name="Driven (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Driven (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Driven (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Driven (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Driven (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Driven (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Driven (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Driven (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Driven (Europe) (En,Fr,De,Es,It).rvz" size="762672812" crc="28F22779" md5="d409339c88dd3b19efd8ceaf495487a4" sha1="3471b029c5dc062fa00b89fea45443023f851046"/>
+		<ra_hash>18268c9d701d90a715543f5dca70747d</ra_hash>
+		<url>https://retroachievements.org/game/30512/hashes</url>
+	</game>
+
 	<game name="Ed, Edd n Eddy - The Mis-Edventures (USA) (En,Fr)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -695,6 +710,18 @@
 		<rom name="GT Cube (Japan) (Rev 1).rvz" size="273494344" crc="B6B760AE" md5="f6094786671a9b6f91a0ed0cc143458b" sha1="cae314c724df72acf8184a16a862cc883447a88e"/>
 		<ra_hash>7d3bf94f920fd27b9591964d2cfff2ca</ra_hash>
 		<url>https://retroachievements.org/game/28598/hashes</url>
+	</game>
+
+	<game name="Harry Potter and the Sorcerer's Stone (USA) (En,Es) (Rev 1)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Harry Potter and the Sorcerer's Stone (USA) (En,Es) (Rev 1)</description>
+		<release name="Harry Potter and the Sorcerer's Stone (USA) (En,Es) (Rev 1)" region="USA"/>
+		<release name="Harry Potter and the Sorcerer's Stone (USA) (En,Es) (Rev 1)" region="Spain"/>
+		<release name="Harry Potter and the Sorcerer's Stone (USA) (En,Es) (Rev 1)" region="English"/>
+		<rom name="Harry Potter and the Sorcerer's Stone (USA) (En,Es) (Rev 1).rvz" size="947295504" crc="724BFBC4" md5="eb8b84478ea52b91582de30930141d3e" sha1="bee667abf134b80368c8cb16a2a044938bc8ca86"/>
+		<ra_hash>43dbf63cd3bc99fbef985a9fec646726</ra_hash>
+		<url>https://retroachievements.org/game/30224/hashes</url>
 	</game>
 
 	<game name="Harvest Moon - A Wonderful Life (Europe)" cloneof="Harvest Moon - A Wonderful Life (USA)">
@@ -895,17 +922,17 @@
 		<url>https://retroachievements.org/game/11202/hashes</url>
 	</game>
 
-	<game name="Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) (Subset - Bonus)">
+	<game name="Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) - Bonus">
 		<category>Subset</category>
 		<source>Redump, RAPatches</source>
-		<description>Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) (Subset - Bonus)</description>
-		<release name="Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) (Subset - Bonus)" region="USA"/>
-		<rom name="Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) (Subset - Bonus).rvz" size="926125816" crc="B0396190" md5="3ef47a37f4f2a47ddad1e1eddd266d7b" sha1="66bc4e5597d880d7b7d004c0a3ca67c168a86553"/>
+		<description>Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) - Bonus</description>
+		<release name="Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) - Bonus" region="USA"/>
+		<rom name="Legend of Zelda, The - Ocarina of Time &amp; Master Quest (USA) - Bonus.rvz" size="926125816" crc="B0396190" md5="3ef47a37f4f2a47ddad1e1eddd266d7b" sha1="66bc4e5597d880d7b7d004c0a3ca67c168a86553"/>
 		<ra_hash>4c9eff41a7581228ceee32bf200916f6</ra_hash>
 		<url>https://retroachievements.org/game/17923/hashes</url>
 	</game>
 
-	<game name="Legend of Zelda, The - The Wind Waker (Europe) (En,Fr,De,Es,It)" cloneof="Legend of Zelda, The - The Wind Waker (Europe) (PtBr)">
+	<game name="Legend of Zelda, The - The Wind Waker (Europe) (En,Fr,De,Es,It)" cloneof="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Legend of Zelda, The - The Wind Waker (Europe) (En,Fr,De,Es,It)</description>
@@ -918,29 +945,29 @@
 		<ra_hash>4ac9fb3e05560f402073ff73c49c7276</ra_hash>
 		<url>https://retroachievements.org/game/9190/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The - The Wind Waker (Europe) (PtBr)">
+	<game name="Legend of Zelda, The - The Wind Waker (Europe) (Pt) (v1.0) (Unknown)" cloneof="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
-		<description>Legend of Zelda, The - The Wind Waker (Europe) (PtBr)</description>
-		<release name="Legend of Zelda, The - The Wind Waker (Europe) (PtBr)" region="Brazil"/>
-		<release name="Legend of Zelda, The - The Wind Waker (Europe) (PtBr)" region="Europe"/>
-		<rom name="Legend of Zelda, The - The Wind Waker (Europe) (PtBr).rvz" size="888768124" crc="CFD7ECC9" md5="379e20ca2414fe0099c0cf29f06370b9" sha1="0fbfa52d34a15b4cc84781ca4bb5e16bb6f80ef1"/>
+		<description>Legend of Zelda, The - The Wind Waker (Europe) (Pt) (v1.0) (Unknown)</description>
+		<release name="Legend of Zelda, The - The Wind Waker (Europe) (Pt) (v1.0) (Unknown)" region="Portugal"/>
+		<rom name="Legend of Zelda, The - The Wind Waker (Europe) (Pt) (v1.0) (Unknown).rvz" size="888768124" crc="CFD7ECC9" md5="379e20ca2414fe0099c0cf29f06370b9" sha1="0fbfa52d34a15b4cc84781ca4bb5e16bb6f80ef1"/>
 		<ra_hash>b2cfb91b3c825244526a1aa56752aaa7</ra_hash>
 		<url>https://retroachievements.org/game/9190/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The - The Wind Waker (Europe) (Ru)" cloneof="Legend of Zelda, The - The Wind Waker (Europe) (PtBr)">
+	<game name="Legend of Zelda, The - The Wind Waker (Europe) (Ru) (v1.0) (Unknown)" cloneof="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
-		<description>Legend of Zelda, The - The Wind Waker (Europe) (Ru)</description>
-		<release name="Legend of Zelda, The - The Wind Waker (Europe) (Ru)" region="Russia"/>
-		<rom name="Legend of Zelda, The - The Wind Waker (Europe) (Ru).rvz" size="887897468" crc="7016CE2C" md5="cf6034fbd4bd68d171636a4c3c13f89d" sha1="ad5324445a0afdc4e18709ea474b72b269c342fc"/>
+		<description>Legend of Zelda, The - The Wind Waker (Europe) (Ru) (v1.0) (Unknown)</description>
+		<release name="Legend of Zelda, The - The Wind Waker (Europe) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Legend of Zelda, The - The Wind Waker (Europe) (Ru) (v1.0) (Unknown).rvz" size="887897468" crc="7016CE2C" md5="cf6034fbd4bd68d171636a4c3c13f89d" sha1="ad5324445a0afdc4e18709ea474b72b269c342fc"/>
 		<ra_hash>a1cc9ae5da262a559460797a3c15377c</ra_hash>
 		<url>https://retroachievements.org/game/9190/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)" cloneof="Legend of Zelda, The - The Wind Waker (Europe) (PtBr)">
+	<game name="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
 		<description>Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)</description>
+		<release name="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)" region="Europe"/>
 		<release name="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen)" region="Widescreen"/>
 		<rom name="Legend of Zelda, The - The Wind Waker (Europe) (Widescreen).rvz" size="888774588" crc="6D572EB3" md5="bfbeb70ceb043c310aa128ab23d1008c" sha1="fbdda4a2d62bc88580c81939d2b5f3f7d7c82971"/>
 		<ra_hash>4f77e9dbeae8d176e13e72e02ee42486</ra_hash>
@@ -1410,6 +1437,16 @@
 		<url>https://retroachievements.org/game/30330/hashes</url>
 	</game>
 
+	<game name="NBA Street (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>NBA Street (USA)</description>
+		<release name="NBA Street (USA)" region="USA"/>
+		<rom name="NBA Street (USA).rvz" size="275342164" crc="1D7DE584" md5="d0930d2d8e3d7e574da294f8c07c4ef6" sha1="92c2bf494e83e71c27bdcaaea2e4a5291f770b10"/>
+		<ra_hash>4bc25bfc8b6e80858170e9fee09a391f</ra_hash>
+		<url>https://retroachievements.org/game/30315/hashes</url>
+	</game>
+
 	<game name="NDDEMO (Unknown) (v1.0.8) (Tech Demo) (Compiled) (Hacked Header)">
 		<category>Demo</category>
 		<source>No-Intro, RAPatches</source>
@@ -1528,6 +1565,16 @@
 		<rom name="P.N. 03 (Europe) (En,Fr,De,Es,It).rvz" size="671619216" crc="4F368543" md5="b47ab3b50fd4f30c7c602e4726dbd48c" sha1="6df4f826b905cf72bf8883f2c62b87fb64a3c93b"/>
 		<ra_hash>7cf46f6316c565fd57317f8363c6e35d</ra_hash>
 		<url>https://retroachievements.org/game/25417/hashes</url>
+	</game>
+
+	<game name="Pac-Man World Rally (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Pac-Man World Rally (USA)</description>
+		<release name="Pac-Man World Rally (USA)" region="USA"/>
+		<rom name="Pac-Man World Rally (USA).rvz" size="407917960" crc="261E56AE" md5="f275c9ad7db13dc043467b3d3e428655" sha1="5393c4319a20c8d219f335d0c559007886d68a6a"/>
+		<ra_hash>f647a91c528c919810a2190db414f42c</ra_hash>
+		<url>https://retroachievements.org/game/30251/hashes</url>
 	</game>
 
 	<game name="Paper Mario - The Thousand-Year Door (Europe) (En,Fr,De,Es,It)" cloneof="Paper Mario - The Thousand-Year Door (USA)">
@@ -1740,6 +1787,16 @@
 		<rom name="Pokemon XD - Gale of Darkness (Europe) (En,Fr,De,Es,It).rvz" size="984705084" crc="05AAAE84" md5="ba390d35493fa151faf5aa6e170af0e8" sha1="0dd1f2e6dab45614255eb2eb6eda22a1c6aed428"/>
 		<ra_hash>1efcd72f2543cb9b4c38cb39ec3efc66</ra_hash>
 		<url>https://retroachievements.org/game/3780/hashes</url>
+	</game>
+
+	<game name="Pool Edge (Japan)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Pool Edge (Japan)</description>
+		<release name="Pool Edge (Japan)" region="Japan"/>
+		<rom name="Pool Edge (Japan).rvz" size="33217784" crc="F6C84CC2" md5="f000ccba391042ae8bde8cc0a3ac1686" sha1="84b993c0b2673282e6174960381a7ef2aef5bef8"/>
+		<ra_hash>7ac382322463455bd72c3ef001b8e4fa</ra_hash>
+		<url>https://retroachievements.org/game/30306/hashes</url>
 	</game>
 
 	<game name="Radirgy Generic (Japan)">
@@ -2291,6 +2348,16 @@
 		<url>https://retroachievements.org/game/31936/hashes</url>
 	</game>
 
+	<game name="SpongeBob SquarePants - The Movie - Valley of the Lost (v1.2) (Latte)">
+		<category>Hack</category>
+		<source>Redump, RAPatches</source>
+		<description>SpongeBob SquarePants - The Movie - Valley of the Lost (v1.2) (Latte)</description>
+		<release name="SpongeBob SquarePants - The Movie - Valley of the Lost (v1.2) (Latte)" region="World"/>
+		<rom name="SpongeBob SquarePants - The Movie - Valley of the Lost (v1.2) (Latte).rvz" size="681578560" crc="13A51D19" md5="fda1e28dd6afa24b355c4dcc113bd843" sha1="18f149974623bd90f9ada449cceec066ae3006e2"/>
+		<ra_hash>bcfb52260da3270fa81e7b69099a8f5b</ra_hash>
+		<url>https://retroachievements.org/game/32113/hashes</url>
+	</game>
+
 	<game name="SpongeBob SquarePants Movie - The Twilight Fair (v1.1) (Heavy Iron Modding)">
 		<category>Hack</category>
 		<source>Redump, Lost Level Archive</source>
@@ -2629,6 +2696,26 @@
 		<url>https://retroachievements.org/game/37997/hashes</url>
 	</game>
 
+	<game name="Super Monkey Ball 2 - Monkey Ball ArKade (v1.1) (Kpenpen)">
+		<category>Hack</category>
+		<source>Redump, Lost Level Archive</source>
+		<description>Super Monkey Ball 2 - Monkey Ball ArKade (v1.1) (Kpenpen)</description>
+		<release name="Super Monkey Ball 2 - Monkey Ball ArKade (v1.1) (Kpenpen)" region="World"/>
+		<rom name="Super Monkey Ball 2 - Monkey Ball ArKade (v1.1) (Kpenpen).rvz" size="510587004" crc="B3D7EFF1" md5="2d7b606984f4e9f0d12290e01dd1148c" sha1="0211797dce50b6b38cad9ba991ff3a3bbbc4697b"/>
+		<ra_hash>c4cc89b7f41b1881915e195b2525c9ef</ra_hash>
+		<url>https://retroachievements.org/game/39702/hashes</url>
+	</game>
+
+	<game name="Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo)">
+		<category>Hack</category>
+		<source>Redump, Lost Level Archive</source>
+		<description>Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo)</description>
+		<release name="Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo)" region="World"/>
+		<rom name="Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo).iso" size="1459978240" crc="71854687" md5="017e39c03eec76c1060da2b582b0fecb" sha1="2e708476871ea6422ac887c09bcd75cc4f48a173"/>
+		<ra_hash>de8630c452d26b78b4fc24edda4e8c67</ra_hash>
+		<url>https://retroachievements.org/game/37999/hashes</url>
+	</game>
+
 	<game name="Super Monkey Ball 2 - Super Monkey Ball Gaiden (v1.0) (Cutsman)">
 		<category>Hack</category>
 		<source>Redump, Lost Level Archive</source>
@@ -2637,6 +2724,16 @@
 		<rom name="Super Monkey Ball 2 - Super Monkey Ball Gaiden (v1.0) (Cutsman).rvz" size="716113640" crc="D9D0921B" md5="e4531654e3c8e16ca7230868defbab17" sha1="fa01a57054dd002f7fc709d0e706db6dfdc707ba"/>
 		<ra_hash>1d10070b4d082c04f3daa7f4c35b6177</ra_hash>
 		<url>https://retroachievements.org/game/38561/hashes</url>
+	</game>
+
+	<game name="Super Monkey Ball - Fright Night">
+		<category>Hack</category>
+		<source>Unknown</source>
+		<description>Super Monkey Ball - Fright Night</description>
+		<release name="Super Monkey Ball - Fright Night" region="World"/>
+		<rom name="Super Monkey Ball - Fright Night.rvz" size="572015812" crc="9727DCAD" md5="14e3c450e78697673b0e652e7cfa757f" sha1="32b271424c9a6ec729399ced43c09846b0ca4898"/>
+		<ra_hash>875d183f4838b2090198f0a04248fd94</ra_hash>
+		<url>https://retroachievements.org/game/46143/hashes</url>
 	</game>
 
 	<game name="Super Smash Bros. Melee (USA) (En,Ja) (Rev 2)" cloneof="Super Smash Bros. Melee (USA) (En,Ja) (Rev 2) (C-Stick in Single-Player)">

@@ -5,12 +5,12 @@
 		<name>RA - Bandai WonderSwan</name>
 		<description>Bandai WonderSwan</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/53-wonderswan/games</url>
-		<titlecount>58</titlecount>
-		<hashcount>75</hashcount>
+		<titlecount>60</titlecount>
+		<hashcount>79</hashcount>
 	</header>
 
 	<game name="Homebrew/Atop the Witch's Tower (World) (v1.1) (Aftermarket) (Unl)">
@@ -66,7 +66,7 @@
 		<url>https://retroachievements.org/game/16362/hashes</url>
 	</game>
 
-	<game name="Retail/Clock Tower/Clock Tower for WonderSwan (Japan) (En) (v1.1) (Team C.U.T.S.)">
+	<game name="Retail/Clock Tower for WonderSwan/Clock Tower for WonderSwan (Japan) (En) (v1.1) (Team C.U.T.S.)">
 		<category>WonderSwan</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Clock Tower for WonderSwan (Japan) (En) (v1.1) (Team C.U.T.S.)</description>
@@ -74,7 +74,7 @@
 		<ra_hash>bdaacc5193951ca7fff2845b1664d451</ra_hash>
 		<url>https://retroachievements.org/game/14874/hashes</url>
 	</game>
-	<game name="Retail/Clock Tower/Clock Tower for WonderSwan (Japan) (Rev 1)">
+	<game name="Retail/Clock Tower for WonderSwan/Clock Tower for WonderSwan (Japan) (Rev 1)">
 		<category>WonderSwan</category>
 		<source>No-Intro</source>
 		<description>Clock Tower for WonderSwan (Japan) (Rev 1)</description>
@@ -320,7 +320,7 @@
 		<url>https://retroachievements.org/game/17766/hashes</url>
 	</game>
 	<game name="Retail/Hataraku Chocobo/Hataraku Chocobo (Japan) (En) (v1.01) (Specialagentape)">
-		<category>WonderSwan Color</category>
+		<category>WonderSwan</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Hataraku Chocobo (Japan) (En) (v1.01) (Specialagentape)</description>
 		<rom name="Hataraku Chocobo (Japan) (En) (v1.01) (Specialagentape).ws" size="1048576" crc="B6528093" md5="907ed96e5e12c55212bb15265d59801b" sha1="580be88475d0fe5acc0629b42278df9e97d9a98f"/>
@@ -389,7 +389,7 @@
 		<url>https://retroachievements.org/game/17250/hashes</url>
 	</game>
 
-	<game name="Retail/Makai Toushi SaGa/Makai Toushi Sa-Ga (Japan)">
+	<game name="Retail/Makai Toushi Sa-Ga/Makai Toushi Sa-Ga (Japan)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro</source>
 		<description>Makai Toushi Sa-Ga (Japan)</description>
@@ -397,7 +397,7 @@
 		<ra_hash>957137e7d5249c02fecff063e0c86e87</ra_hash>
 		<url>https://retroachievements.org/game/14602/hashes</url>
 	</game>
-	<game name="Retail/Makai Toushi SaGa/Makai Toushi Sa-Ga (Japan) (En) (v1.2) (Tower Reversed)">
+	<game name="Retail/Makai Toushi Sa-Ga/Makai Toushi Sa-Ga (Japan) (En) (v1.2) (Tower Reversed)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Makai Toushi Sa-Ga (Japan) (En) (v1.2) (Tower Reversed)</description>
@@ -468,6 +468,15 @@
 		<url>https://retroachievements.org/game/17830/hashes</url>
 	</game>
 
+	<game name="Retail/Puzzle Bobble (Japan)">
+		<category>WonderSwan</category>
+		<source>No-Intro</source>
+		<description>Puzzle Bobble (Japan)</description>
+		<rom name="Puzzle Bobble (Japan).ws" size="1048576" crc="F504CD84" md5="cf5e9f022baadd1ed9b0a9e88b503e95" sha1="fdb8e9f37a4b097350b7c5b1b8ee381ca51dc0b6"/>
+		<ra_hash>cf5e9f022baadd1ed9b0a9e88b503e95</ra_hash>
+		<url>https://retroachievements.org/game/17754/hashes</url>
+	</game>
+
 	<game name="Retail/Rainbow Islands - Putty's Party/Rainbow Islands - Putty's Party (Japan)">
 		<category>WonderSwan</category>
 		<source>No-Intro</source>
@@ -529,7 +538,7 @@
 		<url>https://retroachievements.org/game/18432/hashes</url>
 	</game>
 
-	<game name="Retail/Rockman.EXE WS/Rockman EXE WS (Japan)">
+	<game name="Retail/Rockman EXE WS/Rockman EXE WS (Japan)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro</source>
 		<description>Rockman EXE WS (Japan)</description>
@@ -537,7 +546,7 @@
 		<ra_hash>a66390da2c2defcf092eb107edaf4fa0</ra_hash>
 		<url>https://retroachievements.org/game/14596/hashes</url>
 	</game>
-	<game name="Retail/Rockman.EXE WS/Rockman EXE WS (Japan) (En) (v1.0) (Greiga Master)">
+	<game name="Retail/Rockman EXE WS/Rockman EXE WS (Japan) (En) (v1.0) (Greiga Master)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Rockman EXE WS (Japan) (En) (v1.0) (Greiga Master)</description>
@@ -627,7 +636,32 @@
 		<url>https://retroachievements.org/game/19382/hashes</url>
 	</game>
 
-	<game name="Retail/Wizardry Scenario #1 - Proving Grounds of the Mad Overlord/Wizardry Scenario 1 (Japan) (En) (v1.1) (WonderGate Unlock) (v1.0) (Justin Gibbins)">
+	<game name="Retail/Wild Card/Wild Card (Japan)">
+		<category>WonderSwan Color</category>
+		<source>No-Intro</source>
+		<description>Wild Card (Japan)</description>
+		<rom name="Wild Card (Japan).wsc" size="2097152" crc="D9401F0A" md5="3da84c8d458cb9ef07b923dadb209990" sha1="ea878a485a20abd5251065fd66e82d9d8b8a669d"/>
+		<ra_hash>3da84c8d458cb9ef07b923dadb209990</ra_hash>
+		<url>https://retroachievements.org/game/15583/hashes</url>
+	</game>
+	<game name="Retail/Wild Card/Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)">
+		<category>WonderSwan Color</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure)</description>
+		<rom name="Wild Card (Japan) (En) (v0.60) (maskofsin, ChaoticAdventure).wsc" size="2097152" crc="C9AEDC76" md5="159072569d498e66a147930e5ac411b2" sha1="c0b741d2fb24a21e715b2613515fbc3d8c7aa9de"/>
+		<ra_hash>159072569d498e66a147930e5ac411b2</ra_hash>
+		<url>https://retroachievements.org/game/15583/hashes</url>
+	</game>
+	<game name="Retail/Wild Card/Wild Card (Japan) (T-En by maskofsin v0.55) (i)">
+		<category>WonderSwan Color</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Wild Card (Japan) (T-En by maskofsin v0.55) (i)</description>
+		<rom name="Wild Card (Japan) [T-En by maskofsin v0.55] [i].wsc" size="2097152" crc="47F88B19" md5="65f05c0ae99b50d0d7b981ba2b03deb9" sha1="2599e5dff6bfd485b86b9dceb5d18d0d51d64531"/>
+		<ra_hash>65f05c0ae99b50d0d7b981ba2b03deb9</ra_hash>
+		<url>https://retroachievements.org/game/15583/hashes</url>
+	</game>
+
+	<game name="Retail/Wizardry Scenario 1/Wizardry Scenario 1 (Japan) (En) (v1.1) (WonderGate Unlock) (v1.0) (Justin Gibbins)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wizardry Scenario 1 (Japan) (En) (v1.1) (WonderGate Unlock) (v1.0) (Justin Gibbins)</description>
@@ -635,7 +669,7 @@
 		<ra_hash>b6a7421c5731a2991f07290263d8bcec</ra_hash>
 		<url>https://retroachievements.org/game/14595/hashes</url>
 	</game>
-	<game name="Retail/Wizardry Scenario #1 - Proving Grounds of the Mad Overlord/Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan)">
+	<game name="Retail/Wizardry Scenario 1/Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro</source>
 		<description>Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan)</description>
@@ -643,7 +677,7 @@
 		<ra_hash>f0ba64cd7b88eab7add0f7af02080072</ra_hash>
 		<url>https://retroachievements.org/game/14595/hashes</url>
 	</game>
-	<game name="Retail/Wizardry Scenario #1 - Proving Grounds of the Mad Overlord/Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan) (En) (v1.1) (Hengki Kusuma Adi)">
+	<game name="Retail/Wizardry Scenario 1/Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan) (En) (v1.1) (Hengki Kusuma Adi)">
 		<category>WonderSwan Color</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan) (En) (v1.1) (Hengki Kusuma Adi)</description>

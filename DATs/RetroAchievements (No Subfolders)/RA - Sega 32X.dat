@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Sega 32X</name>
 		<description>Sega 32X</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/10-sega-32x/games</url>
 		<titlecount>41</titlecount>
@@ -274,7 +274,7 @@
 
 	<game name="Sonic 4 - Cybernetic Outbreak (VarionIcaria) (SHC2015)">
 		<category>Hack</category>
-		<source>Unknown</source>
+		<source>No-Intro, RAPatches</source>
 		<description>Sonic 4 - Cybernetic Outbreak (VarionIcaria) (SHC2015)</description>
 		<release name="Sonic 4 - Cybernetic Outbreak (VarionIcaria) (SHC2015)" region="World"/>
 		<rom name="Sonic 4 - Cybernetic Outbreak (VarionIcaria) (SHC2015).32x" size="4194304" crc="C063C79F" md5="574af49a22145205c82d01fb8d9d23f5" sha1="ba0ad18b5b7ab9af0db82c03f5dd84d1b7313f1d"/>

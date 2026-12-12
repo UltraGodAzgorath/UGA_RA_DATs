@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation</name>
 		<description>Sony PlayStation</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/12-playstation/games</url>
-		<titlecount>911</titlecount>
-		<hashcount>1395</hashcount>
+		<titlecount>929</titlecount>
+		<hashcount>1469</hashcount>
 	</header>
 
 	<machine name="...Iru! (Japan) (En) (v1.0) (SnowyAria)">
@@ -554,6 +554,16 @@
 		<url>https://retroachievements.org/game/14374/hashes</url>
 	</machine>
 
+	<machine name="Area 51 (USA) (Rev 1)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Area 51 (USA) (Rev 1)</description>
+		<release name="Area 51 (USA) (Rev 1)" region="USA"/>
+		<disk name="Area 51 (USA) (Rev 1).chd" sha1="1efd70d142f35d965c95cde69ed13254a2683299"/>
+		<ra_hash>a299f7dc421c11bbd2489a4059a375ca</ra_hash>
+		<url>https://retroachievements.org/game/8267/hashes</url>
+	</machine>
+
 	<machine name="Ark of Time (Europe) (En,Fr,De,Es,It)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -699,6 +709,16 @@
 		<url>https://retroachievements.org/game/18223/hashes</url>
 	</machine>
 
+	<machine name="Asuka 120% Final - Burning Fest. Final (Japan)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Asuka 120% Final - Burning Fest. Final (Japan)</description>
+		<release name="Asuka 120% Final - Burning Fest. Final (Japan)" region="Japan"/>
+		<disk name="Asuka 120% Final - Burning Fest. Final (Japan).chd" sha1="ba46e1d173adf26525b04eada01a46c94d904147"/>
+		<ra_hash>3135da3dc372198c770da66788945610</ra_hash>
+		<url>https://retroachievements.org/game/31481/hashes</url>
+	</machine>
+
 	<machine name="Atari Anniversary Edition Redux (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -720,6 +740,16 @@
 		<disk name="Atlantis - The Lost Continent (Europe) (En,Fr,De).chd" sha1="d24195e62b71f8b063b0165a5074803bdbb4ad8c"/>
 		<ra_hash>f2c7433cb071ce238884532284aec618</ra_hash>
 		<url>https://retroachievements.org/game/14427/hashes</url>
+	</machine>
+
+	<machine name="ATV Racers (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>ATV Racers (USA)</description>
+		<release name="ATV Racers (USA)" region="USA"/>
+		<disk name="ATV Racers (USA).chd" sha1="0ad95c05138e4b2e49bf732a51c661608965f390"/>
+		<ra_hash>8ea7f6a29f9bcc2c4f08b8d7912de8a0</ra_hash>
+		<url>https://retroachievements.org/game/17192/hashes</url>
 	</machine>
 
 	<machine name="Azumanga Donjara Daiou (Japan)">
@@ -1086,6 +1116,18 @@
 		<disk name="Bowling (USA).chd" sha1="b759039a4fefe770b85b1032f8f2ee64028ab8f9"/>
 		<ra_hash>46deaafb1eef6644aab0be685840a582</ra_hash>
 		<url>https://retroachievements.org/game/17151/hashes</url>
+	</machine>
+
+	<machine name="Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA) (En,Fr,Es)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA) (En,Fr,Es)</description>
+		<release name="Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA) (En,Fr,Es)" region="France"/>
+		<release name="Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA) (En,Fr,Es)" region="Spain"/>
+		<release name="Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA) (En,Fr,Es)" region="English"/>
+		<disk name="Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA) (En,Fr,Es).chd" sha1="7a3beac0019d0223c335c68b02f0b3c6e4e2d6b5"/>
+		<ra_hash>9ebceea94156a7762d38bcce4ed63555</ra_hash>
+		<url>https://retroachievements.org/game/31622/hashes</url>
 	</machine>
 
 	<machine name="Brave Fencer Musashi (USA)">
@@ -2165,6 +2207,16 @@
 		<url>https://retroachievements.org/game/39057/hashes</url>
 	</machine>
 
+	<machine name="CTR - Coco Team Racing (v1.0) (FrostedWombat)">
+		<category>Hack</category>
+		<source>Redump, RAPatches</source>
+		<description>CTR - Coco Team Racing (v1.0) (FrostedWombat)</description>
+		<release name="CTR - Coco Team Racing (v1.0) (FrostedWombat)" region="World"/>
+		<disk name="CTR - Coco Team Racing (v1.0) (FrostedWombat).chd" sha1="1ebbe68c8387c5151b1ffceb2e48c88e60962af1"/>
+		<ra_hash>b7096908904f9dd4cb3c16788b2848fe</ra_hash>
+		<url>https://retroachievements.org/game/47147/hashes</url>
+	</machine>
+
 	<machine name="CTR - Crash Team Racing (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -2213,6 +2265,16 @@
 		<disk name="CTR - Lolo Racing GP (LoloTheSamurai).chd" sha1="f54b6249074fbf0751ff82d324536701eefdc9e8"/>
 		<ra_hash>2ebcc75213f0403031c6d835ababf6c6</ra_hash>
 		<url>https://retroachievements.org/game/38652/hashes</url>
+	</machine>
+
+	<machine name="CTR - Nightmare Fueled (v1.0) (LoloTheSamurai)">
+		<category>Hack</category>
+		<source>Redump, RAPatches</source>
+		<description>CTR - Nightmare Fueled (v1.0) (LoloTheSamurai)</description>
+		<release name="CTR - Nightmare Fueled (v1.0) (LoloTheSamurai)" region="World"/>
+		<disk name="CTR - Nightmare Fueled (v1.0) (LoloTheSamurai).chd" sha1="a7f94b310c7490062af4b0bd04e648246ce43d1e"/>
+		<ra_hash>701dfea495e1d918c95589cc59a647e8</ra_hash>
+		<url>https://retroachievements.org/game/47146/hashes</url>
 	</machine>
 
 	<machine name="CTR - St. Patrick's Day Racing (LoloTheSamurai)">
@@ -2597,6 +2659,16 @@
 		<disk name="Detective Mouse (Europe) (En,Fr,De).chd" sha1="91c0680464ba66103cfceded27ca611b85a3a789"/>
 		<ra_hash>c36da7ccadfed7c2906751c37730fad3</ra_hash>
 		<url>https://retroachievements.org/game/16073/hashes</url>
+	</machine>
+
+	<machine name="Devil Dice (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Devil Dice (USA)</description>
+		<release name="Devil Dice (USA)" region="USA"/>
+		<disk name="Devil Dice (USA).chd" sha1="ecae359071305dba4839119551fda0483d2b4701"/>
+		<ra_hash>cc3b56d02397f7caafac06b9e6265fcf</ra_hash>
+		<url>https://retroachievements.org/game/10924/hashes</url>
 	</machine>
 
 	<machine name="Diablo (USA) (En,Fr,De,Sv)">
@@ -3258,6 +3330,91 @@
 		<url>https://retroachievements.org/game/17780/hashes</url>
 	</machine>
 
+	<machine name="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - The Resurrection (USA)</description>
+		<release name="Dracula - The Resurrection (USA)" region="USA"/>
+		<rom name="Dracula - The Resurrection (USA).m3u" size="94" crc="8944FF86" md5="b41d0378abc33da398cce867bb328109" sha1="0fd2de41ad91bb373b95593409d8791280e6aee5"/>
+		<disk name="Dracula - The Resurrection (USA) (Disc 1).chd" sha1="cd45d3a0e23e676f5fd405d0d917d84319673ee7"/>
+		<ra_hash>df54f2654a49344ad83a26369630a2ad</ra_hash>
+		<disk name="Dracula - The Resurrection (USA) (Disc 2).chd" sha1="04bcf6183c51778900b33362400af8511f8dd66f"/>
+		<ra_hash>75a0ecd92b8fdd34829012139af9cb29</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+	<machine name="Dracula - A Ressurreicao (Portugal)" cloneof="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - A Ressurreicao (Portugal)</description>
+		<release name="Dracula - A Ressurreicao (Portugal)" region="Portugal"/>
+		<rom name="Dracula - A Ressurreicao (Portugal).m3u" size="100" crc="928F3A32" md5="d394566e862f9b5ed204ea42266b011a" sha1="4800ccaa07f6e0dd6ff0ebc048755313f42c1351"/>
+		<disk name="Dracula - A Ressurreicao (Portugal) (Disc 1).chd" sha1="062fe4a2876db388935aaa960bda438740a5bb80"/>
+		<ra_hash>2e257303dc145e09a70aead2e1ffd559</ra_hash>
+		<disk name="Dracula - A Ressurreicao (Portugal) (Disc 2).chd" sha1="2a8992fa187945e925e105a89e34e9bf4e0acd6f"/>
+		<ra_hash>eb4ab3834cea0f97ead1c6bc7276cdd3</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+	<machine name="Dracula - La Risurrezione (Italy)" cloneof="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - La Risurrezione (Italy)</description>
+		<release name="Dracula - La Risurrezione (Italy)" region="Italy"/>
+		<rom name="Dracula - La Risurrezione (Italy).m3u" size="96" crc="974057C3" md5="a4824bc8c225e722b505bf08af1d32b9" sha1="afa46114125d138413a39358ba2467af409ee48e"/>
+		<disk name="Dracula - La Risurrezione (Italy) (Disc 1).chd" sha1="0a6b47405dca0e84b28cf8efd081c479db13dd3c"/>
+		<ra_hash>dcf695dec4a1204233a151280f326b6a</ra_hash>
+		<disk name="Dracula - La Risurrezione (Italy) (Disc 2).chd" sha1="e44ec1753571f03cb80967ed5c5fbd1afaaaf258"/>
+		<ra_hash>e43bb3e01e0ad7018288e9a980cd01d4</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+	<machine name="Dracula - Resurreccion (Spain)" cloneof="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - Resurreccion (Spain)</description>
+		<release name="Dracula - Resurreccion (Spain)" region="Spain"/>
+		<rom name="Dracula - Resurreccion (Spain).m3u" size="90" crc="2EDE004B" md5="be6e02e4d6de5f7b02d1ad5a7e9a4380" sha1="dc4f48b6a917e158c8385453ae7bfd1dc3d71b81"/>
+		<disk name="Dracula - Resurreccion (Spain) (Disc 1).chd" sha1="7747e19dd90b6e1fd7476ca3a76a2dfc7b2e3aea"/>
+		<ra_hash>8d41a1fe40f0d0989c67c4f28be9b235</ra_hash>
+		<disk name="Dracula - Resurreccion (Spain) (Disc 2).chd" sha1="d34e3ea279c7c813cc7681782fde0e299a91df60"/>
+		<ra_hash>94c9c3e3caa05bff180dd1632afacf8c</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+	<machine name="Dracula - Resurrection (France)" cloneof="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - Resurrection (France)</description>
+		<release name="Dracula - Resurrection (France)" region="France"/>
+		<rom name="Dracula - Resurrection (France).m3u" size="92" crc="90CA1B74" md5="f2d8b6fbf7052f4c6d054dad8d024e8f" sha1="79f43aa064bf3d5d89dbdf03f7ab5d3ff61fc797"/>
+		<disk name="Dracula - Resurrection (France) (Disc 1).chd" sha1="5e3cc644c0975422c0fde012c8cd4acc99b45645"/>
+		<ra_hash>26289b33a5834feacb2d2eba60c269b4</ra_hash>
+		<disk name="Dracula - Resurrection (France) (Disc 2).chd" sha1="3848b6b87487f7161c283686b62745ae5244c9a3"/>
+		<ra_hash>967f2d346c9009d5ca698e62ada8c7a9</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+	<machine name="Dracula - Resurrection (Germany)" cloneof="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - Resurrection (Germany)</description>
+		<release name="Dracula - Resurrection (Germany)" region="Germany"/>
+		<rom name="Dracula - Resurrection (Germany).m3u" size="94" crc="B48A6962" md5="4d041c0463891ea93ff6f1e17022d2f6" sha1="0b97bb1736be8b73c8456abdc24b88ad3514ca3c"/>
+		<disk name="Dracula - Resurrection (Germany) (Disc 1).chd" sha1="ea10952e5fa6601bd57761a7e7c6ad1c1047f3eb"/>
+		<ra_hash>14a3d266a5e9048daa582ed12e8a4a4e</ra_hash>
+		<disk name="Dracula - Resurrection (Germany) (Disc 2).chd" sha1="e0b007251b7e767c1df2930bbc6a3ab16442f47b"/>
+		<ra_hash>884fab6193709819065f9e747b3cd6b7</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+	<machine name="Dracula - The Resurrection (Europe)" cloneof="Dracula - The Resurrection (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Dracula - The Resurrection (Europe)</description>
+		<release name="Dracula - The Resurrection (Europe)" region="Europe"/>
+		<rom name="Dracula - The Resurrection (Europe).m3u" size="100" crc="3708CCBE" md5="f54ae81c8a3e6b64f2e2204b9482e17b" sha1="1adc1052e6140b8a915b86fea1cf0e31460aa386"/>
+		<disk name="Dracula - The Resurrection (Europe) (Disc 1).chd" sha1="a06d9ed304babc993ba62f760c0979876f9d34d6"/>
+		<ra_hash>b6ae1aca27956911508d4246ab920091</ra_hash>
+		<disk name="Dracula - The Resurrection (Europe) (Disc 2).chd" sha1="72c3e904b3397583989d2e9871c8a98f6bebafac"/>
+		<ra_hash>72c55636221c94b8b57b74ad4067f7c5</ra_hash>
+		<url>https://retroachievements.org/game/13968/hashes</url>
+	</machine>
+
 	<machine name="Dragon Ball GT - Final Bout (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -3365,15 +3522,6 @@
 		<ra_hash>2b499528873637d509226a17e45de687</ra_hash>
 		<url>https://retroachievements.org/game/11588/hashes</url>
 	</machine>
-	<machine name="Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen)" cloneof="Driver 2 (USA) (Rev 1)">
-		<category>Retail</category>
-		<source>Lost Level Archive</source>
-		<description>Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen)</description>
-		<release name="Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen)" region="Russia"/>
-		<disk name="Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen).chd" sha1="31c0ec6bc04408cd792779f4a0259d53e34021bd"/>
-		<ra_hash>c055d0801da9732df50c5af9b4df37c7</ra_hash>
-		<url>https://retroachievements.org/game/11588/hashes</url>
-	</machine>
 	<machine name="Driver 2 - Back on the Streets (Europe) (Rev 1)" cloneof="Driver 2 (USA) (Rev 1)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -3432,6 +3580,15 @@
 		<ra_hash>8aa5eb45aa1f4f539b07aba95bfce308</ra_hash>
 		<disk name="Driver 2 - Back on the Streets (Spain) (Disc 2) (Rev 1).chd" sha1="0ee349d89e0f9c3332854a9253315e1cae10af66"/>
 		<ra_hash>f630b04afb9aa0ac9fc720e7e258f325</ra_hash>
+		<url>https://retroachievements.org/game/11588/hashes</url>
+	</machine>
+	<machine name="Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen)" cloneof="Driver 2 (USA) (Rev 1)">
+		<category>Retail</category>
+		<source>Lost Level Archive</source>
+		<description>Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen)</description>
+		<release name="Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen)" region="Russia"/>
+		<disk name="Driver 2 The Wheelman Is Back (USA) (Ru) (v1.0) (FreeGen).chd" sha1="31c0ec6bc04408cd792779f4a0259d53e34021bd"/>
+		<ra_hash>c055d0801da9732df50c5af9b4df37c7</ra_hash>
 		<url>https://retroachievements.org/game/11588/hashes</url>
 	</machine>
 
@@ -5608,6 +5765,38 @@
 		<url>https://retroachievements.org/game/18977/hashes</url>
 	</machine>
 
+	<machine name="Last Report, The (Europe) (De,Nl)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Last Report, The (Europe) (De,Nl)</description>
+		<release name="Last Report, The (Europe) (De,Nl)" region="Europe"/>
+		<release name="Last Report, The (Europe) (De,Nl)" region="Germany"/>
+		<release name="Last Report, The (Europe) (De,Nl)" region="Netherlands"/>
+		<disk name="Last Report, The (Europe) (De,Nl).chd" sha1="d186f75d3a225b32311f05febae6dd69b4a640ef"/>
+		<ra_hash>f57f17736bda767d468aaf797474b576</ra_hash>
+		<url>https://retroachievements.org/game/29074/hashes</url>
+	</machine>
+	<machine name="Last Report, The (Europe) (En,Fr)" cloneof="Last Report, The (Europe) (De,Nl)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Last Report, The (Europe) (En,Fr)</description>
+		<release name="Last Report, The (Europe) (En,Fr)" region="France"/>
+		<release name="Last Report, The (Europe) (En,Fr)" region="English"/>
+		<disk name="Last Report, The (Europe) (En,Fr).chd" sha1="bd4cda90f1c171db01c592e5e86d629f044d8a2b"/>
+		<ra_hash>1bc704a0bc7f6484eb71e2d00864389b</ra_hash>
+		<url>https://retroachievements.org/game/29074/hashes</url>
+	</machine>
+	<machine name="Last Report, The (Europe) (Es,It)" cloneof="Last Report, The (Europe) (De,Nl)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Last Report, The (Europe) (Es,It)</description>
+		<release name="Last Report, The (Europe) (Es,It)" region="Italy"/>
+		<release name="Last Report, The (Europe) (Es,It)" region="Spain"/>
+		<disk name="Last Report, The (Europe) (Es,It).chd" sha1="98b81efc8c936cfead2aeec4f2ddf41e9cc03f76"/>
+		<ra_hash>4106b1f4a001f87dd5933ace35e1b6d1</ra_hash>
+		<url>https://retroachievements.org/game/29074/hashes</url>
+	</machine>
+
 	<machine name="Le Concert - ff - Fortissimo (Japan)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -5761,6 +5950,16 @@
 		<url>https://retroachievements.org/game/14378/hashes</url>
 	</machine>
 
+	<machine name="lolo gp 2, and pancho">
+		<category>Hack</category>
+		<source>Redump, Lost Level Archive</source>
+		<description>lolo gp 2, and pancho</description>
+		<release name="lolo gp 2, and pancho" region="World"/>
+		<disk name="lolo gp 2, and pancho.chd" sha1="b9451955d3591d0d083fa7c4b6c1aa83d0957017"/>
+		<ra_hash>c33fc4bfebf4fdddeaf745413848f184</ra_hash>
+		<url>https://retroachievements.org/game/41175/hashes</url>
+	</machine>
+
 	<machine name="Looney Tunes - Sheep Raider (USA) (En,Fr,Es,Pt)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -5906,6 +6105,16 @@
 		<disk name="Machine Hunter (USA).chd" sha1="383552eb1286d39f1ce409059b29700d59fa0926"/>
 		<ra_hash>60050631c4e763e63f54fa30e4c89bdb</ra_hash>
 		<url>https://retroachievements.org/game/16560/hashes</url>
+	</machine>
+
+	<machine name="Mad Panic Coaster (Japan)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Mad Panic Coaster (Japan)</description>
+		<release name="Mad Panic Coaster (Japan)" region="Japan"/>
+		<disk name="Mad Panic Coaster (Japan).chd" sha1="33b1c0f94ec193a1bac6ed2a5e62df1e5834ef9a"/>
+		<ra_hash>0885b8b75cdf64db778f772f22a4b7da</ra_hash>
+		<url>https://retroachievements.org/game/20378/hashes</url>
 	</machine>
 
 	<machine name="Mad Stalker - FullMetalForce (Japan)">
@@ -6225,7 +6434,7 @@
 
 	<machine name="Mega Man X5 (USA) (Improvement Project Addendum) (v2.1.4) (acediez)">
 		<category>Hack</category>
-		<source>Redump, Lost Level Archive</source>
+		<source>Redump, RAPatches</source>
 		<description>Mega Man X5 (USA) (Improvement Project Addendum) (v2.1.4) (acediez)</description>
 		<release name="Mega Man X5 (USA) (Improvement Project Addendum) (v2.1.4) (acediez)" region="USA"/>
 		<disk name="Mega Man X5 (USA) (Improvement Project Addendum) (v2.1.4) (acediez).chd" sha1="73b8c782d94dc2111d83d701abf4dc8706c102fd"/>
@@ -7054,7 +7263,16 @@
 		<url>https://retroachievements.org/game/16992/hashes</url>
 	</machine>
 
-	<machine name="Ningyo no Rakuin (Japan)">
+	<machine name="Ningyo no Rakuin (Japan) (En) (v1.0) (Chapu, vervalkon)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Ningyo no Rakuin (Japan) (En) (v1.0) (Chapu, vervalkon)</description>
+		<release name="Ningyo no Rakuin (Japan) (En) (v1.0) (Chapu, vervalkon)" region="English"/>
+		<disk name="Ningyo no Rakuin (Japan) (En) (v1.0) (Chapu, vervalkon).chd" sha1="5cf10f2c7fb43bafc9d40e6dce92d9e038ce6f8d"/>
+		<ra_hash>2d2dd00223e55c0c41255ba01b70daf9</ra_hash>
+		<url>https://retroachievements.org/game/18248/hashes</url>
+	</machine>
+	<machine name="Ningyo no Rakuin (Japan)" cloneof="Ningyo no Rakuin (Japan) (En) (v1.0) (Chapu, vervalkon)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Ningyo no Rakuin (Japan)</description>
@@ -7082,6 +7300,21 @@
 		<disk name="No One Can Stop Mr. Domino (USA).chd" sha1="7267ed4e25d7c50d0210eeeb91a4e7d823a0d3a1"/>
 		<ra_hash>27d579ae9570cd891b82c2556716bd48</ra_hash>
 		<url>https://retroachievements.org/game/8813/hashes</url>
+	</machine>
+
+	<machine name="Note, The (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Note, The (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Note, The (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Note, The (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Note, The (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Note, The (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Note, The (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Note, The (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<disk name="Note, The (Europe) (En,Fr,De,Es,It).chd" sha1="21196e33521cef370a759f0b5982dc0f50753ae5"/>
+		<ra_hash>1d1746ca5524f0e5bc54026ef709dc8f</ra_hash>
+		<url>https://retroachievements.org/game/19276/hashes</url>
 	</machine>
 
 	<machine name="Nuclear Strike (USA)">
@@ -7618,16 +7851,6 @@
 		<url>https://retroachievements.org/game/19398/hashes</url>
 	</machine>
 
-	<machine name="Pop'n Music - Animation Melody (Subset - Excite Perfect Plays)">
-		<category>Subset</category>
-		<source>Redump, RAPatches</source>
-		<description>Pop'n Music - Animation Melody (Subset - Excite Perfect Plays)</description>
-		<release name="Pop'n Music - Animation Melody (Subset - Excite Perfect Plays)" region="World"/>
-		<disk name="Pop'n Music - Animation Melody (Subset - Excite Perfect Plays).chd" sha1="b852434a67a15314cbdc1c3418b746359800058f"/>
-		<ra_hash>23290f364383563f126d6ac22cb49481</ra_hash>
-		<url>https://retroachievements.org/game/24947/hashes</url>
-	</machine>
-
 	<machine name="Pop'n Music - Disney Tunes (Japan)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -7966,6 +8189,16 @@
 		<disk name="PSXFunkin' - VS. Tricky (CKDev, Lord Scout).chd" sha1="0afcc53970e8abf84e4089fcc0c5820b4f17071b"/>
 		<ra_hash>0ae79df99b5e0cc6b79044085396e7ee</ra_hash>
 		<url>https://retroachievements.org/game/26341/hashes</url>
+	</machine>
+
+	<machine name="PSXFunkin' - VS. v-tan (v20211022) (BiliousData)">
+		<category>Hack</category>
+		<source>Lost Level Archive, gamebanana</source>
+		<description>PSXFunkin' - VS. v-tan (v20211022) (BiliousData)</description>
+		<release name="PSXFunkin' - VS. v-tan (v20211022) (BiliousData)" region="World"/>
+		<disk name="PSXFunkin' - VS. v-tan (v20211022) (BiliousData).chd" sha1="2258a943ba28c4bea04eb56d09501009a73d1b5c"/>
+		<ra_hash>8931b70895bd508f428ec62b6b911aa2</ra_hash>
+		<url>https://retroachievements.org/game/38601/hashes</url>
 	</machine>
 
 	<machine name="PSXFunkin' - With Parappa (v1.1.0) (LordScout)">
@@ -8651,6 +8884,97 @@
 		<url>https://retroachievements.org/game/11373/hashes</url>
 	</machine>
 
+	<machine name="Riven - The Sequel to Myst (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Riven - The Sequel to Myst (USA)</description>
+		<release name="Riven - The Sequel to Myst (USA)" region="USA"/>
+		<rom name="Riven - The Sequel to Myst (USA).m3u" size="235" crc="ECE65FEB" md5="8f707f147d34e60338016eb01caabe3e" sha1="a9228e4f74577e72479f12464a624ad89f6a2378"/>
+		<disk name="Riven - The Sequel to Myst (USA) (Disc 1).chd" sha1="ba163abce089d4a22a027a4dd706b810ce6af2f4"/>
+		<ra_hash>766bbc6609c1510738e80e1d0d1ec166</ra_hash>
+		<disk name="Riven - The Sequel to Myst (USA) (Disc 2).chd" sha1="6f5e78b883d6f695fda64bb4d9dd1fee535ac119"/>
+		<ra_hash>0982e1d6c7abdf3b856b5997205dfb24</ra_hash>
+		<disk name="Riven - The Sequel to Myst (USA) (Disc 3).chd" sha1="a2b72a85a6c5ca507b0ada9ee77750240557c773"/>
+		<ra_hash>484ffba3c92a48ded7fb1214f5523397</ra_hash>
+		<disk name="Riven - The Sequel to Myst (USA) (Disc 4).chd" sha1="fcd8212155c835a230d3c8d9272441a2eec1a0fe"/>
+		<ra_hash>14e27458859f6dc2dad3ee3f0831202a</ra_hash>
+		<disk name="Riven - The Sequel to Myst (USA) (Disc 5).chd" sha1="2f59c5561434368dba778e3127cb0c03bfa27c9b"/>
+		<ra_hash>4d4db496b855176ebf8d61ddd3a2ccee</ra_hash>
+		<url>https://retroachievements.org/game/5304/hashes</url>
+	</machine>
+	<machine name="Riven - The Sequel to Myst (Europe)" cloneof="Riven - The Sequel to Myst (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Riven - The Sequel to Myst (Europe)</description>
+		<release name="Riven - The Sequel to Myst (Europe)" region="Europe"/>
+		<rom name="Riven - The Sequel to Myst (Europe).m3u" size="250" crc="172881EB" md5="04c14a4c373126e0159fce1a3cc10be8" sha1="035bdb147ca4b2eae52b1f69d56a565f1a2e7984"/>
+		<disk name="Riven - The Sequel to Myst (Europe) (Disc 1).chd" sha1="242836b0621276024a7ebb488666ae23d53f48f7"/>
+		<ra_hash>6619D02C5F7AFFF5774E5AC1E3256891</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Europe) (Disc 2).chd" sha1="8f856e4223f08824039a85b8c2e84e5c7392ba14"/>
+		<ra_hash>FF2F671663EEE5E86AD76620D14F2BDF</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Europe) (Disc 3).chd" sha1="83daa93e9508e88459db8be3e3e84e740759ae61"/>
+		<ra_hash>FA4903B81997B27AF04EEE1B5889B782</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Europe) (Disc 4).chd" sha1="172971d54ff097090c8872bb48af14ba7fc62339"/>
+		<ra_hash>F06802CB44AF7C912FE9D7EA491E78E4</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Europe) (Disc 5).chd" sha1="96655c1bed1eb553879cef3d02393f97845b358f"/>
+		<ra_hash>E6B4951B714DD06052F5EA78D940E2CA</ra_hash>
+		<url>https://retroachievements.org/game/5304/hashes</url>
+	</machine>
+	<machine name="Riven - The Sequel to Myst (France)" cloneof="Riven - The Sequel to Myst (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Riven - The Sequel to Myst (France)</description>
+		<release name="Riven - The Sequel to Myst (France)" region="France"/>
+		<rom name="Riven - The Sequel to Myst (France).m3u" size="250" crc="1CBF1DD7" md5="7b8b561d4941b4d2ea92911bb2b621c1" sha1="1df33d0328c55bfd2633ed27d1758bf525183921"/>
+		<disk name="Riven - The Sequel to Myst (France) (Disc 1).chd" sha1="374e456bc13ea4e4a1f4eb8207bdfd1869bce70e"/>
+		<ra_hash>5EC014A6F589309B2692C42419437F06</ra_hash>
+		<disk name="Riven - The Sequel to Myst (France) (Disc 2).chd" sha1="b480e0be1deab151a820cc9ea3112fd0306e29f4"/>
+		<ra_hash>16401D0F4C3BF3976962B8E86B5C16D2</ra_hash>
+		<disk name="Riven - The Sequel to Myst (France) (Disc 3).chd" sha1="2418a2c25bf1c97803694dd26b9499ff4a529926"/>
+		<ra_hash>A68B3A653976DAE835C14ABDE990A493</ra_hash>
+		<disk name="Riven - The Sequel to Myst (France) (Disc 4).chd" sha1="85ee81cb6becfa8cf1129d958dfc48bb00b26bbe"/>
+		<ra_hash>E4B6A4F7B61D1420BC8AC4EFAB012C51</ra_hash>
+		<disk name="Riven - The Sequel to Myst (France) (Disc 5).chd" sha1="8a6f62acb62dbbc5fee7520fe04eed1cfc2d5759"/>
+		<ra_hash>8D012C9697E9C9FD5B1574B8E543CF87</ra_hash>
+		<url>https://retroachievements.org/game/5304/hashes</url>
+	</machine>
+	<machine name="Riven - The Sequel to Myst (Germany)" cloneof="Riven - The Sequel to Myst (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Riven - The Sequel to Myst (Germany)</description>
+		<release name="Riven - The Sequel to Myst (Germany)" region="Germany"/>
+		<rom name="Riven - The Sequel to Myst (Germany).m3u" size="255" crc="E5043A54" md5="c806f71aafbbbbdf436ee3273df478fd" sha1="c777e5f9518ba6dbb52821fefb65fbc7c27af2c2"/>
+		<disk name="Riven - The Sequel to Myst (Germany) (Disc 1).chd" sha1="e76aea3701087a56ef95d3ff64f3bd64d5252faa"/>
+		<ra_hash>4BB35D36BBFEBF12EB44E61E5BA0F936</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Germany) (Disc 2).chd" sha1="cd12041769c9ec101618d5840d8052b885c971b0"/>
+		<ra_hash>615262B67930BF9710FC741FD79EF3E3</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Germany) (Disc 3).chd" sha1="84e819d6c809ee8d4ab1d08650418fca1d189b97"/>
+		<ra_hash>66C01A5BA13557B89D187105B7E12809</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Germany) (Disc 4).chd" sha1="3f5b0a2e62f4d517ed9363bd9522f1286a96e8f3"/>
+		<ra_hash>B13E02DA674237118CE856D7A775BC56</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Germany) (Disc 5).chd" sha1="417090a70c9ff9510f09cd68c674beb4b9083358"/>
+		<ra_hash>0005D37879409D03C8CE17A7AE8E8442</ra_hash>
+		<url>https://retroachievements.org/game/5304/hashes</url>
+	</machine>
+	<machine name="Riven - The Sequel to Myst (Japan)" cloneof="Riven - The Sequel to Myst (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Riven - The Sequel to Myst (Japan)</description>
+		<release name="Riven - The Sequel to Myst (Japan)" region="Japan"/>
+		<rom name="Riven - The Sequel to Myst (Japan).m3u" size="245" crc="445FD964" md5="b7a63c8e927eb9499d5265985f142149" sha1="c8f294b5a664269165b76a0823513814fbdda775"/>
+		<disk name="Riven - The Sequel to Myst (Japan) (Disc 1).chd" sha1="df2298d5bba50d39738f8fefb080bb2b9915d149"/>
+		<ra_hash>27FBE5808620E76D0146590EFA42B0F8</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Japan) (Disc 2).chd" sha1="3ee1b2be178fbb2ea0ffe3128bad488d31949180"/>
+		<ra_hash>8BDBDDADFBEE16205F8AAB51ABA45D84</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Japan) (Disc 3).chd" sha1="a228e47360361205666c830a8a8d274ca17bb587"/>
+		<ra_hash>32BCC74B75492AA4DC75E067136AF4DA</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Japan) (Disc 4).chd" sha1="720ad11f94aba707c47698bff3ca9cae1606a7ca"/>
+		<ra_hash>3156689D258C143388E111B816C022C1</ra_hash>
+		<disk name="Riven - The Sequel to Myst (Japan) (Disc 5).chd" sha1="479fe67433f5010113e9c587abba55a3d89dbef7"/>
+		<ra_hash>1250A69057B5239EF06367CFC1271B26</ra_hash>
+		<url>https://retroachievements.org/game/5304/hashes</url>
+	</machine>
+
 	<machine name="RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
@@ -9004,19 +9328,19 @@
 		<url>https://retroachievements.org/game/18824/hashes</url>
 	</machine>
 
-	<machine name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)">
+	<machine name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
-		<description>Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)</description>
-		<release name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)" region="English"/>
-		<rom name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv).m3u" size="140" crc="4537C7FD" md5="b1664ca3f50ecd8582024e642c6f049d" sha1="2a6ce98a89dde83d68c73e3445abdd60154156b6"/>
-		<disk name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv) (Disc 1).chd" sha1="db85fc9773ce98b9328718bd965e10ba4d23dc15"/>
-		<ra_hash>6174103153fe588027171d3692b41389</ra_hash>
-		<disk name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv) (Disc 2).chd" sha1="7981486de1705547cd8411e4d43afa5264f65443"/>
-		<ra_hash>b7051b24f7c9ede944bca05b3a5da345</ra_hash>
+		<description>Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)</description>
+		<release name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)" region="English"/>
+		<rom name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood).m3u" size="166" crc="F3BB9387" md5="a6425df97566f118bc2f353142d81418" sha1="22c17edb876e70866829aac0f28ef7ee63c8f86d"/>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood) (Disc 1).chd" sha1="87dcb87c8d131e12ee4f0c8d8dca69712195ea73"/>
+		<ra_hash>0a1aa9ca707e20e651b33eab21f75c61</ra_hash>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood) (Disc 2).chd" sha1="52dec9f7ffae2a76bc20a05e9346a1b4b4955972"/>
+		<ra_hash>7cf9fae4f8c44cf0da21c4b602311802</ra_hash>
 		<url>https://retroachievements.org/game/18237/hashes</url>
 	</machine>
-	<machine name="Serial Experiments Lain (Japan)" cloneof="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)">
+	<machine name="Serial Experiments Lain (Japan)" cloneof="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Serial Experiments Lain (Japan)</description>
@@ -9026,6 +9350,17 @@
 		<ra_hash>f6bf8e46c5fcf5fe82b96ea678260962</ra_hash>
 		<disk name="Serial Experiments Lain (Japan) (Disc 2).chd" sha1="eaeb08f9c2747c97546e1eb71234ca2e33b20cbc"/>
 		<ra_hash>010806de86c6468da36ce4dd9bd83b18</ra_hash>
+		<url>https://retroachievements.org/game/18237/hashes</url>
+	</machine>
+	<machine name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)" cloneof="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)</description>
+		<rom name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv).m3u" size="140" crc="4537C7FD" md5="b1664ca3f50ecd8582024e642c6f049d" sha1="2a6ce98a89dde83d68c73e3445abdd60154156b6"/>
+		<disk name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv) (Disc 1).chd" sha1="db85fc9773ce98b9328718bd965e10ba4d23dc15"/>
+		<ra_hash>6174103153fe588027171d3692b41389</ra_hash>
+		<disk name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv) (Disc 2).chd" sha1="7981486de1705547cd8411e4d43afa5264f65443"/>
+		<ra_hash>b7051b24f7c9ede944bca05b3a5da345</ra_hash>
 		<url>https://retroachievements.org/game/18237/hashes</url>
 	</machine>
 
@@ -9115,6 +9450,15 @@
 		<release name="Shin Megami Tensei (Japan)" region="Japan"/>
 		<disk name="Shin Megami Tensei (Japan).chd" sha1="4a9b8679528d51c3e1c8a4a30d3199da752101b8"/>
 		<ra_hash>d03640be56d4e1316d0dab1e061ace9b</ra_hash>
+		<url>https://retroachievements.org/game/4631/hashes</url>
+	</machine>
+	<machine name="Shin Megami Tensei (Japan) (Ru) (v2.1) (Dima Dolgov)" cloneof="Shin Megami Tensei (Japan) (En) (v1.1) (Fothsid)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Shin Megami Tensei (Japan) (Ru) (v2.1) (Dima Dolgov)</description>
+		<release name="Shin Megami Tensei (Japan) (Ru) (v2.1) (Dima Dolgov)" region="Russia"/>
+		<disk name="Shin Megami Tensei (Japan) (Ru) (v2.1) (Dima Dolgov).chd" sha1="95eb77a652a116e8c227d3a297af3f78d962d197"/>
+		<ra_hash>22ab9bcf048fd48073c3c9566756cad8</ra_hash>
 		<url>https://retroachievements.org/game/4631/hashes</url>
 	</machine>
 
@@ -9453,6 +9797,16 @@
 		<url>https://retroachievements.org/game/3077/hashes</url>
 	</machine>
 
+	<machine name="South Park (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>South Park (USA)</description>
+		<release name="South Park (USA)" region="USA"/>
+		<disk name="South Park (USA).chd" sha1="cfa1847f45a5435157506def8e8bc437420cf745"/>
+		<ra_hash>70b635867f8d269dce4db56f7931f0a0</ra_hash>
+		<url>https://retroachievements.org/game/17533/hashes</url>
+	</machine>
+
 	<machine name="Soviet Strike (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -9471,6 +9825,25 @@
 		<disk name="Space Invaders (USA).chd" sha1="b3aa1b3e2f509e44d5f840cc2d9fa2aa8bceba82"/>
 		<ra_hash>359717c7e7173afb0680b797f9eb3694</ra_hash>
 		<url>https://retroachievements.org/game/17040/hashes</url>
+	</machine>
+
+	<machine name="Spectral Tower (Japan) (En) (1.0) (Yoshimanix)">
+		<category>Retail</category>
+		<source>Redump, github, RAPatches</source>
+		<description>Spectral Tower (Japan) (En) (1.0) (Yoshimanix)</description>
+		<release name="Spectral Tower (Japan) (En) (1.0) (Yoshimanix)" region="English"/>
+		<disk name="Spectral Tower (Japan) (En) (1.0) (Yoshimanix).chd" sha1="9d766da141566c2dc85830160669347e88454879"/>
+		<ra_hash>79f72c6f835ec9057c86dbb141c95c5c</ra_hash>
+		<url>https://retroachievements.org/game/28270/hashes</url>
+	</machine>
+	<machine name="Spectral Tower (Japan)" cloneof="Spectral Tower (Japan) (En) (1.0) (Yoshimanix)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Spectral Tower (Japan)</description>
+		<release name="Spectral Tower (Japan)" region="Japan"/>
+		<disk name="Spectral Tower (Japan).chd" sha1="cd007d82f07243d9a64aaec85c956e9931d59a74"/>
+		<ra_hash>3f9039c8970b08c0da84e7f35b9cec76</ra_hash>
+		<url>https://retroachievements.org/game/28270/hashes</url>
 	</machine>
 
 	<machine name="Speed Punks (USA)">
@@ -9604,6 +9977,40 @@
 		<url>https://retroachievements.org/game/25081/hashes</url>
 	</machine>
 
+	<machine name="Spyro the Dragon (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Spyro the Dragon (USA)</description>
+		<release name="Spyro the Dragon (USA)" region="USA"/>
+		<disk name="Spyro the Dragon (USA).chd" sha1="1a861139d485f7fcfc3cfd839a4db5bdd95267f9"/>
+		<ra_hash>3e9eb765a7b2912e60c30f363f0a3574</ra_hash>
+		<url>https://retroachievements.org/game/11279/hashes</url>
+	</machine>
+	<machine name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" cloneof="Spyro the Dragon (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)</description>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="Australia"/>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)" region="English"/>
+		<disk name="Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It).chd" sha1="f07f371c80713a6ee8bd6a037a2948d748368638"/>
+		<ra_hash>c34d0d04488fa2ea7f1abf1d4c4e92e8</ra_hash>
+		<url>https://retroachievements.org/game/11279/hashes</url>
+	</machine>
+	<machine name="Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon)" cloneof="Spyro the Dragon (USA)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon)</description>
+		<release name="Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon)" region="Russia"/>
+		<disk name="Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon).chd" sha1="4036ce7aabbffabe0bd8509388f68b8f433407ff"/>
+		<ra_hash>314564a0f6643d951b5c09a0c474c824</ra_hash>
+		<url>https://retroachievements.org/game/11279/hashes</url>
+	</machine>
+
 	<machine name="Spyro the Dragon (Japan)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -9621,25 +10028,6 @@
 		<disk name="Spyro the Dragon (Japan, Asia) (Shokai Genteiban).chd" sha1="f83e7aeedf25fcd59c81b12ab2ac1d23d0dba3a3"/>
 		<ra_hash>920f473f3a654af8a7d1970a4cc215af</ra_hash>
 		<url>https://retroachievements.org/game/6800/hashes</url>
-	</machine>
-
-	<machine name="Spyro the Dragon (USA)">
-		<category>Retail</category>
-		<source>Redump</source>
-		<description>Spyro the Dragon (USA)</description>
-		<release name="Spyro the Dragon (USA)" region="USA"/>
-		<disk name="Spyro the Dragon (USA).chd" sha1="1a861139d485f7fcfc3cfd839a4db5bdd95267f9"/>
-		<ra_hash>3e9eb765a7b2912e60c30f363f0a3574</ra_hash>
-		<url>https://retroachievements.org/game/11279/hashes</url>
-	</machine>
-	<machine name="Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon)" cloneof="Spyro the Dragon (USA)">
-		<category>Retail</category>
-		<source>Redump, RAPatches</source>
-		<description>Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon)</description>
-		<release name="Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon)" region="Russia"/>
-		<disk name="Spyro the Dragon (USA) (Ru) (v1.1.2) (SteelDragon).chd" sha1="4036ce7aabbffabe0bd8509388f68b8f433407ff"/>
-		<ra_hash>314564a0f6643d951b5c09a0c474c824</ra_hash>
-		<url>https://retroachievements.org/game/11279/hashes</url>
 	</machine>
 
 	<machine name="Spyro the Dragon - Grim Garden (v1.0) (Cyreides, Ello Officer)">
@@ -10913,6 +11301,21 @@
 		<url>https://retroachievements.org/game/11306/hashes</url>
 	</machine>
 
+	<machine name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)</description>
+		<release name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)" region="Europe"/>
+		<release name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)" region="France"/>
+		<release name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)" region="Germany"/>
+		<release name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)" region="Spain"/>
+		<release name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)" region="Finland"/>
+		<release name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi)" region="English"/>
+		<disk name="Tommi Maekinen Rally (Europe) (En,Fr,De,Es,Fi).chd" sha1="e408f0817d4f76eee1c02cde6d9ca78b8e8fb4aa"/>
+		<ra_hash>c290ee9d593e837112008f348c0279d7</ra_hash>
+		<url>https://retroachievements.org/game/30793/hashes</url>
+	</machine>
+
 	<machine name="Tony Hawk's Pro Skater (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -11722,15 +12125,6 @@
 		<url>https://retroachievements.org/game/33446/hashes</url>
 	</machine>
 
-	<machine name="You Don't Know Jack (Germany)">
-		<category>Retail</category>
-		<source>Redump</source>
-		<description>You Don't Know Jack (Germany)</description>
-		<release name="You Don't Know Jack (Germany)" region="Germany"/>
-		<disk name="You Don't Know Jack (Germany).chd" sha1="162caffc8aea3dbd84b2da4d3640e9cfd12a7a33"/>
-		<ra_hash>592c9c9aa360c02d51dcff08fb5b610b</ra_hash>
-		<url>https://retroachievements.org/game/16707/hashes</url>
-	</machine>
 	<machine name="You Don't Know Jack (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -11741,6 +12135,15 @@
 		<ra_hash>34dfba23fceef33834310f7e335fe8fe</ra_hash>
 		<disk name="You Don't Know Jack (USA) (Disc 2).chd" sha1="7e90b8af47af306a26d59427f82d04351156e492"/>
 		<ra_hash>c08deb15d35b23519bb78dc56db0462c</ra_hash>
+		<url>https://retroachievements.org/game/16707/hashes</url>
+	</machine>
+	<machine name="You Don't Know Jack (Germany)" cloneof="You Don't Know Jack (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>You Don't Know Jack (Germany)</description>
+		<release name="You Don't Know Jack (Germany)" region="Germany"/>
+		<disk name="You Don't Know Jack (Germany).chd" sha1="162caffc8aea3dbd84b2da4d3640e9cfd12a7a33"/>
+		<ra_hash>592c9c9aa360c02d51dcff08fb5b610b</ra_hash>
 		<url>https://retroachievements.org/game/16707/hashes</url>
 	</machine>
 

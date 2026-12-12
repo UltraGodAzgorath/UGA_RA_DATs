@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - SNK Neo Geo Pocket</name>
 		<description>SNK Neo Geo Pocket</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/14-neo-geo-pocket/games</url>
-		<titlecount>42</titlecount>
-		<hashcount>55</hashcount>
+		<titlecount>43</titlecount>
+		<hashcount>56</hashcount>
 	</header>
 
 	<game name="Another Day in Hell (World) (v1.1) (Aftermarket) (Unl)">
@@ -440,6 +440,16 @@
 		<rom name="Rockman Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max).ngc" size="2097152" crc="65985356" md5="62ba425e8a32bb953dcf0dc36cdabbf2" sha1="2c93c45b5aeda0eba1ba66b0a56cba86e8f675b8"/>
 		<ra_hash>62ba425e8a32bb953dcf0dc36cdabbf2</ra_hash>
 		<url>https://retroachievements.org/game/12895/hashes</url>
+	</game>
+
+	<game name="Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)</description>
+		<release name="Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja)" region="English"/>
+		<rom name="Samurai Shodown! - Pocket Fighting Series (Japan, Europe) (En,Ja).ngp" size="2097152" crc="32E4696A" md5="d13f954b2f1c703bdf857837c24e332e" sha1="2c6adfa69e7aeada7d4198b373436eee35b70d01"/>
+		<ra_hash>d13f954b2f1c703bdf857837c24e332e</ra_hash>
+		<url>https://retroachievements.org/game/27735/hashes</url>
 	</game>
 
 	<game name="Samurai Shodown! 2 - Pocket Fighting Series (World) (En,Ja)">

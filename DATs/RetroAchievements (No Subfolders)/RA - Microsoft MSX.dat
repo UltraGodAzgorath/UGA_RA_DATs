@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Microsoft MSX</name>
 		<description>Microsoft MSX</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/29-microsoft-msx/games</url>
-		<titlecount>209</titlecount>
-		<hashcount>245</hashcount>
+		<titlecount>210</titlecount>
+		<hashcount>246</hashcount>
 	</header>
 
 	<game name="10 Lines Princess (World) (Aftermarket) (Unl)">
@@ -101,7 +101,7 @@
 	</game>
 	<game name="Aleste 2 (1989) (Compile) (ROM Conversion) (v8.0) (Ricbit)" cloneof="Aleste 2 (1989) (Compile) (En) (v1.0) (Woomb, BacklogOddy)">
 		<category>Retail</category>
-		<source>Unknown</source>
+		<source>Lost Level Archive</source>
 		<description>Aleste 2 (1989) (Compile) (ROM Conversion) (v8.0) (Ricbit)</description>
 		<release name="Aleste 2 (1989) (Compile) (ROM Conversion) (v8.0) (Ricbit)" region="World"/>
 		<rom name="Aleste 2 (1989) (Compile) (ROM Conversion) (v8.0) (Ricbit).rom" size="2097152" crc="002FE8F7" md5="d7a82c877457e9917171c77aa828c1aa" sha1="e93d0840c59c6eba273df546d22148d486a150a6"/>
@@ -1671,6 +1671,16 @@
 		<rom name="Snake and Rhino in the Sketchbook (2023) (v1.0) (ARC8).rom" size="49152" crc="F396A696" md5="f4f464eac58f8c16ae5c1bb4560abaf0" sha1="2fb84bfd3a81c37fee9ff069e6f172edff615cf7"/>
 		<ra_hash>f4f464eac58f8c16ae5c1bb4560abaf0</ra_hash>
 		<url>https://retroachievements.org/game/33985/hashes</url>
+	</game>
+
+	<game name="Sonyc (1995) (Analogy)">
+		<category>Homebrew</category>
+		<source>Lost Level Archive</source>
+		<description>Sonyc (1995) (Analogy)</description>
+		<release name="Sonyc (1995) (Analogy)" region="World"/>
+		<rom name="Sonyc (1995) (Analogy).dsk" size="737280" crc="5479C32C" md5="8862fece2e199eecb0d8f68e0f9dee70" sha1="eb49ada017dcc5b807b6ee15ee2e5e8026535edc"/>
+		<ra_hash>8862fece2e199eecb0d8f68e0f9dee70</ra_hash>
+		<url>https://retroachievements.org/game/22502/hashes</url>
 	</game>
 
 	<game name="Sorcerer Kid Adventure (2024) (v1.02) (Vidaextraretro)">

@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Virtual Boy</name>
 		<description>Nintendo Virtual Boy</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/28-virtual-boy/games</url>
-		<titlecount>53</titlecount>
-		<hashcount>53</hashcount>
+		<titlecount>55</titlecount>
+		<hashcount>55</hashcount>
 	</header>
 
 	<game name="Retail/3-D Tetris (USA)">
@@ -83,6 +83,15 @@
 		<rom name="Chris's Casino (World) (v040125) (Aftermarket) (Chris Read).vb" size="524288" crc="2F8F1D00" md5="e4792303fcba7998285b666327a30039" sha1="2db6f5d56f62e93747630953090cc378b5bd4ec8"/>
 		<ra_hash>e4792303fcba7998285b666327a30039</ra_hash>
 		<url>https://retroachievements.org/game/28194/hashes</url>
+	</game>
+
+	<game name="Retail/Dragon Hopper (Japan, USA) (En,Ja) (Switch Online)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Dragon Hopper (Japan, USA) (En,Ja) (Switch Online)</description>
+		<rom name="Dragon Hopper (Japan, USA) (En,Ja) (Switch Online).vb" size="2097152" crc="193C1A2F" md5="07f13d2f9e0618d2a6c1460c10a71fd3" sha1="103ced4ebb5b43832294ae2702e014d08b4756be"/>
+		<ra_hash>07f13d2f9e0618d2a6c1460c10a71fd3</ra_hash>
+		<url>https://retroachievements.org/game/41276/hashes</url>
 	</game>
 
 	<game name="Homebrew/Fishbone (World) (Aftermarket) (Unl)">
@@ -249,6 +258,15 @@
 		<rom name="Nester's Funky Bowling (USA).vb" size="2097152" crc="DF4D56B4" md5="0285dc41d75be8419d12472f20025305" sha1="f4a4c7928f15102cf14c90c5f044e5f7cc7c32f9"/>
 		<ra_hash>0285dc41d75be8419d12472f20025305</ra_hash>
 		<url>https://retroachievements.org/game/12595/hashes</url>
+	</game>
+
+	<game name="Hack/Niko-chan Battle - Faceball Remastered (v1.0) (thunderstruck)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Niko-chan Battle - Faceball Remastered (v1.0) (thunderstruck)</description>
+		<rom name="Niko-chan Battle - Faceball Remastered (v1.0) (thunderstruck).vb" size="2097152" crc="85B321C7" md5="d20ab7aba4a4e629a8ec647db6260a26" sha1="931db4d3cba69dd4810b0ecc76d947e11f50f132"/>
+		<ra_hash>d20ab7aba4a4e629a8ec647db6260a26</ra_hash>
+		<url>https://retroachievements.org/game/17023/hashes</url>
 	</game>
 
 	<game name="Retail/Panic Bomber (USA)">

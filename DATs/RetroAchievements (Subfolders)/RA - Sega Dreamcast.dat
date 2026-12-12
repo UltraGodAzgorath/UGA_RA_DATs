@@ -5,12 +5,12 @@
 		<name>RA - Sega Dreamcast</name>
 		<description>Sega Dreamcast</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/40-dreamcast/games</url>
-		<titlecount>177</titlecount>
-		<hashcount>229</hashcount>
+		<titlecount>183</titlecount>
+		<hashcount>235</hashcount>
 	</header>
 
 	<machine name="Retail/18 Wheeler - American Pro Trucker/18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)">
@@ -39,7 +39,7 @@
 		<url>https://retroachievements.org/game/4604/hashes</url>
 	</machine>
 
-	<machine name="Retail/Aerowings/Aero Dancing featuring Blue Impulse (Japan)">
+	<machine name="Retail/AeroWings/Aero Dancing featuring Blue Impulse (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Aero Dancing featuring Blue Impulse (Japan)</description>
@@ -47,7 +47,7 @@
 		<ra_hash>f799439f77f9c3e07e520ded95f6ddea</ra_hash>
 		<url>https://retroachievements.org/game/6364/hashes</url>
 	</machine>
-	<machine name="Retail/Aerowings/AeroWings (Europe) (En,Fr,De)">
+	<machine name="Retail/Aero Dancing featuring Blue Impulse/AeroWings (Europe) (En,Fr,De)">
 		<category></category>
 		<source>Redump</source>
 		<description>AeroWings (Europe) (En,Fr,De)</description>
@@ -55,7 +55,7 @@
 		<ra_hash>e6c32a3ae1f3d0cdf16396d9f952801d</ra_hash>
 		<url>https://retroachievements.org/game/6364/hashes</url>
 	</machine>
-	<machine name="Retail/Aerowings/AeroWings (USA)">
+	<machine name="Retail/Aero Dancing featuring Blue Impulse/AeroWings (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>AeroWings (USA)</description>
@@ -99,7 +99,7 @@
 		<ra_hash>2ea9f3da7f9aa53b5958a54dd9bcb3f0</ra_hash>
 		<url>https://retroachievements.org/game/17366/hashes</url>
 	</machine>
-	<machine name="Retail/Sword of the Berserk - Guts' Rage/Sword of the Berserk - Guts' Rage (Europe)">
+	<machine name="Retail/Berserk - Millennium Falcon-hen - Wasurebana no Shou/Sword of the Berserk - Guts' Rage (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Sword of the Berserk - Guts' Rage (Europe)</description>
@@ -107,7 +107,7 @@
 		<ra_hash>3513ef170cc4aa525cefc1b3393edacc</ra_hash>
 		<url>https://retroachievements.org/game/17366/hashes</url>
 	</machine>
-	<machine name="Retail/Sword of the Berserk - Guts' Rage/Sword of the Berserk - Guts' Rage (USA)">
+	<machine name="Retail/Berserk - Millennium Falcon-hen - Wasurebana no Shou/Sword of the Berserk - Guts' Rage (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Sword of the Berserk - Guts' Rage (USA)</description>
@@ -116,40 +116,29 @@
 		<url>https://retroachievements.org/game/17366/hashes</url>
 	</machine>
 
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Biohazard - Code - Veronica Kanzenban (Japan) (Jp)">
+	<machine name="Retail/Resident Evil - Code - Veronica X/Biohazard - Code - Veronica - Kanzenban (Japan)">
 		<category></category>
 		<source>Redump</source>
-		<description>Biohazard - Code - Veronica Kanzenban (Japan) (Jp)</description>
-		<rom name="Biohazard - Code - Veronica Kanzenban (Japan) (Jp).m3u" size="130" crc="02C2E34D" md5="250e8d395c148124c1aeec1c683a5469" sha1="062a22994e487ce31f604b1a23b223ab55d80bb5"/>
-		<disk name="Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Disc 1).chd" sha1="e3ff68c996c54fc2fbe1f75a69a85ccf265d300c"/>
+		<description>Biohazard - Code - Veronica - Kanzenban (Japan)</description>
+		<rom name="Biohazard - Code - Veronica - Kanzenban (Japan).m3u" size="124" crc="0000B473" md5="f711b6d629e83ae88f33a512cdda707d" sha1="bb437d8b6db82e0ea2cf46be89312960d8f9240f"/>
+		<disk name="Biohazard - Code - Veronica - Kanzenban (Japan) (Disc 1).chd" sha1="e3ff68c996c54fc2fbe1f75a69a85ccf265d300c"/>
 		<ra_hash>70eac7a42fa92431f4310705bcdb1d07</ra_hash>
-		<disk name="Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Disc 2).chd" sha1="b212836c4f7c6b0db900f788e11324f269cb6c31"/>
+		<disk name="Biohazard - Code - Veronica - Kanzenban (Japan) (Disc 2).chd" sha1="b212836c4f7c6b0db900f788e11324f269cb6c31"/>
 		<ra_hash>26cde520c1f9d34acb827d1562998481</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Widescreen)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Biohazard - Code - Veronica Kanzenban (Japan) (Widescreen)">
 		<category></category>
-		<source>RAPatches</source>
-		<description>Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Widescreen)</description>
-		<rom name="Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Widescreen).m3u" size="156" crc="E7565655" md5="9fc81dd4ad25bdf0b0f7320ad2f90ef9" sha1="87ab38167be2b027b9196cc489819c524ad66bda"/>
-		<disk name="Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Widescreen) (Disc 1).chd" sha1="95c0f995cb682a54725176545fcab1d8dc555779"/>
+		<source>Redump, RAPatches</source>
+		<description>Biohazard - Code - Veronica Kanzenban (Japan) (Widescreen)</description>
+		<rom name="Biohazard - Code - Veronica Kanzenban (Japan) (Widescreen).m3u" size="146" crc="EFF28433" md5="1f0e18382f28e8f8070610da720da30e" sha1="98e8c29bbe54ca9767ac5347176420a9271696af"/>
+		<disk name="Biohazard - Code - Veronica Kanzenban (Japan) (Widescreen) (Disc 1).chd" sha1="95c0f995cb682a54725176545fcab1d8dc555779"/>
 		<ra_hash>1fee2b728919b6ba2e1c5ab6dc8c6264</ra_hash>
-		<disk name="Biohazard - Code - Veronica Kanzenban (Japan) (Jp) (Widescreen) (Disc 2).chd" sha1="c0f8613b45a396f2c09d5ac4615396b5d45d542b"/>
+		<disk name="Biohazard - Code - Veronica Kanzenban (Japan) (Widescreen) (Disc 2).chd" sha1="c0f8613b45a396f2c09d5ac4615396b5d45d542b"/>
 		<ra_hash>4f692826f0907696517e7baadbc015ad</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1)">
-		<category></category>
-		<source>RAPatches</source>
-		<description>Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1)</description>
-		<rom name="Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1).m3u" size="186" crc="2D67FCF0" md5="4eebac6aa550fcef43e86ca10e55c14c" sha1="801c2598cd74798915a9ed6cc2250b399fd1b040"/>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1) (Disc 1).chd" sha1="1789751c52469c67ab85f7d599562f897f53ea19"/>
-		<ra_hash>aca03c0c4395236f3a3acea96ad12a95</ra_hash>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1) (Disc 2).chd" sha1="450fed1d486cec65636563694fd699442273d09f"/>
-		<ra_hash>134628d0a307b81894b697d18ef6ba39</ra_hash>
-		<url>https://retroachievements.org/game/3866/hashes</url>
-	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1) (Widescreen)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1) (Widescreen)">
 		<category></category>
 		<source>RAPatches</source>
 		<description>Resident Evil - Code - Veronica X (Japan) (En) (Clone GDEMU Fix) (truemaster1) (Widescreen)</description>
@@ -160,18 +149,29 @@
 		<ra_hash>96309a2142797e9e31a84da0775b1051</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1)">
 		<category></category>
 		<source>Lost Level Archive</source>
-		<description>Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1)</description>
-		<rom name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1).m3u" size="166" crc="61E517E0" md5="3cee5116b354c9c913d89d68aa8005ff" sha1="52ed5afde1c531c1bb0b5dec28adae53728abf99"/>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1) (Disc 1).chd" sha1="428c4c662011eae45ba7fc96f2b91d6d6e5fae83"/>
+		<description>Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1)</description>
+		<rom name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1).m3u" size="166" crc="5EC70DD5" md5="6024f6ebbc2f4f5fa02dfda21b90d35e" sha1="f384f4c5b3e52579a91302f72cebb11cc46468a5"/>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (Disc 1).chd" sha1="428c4c662011eae45ba7fc96f2b91d6d6e5fae83"/>
 		<ra_hash>b35b683749ea211bcd47de5e785f1aba</ra_hash>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1) (Disc 2).chd" sha1="d152a2350ae14e5f38597a3642814cfbddf87e78"/>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (Disc 2).chd" sha1="d152a2350ae14e5f38597a3642814cfbddf87e78"/>
 		<ra_hash>bf21c8caec2037ee405b3cb94705204a</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1) (Widescreen)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (GDEMU Fix) (YZB)">
+		<category></category>
+		<source>Lost Level Archive</source>
+		<description>Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (GDEMU Fix) (YZB)</description>
+		<rom name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (GDEMU Fix) (YZB).m3u" size="202" crc="CCE76C3E" md5="c5a211e13debdc37fbc33505cb2ee76f" sha1="9c4f6456ee9bff4da0be82855dd8d0cf555c6fc7"/>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (GDEMU Fix) (YZB) (Disc 1).chd" sha1="1789751c52469c67ab85f7d599562f897f53ea19"/>
+		<ra_hash>aca03c0c4395236f3a3acea96ad12a95</ra_hash>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (En) (Final) (Truemaster1) (GDEMU Fix) (YZB) (Disc 2).chd" sha1="450fed1d486cec65636563694fd699442273d09f"/>
+		<ra_hash>134628d0a307b81894b697d18ef6ba39</ra_hash>
+		<url>https://retroachievements.org/game/3866/hashes</url>
+	</machine>
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1) (Widescreen)">
 		<category></category>
 		<source>RAPatches</source>
 		<description>Resident Evil - Code - Veronica X (Japan) (En) (Final) (truemaster1) (Widescreen)</description>
@@ -182,18 +182,7 @@
 		<ra_hash>2f81c543f96b5c0d87cb1e0ea4af42b4</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito)">
-		<category></category>
-		<source>RAPatches</source>
-		<description>Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito)</description>
-		<rom name="Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito).m3u" size="176" crc="0DA6B524" md5="f12664ddbccaaf3ec9458b43474fbb2d" sha1="f039ac3fc0ceb2868c5f2e81f859e6b5d2a45ff6"/>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito) (Disc 1).chd" sha1="d8543aaf9b54bbffcef6bf19e8ee818db2f08a94"/>
-		<ra_hash>7e6cf01c246aff37b9dea8cdbf37636e</ra_hash>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito) (Disc 2).chd" sha1="321f5a61273b8644ae6427f0ed7cf25fd55418e9"/>
-		<ra_hash>b643657cc1013e82d67fac80e77d783f</ra_hash>
-		<url>https://retroachievements.org/game/3866/hashes</url>
-	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito) (Widescreen)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito) (Widescreen)">
 		<category></category>
 		<source>RAPatches</source>
 		<description>Resident Evil - Code - Veronica X (Japan) (Es) (Clone GDEMU Fix) (Pitito) (Widescreen)</description>
@@ -204,18 +193,7 @@
 		<ra_hash>39375c10b2daefe40896de2af5054681</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito)">
-		<category></category>
-		<source>Lost Level Archive</source>
-		<description>Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito)</description>
-		<rom name="Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito).m3u" size="156" crc="FBB70874" md5="9bd77d5e7acd43074f2ec99ce938755e" sha1="4371ecf25041b15f36b36f214edb7ca3963d6416"/>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito) (Disc 1).chd" sha1="711569511c1ebab44f181e950fbe7c686bc417f1"/>
-		<ra_hash>9d9af10c3e852e5666456875768e03e7</ra_hash>
-		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito) (Disc 2).chd" sha1="c2d68b55ee943fc2eb7ca6ddfc86345731ddd2e3"/>
-		<ra_hash>c6db2dc40552d6dc19feb59a4dbffbad</ra_hash>
-		<url>https://retroachievements.org/game/3866/hashes</url>
-	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito) (Widescreen)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito) (Widescreen)">
 		<category></category>
 		<source>RAPatches</source>
 		<description>Resident Evil - Code - Veronica X (Japan) (Es) (Final) (Pitito) (Widescreen)</description>
@@ -226,9 +204,31 @@
 		<ra_hash>74c5b43005b2986ced3d6dc0b5c14794</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito)">
 		<category></category>
-		<source>RAPatches</source>
+		<source>Lost Level Archive</source>
+		<description>Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito)</description>
+		<rom name="Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito).m3u" size="184" crc="48ABFC87" md5="0a2442b92049616dd61fbdf7e6cff558" sha1="39506df36d8a1f5a32a8718789ec0e5d2e46594b"/>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (Disc 1).chd" sha1="711569511c1ebab44f181e950fbe7c686bc417f1"/>
+		<ra_hash>9d9af10c3e852e5666456875768e03e7</ra_hash>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (Disc 2).chd" sha1="c2d68b55ee943fc2eb7ca6ddfc86345731ddd2e3"/>
+		<ra_hash>c6db2dc40552d6dc19feb59a4dbffbad</ra_hash>
+		<url>https://retroachievements.org/game/3866/hashes</url>
+	</machine>
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (GDEMU Fix) (YZB)">
+		<category></category>
+		<source>Lost Level Archive</source>
+		<description>Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (GDEMU Fix) (YZB)</description>
+		<rom name="Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (GDEMU Fix) (YZB).m3u" size="220" crc="86874054" md5="dad5e2f9451aed5cf44c064a8778873a" sha1="5cd670123c240caf1f03786f4fd2f07c701f06d6"/>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (GDEMU Fix) (YZB) (Disc 1).chd" sha1="d8543aaf9b54bbffcef6bf19e8ee818db2f08a94"/>
+		<ra_hash>7e6cf01c246aff37b9dea8cdbf37636e</ra_hash>
+		<disk name="Resident Evil - Code - Veronica X (Japan) (Es) (v1.1) (First Person) (Pitito) (GDEMU Fix) (YZB) (Disc 2).chd" sha1="321f5a61273b8644ae6427f0ed7cf25fd55418e9"/>
+		<ra_hash>b643657cc1013e82d67fac80e77d783f</ra_hash>
+		<url>https://retroachievements.org/game/3866/hashes</url>
+	</machine>
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou)">
+		<category></category>
+		<source>Lost Level Archive</source>
 		<description>Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou)</description>
 		<rom name="Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou).m3u" size="158" crc="21DA7082" md5="7986b77d41941a79b7ad0253f64e3135" sha1="a326e883a28fad49f775782450d18409c6d9a2c1"/>
 		<disk name="Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou) (Disc 1).chd" sha1="84c872b3fe72913dfef2669f9228dad9ab5d4914"/>
@@ -237,7 +237,7 @@
 		<ra_hash>1431a4e76cee8d3f5cd4148c27689c08</ra_hash>
 		<url>https://retroachievements.org/game/3866/hashes</url>
 	</machine>
-	<machine name="Retail/BIOHAZARD CODE - Veronica Kanzenban/Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou) (Widescreen)">
+	<machine name="Retail/Biohazard - Code - Veronica - Kanzenban/Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou) (Widescreen)">
 		<category></category>
 		<source>RAPatches</source>
 		<description>Resident Evil - Code - Veronica X (Japan) (Fr) (Final) (Fafadou) (Widescreen)</description>
@@ -338,7 +338,7 @@
 		<url>https://retroachievements.org/game/28090/hashes</url>
 	</machine>
 
-	<machine name="Retail/ChuChu Rocket!/ChuChu Rocket! (USA) (En,Ja,Fr,De,Es)">
+	<machine name="Retail/Official Sega Dreamcast Magazine Vol. 4 - March 2000/ChuChu Rocket! (USA) (En,Ja,Fr,De,Es)">
 		<category></category>
 		<source>Redump</source>
 		<description>ChuChu Rocket! (USA) (En,Ja,Fr,De,Es)</description>
@@ -513,6 +513,15 @@
 		<url>https://retroachievements.org/game/316/hashes</url>
 	</machine>
 
+	<machine name="Retail/Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (USA)</description>
+		<disk name="Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (USA).chd" sha1="9b74fa35bddd79ee3e5b0134c81dc88d1f63c8e7"/>
+		<ra_hash>efc1e1340d4b1baf4699af5bbf29e940</ra_hash>
+		<url>https://retroachievements.org/game/18590/hashes</url>
+	</machine>
+
 	<machine name="Retail/Dynamite Cop! (USA)">
 		<category></category>
 		<source>Redump</source>
@@ -556,15 +565,6 @@
 		<disk name="Evolution 2 - Far Off Promise (USA).chd" sha1="46914a790157c5c83b6fec808d842f1845a643af"/>
 		<ra_hash>642d60ce0704cc22146bde04095906ea</ra_hash>
 		<url>https://retroachievements.org/game/6671/hashes</url>
-	</machine>
-
-	<machine name="Subset/Frame Gride (Subset - S Rank)">
-		<category></category>
-		<source>Redump, RAPatches</source>
-		<description>Frame Gride (Subset - S Rank)</description>
-		<disk name="Frame Gride (Subset - S Rank).chd" sha1="f7caf06e263578d78a435152dc2d9d1cc3322a5f"/>
-		<ra_hash>3c1e14cf4e4616bf5a6b4fe4c8edcec6</ra_hash>
-		<url>https://retroachievements.org/game/22034/hashes</url>
 	</machine>
 
 	<machine name="Retail/Frame Gride (v4.0) (Japan) (En) (v1.0) (Lucasmilu)">
@@ -730,7 +730,7 @@
 		<url>https://retroachievements.org/game/26340/hashes</url>
 	</machine>
 
-	<machine name="Retail/The King of Fighters - Evolution/King of Fighters, The - Evolution (USA) (En,Ja,Es,Pt)">
+	<machine name="Retail/King of Fighters, The - Evolution/King of Fighters, The - Evolution (USA) (En,Ja,Es,Pt)">
 		<category></category>
 		<source>Redump</source>
 		<description>King of Fighters, The - Evolution (USA) (En,Ja,Es,Pt)</description>
@@ -738,7 +738,7 @@
 		<ra_hash>650f02286c028f48c8929218f7d3f626</ra_hash>
 		<url>https://retroachievements.org/game/24052/hashes</url>
 	</machine>
-	<machine name="Retail/The King of Fighters - Evolution/King of Fighters, The - Evolution (USA) (Skip Gai and Syo Hours Requirement)">
+	<machine name="Retail/King of Fighters, The - Evolution/King of Fighters, The - Evolution (USA) (Skip Gai and Syo Hours Requirement)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>King of Fighters, The - Evolution (USA) (Skip Gai and Syo Hours Requirement)</description>
@@ -782,12 +782,20 @@
 		<url>https://retroachievements.org/game/4566/hashes</url>
 	</machine>
 
-	<machine name="Retail/Magic - The Gathering (Japan)">
+	<machine name="Retail/Magic - The Gathering/Magic - The Gathering (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Magic - The Gathering (Japan)</description>
 		<disk name="Magic - The Gathering (Japan).chd" sha1="2b225a91036b1a0df43dc8a15c8c7bef2dd487df"/>
 		<ra_hash>34eebb474f59169824c55cbdd0cf4d1c</ra_hash>
+		<url>https://retroachievements.org/game/6564/hashes</url>
+	</machine>
+	<machine name="Retail/Magic - The Gathering/Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea)">
+		<category></category>
+		<source>Redump</source>
+		<description>Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea)</description>
+		<disk name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea).chd" sha1="d71b13259ec703249318e9721125957a0c687104"/>
+		<ra_hash>44580912ccc58fa7d56c16b9cdd9ed6f</ra_hash>
 		<url>https://retroachievements.org/game/6564/hashes</url>
 	</machine>
 
@@ -845,7 +853,24 @@
 		<url>https://retroachievements.org/game/25325/hashes</url>
 	</machine>
 
-	<machine name="Retail/Shin Seiki Evangelion - Typing Hokan Keikaku/Neon Genesis Evangelion - Typing Project Advanced (Japan) (En) (v1.0) (Derek Pascarella)">
+	<machine name="Retail/Napple Tale - Arsia in Daydream/Napple Tale - Arsia in Daydream (Japan)">
+		<category></category>
+		<source>Redump</source>
+		<description>Napple Tale - Arsia in Daydream (Japan)</description>
+		<disk name="Napple Tale - Arsia in Daydream (Japan).chd" sha1="6ae24dbf91772a5ef19d809caa276cccda4a2c43"/>
+		<ra_hash>ccc1fbf342cd154dfb1b988f022a6620</ra_hash>
+		<url>https://retroachievements.org/game/3752/hashes</url>
+	</machine>
+	<machine name="Retail/Napple Tale - Arsia in Daydream/Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)">
+		<category></category>
+		<source>Lost Level Archive</source>
+		<description>Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)</description>
+		<disk name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin).chd" sha1="5ccb9e90a23f8c3fcbcb47abb6efe914ffe8289c"/>
+		<ra_hash>d898bb2973932d35a7f8636dc40452c3</ra_hash>
+		<url>https://retroachievements.org/game/3752/hashes</url>
+	</machine>
+
+	<machine name="Retail/Neon Genesis Evangelion - Typing Project Advanced/Neon Genesis Evangelion - Typing Project Advanced (Japan) (En) (v1.0) (Derek Pascarella)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Neon Genesis Evangelion - Typing Project Advanced (Japan) (En) (v1.0) (Derek Pascarella)</description>
@@ -853,7 +878,7 @@
 		<ra_hash>740f7b62a860aa25cb078486fd1a8343</ra_hash>
 		<url>https://retroachievements.org/game/10837/hashes</url>
 	</machine>
-	<machine name="Retail/Shin Seiki Evangelion - Typing Hokan Keikaku/Shin Seiki Evangelion - Typing Hokan Keikaku (Japan)">
+	<machine name="Retail/Neon Genesis Evangelion - Typing Project Advanced/Shin Seiki Evangelion - Typing Hokan Keikaku (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Shin Seiki Evangelion - Typing Hokan Keikaku (Japan)</description>
@@ -869,6 +894,15 @@
 		<disk name="NFL 2K (USA).chd" sha1="1eb25540877657ce5f124451d2cd9f484cd22d66"/>
 		<ra_hash>4d039b3ab67e742a8d106bc5cf53d448</ra_hash>
 		<url>https://retroachievements.org/game/32005/hashes</url>
+	</machine>
+
+	<machine name="Retail/Outtrigger (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Outtrigger (USA)</description>
+		<disk name="Outtrigger (USA).chd" sha1="bc5343d0f46cb42a95eab92471de752c52667184"/>
+		<ra_hash>593b31c72f0288ff3c248e70346a8361</ra_hash>
+		<url>https://retroachievements.org/game/285/hashes</url>
 	</machine>
 
 	<machine name="Retail/PenPen (Europe) (En,Fr,De,Es,It,Nl)">
@@ -1276,7 +1310,16 @@
 		<url>https://retroachievements.org/game/3443/hashes</url>
 	</machine>
 
-	<machine name="Subset/Sonic Adventure [Subset - Official DLC]/Sonic Adventure (Europe) (Exclusive Subset - Official DLC)">
+	<machine name="Retail/Soldier of Fortune (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Soldier of Fortune (USA)</description>
+		<disk name="Soldier of Fortune (USA).chd" sha1="285512d87f5a5ba99ad3f7c57fa230dcfff92ce8"/>
+		<ra_hash>89a9a46e3012d8437a6d2651d0a23705</ra_hash>
+		<url>https://retroachievements.org/game/3771/hashes</url>
+	</machine>
+
+	<machine name="Exclusive Subset/Sonic Adventure/Sonic Adventure (Europe) (Exclusive Subset - Official DLC)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Sonic Adventure (Europe) (Exclusive Subset - Official DLC)</description>
@@ -1284,7 +1327,7 @@
 		<ra_hash>8663f447c7b05a812e4405674e8f345e</ra_hash>
 		<url>https://retroachievements.org/game/22863/hashes</url>
 	</machine>
-	<machine name="Subset/Sonic Adventure [Subset - Official DLC]/Sonic Adventure (Japan) (Exclusive Subset - Official DLC)">
+	<machine name="Exclusive Subset/Sonic Adventure/Sonic Adventure (Japan) (Exclusive Subset - Official DLC)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Sonic Adventure (Japan) (Exclusive Subset - Official DLC)</description>
@@ -1292,7 +1335,7 @@
 		<ra_hash>17daffe5c6e225a4ea502e8f345fe742</ra_hash>
 		<url>https://retroachievements.org/game/22863/hashes</url>
 	</machine>
-	<machine name="Subset/Sonic Adventure [Subset - Official DLC]/Sonic Adventure (USA) (Rev A) (Exclusive Subset - Official DLC)">
+	<machine name="Exclusive Subset/Sonic Adventure/Sonic Adventure (USA) (Rev A) (Exclusive Subset - Official DLC)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Sonic Adventure (USA) (Rev A) (Exclusive Subset - Official DLC)</description>
@@ -1315,14 +1358,6 @@
 		<description>Sonic Adventure DC-HD (No Widescreen)</description>
 		<disk name="Sonic Adventure DC-HD (No Widescreen).chd" sha1="f7d43c8d7dfc35623d350e555230de71d1649c1a"/>
 		<ra_hash>c09140970e7b797dcac7e8a79319eb54</ra_hash>
-		<url>https://retroachievements.org/game/3416/hashes</url>
-	</machine>
-	<machine name="Retail/Sonic Adventure/Sonic Adventure DC-HD (Widescreen)">
-		<category></category>
-		<source>Redump, RAPatches</source>
-		<description>Sonic Adventure DC-HD (Widescreen)</description>
-		<disk name="Sonic Adventure DC-HD (Widescreen).chd" sha1="8fa160aa1d0a56119236d015512c6ffbd391f6cc"/>
-		<ra_hash>ae01371343d0d3a264b93cd5b7f8e119</ra_hash>
 		<url>https://retroachievements.org/game/3416/hashes</url>
 	</machine>
 
@@ -1359,7 +1394,7 @@
 		<url>https://retroachievements.org/game/3417/hashes</url>
 	</machine>
 
-	<machine name="Prototype/Sonic Adventure Tournament Disk (1999-08-10) (Prototype)">
+	<machine name="Demo/Sonic Adventure Tournament Disk (1999-08-10) (Prototype)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Sonic Adventure Tournament Disk (1999-08-10) (Prototype)</description>
@@ -1411,6 +1446,15 @@
 		<disk name="Space Channel 5 Part 2 (Japan) (En) (v1.0) (BrAzE).chd" sha1="36aed3316c3541b76b9e3901c6d7cb9f3afa39d6"/>
 		<ra_hash>b74d77edda51ce82836246d754073c1f</ra_hash>
 		<url>https://retroachievements.org/game/6685/hashes</url>
+	</machine>
+
+	<machine name="Retail/Spawn - In the Demon's Hand (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Spawn - In the Demon's Hand (USA)</description>
+		<disk name="Spawn - In the Demon's Hand (USA).chd" sha1="ef368815d43e768182ab67ca2ce5dd5504242829"/>
+		<ra_hash>08293cb7429bf867f6f448564a3d7d9a</ra_hash>
+		<url>https://retroachievements.org/game/3764/hashes</url>
 	</machine>
 
 	<machine name="Retail/Spider-Man (USA)">
@@ -1549,6 +1593,15 @@
 		<disk name="Toy Commander (USA) (En,Fr,De,Es).chd" sha1="127eecb24cf8c011cd0a08b077db753317d40ecc"/>
 		<ra_hash>02043f3b491db09fb0567b891f2b7d9a</ra_hash>
 		<url>https://retroachievements.org/game/15391/hashes</url>
+	</machine>
+
+	<machine name="Retail/TrickStyle (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>TrickStyle (USA)</description>
+		<disk name="TrickStyle (USA).chd" sha1="02dfa52f845c1898099a05048a1b030ff2a7f002"/>
+		<ra_hash>4ea57bba35dc41c226d0aeaa7458cee4</ra_hash>
+		<url>https://retroachievements.org/game/22056/hashes</url>
 	</machine>
 
 	<machine name="Retail/Triggerheart Exelica (Japan)">

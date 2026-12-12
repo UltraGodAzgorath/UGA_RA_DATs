@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Game Boy Advance</name>
 		<description>Nintendo Game Boy Advance</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/5-game-boy-advance/games</url>
-		<titlecount>1237</titlecount>
-		<hashcount>1237</hashcount>
+		<titlecount>1260</titlecount>
+		<hashcount>1260</hashcount>
 	</header>
 
 	<game name="007 - NightFire (USA, Europe) (En,Fr,De)">
@@ -1131,6 +1131,15 @@
 		<ra_hash>874aa5c4c6217febec6405a22d7bc9ef</ra_hash>
 		<url>https://retroachievements.org/game/7560/hashes</url>
 	</game>
+	<game name="Bratz - Rock Angelz (USA, Europe) (Ru) (Unknown)" cloneof="Bratz - Rock Angelz (USA, Europe)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Bratz - Rock Angelz (USA, Europe) (Ru) (Unknown)</description>
+		<release name="Bratz - Rock Angelz (USA, Europe) (Ru) (Unknown)" region="Russia"/>
+		<rom name="Bratz - Rock Angelz (USA, Europe) (Ru) (Unknown).gba" size="8388608" crc="C019DC51" md5="555a56bd1612df2e013a17edf26dccad" sha1="bb4c70926eda51b08d43611086e66d865eb86fd7"/>
+		<ra_hash>555a56bd1612df2e013a17edf26dccad</ra_hash>
+		<url>https://retroachievements.org/game/7560/hashes</url>
+	</game>
 
 	<game name="Breath of Fire (USA)">
 		<category>Retail</category>
@@ -1202,6 +1211,15 @@
 		<release name="Broken Sword - The Shadow of the Templars (USA) (En,Fr,De,Es,It)" region="English"/>
 		<rom name="Broken Sword - The Shadow of the Templars (USA) (En,Fr,De,Es,It).gba" size="8388608" crc="3278CE51" md5="5bf98eb8cc6247b4edf7b9b5b08dbab9" sha1="314eced054604866153883ee20e0966e1443e0d9"/>
 		<ra_hash>5bf98eb8cc6247b4edf7b9b5b08dbab9</ra_hash>
+		<url>https://retroachievements.org/game/7438/hashes</url>
+	</game>
+	<game name="Broken Sword - The Shadow of the Templars (USA) (Ru) (v1.0) (Shedevr)" cloneof="Broken Sword - The Shadow of the Templars (USA) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Broken Sword - The Shadow of the Templars (USA) (Ru) (v1.0) (Shedevr)</description>
+		<release name="Broken Sword - The Shadow of the Templars (USA) (Ru) (v1.0) (Shedevr)" region="Russia"/>
+		<rom name="Broken Sword - The Shadow of the Templars (USA) (Ru) (v1.0) (Shedevr).gba" size="8388608" crc="8CEFFFDA" md5="3ed9de53736538ecb2d193fa81730d7f" sha1="09c48e8eb5ff67053bdfefa11b02625094c55a56"/>
+		<ra_hash>3ed9de53736538ecb2d193fa81730d7f</ra_hash>
 		<url>https://retroachievements.org/game/7438/hashes</url>
 	</game>
 
@@ -1311,6 +1329,16 @@
 		<rom name="Car Battler Joe (USA).gba" size="8388608" crc="EA0A1B94" md5="37a569f4b2ee0818f89117a5cc958e83" sha1="5c9982a230ebf6c93b1706a242d2149fc052a37c"/>
 		<ra_hash>37a569f4b2ee0818f89117a5cc958e83</ra_hash>
 		<url>https://retroachievements.org/game/13110/hashes</url>
+	</game>
+
+	<game name="Cardcaptor Sakura - Sakura Card de Mini Game (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Cardcaptor Sakura - Sakura Card de Mini Game (Japan)</description>
+		<release name="Cardcaptor Sakura - Sakura Card de Mini Game (Japan)" region="Japan"/>
+		<rom name="Cardcaptor Sakura - Sakura Card de Mini Game (Japan).gba" size="4194304" crc="DBC9CD2E" md5="0ab2602d06da0ee5d87ac319495a78f2" sha1="e91289d5ef58f984f0377d956aad1d3bf48667bb"/>
+		<ra_hash>0ab2602d06da0ee5d87ac319495a78f2</ra_hash>
+		<url>https://retroachievements.org/game/39506/hashes</url>
 	</game>
 
 	<game name="Cars (Europe) (Es,Pt)" cloneof="Cars (USA, Europe)">
@@ -1668,7 +1696,7 @@
 
 	<game name="Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee)">
 		<category>Homebrew</category>
-		<source>Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee)</description>
 		<release name="Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee)" region="World"/>
 		<rom name="Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee).gba" size="4506328" crc="069607D0" md5="c54284810931820a1b3e9e86b7aac6f1" sha1="19dc1dd4e53722dc64cd1e7f97847b4cabf2f658"/>
@@ -1719,6 +1747,16 @@
 		<url>https://retroachievements.org/game/7216/hashes</url>
 	</game>
 
+	<game name="Chessmaster (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Chessmaster (USA)</description>
+		<release name="Chessmaster (USA)" region="USA"/>
+		<rom name="Chessmaster (USA).gba" size="4194304" crc="25B0E933" md5="da7d71352fd92c7e44de1d7341042f27" sha1="5e3ac500d119a2bbe67d480edc1c1dd09061e385"/>
+		<ra_hash>da7d71352fd92c7e44de1d7341042f27</ra_hash>
+		<url>https://retroachievements.org/game/7376/hashes</url>
+	</game>
+
 	<game name="Chicken Little (USA, Europe) (En,Fr,De,Es,It,Nl)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -1734,6 +1772,16 @@
 		<rom name="Chicken Little (USA, Europe) (En,Fr,De,Es,It,Nl).gba" size="8388608" crc="1E86F5B0" md5="a64cd7fa9c84da61a4a358c321f248df" sha1="619f7d5b1ae9d732ad4186ca3b4dd2d6299022a0"/>
 		<ra_hash>a64cd7fa9c84da61a4a358c321f248df</ra_hash>
 		<url>https://retroachievements.org/game/6917/hashes</url>
+	</game>
+
+	<game name="Chicken Shoot (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Chicken Shoot (USA)</description>
+		<release name="Chicken Shoot (USA)" region="USA"/>
+		<rom name="Chicken Shoot (USA).gba" size="4194304" crc="4B22E081" md5="36a92215bc1fd68f9db49c1be06fe088" sha1="55235f7f2c427e0684e909f3832567f1f576da02"/>
+		<ra_hash>36a92215bc1fd68f9db49c1be06fe088</ra_hash>
+		<url>https://retroachievements.org/game/12925/hashes</url>
 	</game>
 
 	<game name="Chobits for Game Boy Advance - Atashi Dake no Hito (Japan)" cloneof="Chobits for Game Boy Advance - Atashi Dake no Hito (Japan) (En) (v1.0) (Gopicolo)">
@@ -2393,6 +2441,16 @@
 		<rom name="Danny Phantom - The Ultimate Enemy (Europe) (En,Fr,Nl).gba" size="4194304" crc="E1DE905F" md5="8fa0ca30575846480a1bba06dcfd6508" sha1="ae95edab3eda11409b0646e7e03c5166e6e76002"/>
 		<ra_hash>8fa0ca30575846480a1bba06dcfd6508</ra_hash>
 		<url>https://retroachievements.org/game/6409/hashes</url>
+	</game>
+
+	<game name="Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square)</description>
+		<release name="Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square)" region="World"/>
+		<rom name="Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square).gba" size="2136888" crc="88F7027E" md5="f9e81e310092b55d078fc897cb6afad0" sha1="911105b5ce276c1266a601aac3681bb06add4a95"/>
+		<ra_hash>f9e81e310092b55d078fc897cb6afad0</ra_hash>
+		<url>https://retroachievements.org/game/46980/hashes</url>
 	</game>
 
 	<game name="Daredevil (Europe) (En,Fr,Es,It)">
@@ -3583,13 +3641,21 @@
 		<url>https://retroachievements.org/game/26633/hashes</url>
 	</game>
 
-	<game name="FE8 - The Hag in White (v2.4) (SaintRubenio)">
+	<game name="FE8 - The Hag in White (v2.4) (SaintRubenio)" cloneof="FE8 - The Hag in White (v2.5) (SaintRubenio)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - The Hag in White (v2.4) (SaintRubenio)</description>
-		<release name="FE8 - The Hag in White (v2.4) (SaintRubenio)" region="World"/>
 		<rom name="FE8 - The Hag in White (v2.4) (SaintRubenio).gba" size="30010328" crc="7479D7E2" md5="6ea329996dc6f918137b4de21af84414" sha1="e4bce475b36dd5f2db18c6c4ef04f8e3a7bb70a4"/>
 		<ra_hash>6ea329996dc6f918137b4de21af84414</ra_hash>
+		<url>https://retroachievements.org/game/36943/hashes</url>
+	</game>
+	<game name="FE8 - The Hag in White (v2.5) (SaintRubenio)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>FE8 - The Hag in White (v2.5) (SaintRubenio)</description>
+		<release name="FE8 - The Hag in White (v2.5) (SaintRubenio)" region="World"/>
+		<rom name="FE8 - The Hag in White (v2.5) (SaintRubenio).gba" size="30094820" crc="A3A55686" md5="45dd08a9db1609ed02336b03c05ef0bd" sha1="9b1a8810ce655c4a8b0dabfe4a1b6967ae0ecb69"/>
+		<ra_hash>45dd08a9db1609ed02336b03c05ef0bd</ra_hash>
 		<url>https://retroachievements.org/game/36943/hashes</url>
 	</game>
 
@@ -3991,6 +4057,50 @@
 		<rom name="Foster's Home for Imaginary Friends (USA).gba" size="4194304" crc="D7C80592" md5="1207a415c9acfbd206e5580f34e73ba2" sha1="9dcfddf55a2a60db2946e52959d82cb53c63e7df"/>
 		<ra_hash>1207a415c9acfbd206e5580f34e73ba2</ra_hash>
 		<url>https://retroachievements.org/game/7336/hashes</url>
+	</game>
+
+	<game name="Franklin the Turtle (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rev 2)" cloneof="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Franklin the Turtle (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rev 2)</description>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rev 2)" region="Spain"/>
+		<rom name="Franklin the Turtle (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rev 2).gba" size="4194304" crc="A0952CD0" md5="fc13f41345df4aba40ffc69402e64704" sha1="ce978dbda60ddbee77657a60cf2102722e645dcf"/>
+		<ra_hash>fc13f41345df4aba40ffc69402e64704</ra_hash>
+		<url>https://retroachievements.org/game/6058/hashes</url>
+	</game>
+	<game name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi)" cloneof="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi)</description>
+		<rom name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi).gba" size="4194304" crc="17C48263" md5="62b84a21cff0c51dbeead301010dc5ef" sha1="9114816441be2173491496c4f2dbbda9def0bf2c"/>
+		<ra_hash>62b84a21cff0c51dbeead301010dc5ef</ra_hash>
+		<url>https://retroachievements.org/game/6058/hashes</url>
+	</game>
+	<game name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)</description>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Europe"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="France"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Germany"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Italy"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Sweden"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Norway"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Denmark"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="Finland"/>
+		<release name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)" region="English"/>
+		<rom name="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1).gba" size="4194304" crc="1A2F7EE6" md5="5c76354506a11fe8883783fa3bd07e62" sha1="5211fb864a60461f7ae20c42e2bf60e08a9f96ba"/>
+		<ra_hash>5c76354506a11fe8883783fa3bd07e62</ra_hash>
+		<url>https://retroachievements.org/game/6058/hashes</url>
+	</game>
+	<game name="Franklin the Turtle (USA) (En,Fr,De,Es,It,Sv,No,Da,Fi)" cloneof="Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Franklin the Turtle (USA) (En,Fr,De,Es,It,Sv,No,Da,Fi)</description>
+		<release name="Franklin the Turtle (USA) (En,Fr,De,Es,It,Sv,No,Da,Fi)" region="USA"/>
+		<rom name="Franklin the Turtle (USA) (En,Fr,De,Es,It,Sv,No,Da,Fi).gba" size="4194304" crc="9BB561A8" md5="e582614d06f941ff491543a721a9acb0" sha1="25f215af94412d1b5a7026fceab1a3b6cd2a9e69"/>
+		<ra_hash>e582614d06f941ff491543a721a9acb0</ra_hash>
+		<url>https://retroachievements.org/game/6058/hashes</url>
 	</game>
 
 	<game name="Frogger Advance - The Great Quest (Europe) (En,Fr,De,Es,It)">
@@ -4974,13 +5084,21 @@
 		<url>https://retroachievements.org/game/7945/hashes</url>
 	</game>
 
-	<game name="Gyakuten Saiban (Japan)">
+	<game name="Gyakuten Saiban (Japan)" cloneof="Gyakuten Saiban (Japan) (Rev 1)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Gyakuten Saiban (Japan)</description>
-		<release name="Gyakuten Saiban (Japan)" region="Japan"/>
 		<rom name="Gyakuten Saiban (Japan).gba" size="8388608" crc="C88F0952" md5="a476526adc63d7e287d905eb7251d120" sha1="15c0e3389709bb275c42e99ed25212d09e49e361"/>
 		<ra_hash>a476526adc63d7e287d905eb7251d120</ra_hash>
+		<url>https://retroachievements.org/game/7760/hashes</url>
+	</game>
+	<game name="Gyakuten Saiban (Japan) (Rev 1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gyakuten Saiban (Japan) (Rev 1)</description>
+		<release name="Gyakuten Saiban (Japan) (Rev 1)" region="Japan"/>
+		<rom name="Gyakuten Saiban (Japan) (Rev 1).gba" size="8388608" crc="A0F4801F" md5="c5780d2cd4873e19434e54595722ed5d" sha1="ea7dabc4f5330c89a341ca38067fb025de73c835"/>
+		<ra_hash>c5780d2cd4873e19434e54595722ed5d</ra_hash>
 		<url>https://retroachievements.org/game/7760/hashes</url>
 	</game>
 
@@ -5993,7 +6111,7 @@
 		<url>https://retroachievements.org/game/580/hashes</url>
 	</game>
 
-	<game name="Legend of Zelda, The - The Minish Cap (European Backport Edition) (v1.0) (Prof. 9)" cloneof="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
+	<game name="Legend of Zelda, The - The Minish Cap (European Backport Edition) (v1.0) (Prof. 9)" cloneof="Legend of Zelda, The - The Minish Cap (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - The Minish Cap (European Backport Edition) (v1.0) (Prof. 9)</description>
@@ -6002,25 +6120,25 @@
 		<ra_hash>626a6f1134455c879dd8a5cbb84b116a</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The - The Minish Cap (USA)" cloneof="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
+	<game name="Legend of Zelda, The - The Minish Cap (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - The Minish Cap (USA)</description>
+		<release name="Legend of Zelda, The - The Minish Cap (USA)" region="USA"/>
 		<rom name="Legend of Zelda, The - The Minish Cap (USA).gba" size="16777216" crc="ABCEBBB1" md5="a104896da0047abe8bee2a6e3f4c7290" sha1="b4bd50e4131b027c334547b4524e2dbbd4227130"/>
 		<ra_hash>a104896da0047abe8bee2a6e3f4c7290</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
+	<game name="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)" cloneof="Legend of Zelda, The - The Minish Cap (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)</description>
-		<release name="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)" region="USA"/>
 		<release name="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)" region="Brazil"/>
 		<rom name="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0).gba" size="16777216" crc="06964B7C" md5="dcd84f2cd26e40cfbc4c332677774473" sha1="6838e0405c1be5d867d84e019d1f131a366b07ad"/>
 		<ra_hash>dcd84f2cd26e40cfbc4c332677774473</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The - The Minish Cap (USA) (Ru)" cloneof="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
+	<game name="Legend of Zelda, The - The Minish Cap (USA) (Ru)" cloneof="Legend of Zelda, The - The Minish Cap (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - The Minish Cap (USA) (Ru)</description>
@@ -6390,6 +6508,25 @@
 		<rom name="Lunar Legend (USA).gba" size="8388608" crc="885266A2" md5="ae5ee35f0aadf386cb6918a2d83f5a3b" sha1="d7109fa4a03d50e24bd9e61446bdeb03b42732ff"/>
 		<ra_hash>ae5ee35f0aadf386cb6918a2d83f5a3b</ra_hash>
 		<url>https://retroachievements.org/game/6834/hashes</url>
+	</game>
+
+	<game name="Madagascar (Europe)" cloneof="Madagascar (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Madagascar (Europe)</description>
+		<release name="Madagascar (Europe)" region="Europe"/>
+		<rom name="Madagascar (Europe).gba" size="8388608" crc="394F2126" md5="11e59f830fec5702011173cac6c9c7d9" sha1="30e85193a92ae6fa4dd1c54ea76d629276789657"/>
+		<ra_hash>11e59f830fec5702011173cac6c9c7d9</ra_hash>
+		<url>https://retroachievements.org/game/7101/hashes</url>
+	</game>
+	<game name="Madagascar (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Madagascar (USA)</description>
+		<release name="Madagascar (USA)" region="USA"/>
+		<rom name="Madagascar (USA).gba" size="8388608" crc="7503F71B" md5="97af9c00a5718832b7e5e46f9e434820" sha1="3f1e8c5ecea68cf812acffa4670f0f30266c5952"/>
+		<ra_hash>97af9c00a5718832b7e5e46f9e434820</ra_hash>
+		<url>https://retroachievements.org/game/7101/hashes</url>
 	</game>
 
 	<game name="Madagascar - Operation Penguin (USA)">
@@ -7299,19 +7436,11 @@
 		<ra_hash>eecc817eaa0ff2184fe7e1c25956d930</ra_hash>
 		<url>https://retroachievements.org/game/514/hashes</url>
 	</game>
-	<game name="Metal Slug Advance (USA) (Ru)" cloneof="Metal Slug Advance (USA)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Metal Slug Advance (USA) (Ru)</description>
-		<release name="Metal Slug Advance (USA) (Ru)" region="Russia"/>
-		<rom name="Metal Slug Advance (USA) (Ru).gba" size="8388608" crc="6D758A97" md5="f5070f5ab5c6e8228f08fa4e4c68d56d" sha1="e0e195ede73791c70b0740d46133cdd0deba0ba0"/>
-		<ra_hash>f5070f5ab5c6e8228f08fa4e4c68d56d</ra_hash>
-		<url>https://retroachievements.org/game/514/hashes</url>
-	</game>
 	<game name="Metal Slug Advance (USA) (Ru) (MagicGame)" cloneof="Metal Slug Advance (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Metal Slug Advance (USA) (Ru) (MagicGame)</description>
+		<release name="Metal Slug Advance (USA) (Ru) (MagicGame)" region="Russia"/>
 		<rom name="Metal Slug Advance (USA) (Ru) (MagicGame).gba" size="8388608" crc="23E12058" md5="7a98d4e8bcdd6fb3d3cda248be382683" sha1="9ac4f6e7a2b3f03ef90d300c9d1f9699e44b5f52"/>
 		<ra_hash>7a98d4e8bcdd6fb3d3cda248be382683</ra_hash>
 		<url>https://retroachievements.org/game/514/hashes</url>
@@ -8397,7 +8526,7 @@
 
 	<game name="PixelPup">
 		<category>Homebrew</category>
-		<source>itchio</source>
+		<source>No-Intro, itchio</source>
 		<description>PixelPup</description>
 		<release name="PixelPup" region="World"/>
 		<rom name="PixelPup.gba" size="12061064" crc="77970C29" md5="78f5cc71299fdcc2815311d2b003454a" sha1="65f8566eb10edb033b86e204ecb28c47c8f5f321"/>
@@ -9146,6 +9275,16 @@
 		<url>https://retroachievements.org/game/28319/hashes</url>
 	</game>
 
+	<game name="Pokemon Emerald - No Damage (v1.0) (Cnat)">
+		<category>Hack</category>
+		<source>No-Intro</source>
+		<description>Pokemon Emerald - No Damage (v1.0) (Cnat)</description>
+		<release name="Pokemon Emerald - No Damage (v1.0) (Cnat)" region="World"/>
+		<rom name="Pokemon Emerald - No Damage (v1.0) (Cnat).gba" size="16777216" crc="92A9CA71" md5="395506b34c2080fea0e445616f093820" sha1="b0318d8583ce9da4fcbbd7b493bd6c856252bdc6"/>
+		<ra_hash>395506b34c2080fea0e445616f093820</ra_hash>
+		<url>https://retroachievements.org/game/45258/hashes</url>
+	</game>
+
 	<game name="Pokemon Emerald - Pit of 100 Trials (v1.8.0 - No Debug) (Archie)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -9164,6 +9303,26 @@
 		<rom name="Pokemon Emerald - Pokemon Lazarus (v2.0) (Nemo622).gba" size="33554432" crc="558AE42F" md5="65581ef54ca858242db11429f469295f" sha1="7dcdc7e280bc4631487e13dd37e6e0cea04adea6"/>
 		<ra_hash>65581ef54ca858242db11429f469295f</ra_hash>
 		<url>https://retroachievements.org/game/34108/hashes</url>
+	</game>
+
+	<game name="Pokemon Emerald - Pokemon Recordkeepers (v1.2.1.1) (Turtleye) (Fix) (Prims)">
+		<category>Hack</category>
+		<source>No-Intro, pokecommunity, RAPatches</source>
+		<description>Pokemon Emerald - Pokemon Recordkeepers (v1.2.1.1) (Turtleye) (Fix) (Prims)</description>
+		<release name="Pokemon Emerald - Pokemon Recordkeepers (v1.2.1.1) (Turtleye) (Fix) (Prims)" region="World"/>
+		<rom name="Pokemon Emerald - Pokemon Recordkeepers (v1.2.1.1) (Turtleye) (Fix) (Prims).gba" size="33554432" crc="B0FABE11" md5="c16e129d51a8f48bfd835d5ae064c32d" sha1="fd69215b687b566833e071b6a2dc1da97050067b"/>
+		<ra_hash>c16e129d51a8f48bfd835d5ae064c32d</ra_hash>
+		<url>https://retroachievements.org/game/37158/hashes</url>
+	</game>
+
+	<game name="Pokemon Emerald - Pokemon Transform (v1.4.2) (phantonomy)">
+		<category>Hack</category>
+		<source>No-Intro, pokecommunity</source>
+		<description>Pokemon Emerald - Pokemon Transform (v1.4.2) (phantonomy)</description>
+		<release name="Pokemon Emerald - Pokemon Transform (v1.4.2) (phantonomy)" region="World"/>
+		<rom name="Pokemon Emerald - Pokemon Transform (v1.4.2) (phantonomy).gba" size="33554432" crc="A70A0A86" md5="a38c57463950f430ee4b89d849d69a22" sha1="2eb705a61f47dcab08b9b389f5256c6fe513f672"/>
+		<ra_hash>a38c57463950f430ee4b89d849d69a22</ra_hash>
+		<url>https://retroachievements.org/game/38113/hashes</url>
 	</game>
 
 	<game name="Pokemon Emerald - Pokescape - A Pokemon Escape Room (v1.0.4) (wiz1989)">
@@ -9332,6 +9491,16 @@
 		<url>https://retroachievements.org/game/2224/hashes</url>
 	</game>
 
+	<game name="Pokemon FireRed - Hardcore Nuzlocke (v1.3) (Cnat)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Pokemon FireRed - Hardcore Nuzlocke (v1.3) (Cnat)</description>
+		<release name="Pokemon FireRed - Hardcore Nuzlocke (v1.3) (Cnat)" region="World"/>
+		<rom name="Pokemon FireRed - Hardcore Nuzlocke (v1.3) (Cnat).gba" size="16777216" crc="60268CB7" md5="1bc11786a91cd4e801a0aeeffb679272" sha1="5751a1c54feead18fc625ae665cdcec749d0df68"/>
+		<ra_hash>1bc11786a91cd4e801a0aeeffb679272</ra_hash>
+		<url>https://retroachievements.org/game/45049/hashes</url>
+	</game>
+
 	<game name="Pokemon FireRed - Liquid Crystal Version (Linkandzelda,Zeikku)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -9393,7 +9562,7 @@
 	</game>
 	<game name="Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser)" cloneof="Pokemon FireRed - Pokemon Elysium (Part A) (v2.5) (BlackKaiser)">
 		<category>Hack</category>
-		<source>Unknown</source>
+		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser)</description>
 		<rom name="Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser).gba" size="16777216" crc="A4A76614" md5="fdec9ab03f8c165872ad22ba2277fce2" sha1="71bf40178a1f5c69dc1c22099623434ba1e74318"/>
 		<ra_hash>fdec9ab03f8c165872ad22ba2277fce2</ra_hash>
@@ -9577,12 +9746,12 @@
 		<url>https://retroachievements.org/game/17887/hashes</url>
 	</game>
 
-	<game name="Pokemon Unbound (Subset - Professor Oak Challenge)">
-		<category>Subset</category>
+	<game name="Pokemon Unbound (Specialty Subset - Professor Oak Challenge)">
+		<category>Specialty Subset</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pokemon Unbound (Subset - Professor Oak Challenge)</description>
-		<release name="Pokemon Unbound (Subset - Professor Oak Challenge)" region="World"/>
-		<rom name="Pokemon Unbound (Subset - Professor Oak Challenge).gba" size="33554432" crc="D8900587" md5="ba7c443cf7da00e1bbf7d3ffce305dcf" sha1="3a003104a9c467d5438547ff54366bc1991b43a6"/>
+		<description>Pokemon Unbound (Specialty Subset - Professor Oak Challenge)</description>
+		<release name="Pokemon Unbound (Specialty Subset - Professor Oak Challenge)" region="World"/>
+		<rom name="Pokemon Unbound (Specialty Subset - Professor Oak Challenge).gba" size="33554432" crc="D8900587" md5="ba7c443cf7da00e1bbf7d3ffce305dcf" sha1="3a003104a9c467d5438547ff54366bc1991b43a6"/>
 		<ra_hash>ba7c443cf7da00e1bbf7d3ffce305dcf</ra_hash>
 		<url>https://retroachievements.org/game/24224/hashes</url>
 	</game>
@@ -9753,6 +9922,30 @@
 		<rom name="Quake (USA) (Proto).gba" size="33554432" crc="10E16DD4" md5="b10afb07357cb31ac7c77d431894ea61" sha1="91da59c27f06beb7d5ee1531300a0d1b7e4bfde2"/>
 		<ra_hash>b10afb07357cb31ac7c77d431894ea61</ra_hash>
 		<url>https://retroachievements.org/game/19894/hashes</url>
+	</game>
+
+	<game name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" cloneof="Racing Gears Advance (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Racing Gears Advance (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Racing Gears Advance (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Racing Gears Advance (Europe) (En,Fr,De,Es,It).gba" size="8388608" crc="49A88E52" md5="072f378e3ae2d271f384b886be067031" sha1="e5d3abaa47a3527cf2ec148d724ad9ac8ed6f827"/>
+		<ra_hash>072f378e3ae2d271f384b886be067031</ra_hash>
+		<url>https://retroachievements.org/game/4968/hashes</url>
+	</game>
+	<game name="Racing Gears Advance (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Racing Gears Advance (USA)</description>
+		<release name="Racing Gears Advance (USA)" region="USA"/>
+		<rom name="Racing Gears Advance (USA).gba" size="8388608" crc="BF648E5C" md5="1dac1484f1d66158b1cfae3da7c79af9" sha1="3f053865f9a687a75927172cd281390b2560201c"/>
+		<ra_hash>1dac1484f1d66158b1cfae3da7c79af9</ra_hash>
+		<url>https://retroachievements.org/game/4968/hashes</url>
 	</game>
 
 	<game name="Radicorn (World) (Proto) (Aftermarket) (Unl)">
@@ -10037,6 +10230,22 @@
 		<rom name="Robopon 2 - Cross Version (USA).gba" size="8388608" crc="68D3023A" md5="22a4e57b85f7413c1973d4bd5a19d5a3" sha1="85e0d6d154faae65cf70c5ad513c9267fca8799d"/>
 		<ra_hash>22a4e57b85f7413c1973d4bd5a19d5a3</ra_hash>
 		<url>https://retroachievements.org/game/8398/hashes</url>
+	</game>
+
+	<game name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="Europe"/>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="France"/>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="Germany"/>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="Italy"/>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="Spain"/>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="Netherlands"/>
+		<release name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)" region="English"/>
+		<rom name="Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl).gba" size="4194304" crc="5EE9D6C5" md5="a4da40efe56a8ca4190b4f8f6b7b4f60" sha1="d9484e947d41d03dd3a5fe447872304b04106626"/>
+		<ra_hash>a4da40efe56a8ca4190b4f8f6b7b4f60</ra_hash>
+		<url>https://retroachievements.org/game/5285/hashes</url>
 	</game>
 
 	<game name="Robotech - The Macross Saga (USA, Europe) (En,Fr,De,Es,It,Nl)">
@@ -11292,6 +11501,16 @@
 		<url>https://retroachievements.org/game/8206/hashes</url>
 	</game>
 
+	<game name="spindown_jam">
+		<category>Homebrew</category>
+		<source>Unknown</source>
+		<description>spindown_jam</description>
+		<release name="spindown_jam" region="World"/>
+		<rom name="spindown_jam.gba" size="60604" crc="B3D30187" md5="75738fa28ba4e47b35b4437f0ebd5856" sha1="a083e06f68317843a6affe4c4f68cf3ae1fd7b78"/>
+		<ra_hash>75738fa28ba4e47b35b4437f0ebd5856</ra_hash>
+		<url>https://retroachievements.org/game/49583/hashes</url>
+	</game>
+
 	<game name="SpongeBob SquarePants - Battle for Bikini Bottom (Europe) (En,Fr,De)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -11659,6 +11878,16 @@
 		<rom name="Sudoku Micro (World) (Aftermarket) (Unl).gba" size="1590116" crc="B88795AC" md5="f8931a1a9a842de8e11e39223350af60" sha1="d15a759a6673f8b6ffe7ec95c170bbc7e85ee07b"/>
 		<ra_hash>f8931a1a9a842de8e11e39223350af60</ra_hash>
 		<url>https://retroachievements.org/game/14466/hashes</url>
+	</game>
+
+	<game name="suika-cart">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>suika-cart</description>
+		<release name="suika-cart" region="World"/>
+		<rom name="suika-cart.gba" size="65536" crc="F64DE0F8" md5="ec2d1418fb94e9566af9c7d61f11ffe4" sha1="5cba856e07944697e21882ebe932ccb74a8e8c30"/>
+		<ra_hash>ec2d1418fb94e9566af9c7d61f11ffe4</ra_hash>
+		<url>https://retroachievements.org/game/46643/hashes</url>
 	</game>
 
 	<game name="Summon Night - Swordcraft Story (USA)">
@@ -12404,6 +12633,20 @@
 		<rom name="Tweety no Hearty Party (Japan).gba" size="4194304" crc="D38672BF" md5="0ea86808a1e0201968357e8b9bf282e8" sha1="0d657ea9f3ba15968659dddb61c223d004c02dec"/>
 		<ra_hash>0ea86808a1e0201968357e8b9bf282e8</ra_hash>
 		<url>https://retroachievements.org/game/9051/hashes</url>
+	</game>
+
+	<game name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)</description>
+		<release name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)" region="USA"/>
+		<release name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)" region="Europe"/>
+		<release name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)" region="France"/>
+		<release name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)" region="Germany"/>
+		<release name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De)" region="English"/>
+		<rom name="Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De).gba" size="8388608" crc="108C3535" md5="56424a475e1171e608fdaaf3883c3cf9" sha1="84267ce3d86100688048a8d4f166fa1b2d50e6d5"/>
+		<ra_hash>56424a475e1171e608fdaaf3883c3cf9</ra_hash>
+		<url>https://retroachievements.org/game/9098/hashes</url>
 	</game>
 
 	<game name="Ty the Tasmanian Tiger 3 - Night of the Quinkan (USA)">

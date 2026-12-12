@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Atari 2600</name>
 		<description>Atari 2600</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/25-atari-2600/games</url>
-		<titlecount>207</titlecount>
-		<hashcount>221</hashcount>
+		<titlecount>212</titlecount>
+		<hashcount>226</hashcount>
 	</header>
 
 	<game name="3-D Tic-Tac-Toe (Europe)" cloneof="3-D Tic-Tac-Toe (USA)">
@@ -342,6 +342,16 @@
 		<url>https://retroachievements.org/game/16937/hashes</url>
 	</game>
 
+	<game name="Bobby Is Going Home (Europe)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Bobby Is Going Home (Europe)</description>
+		<release name="Bobby Is Going Home (Europe)" region="Europe"/>
+		<rom name="Bobby Is Going Home (Europe).a26" size="4096" crc="F061E27F" md5="2823364702595feea24a3fbee138a243" sha1="50e26688fdd3eadcfa83240616267a8f60216c25"/>
+		<ra_hash>2823364702595feea24a3fbee138a243</ra_hash>
+		<url>https://retroachievements.org/game/27942/hashes</url>
+	</game>
+
 	<game name="Bowling (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -405,7 +415,7 @@
 
 	<game name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)">
 		<category>Homebrew</category>
-		<source>Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)</description>
 		<release name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)" region="USA"/>
 		<rom name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella).a26" size="32768" crc="7F177E4C" md5="e60ddaf73ee51ecba7dd22219faede50" sha1="5988b25bc64f2c9791c85982acae546c3af29c37"/>
@@ -1485,7 +1495,7 @@
 
 	<game name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)">
 		<category>Homebrew</category>
-		<source>Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)</description>
 		<release name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)" region="USA"/>
 		<rom name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry).a26" size="32768" crc="560DAC0C" md5="104468e44898b8e9fa4a1500fde8d4cb" sha1="58aa6bba1d0d26c1287135fc9237b684a984b6be"/>
@@ -1708,6 +1718,16 @@
 		<url>https://retroachievements.org/game/26387/hashes</url>
 	</game>
 
+	<game name="Slot Machine _ Slots (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Slot Machine _ Slots (USA)</description>
+		<release name="Slot Machine _ Slots (USA)" region="USA"/>
+		<rom name="Slot Machine _ Slots (USA).a26" size="2048" crc="CB378D95" md5="f90b5da189f24d7e1a2117d8c8abc952" sha1="7239d1c64f3dfc2a1613be325cce13803dd2baa5"/>
+		<ra_hash>f90b5da189f24d7e1a2117d8c8abc952</ra_hash>
+		<url>https://retroachievements.org/game/13333/hashes</url>
+	</game>
+
 	<game name="Smurf - Rescue in Gargamel's Castle (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -1756,6 +1776,16 @@
 		<rom name="Snow White and the Seven Dwarfs (USA) (Proto).a26" size="8192" crc="38598A9A" md5="75ee371ccfc4f43e7d9b8f24e1266b55" sha1="5c968c6dc0db6564f4ea83a543c0bd7c3efd1032"/>
 		<ra_hash>75ee371ccfc4f43e7d9b8f24e1266b55</ra_hash>
 		<url>https://retroachievements.org/game/18506/hashes</url>
+	</game>
+
+	<game name="Solar Fox (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Solar Fox (USA)</description>
+		<release name="Solar Fox (USA)" region="USA"/>
+		<rom name="Solar Fox (USA).a26" size="8192" crc="D2CA6CE8" md5="947317a89af38a49c4864d6bdd6a91fb" sha1="09ea74f14db8d21ea785d0c8209ed670e4ce88be"/>
+		<ra_hash>947317a89af38a49c4864d6bdd6a91fb</ra_hash>
+		<url>https://retroachievements.org/game/13215/hashes</url>
 	</game>
 
 	<game name="Sorcerer's Apprentice (USA)">
@@ -1816,6 +1846,16 @@
 		<rom name="SpongeBob PixelPants (NTSC) (v2006) (Aftermarket) (Chris Read).a26" size="4096" crc="1089EF09" md5="76b970b1497e9ec92ee9209895f4d682" sha1="1219b121472e233eb9c704c45b5fdaf455a4de23"/>
 		<ra_hash>76b970b1497e9ec92ee9209895f4d682</ra_hash>
 		<url>https://retroachievements.org/game/38059/hashes</url>
+	</game>
+
+	<game name="Sprint Master (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Sprint Master (USA)</description>
+		<release name="Sprint Master (USA)" region="USA"/>
+		<rom name="Sprint Master (USA).a26" size="16384" crc="C495904E" md5="5a8afe5422abbfb0a342fb15afd7415f" sha1="c0e29b86fc1cc41a1c8afa37572c3c5698ae70b2"/>
+		<ra_hash>5a8afe5422abbfb0a342fb15afd7415f</ra_hash>
+		<url>https://retroachievements.org/game/13683/hashes</url>
 	</game>
 
 	<game name="Spy Hunter (USA)">
@@ -1955,6 +1995,16 @@
 		<rom name="SwordQuest - WaterWorld (USA).a26" size="8192" crc="CA7B4685" md5="bc5389839857612cfabeb810ba7effdc" sha1="569fcb67ca1674b48e2f3a2e7af7077a374402de"/>
 		<ra_hash>bc5389839857612cfabeb810ba7effdc</ra_hash>
 		<url>https://retroachievements.org/game/24165/hashes</url>
+	</game>
+
+	<game name="Tapeworm (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Tapeworm (USA)</description>
+		<release name="Tapeworm (USA)" region="USA"/>
+		<rom name="Tapeworm (USA).a26" size="4096" crc="D63474B3" md5="de3d0e37729d85afcb25a8d052a6e236" sha1="ee8bc1710a67c33e9f95bb05cc3d8f841093fde2"/>
+		<ra_hash>de3d0e37729d85afcb25a8d052a6e236</ra_hash>
+		<url>https://retroachievements.org/game/38658/hashes</url>
 	</game>
 
 	<game name="Tapper (USA)">
@@ -2206,7 +2256,7 @@
 
 	<game name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry)">
 		<category>Homebrew</category>
-		<source>Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry)</description>
 		<release name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry)" region="USA"/>
 		<rom name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry).a26" size="65536" crc="D57D3189" md5="457b03cd48ff6d895795ef043c6b0f1e" sha1="cbe88e316b471a6476f284df8634d5b646b4bdc5"/>

@@ -5,12 +5,12 @@
 		<name>RA - Mattel Intellivision</name>
 		<description>Mattel Intellivision</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/45-intellivision/games</url>
-		<titlecount>43</titlecount>
-		<hashcount>43</hashcount>
+		<titlecount>45</titlecount>
+		<hashcount>46</hashcount>
 	</header>
 
 	<game name="Homebrew/4-Tris (World) (Aftermarket) (Unl)">
@@ -85,12 +85,20 @@
 		<url>https://retroachievements.org/game/17859/hashes</url>
 	</game>
 
-	<game name="Retail/Buzz Bombers (USA, Europe)">
+	<game name="Retail/Buzz Bombers/Buzz Bombers (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Buzz Bombers (USA, Europe)</description>
 		<rom name="Buzz Bombers (USA, Europe).int" size="16384" crc="FA492BBD" md5="0032f034ed1d761d1f0dff79115fec78" sha1="a0ef9a23976de6ee88c1f970a6585ded2a2b8c04"/>
 		<ra_hash>0032f034ed1d761d1f0dff79115fec78</ra_hash>
+		<url>https://retroachievements.org/game/10686/hashes</url>
+	</game>
+	<game name="Retail/Buzz Bombers/Buzz Bombers (USA, Europe) (Intellivision Lives!)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Buzz Bombers (USA, Europe) (Intellivision Lives!)</description>
+		<rom name="Buzz Bombers (USA, Europe) (Intellivision Lives!).int" size="16384" crc="2A1E0C1C" md5="2b928547d16f0ebc08e7b310e170d000" sha1="b36e5416ad5712942f766030e8a04aa307bf056f"/>
+		<ra_hash>2b928547d16f0ebc08e7b310e170d000</ra_hash>
 		<url>https://retroachievements.org/game/10686/hashes</url>
 	</game>
 
@@ -319,6 +327,15 @@
 		<url>https://retroachievements.org/game/6751/hashes</url>
 	</game>
 
+	<game name="Retail/Reversi (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Reversi (USA, Europe)</description>
+		<rom name="Reversi (USA, Europe).int" size="8192" crc="C7BB1B0E" md5="61d8dd664d255dfca43f8b40802d76ae" sha1="3eea6f5c02942eb3ac96967e3b667911459d09f8"/>
+		<ra_hash>61d8dd664d255dfca43f8b40802d76ae</ra_hash>
+		<url>https://retroachievements.org/game/25292/hashes</url>
+	</game>
+
 	<game name="Retail/Shark! Shark! (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
@@ -380,6 +397,15 @@
 		<rom name="Triple Action (World).int" size="8192" crc="1AC989E2" md5="df8bf33772ee8a983ee67687a53a0d4a" sha1="6c1011b98ac76653632fd13e93466802f7d4dea9"/>
 		<ra_hash>df8bf33772ee8a983ee67687a53a0d4a</ra_hash>
 		<url>https://retroachievements.org/game/17574/hashes</url>
+	</game>
+
+	<game name="Retail/TRON Deadly Discs (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>TRON Deadly Discs (USA, Europe)</description>
+		<rom name="TRON Deadly Discs (USA, Europe).int" size="8192" crc="CA447BBD" md5="a0ae3c350acb9b9bc51128011483d4be" sha1="a84392c29a69a7bff5f1b521a0e836622405180a"/>
+		<ra_hash>a0ae3c350acb9b9bc51128011483d4be</ra_hash>
+		<url>https://retroachievements.org/game/31707/hashes</url>
 	</game>
 
 	<game name="Retail/Tropical Trouble (USA, Europe)">

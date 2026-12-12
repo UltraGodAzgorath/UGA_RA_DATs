@@ -5,12 +5,12 @@
 		<name>RA - Amstrad CPC</name>
 		<description>Amstrad CPC</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/37-amstrad-cpc/games</url>
-		<titlecount>128</titlecount>
-		<hashcount>138</hashcount>
+		<titlecount>131</titlecount>
+		<hashcount>141</hashcount>
 	</header>
 
 	<game name="Retail/3D Grand Prix (1985) (Amsoft)">
@@ -31,7 +31,7 @@
 		<url>https://retroachievements.org/game/19473/hashes</url>
 	</game>
 
-	<game name="Retail/The Abbey of Crime/Abadia del Crimen, La (1988) (Opera Soft) (es)">
+	<game name="Retail/Abadia del Crimen, La/Abadia del Crimen, La (1988) (Opera Soft) (es)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Abadia del Crimen, La (1988) (Opera Soft) (es)</description>
@@ -39,7 +39,7 @@
 		<ra_hash>225a3dd222616907ba2e7059d1efd6b8</ra_hash>
 		<url>https://retroachievements.org/game/9611/hashes</url>
 	</game>
-	<game name="Retail/The Abbey of Crime/Abbey of Crime, The (1987) (Opera Soft) (En)">
+	<game name="Retail/Abadia del Crimen, La/Abbey of Crime, The (1987) (Opera Soft) (En)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Abbey of Crime, The (1987) (Opera Soft) (En)</description>
@@ -47,7 +47,7 @@
 		<ra_hash>e5eb771fbdc275ad2bcc219845bf7055</ra_hash>
 		<url>https://retroachievements.org/game/9611/hashes</url>
 	</game>
-	<game name="Retail/The Abbey of Crime/Abbey Of Crime, The (1988) (Opera Soft) (Hack)">
+	<game name="Retail/Abadia del Crimen, La/Abbey Of Crime, The (1988) (Opera Soft) (Hack)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Abbey Of Crime, The (1988) (Opera Soft) (Hack)</description>
@@ -56,7 +56,7 @@
 		<url>https://retroachievements.org/game/9611/hashes</url>
 	</game>
 
-	<game name="Homebrew/The Abduction of Oscar Z/Abduction of Oszar Z, The (UK) (2020) (CPCRetroDev 2017) (Dreamin'bits)">
+	<game name="Homebrew/Abduction of Oszar Z, The/Abduction of Oszar Z, The (UK) (2020) (CPCRetroDev 2017) (Dreamin'bits)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Abduction of Oszar Z, The (UK) (2020) (CPCRetroDev 2017) (Dreamin'bits)</description>
@@ -64,7 +64,7 @@
 		<ra_hash>872679c033a45500fffda573fa3a5d4f</ra_hash>
 		<url>https://retroachievements.org/game/14040/hashes</url>
 	</game>
-	<game name="Homebrew/The Abduction of Oscar Z/Abduction of Oszar Z, The (UK) (2020) (Dreamin' Bits)">
+	<game name="Homebrew/Abduction of Oszar Z, The/Abduction of Oszar Z, The (UK) (2020) (Dreamin' Bits)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Abduction of Oszar Z, The (UK) (2020) (Dreamin' Bits)</description>
@@ -247,6 +247,23 @@
 		<rom name="Bubble Bobble 2 (1988) (Saturn-Soft) (Hack) (cr).dsk" size="194816" crc="DC214555" md5="f6c4f54d9dbdc957ca7f24b69d8cf7c4" sha1="d390ab65c7d50dbf74fe4f9111662174627d5292"/>
 		<ra_hash>f6c4f54d9dbdc957ca7f24b69d8cf7c4</ra_hash>
 		<url>https://retroachievements.org/game/18818/hashes</url>
+	</game>
+
+	<game name="Retail/Camelot Warriors/Camelot Warriors (1986) (Dinamic Software) (es) (cr)">
+		<category></category>
+		<source>CleanCPC</source>
+		<description>Camelot Warriors (1986) (Dinamic Software) (es) (cr)</description>
+		<rom name="Camelot Warriors (1986) (Dinamic Software) (es) (cr).dsk" size="204544" crc="2669032B" md5="c74b904abf42e1359815633f090e5237" sha1="d2b5135e922375c504616d0a4d7dd03ac9e5f9c7"/>
+		<ra_hash>c74b904abf42e1359815633f090e5237</ra_hash>
+		<url>https://retroachievements.org/game/35045/hashes</url>
+	</game>
+	<game name="Retail/Camelot Warriors/Camelot Warriors (1987) (Dinamic Software)">
+		<category></category>
+		<source>CleanCPC</source>
+		<description>Camelot Warriors (1987) (Dinamic Software)</description>
+		<rom name="Camelot Warriors (1987) (Dinamic Software).dsk" size="218368" crc="4F3022BC" md5="36471213bff0b3411267d62bfb2e3ded" sha1="172f5d4ec39a945ab22f48ec92fc8a94b76d8d50"/>
+		<ra_hash>36471213bff0b3411267d62bfb2e3ded</ra_hash>
+		<url>https://retroachievements.org/game/35045/hashes</url>
 	</game>
 
 	<game name="Retail/Cauldron (1985) (Palace Software)">
@@ -453,7 +470,7 @@
 		<url>https://retroachievements.org/game/9561/hashes</url>
 	</game>
 
-	<game name="Retail/HeroQuest/Hero Quest (1991) (Gremlin Graphics Software) (Cursor Speed Patch) (v1.0) (Bartis1989)">
+	<game name="Retail/Hero Quest/Hero Quest (1991) (Gremlin Graphics Software) (Cursor Speed Patch) (v1.0) (Bartis1989)">
 		<category></category>
 		<source>CleanCPC, RAPatches</source>
 		<description>Hero Quest (1991) (Gremlin Graphics Software) (Cursor Speed Patch) (v1.0) (Bartis1989)</description>
@@ -461,7 +478,7 @@
 		<ra_hash>adc4842354b0e4a0baf4be78a708e2d7</ra_hash>
 		<url>https://retroachievements.org/game/9507/hashes</url>
 	</game>
-	<game name="Retail/HeroQuest/Hero Quest (1991) (Gremlin Graphics Software)">
+	<game name="Retail/Hero Quest/Hero Quest (1991) (Gremlin Graphics Software)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Hero Quest (1991) (Gremlin Graphics Software)</description>
@@ -469,7 +486,7 @@
 		<ra_hash>2bec802cafd431812cbe1fe337a4bf92</ra_hash>
 		<url>https://retroachievements.org/game/9507/hashes</url>
 	</game>
-	<game name="Retail/HeroQuest/Hero Quest - Return of the Witchlord (1991) (Gremlin Graphics Software) (Cursor Speed Patch) (v1.0) (Bartis1989)">
+	<game name="Retail/Hero Quest/Hero Quest - Return of the Witchlord (1991) (Gremlin Graphics Software) (Cursor Speed Patch) (v1.0) (Bartis1989)">
 		<category></category>
 		<source>CleanCPC, RAPatches</source>
 		<description>Hero Quest - Return of the Witchlord (1991) (Gremlin Graphics Software) (Cursor Speed Patch) (v1.0) (Bartis1989)</description>
@@ -477,7 +494,7 @@
 		<ra_hash>e9a98a2324b20b4dfe673e5579adcfa1</ra_hash>
 		<url>https://retroachievements.org/game/9507/hashes</url>
 	</game>
-	<game name="Retail/HeroQuest/Hero Quest - Return of the Witchlord (1991) (Gremlin Graphics Software)">
+	<game name="Retail/Hero Quest/Hero Quest - Return of the Witchlord (1991) (Gremlin Graphics Software)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Hero Quest - Return of the Witchlord (1991) (Gremlin Graphics Software)</description>
@@ -564,7 +581,7 @@
 		<url>https://retroachievements.org/game/19410/hashes</url>
 	</game>
 
-	<game name="Retail/Roland in the Caves - La Pulga/La Pulga (1984) (Indescomp) (cr)">
+	<game name="Retail/Roland in the Caves/La Pulga (1984) (Indescomp) (cr)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>La Pulga (1984) (Indescomp) (cr)</description>
@@ -572,7 +589,7 @@
 		<ra_hash>d7943c7196516dba0c1000366d6df64c</ra_hash>
 		<url>https://retroachievements.org/game/9659/hashes</url>
 	</game>
-	<game name="Retail/Roland in the Caves - La Pulga/Roland in the Caves (1984) (Indescomp)">
+	<game name="Retail/La Pulga/Roland in the Caves (1984) (Indescomp)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Roland in the Caves (1984) (Indescomp)</description>
@@ -616,7 +633,7 @@
 		<url>https://retroachievements.org/game/19698/hashes</url>
 	</game>
 
-	<game name="Retail/Mercenary - Compendium Edition/Mercenary (1987) (Novagen Software)">
+	<game name="Retail/Mercenary/Mercenary (1987) (Novagen Software)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Mercenary (1987) (Novagen Software)</description>
@@ -624,7 +641,7 @@
 		<ra_hash>1f5905a036f3e8526cd5b1fc5be95857</ra_hash>
 		<url>https://retroachievements.org/game/37364/hashes</url>
 	</game>
-	<game name="Retail/Mercenary - Compendium Edition/Mercenary (1987) (Novagen Software) (de)">
+	<game name="Retail/Mercenary/Mercenary (1987) (Novagen Software) (de)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Mercenary (1987) (Novagen Software) (de)</description>
@@ -632,7 +649,7 @@
 		<ra_hash>0c880e174f0d07d74eca8d715b2850d2</ra_hash>
 		<url>https://retroachievements.org/game/37364/hashes</url>
 	</game>
-	<game name="Retail/Mercenary - Compendium Edition/Mercenary (1987) (Novagen Software) (Save Disk)">
+	<game name="Retail/Mercenary/Mercenary (1987) (Novagen Software) (Save Disk)">
 		<category></category>
 		<source>RAPatches</source>
 		<description>Mercenary (1987) (Novagen Software) (Save Disk)</description>
@@ -752,7 +769,7 @@
 		<ra_hash>de9bc6484cbd37507943bb10e93a7b30</ra_hash>
 		<url>https://retroachievements.org/game/10804/hashes</url>
 	</game>
-	<game name="Retail/Prince of Persia/Prince of Persia (1990) (Broderbund Software)">
+	<game name="Retail/Prince Of Persia/Prince of Persia (1990) (Broderbund Software)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Prince of Persia (1990) (Broderbund Software)</description>
@@ -760,7 +777,7 @@
 		<ra_hash>21287e6cab5dcf6169990ea47255880b</ra_hash>
 		<url>https://retroachievements.org/game/10804/hashes</url>
 	</game>
-	<game name="Retail/Prince of Persia/Prince of Persia (1990) (Broderbund Software) (Alt)">
+	<game name="Retail/Prince Of Persia/Prince of Persia (1990) (Broderbund Software) (Alt)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Prince of Persia (1990) (Broderbund Software) (Alt)</description>
@@ -820,7 +837,7 @@
 		<url>https://retroachievements.org/game/9416/hashes</url>
 	</game>
 
-	<game name="Retail/Rick Dangerous 2/Rick Dangerous 2 (1990) (Core Design) (En)">
+	<game name="Retail/Rick Dangerous II/Rick Dangerous 2 (1990) (Core Design) (En)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Rick Dangerous 2 (1990) (Core Design) (En)</description>
@@ -845,7 +862,7 @@
 		<url>https://retroachievements.org/game/9573/hashes</url>
 	</game>
 
-	<game name="Retail/RoboCop/Robocop (1988) (Ocean)">
+	<game name="Retail/Robocop/Robocop (1988) (Ocean)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Robocop (1988) (Ocean)</description>
@@ -853,7 +870,7 @@
 		<ra_hash>2a08cb3405e542b57426af08c97f188e</ra_hash>
 		<url>https://retroachievements.org/game/9665/hashes</url>
 	</game>
-	<game name="Retail/RoboCop/Robocop (1989) (Ocean Software)">
+	<game name="Retail/Robocop/Robocop (1989) (Ocean Software)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Robocop (1989) (Ocean Software)</description>
@@ -883,7 +900,7 @@
 		<url>https://retroachievements.org/game/29613/hashes</url>
 	</game>
 
-	<game name="Homebrew/The Shadows of Sergoth/Shadows of Sergoth, The (2018) (Chris94, Kukulcan) (En,Fr,Es)">
+	<game name="Homebrew/Shadows Of Sergoth, The/Shadows of Sergoth, The (2018) (Chris94, Kukulcan) (En,Fr,Es)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Shadows of Sergoth, The (2018) (Chris94, Kukulcan) (En,Fr,Es)</description>
@@ -894,7 +911,7 @@
 		<ra_hash>8f3ca7c3abc050054743ba0609b56ba7</ra_hash>
 		<url>https://retroachievements.org/game/7072/hashes</url>
 	</game>
-	<game name="Homebrew/The Shadows of Sergoth/Shadows Of Sergoth, The (2018) (PD) (M3) (v1.0)">
+	<game name="Homebrew/Shadows of Sergoth, The/Shadows Of Sergoth, The (2018) (PD) (M3) (v1.0)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Shadows Of Sergoth, The (2018) (PD) (M3) (v1.0)</description>
@@ -933,7 +950,7 @@
 		<url>https://retroachievements.org/game/8137/hashes</url>
 	</game>
 
-	<game name="Retail/SimCity/Sim City (1989) (Infogrames) (Side A)">
+	<game name="Retail/Sim City/Sim City (1989) (Infogrames) (Side A)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Sim City (1989) (Infogrames) (Side A)</description>
@@ -941,7 +958,7 @@
 		<ra_hash>7496e4efc8207b10eb81f1ca7a015874</ra_hash>
 		<url>https://retroachievements.org/game/10909/hashes</url>
 	</game>
-	<game name="Retail/SimCity/Sim City (1990) (Infogrames) (Newschool Cracking)">
+	<game name="Retail/Sim City/Sim City (1990) (Infogrames) (Newschool Cracking)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Sim City (1990) (Infogrames) (Newschool Cracking)</description>
@@ -995,19 +1012,19 @@
 		<url>https://retroachievements.org/game/7296/hashes</url>
 	</game>
 
+	<game name="Homebrew/Subtera Puzlo/Subtera Puzlo (2013) (Egotrip) (En)">
+		<category></category>
+		<source>Lost Level Archive</source>
+		<description>Subtera Puzlo (2013) (Egotrip) (En)</description>
+		<rom name="Subtera Puzlo (2013) (Egotrip) (En).dsk" size="194816" crc="0FDB63D8" md5="a1023b21440ef142d359ba5e42e221db" sha1="8737ce1bf6e0dd57551a788d61e79a4379a21ea2"/>
+		<ra_hash>a1023b21440ef142d359ba5e42e221db</ra_hash>
+		<url>https://retroachievements.org/game/10809/hashes</url>
+	</game>
 	<game name="Homebrew/Subtera Puzlo/Subtera Puzlo (2013) (Egotrip, Redbox)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Subtera Puzlo (2013) (Egotrip, Redbox)</description>
-		<rom name="Subtera Puzlo (2013) (Egotrip, Redbox).dsk" size="194816" crc="0FDB63D8" md5="a1023b21440ef142d359ba5e42e221db" sha1="8737ce1bf6e0dd57551a788d61e79a4379a21ea2"/>
-		<ra_hash>a1023b21440ef142d359ba5e42e221db</ra_hash>
-		<url>https://retroachievements.org/game/10809/hashes</url>
-	</game>
-	<game name="Homebrew/Subtera Puzlo/Subtera Puzlo (2013) (Egotrip, Redbox) (Alt)">
-		<category></category>
-		<source>CleanCPC</source>
-		<description>Subtera Puzlo (2013) (Egotrip, Redbox) (Alt)</description>
-		<rom name="Subtera Puzlo (2013) (Egotrip, Redbox) (Alt).dsk" size="194816" crc="C1754E9E" md5="e7f6fe00394ceeb3e72b9f6df1a39195" sha1="b34d8bda57e4d0cb559b79c1d0569aa746838f19"/>
+		<rom name="Subtera Puzlo (2013) (Egotrip, Redbox).dsk" size="194816" crc="C1754E9E" md5="e7f6fe00394ceeb3e72b9f6df1a39195" sha1="b34d8bda57e4d0cb559b79c1d0569aa746838f19"/>
 		<ra_hash>e7f6fe00394ceeb3e72b9f6df1a39195</ra_hash>
 		<url>https://retroachievements.org/game/10809/hashes</url>
 	</game>
@@ -1077,7 +1094,15 @@
 		<url>https://retroachievements.org/game/19857/hashes</url>
 	</game>
 
-	<game name="Retail/Thrust (1986) (Firebird) (v7-86) (cr)">
+	<game name="Retail/Thrust/Thrust (1986) (Firebird Software)">
+		<category></category>
+		<source>TOSEC</source>
+		<description>Thrust (1986) (Firebird Software)</description>
+		<rom name="Thrust (1986) (Firebird Software).dsk" size="194816" crc="D344A86D" md5="8e77a401d7e7c85b344f270463841039" sha1="c6d113bd78b6180833f248a3220e4b94f76d7c9b"/>
+		<ra_hash>8e77a401d7e7c85b344f270463841039</ra_hash>
+		<url>https://retroachievements.org/game/37380/hashes</url>
+	</game>
+	<game name="Retail/Thrust/Thrust (1986) (Firebird) (v7-86) (cr)">
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Thrust (1986) (Firebird) (v7-86) (cr)</description>
@@ -1104,7 +1129,7 @@
 		<url>https://retroachievements.org/game/27957/hashes</url>
 	</game>
 
-	<game name="Retail/Wonder Boy/Wonder Boy (1987) (Activision) (En) (Alt)">
+	<game name="Retail/Wonderboy/Wonder Boy (1987) (Activision) (En) (Alt)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Wonder Boy (1987) (Activision) (En) (Alt)</description>

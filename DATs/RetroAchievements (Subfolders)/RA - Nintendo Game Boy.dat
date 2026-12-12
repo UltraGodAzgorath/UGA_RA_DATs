@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Game Boy</name>
 		<description>Nintendo Game Boy</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/4-game-boy/games</url>
-		<titlecount>754</titlecount>
-		<hashcount>754</hashcount>
+		<titlecount>769</titlecount>
+		<hashcount>769</hashcount>
 	</header>
 
 	<game name="Homebrew/204863 - A P.T. Silent Hills Demake (World) (Aftermarket) (GB Studio) (Jonshaw01)">
@@ -121,7 +121,7 @@
 		<url>https://retroachievements.org/game/4063/hashes</url>
 	</game>
 
-	<game name="Retail/The Adventures of Star Saver/Adventures of Star Saver, The (USA, Europe)">
+	<game name="Retail/Adventures of Star Saver, The/Adventures of Star Saver, The (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Adventures of Star Saver, The (USA, Europe)</description>
@@ -129,7 +129,7 @@
 		<ra_hash>91ecec5f8d06f18724bd1462b53c4b3d</ra_hash>
 		<url>https://retroachievements.org/game/3622/hashes</url>
 	</game>
-	<game name="Retail/The Adventures of Star Saver/Rubble Saver (Japan)">
+	<game name="Retail/Adventures of Star Saver, The/Rubble Saver (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Rubble Saver (Japan)</description>
@@ -154,11 +154,11 @@
 		<ra_hash>f777a4526089a83ca758efbf01007ec1</ra_hash>
 		<url>https://retroachievements.org/game/3623/hashes</url>
 	</game>
-	<game name="Retail/Aerostar/Aerostar (USA, Europe) (Fr)">
+	<game name="Retail/Aerostar/Aerostar (USA, Europe) (Fr) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Aerostar (USA, Europe) (Fr)</description>
-		<rom name="Aerostar (USA, Europe) (Fr).gb" size="131072" crc="74232244" md5="45260f5a05d34c011baac5cb363491d3" sha1="5320870f9c008995a5db54e7c276969dcd37212f"/>
+		<description>Aerostar (USA, Europe) (Fr) (v1.0) (Unknown)</description>
+		<rom name="Aerostar (USA, Europe) (Fr) (v1.0) (Unknown).gb" size="131072" crc="74232244" md5="45260f5a05d34c011baac5cb363491d3" sha1="5320870f9c008995a5db54e7c276969dcd37212f"/>
 		<ra_hash>45260f5a05d34c011baac5cb363491d3</ra_hash>
 		<url>https://retroachievements.org/game/3623/hashes</url>
 	</game>
@@ -172,7 +172,7 @@
 		<url>https://retroachievements.org/game/4938/hashes</url>
 	</game>
 
-	<game name="Prototype/Baby T-Rex/Agro Soar (Australia)">
+	<game name="Retail/We're Back! - A Dinosaur's Story/Agro Soar (Australia)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Agro Soar (Australia)</description>
@@ -180,7 +180,7 @@
 		<ra_hash>c8bab3886324f6aec60b65d8584453a1</ra_hash>
 		<url>https://retroachievements.org/game/4089/hashes</url>
 	</game>
-	<game name="Prototype/Baby T-Rex/Baby T-Rex (Europe)">
+	<game name="Retail/Agro Soar/Baby T-Rex (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Baby T-Rex (Europe)</description>
@@ -188,7 +188,7 @@
 		<ra_hash>b9df0bb1f84333a1e5ab4af563525cdc</ra_hash>
 		<url>https://retroachievements.org/game/4089/hashes</url>
 	</game>
-	<game name="Prototype/Baby T-Rex/Bamse (Sweden)">
+	<game name="Retail/Agro Soar/Bamse (Sweden)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bamse (Sweden)</description>
@@ -196,7 +196,7 @@
 		<ra_hash>c7697c8db218bcb35aa37d43e4278376</ra_hash>
 		<url>https://retroachievements.org/game/4089/hashes</url>
 	</game>
-	<game name="Prototype/Baby T-Rex/Edd the Duck (Europe) (Proto)">
+	<game name="Retail/Agro Soar/Edd the Duck (Europe) (Proto)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Edd the Duck (Europe) (Proto)</description>
@@ -204,7 +204,7 @@
 		<ra_hash>1d63b86c857ea92d23ca6d261cfeec68</ra_hash>
 		<url>https://retroachievements.org/game/4089/hashes</url>
 	</game>
-	<game name="Prototype/Baby T-Rex/We're Back! - A Dinosaur's Story (USA, Europe)">
+	<game name="Retail/Agro Soar/We're Back! - A Dinosaur's Story (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>We're Back! - A Dinosaur's Story (USA, Europe)</description>
@@ -221,7 +221,7 @@
 		<ra_hash>6761f77e6daa82120dd7c73adeec777e</ra_hash>
 		<url>https://retroachievements.org/game/5137/hashes</url>
 	</game>
-	<game name="Retail/Castlevania Legends/Castlevania Legends (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Akumajou Dracula - Shikkoku Taru Zensoukyoku - Dark Night Prelude/Castlevania Legends (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Castlevania Legends (USA, Europe) (SGB Enhanced)</description>
@@ -298,12 +298,20 @@
 		<url>https://retroachievements.org/game/682/hashes</url>
 	</game>
 
-	<game name="Retail/Amazing Penguin (USA, Europe)">
+	<game name="Retail/Amazing Penguin/Amazing Penguin (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Amazing Penguin (USA, Europe)</description>
 		<rom name="Amazing Penguin (USA, Europe).gb" size="65536" crc="3011D5CA" md5="d8326bfee457ccb2c0afb8dd6ac11db2" sha1="84cc6452823eb05ee38679aec86e3cc6e4a50e6f"/>
 		<ra_hash>d8326bfee457ccb2c0afb8dd6ac11db2</ra_hash>
+		<url>https://retroachievements.org/game/6430/hashes</url>
+	</game>
+	<game name="Retail/Amazing Penguin/Amazing Penguin (USA, Europe) (DX) (v1.0) (marcmax)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Amazing Penguin (USA, Europe) (DX) (v1.0) (marcmax)</description>
+		<rom name="Amazing Penguin (USA, Europe) (DX) (v1.0) (marcmax).gb" size="131072" crc="7057E922" md5="58dd9396ca73e6e5e94b3dfb5b3c00a0" sha1="6afa0c83b523da37809e840a500f26d8fd76299e"/>
+		<ra_hash>58dd9396ca73e6e5e94b3dfb5b3c00a0</ra_hash>
 		<url>https://retroachievements.org/game/6430/hashes</url>
 	</game>
 
@@ -351,7 +359,7 @@
 		<url>https://retroachievements.org/game/701/hashes</url>
 	</game>
 
-	<game name="Retail/Astérix/Asterix (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Asterix/Asterix (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Asterix (Europe) (En,Fr,De,Es,It)</description>
@@ -359,7 +367,7 @@
 		<ra_hash>812db832566202610bb1e42e643e2b93</ra_hash>
 		<url>https://retroachievements.org/game/3661/hashes</url>
 	</game>
-	<game name="Retail/Astérix/Asterix (Europe) (En,Fr,De,Es,It) (Pt) (Guto)">
+	<game name="Retail/Asterix/Asterix (Europe) (En,Fr,De,Es,It) (Pt) (Guto)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Asterix (Europe) (En,Fr,De,Es,It) (Pt) (Guto)</description>
@@ -437,7 +445,7 @@
 		<url>https://retroachievements.org/game/4069/hashes</url>
 	</game>
 
-	<game name="Retail/Ayakashi no Shiro/Ayakashi no Shire (Japan) (En) (v1.1) (KingMike's Translations)">
+	<game name="Retail/Ayakashi no Shire/Ayakashi no Shire (Japan) (En) (v1.1) (KingMike's Translations)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ayakashi no Shire (Japan) (En) (v1.1) (KingMike's Translations)</description>
@@ -445,7 +453,7 @@
 		<ra_hash>501de1b6056bee7aeb0c2bcbb8b3d806</ra_hash>
 		<url>https://retroachievements.org/game/4088/hashes</url>
 	</game>
-	<game name="Retail/Ayakashi no Shiro/Ayakashi no Shiro (Japan)">
+	<game name="Retail/Ayakashi no Shire/Ayakashi no Shiro (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ayakashi no Shiro (Japan)</description>
@@ -806,7 +814,7 @@
 		<url>https://retroachievements.org/game/17412/hashes</url>
 	</game>
 
-	<game name="Retail/Block Kuzushi/Block Kuzushi GB (Japan) (En) (v1.0) (PentarouZero)">
+	<game name="Retail/Block Kuzushi GB/Block Kuzushi GB (Japan) (En) (v1.0) (PentarouZero)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Block Kuzushi GB (Japan) (En) (v1.0) (PentarouZero)</description>
@@ -814,7 +822,7 @@
 		<ra_hash>b4c3e1ecce45d316a60e54f379f6acb1</ra_hash>
 		<url>https://retroachievements.org/game/4064/hashes</url>
 	</game>
-	<game name="Retail/Block Kuzushi/Block Kuzushi GB (Japan) (SGB Enhanced)">
+	<game name="Retail/Block Kuzushi GB/Block Kuzushi GB (Japan) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Block Kuzushi GB (Japan) (SGB Enhanced)</description>
@@ -850,7 +858,7 @@
 		<url>https://retroachievements.org/game/2118/hashes</url>
 	</game>
 
-	<game name="Retail/Wario Blast - Featuring Bomberman!/Bomberman GB (Japan) (SGB Enhanced)">
+	<game name="Retail/Wario Blast Featuring Bomberman!/Bomberman GB (Japan) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bomberman GB (Japan) (SGB Enhanced)</description>
@@ -858,7 +866,7 @@
 		<ra_hash>2cad6ee6df3402aeb8f8ab7921517779</ra_hash>
 		<url>https://retroachievements.org/game/4882/hashes</url>
 	</game>
-	<game name="Retail/Wario Blast - Featuring Bomberman!/Wario Blast Featuring Bomberman! (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Bomberman GB/Wario Blast Featuring Bomberman! (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wario Blast Featuring Bomberman! (USA, Europe) (SGB Enhanced)</description>
@@ -998,7 +1006,7 @@
 		<url>https://retroachievements.org/game/688/hashes</url>
 	</game>
 
-	<game name="Retail/The Bugs Bunny Crazy Castle/Bugs Bunny Crazy Castle, The (USA, Europe)">
+	<game name="Retail/Bugs Bunny Crazy Castle, The/Bugs Bunny Crazy Castle, The (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bugs Bunny Crazy Castle, The (USA, Europe)</description>
@@ -1006,7 +1014,7 @@
 		<ra_hash>43189b859c0036119f233d46b1f2e9fd</ra_hash>
 		<url>https://retroachievements.org/game/687/hashes</url>
 	</game>
-	<game name="Retail/The Bugs Bunny Crazy Castle/Mickey Mouse (Japan)">
+	<game name="Retail/Bugs Bunny Crazy Castle, The/Mickey Mouse (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mickey Mouse (Japan)</description>
@@ -1184,7 +1192,7 @@
 
 	<game name="Homebrew/Ciao Nonna/Ciao Nonna (World) (En,It) (v2.2) (Aftermarket) (Unl)">
 		<category></category>
-		<source>itchio, Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Ciao Nonna (World) (En,It) (v2.2) (Aftermarket) (Unl)</description>
 		<rom name="Ciao Nonna (World) (En,It) (v2.2) (Aftermarket) (Unl).gb" size="262144" crc="6B19820A" md5="2d6b629ac9898b7688fcc21ad3548ebc" sha1="7d83cb9a091cfbe58eeeb70fa43c35697b82aea3"/>
 		<ra_hash>2d6b629ac9898b7688fcc21ad3548ebc</ra_hash>
@@ -1192,7 +1200,7 @@
 	</game>
 	<game name="Homebrew/Ciao Nonna/Ciao Nonna (World) (Es,Eu) (v2.2) (Aftermarket) (Unl)">
 		<category></category>
-		<source>itchio, Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Ciao Nonna (World) (Es,Eu) (v2.2) (Aftermarket) (Unl)</description>
 		<rom name="Ciao Nonna (World) (Es,Eu) (v2.2) (Aftermarket) (Unl).gb" size="262144" crc="E7CBFFFE" md5="90ff156a9f31dab82ac604f3830edc13" sha1="d14f426c46c93e775caff33e51e4adc2b0d61ff4"/>
 		<ra_hash>90ff156a9f31dab82ac604f3830edc13</ra_hash>
@@ -1262,7 +1270,7 @@
 		<url>https://retroachievements.org/game/6906/hashes</url>
 	</game>
 
-	<game name="Retail/Hammerin' Harry - Ghost Building Company/Daiku no Gen-san - Ghost Building Company (Japan)">
+	<game name="Retail/Hammerin' Harry/Daiku no Gen-san - Ghost Building Company (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Daiku no Gen-san - Ghost Building Company (Japan)</description>
@@ -1270,7 +1278,7 @@
 		<ra_hash>d20d4b7e9f7299ac1f59c3130abb6e02</ra_hash>
 		<url>https://retroachievements.org/game/3617/hashes</url>
 	</game>
-	<game name="Retail/Hammerin' Harry - Ghost Building Company/Hammerin' Harry (Europe)">
+	<game name="Retail/Daiku no Gen-san - Ghost Building Company/Hammerin' Harry (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hammerin' Harry (Europe)</description>
@@ -1403,7 +1411,7 @@
 		<url>https://retroachievements.org/game/16278/hashes</url>
 	</game>
 
-	<game name="Homebrew/Do I Pass -/Do I Pass (World) (En) (v1.5) (Aftermarket) (Unl)">
+	<game name="Homebrew/Do I Pass/Do I Pass (World) (En) (v1.5) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro, itchio</source>
 		<description>Do I Pass (World) (En) (v1.5) (Aftermarket) (Unl)</description>
@@ -1411,7 +1419,7 @@
 		<ra_hash>040056615586a58260910fc9f7cb7f30</ra_hash>
 		<url>https://retroachievements.org/game/18825/hashes</url>
 	</game>
-	<game name="Homebrew/Do I Pass -/Do I Pass (World) (Fr) (v1.4.2) (Aftermarket) (Unl)">
+	<game name="Homebrew/Do I Pass/Do I Pass (World) (Fr) (v1.4.2) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro, itchio</source>
 		<description>Do I Pass (World) (Fr) (v1.4.2) (Aftermarket) (Unl)</description>
@@ -1427,6 +1435,15 @@
 		<rom name="Dog's Muck Island (World) (Aftermarket) (Unl).gb" size="262144" crc="79A7A06C" md5="9155b2da7a68a39742ed1c80f1b007a8" sha1="eb4cea3b9db770bf3b586578af1ad7427d88ee8e"/>
 		<ra_hash>9155b2da7a68a39742ed1c80f1b007a8</ra_hash>
 		<url>https://retroachievements.org/game/30849/hashes</url>
+	</game>
+
+	<game name="Homebrew/Dollynho - The Great Adventure (World) (En) (v20261117) (Aftermarket) (OpheliaEnigma)">
+		<category></category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Dollynho - The Great Adventure (World) (En) (v20261117) (Aftermarket) (OpheliaEnigma)</description>
+		<rom name="Dollynho - The Great Adventure (World) (En) (v20261117) (Aftermarket) (OpheliaEnigma).gb" size="131072" crc="252C659E" md5="56b44fcf8640e85b751e096cbfa1d2ab" sha1="7dc545f62e2c5386f937e14ee92625f0038bac08"/>
+		<ra_hash>56b44fcf8640e85b751e096cbfa1d2ab</ra_hash>
+		<url>https://retroachievements.org/game/49039/hashes</url>
 	</game>
 
 	<game name="Homebrew/Don't Call Me Mama But Yes I Am Your Mama (World) (v2.0) (Aftermarket) (Unl)">
@@ -1551,7 +1568,7 @@
 		<url>https://retroachievements.org/game/6460/hashes</url>
 	</game>
 
-	<game name="Retail/Dr. Mario (World)">
+	<game name="Retail/Dr. Mario/Dr. Mario (World)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dr. Mario (World)</description>
@@ -1559,13 +1576,45 @@
 		<ra_hash>0281fd8061d82472e242954513805196</ra_hash>
 		<url>https://retroachievements.org/game/696/hashes</url>
 	</game>
+	<game name="Retail/Dr. Mario/Dr. Mario (World) (Rev 1) (DX) (v2.1) (marcmax)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dr. Mario (World) (Rev 1) (DX) (v2.1) (marcmax)</description>
+		<rom name="Dr. Mario (World) (Rev 1) (DX) (v2.1) (marcmax).gb" size="131072" crc="618CFC21" md5="f62c3729220e8ac7d9558ceadc1b95a2" sha1="15e9e1f66e6098294f8987e8aea59bfbd8719275"/>
+		<ra_hash>f62c3729220e8ac7d9558ceadc1b95a2</ra_hash>
+		<url>https://retroachievements.org/game/696/hashes</url>
+	</game>
 
-	<game name="Retail/Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced)">
+	<game name="Retail/Dragon Ball Z - Gokuu Hishouden/Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced)</description>
 		<rom name="Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced).gb" size="262144" crc="38DA46D7" md5="3d4537f6a0542f781e408bd5440d23dd" sha1="6bf8f3400bf323edecc2152c4a86f6b0cae628fe"/>
 		<ra_hash>3d4537f6a0542f781e408bd5440d23dd</ra_hash>
+		<url>https://retroachievements.org/game/3694/hashes</url>
+	</game>
+	<game name="Retail/Dragon Ball Z - Gokuu Hishouden/Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (En) (v1.1) (kazetrigger)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (En) (v1.1) (kazetrigger)</description>
+		<rom name="Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (En) (v1.1) (kazetrigger).gb" size="262144" crc="4ADAF79E" md5="ef3df5f544c31b74dc6ecfa7a562917b" sha1="cb588a69a8e5e5f02db7ab242b8aec1c65141ba3"/>
+		<ra_hash>ef3df5f544c31b74dc6ecfa7a562917b</ra_hash>
+		<url>https://retroachievements.org/game/3694/hashes</url>
+	</game>
+	<game name="Retail/Dragon Ball Z - Gokuu Hishouden/Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (En) (v1.3) (kazetrigger)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (En) (v1.3) (kazetrigger)</description>
+		<rom name="Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (En) (v1.3) (kazetrigger).gb" size="262144" crc="7E74379C" md5="9f95ba738b04685e093e5a2c9ac77a23" sha1="2f7bdc10f21e0827d38303ce1bd1fd03e1b26a30"/>
+		<ra_hash>9f95ba738b04685e093e5a2c9ac77a23</ra_hash>
+		<url>https://retroachievements.org/game/3694/hashes</url>
+	</game>
+	<game name="Retail/Dragon Ball Z - Gokuu Hishouden/Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (Zh) (v1.0) (DMG Translation Group)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (Zh) (v1.0) (DMG Translation Group)</description>
+		<rom name="Dragon Ball Z - Gokuu Hishouden (Japan) (SGB Enhanced) (Zh) (v1.0) (DMG Translation Group).gb" size="524288" crc="E5EF25E5" md5="4da667a8825fe94692fbdfb5e43a8a8f" sha1="7c7149d7f4d7bd38025aa7b26f4f9fc6faf62405"/>
+		<ra_hash>4da667a8825fe94692fbdfb5e43a8a8f</ra_hash>
 		<url>https://retroachievements.org/game/3694/hashes</url>
 	</game>
 
@@ -1595,7 +1644,7 @@
 		<ra_hash>7c1689ccd53fcc9684e8ab129c03a14b</ra_hash>
 		<url>https://retroachievements.org/game/522/hashes</url>
 	</game>
-	<game name="Retail/DuckTales/DuckTales (Europe)">
+	<game name="Retail/Duck Tales/DuckTales (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>DuckTales (Europe)</description>
@@ -1603,7 +1652,7 @@
 		<ra_hash>ca7a62e5e14aafd813bc806d0cf54117</ra_hash>
 		<url>https://retroachievements.org/game/522/hashes</url>
 	</game>
-	<game name="Retail/DuckTales/DuckTales (Japan)">
+	<game name="Retail/Duck Tales/DuckTales (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>DuckTales (Japan)</description>
@@ -1611,7 +1660,7 @@
 		<ra_hash>9057925ed2531251d494f76d3b8bb471</ra_hash>
 		<url>https://retroachievements.org/game/522/hashes</url>
 	</game>
-	<game name="Retail/DuckTales/DuckTales (USA)">
+	<game name="Retail/Duck Tales/DuckTales (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>DuckTales (USA)</description>
@@ -1707,7 +1756,7 @@
 		<url>https://retroachievements.org/game/3606/hashes</url>
 	</game>
 
-	<game name="Retail/The Final Fantasy Legend/FFL1 - Final Fantasy Legend I DX (v1.0.1) (theadamrippon)">
+	<game name="Retail/Final Fantasy Legend, The/FFL1 - Final Fantasy Legend I DX (v1.0.1) (theadamrippon)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>FFL1 - Final Fantasy Legend I DX (v1.0.1) (theadamrippon)</description>
@@ -1715,7 +1764,7 @@
 		<ra_hash>8645f33476770262a51fd914e519a1ad</ra_hash>
 		<url>https://retroachievements.org/game/2478/hashes</url>
 	</game>
-	<game name="Retail/The Final Fantasy Legend/Final Fantasy Legend, The (USA)">
+	<game name="Retail/FFL1 - Final Fantasy Legend I DX/Final Fantasy Legend, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Final Fantasy Legend, The (USA)</description>
@@ -1732,7 +1781,7 @@
 		<ra_hash>66bcd8472c6aba72843920822a856deb</ra_hash>
 		<url>https://retroachievements.org/game/2479/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy Legend II/Final Fantasy Legend II (USA)">
+	<game name="Retail/FFL2 - Final Fantasy Legend II DX/Final Fantasy Legend II (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Final Fantasy Legend II (USA)</description>
@@ -1740,7 +1789,7 @@
 		<ra_hash>2bb0df1b672253aaa5f9caf9aab78224</ra_hash>
 		<url>https://retroachievements.org/game/2479/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy Legend II/Final Fantasy Legend II (USA) (Es) (v1.0) (Tanero)">
+	<game name="Retail/FFL2 - Final Fantasy Legend II DX/Final Fantasy Legend II (USA) (Es) (v1.0) (Tanero)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Legend II (USA) (Es) (v1.0) (Tanero)</description>
@@ -1748,7 +1797,7 @@
 		<ra_hash>d8d941968ab9fd236f91003b79c82fbf</ra_hash>
 		<url>https://retroachievements.org/game/2479/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy Legend II/Final Fantasy Legend II (USA) (Text Cleanup) (v0.1) (vivify93)">
+	<game name="Retail/FFL2 - Final Fantasy Legend II DX/Final Fantasy Legend II (USA) (Text Cleanup) (v0.1) (vivify93)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Legend II (USA) (Text Cleanup) (v0.1) (vivify93)</description>
@@ -1765,7 +1814,7 @@
 		<ra_hash>4e70d913df7ddf0f45155ccb79963c2d</ra_hash>
 		<url>https://retroachievements.org/game/700/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy Legend III/Final Fantasy Legend III (USA)">
+	<game name="Retail/FFL3 - Final Fantasy Legend III DX/Final Fantasy Legend III (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Final Fantasy Legend III (USA)</description>
@@ -1773,7 +1822,7 @@
 		<ra_hash>db156bc96b528996ce1bf771195171af</ra_hash>
 		<url>https://retroachievements.org/game/700/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy Legend III/Final Fantasy Legend III (USA) (Text and Graphic Update) (v1.5) (Youji)">
+	<game name="Retail/FFL3 - Final Fantasy Legend III DX/Final Fantasy Legend III (USA) (Text and Graphic Update) (v1.5) (Youji)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Legend III (USA) (Text and Graphic Update) (v1.5) (Youji)</description>
@@ -1792,14 +1841,14 @@
 	</game>
 	<game name="Retail/Final Fantasy Adventure/Final Fantasy Adventure (USA) (Final Fantasy Adventure DX) (v1.01) (korxo)">
 		<category></category>
-		<source>No-Intro</source>
+		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Adventure (USA) (Final Fantasy Adventure DX) (v1.01) (korxo)</description>
 		<rom name="Final Fantasy Adventure (USA) (Final Fantasy Adventure DX) (v1.01) (korxo).gb" size="1048576" crc="84E073F8" md5="17f81a2f027eb006aebea338b82ef918" sha1="1ef57a4e566ad2339ed0a66389f838752df9c071"/>
 		<ra_hash>17f81a2f027eb006aebea338b82ef918</ra_hash>
 		<url>https://retroachievements.org/game/2403/hashes</url>
 	</game>
 
-	<game name="Hack/Embers of Mana/Final Fantasy Adventure - Embers of Mana (Autumn Brown) (v1.31) (Ok Impala!)">
+	<game name="Hack/Final Fantasy Adventure - Embers of Mana/Final Fantasy Adventure - Embers of Mana (Autumn Brown) (v1.31) (Ok Impala!)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Adventure - Embers of Mana (Autumn Brown) (v1.31) (Ok Impala!)</description>
@@ -1807,7 +1856,7 @@
 		<ra_hash>4277d652ae603923cd46bb8535a0e1f9</ra_hash>
 		<url>https://retroachievements.org/game/38064/hashes</url>
 	</game>
-	<game name="Hack/Embers of Mana/Final Fantasy Adventure - Embers of Mana (DMB Green) (v1.31) (Ok Impala!)">
+	<game name="Hack/Final Fantasy Adventure - Embers of Mana/Final Fantasy Adventure - Embers of Mana (DMB Green) (v1.31) (Ok Impala!)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Adventure - Embers of Mana (DMB Green) (v1.31) (Ok Impala!)</description>
@@ -1815,7 +1864,7 @@
 		<ra_hash>c7e0daf97c6c94a121d80a29e7630b86</ra_hash>
 		<url>https://retroachievements.org/game/38064/hashes</url>
 	</game>
-	<game name="Hack/Embers of Mana/Final Fantasy Adventure - Embers of Mana (v1.31) (Ok Impala!)">
+	<game name="Hack/Final Fantasy Adventure - Embers of Mana/Final Fantasy Adventure - Embers of Mana (v1.31) (Ok Impala!)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy Adventure - Embers of Mana (v1.31) (Ok Impala!)</description>
@@ -1851,7 +1900,7 @@
 		<url>https://retroachievements.org/game/28689/hashes</url>
 	</game>
 
-	<game name="Retail/Fist of the North Star - 10 Big Brawls for the King of the Universe/Fist of the North Star (USA)">
+	<game name="Retail/Fist of the North Star/Fist of the North Star (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Fist of the North Star (USA)</description>
@@ -1859,7 +1908,7 @@
 		<ra_hash>c88d94a984afde869426694a3b992894</ra_hash>
 		<url>https://retroachievements.org/game/3615/hashes</url>
 	</game>
-	<game name="Retail/Fist of the North Star - 10 Big Brawls for the King of the Universe/Hokuto no Ken - Seizetsu Juuban Shoubu (Japan)">
+	<game name="Retail/Fist of the North Star/Hokuto no Ken - Seizetsu Juuban Shoubu (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hokuto no Ken - Seizetsu Juuban Shoubu (Japan)</description>
@@ -1957,11 +2006,11 @@
 		<url>https://retroachievements.org/game/4588/hashes</url>
 	</game>
 
-	<game name="Homebrew/Friend Of The Void">
+	<game name="Homebrew/Friend of the Void (World) (Aftermarket) (Unl)">
 		<category></category>
-		<source>Unknown</source>
-		<description>Friend Of The Void</description>
-		<rom name="Friend Of The Void.gb" size="524288" crc="10697CE3" md5="a35f069f57eac92b4289b6cb45376963" sha1="1192e03f448503d4594a81644ee8fc9b7e80e085"/>
+		<source>No-Intro</source>
+		<description>Friend of the Void (World) (Aftermarket) (Unl)</description>
+		<rom name="Friend of the Void (World) (Aftermarket) (Unl).gb" size="524288" crc="10697CE3" md5="a35f069f57eac92b4289b6cb45376963" sha1="1192e03f448503d4594a81644ee8fc9b7e80e085"/>
 		<ra_hash>a35f069f57eac92b4289b6cb45376963</ra_hash>
 		<url>https://retroachievements.org/game/41178/hashes</url>
 	</game>
@@ -2046,7 +2095,7 @@
 		<ra_hash>fdd228f59ee0eb8b162054a330039b0a</ra_hash>
 		<url>https://retroachievements.org/game/734/hashes</url>
 	</game>
-	<game name="Retail/Tamagotchi/Tamagotchi (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Game de Hakken!! Tamagotchi/Tamagotchi (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Tamagotchi (USA, Europe) (SGB Enhanced)</description>
@@ -2099,7 +2148,7 @@
 		<url>https://retroachievements.org/game/2436/hashes</url>
 	</game>
 
-	<game name="Retail/Garfield Labyrinth/Garfield Labyrinth (Europe)">
+	<game name="Retail/Real Ghostbusters, The/Garfield Labyrinth (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Garfield Labyrinth (Europe)</description>
@@ -2133,7 +2182,7 @@
 		<url>https://retroachievements.org/game/2411/hashes</url>
 	</game>
 
-	<game name="Retail/Makaimura Gaiden - The Demon Darkness/Gargoyle's Quest II - The Demon Darkness (Japan) (En) (v1.0) (bailli)">
+	<game name="Retail/Gargoyle's Quest II - The Demon Darkness/Gargoyle's Quest II - The Demon Darkness (Japan) (En) (v1.0) (bailli)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Gargoyle's Quest II - The Demon Darkness (Japan) (En) (v1.0) (bailli)</description>
@@ -2141,7 +2190,7 @@
 		<ra_hash>3574c3ae7c83faeb018cb1c05950c25d</ra_hash>
 		<url>https://retroachievements.org/game/6200/hashes</url>
 	</game>
-	<game name="Retail/Makaimura Gaiden - The Demon Darkness/Makaimura Gaiden - The Demon Darkness (Japan)">
+	<game name="Retail/Gargoyle's Quest II - The Demon Darkness/Makaimura Gaiden - The Demon Darkness (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Makaimura Gaiden - The Demon Darkness (Japan)</description>
@@ -2266,7 +2315,7 @@
 		<url>https://retroachievements.org/game/2210/hashes</url>
 	</game>
 
-	<game name="Homebrew/GSPS The Game/GSPS - The Game (Poland) (En) (v1.0) (Aftermarket) (zachariasz455)">
+	<game name="Homebrew/GSPS - The Game/GSPS - The Game (Poland) (En) (v1.0) (Aftermarket) (zachariasz455)">
 		<category></category>
 		<source>itchio, Lost Level Archive</source>
 		<description>GSPS - The Game (Poland) (En) (v1.0) (Aftermarket) (zachariasz455)</description>
@@ -2274,7 +2323,7 @@
 		<ra_hash>01cf4c043f69a9924f2a689e3fa60157</ra_hash>
 		<url>https://retroachievements.org/game/34129/hashes</url>
 	</game>
-	<game name="Homebrew/GSPS The Game/GSPS - The Game (Poland) (Pl) (v1.0) (Aftermarket) (zachariasz455)">
+	<game name="Homebrew/GSPS - The Game/GSPS - The Game (Poland) (Pl) (v1.0) (Aftermarket) (zachariasz455)">
 		<category></category>
 		<source>itchio, Lost Level Archive</source>
 		<description>GSPS - The Game (Poland) (Pl) (v1.0) (Aftermarket) (zachariasz455)</description>
@@ -2319,11 +2368,11 @@
 		<url>https://retroachievements.org/game/5735/hashes</url>
 	</game>
 
-	<game name="Homebrew/He Fucked The Girl Out of Me (World) (v1.1) (Aftermarket) (Unl)">
+	<game name="Homebrew/He Fucked the Girl Out of Me (World) (v1.1) (Aftermarket) (Unl)">
 		<category></category>
-		<source>itchio, Lost Level Archive</source>
-		<description>He Fucked The Girl Out of Me (World) (v1.1) (Aftermarket) (Unl)</description>
-		<rom name="He Fucked The Girl Out of Me (World) (v1.1) (Aftermarket) (Unl).gb" size="1048576" crc="8862AB72" md5="7b0182410ff25d7240827bda438ef05f" sha1="21dd2fe314eaf104e3c5701b7fb87b9e11ee3992"/>
+		<source>No-Intro</source>
+		<description>He Fucked the Girl Out of Me (World) (v1.1) (Aftermarket) (Unl)</description>
+		<rom name="He Fucked the Girl Out of Me (World) (v1.1) (Aftermarket) (Unl).gb" size="1048576" crc="8862AB72" md5="7b0182410ff25d7240827bda438ef05f" sha1="21dd2fe314eaf104e3c5701b7fb87b9e11ee3992"/>
 		<ra_hash>7b0182410ff25d7240827bda438ef05f</ra_hash>
 		<url>https://retroachievements.org/game/25300/hashes</url>
 	</game>
@@ -2409,7 +2458,7 @@
 		<url>https://retroachievements.org/game/7409/hashes</url>
 	</game>
 
-	<game name="Retail/Kirby's Dream Land/Hoshi no Kirby (Japan)">
+	<game name="Retail/Kirby's Dream Land (USA, Europe) - DX/Hoshi no Kirby (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hoshi no Kirby (Japan)</description>
@@ -2417,7 +2466,7 @@
 		<ra_hash>b7963a68f95d644f8adedb269d29666c</ra_hash>
 		<url>https://retroachievements.org/game/706/hashes</url>
 	</game>
-	<game name="Retail/Kirby's Dream Land/Hoshi no Kirby (Japan) (Rev 1)">
+	<game name="Retail/Hoshi no Kirby/Hoshi no Kirby (Japan) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hoshi no Kirby (Japan) (Rev 1)</description>
@@ -2425,7 +2474,7 @@
 		<ra_hash>995ce81fe91162cff295badd94e366f3</ra_hash>
 		<url>https://retroachievements.org/game/706/hashes</url>
 	</game>
-	<game name="Retail/Kirby's Dream Land/Kirby's Dream Land (USA, Europe)">
+	<game name="Retail/Hoshi no Kirby/Kirby's Dream Land (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kirby's Dream Land (USA, Europe)</description>
@@ -2433,7 +2482,7 @@
 		<ra_hash>a66e4918edcd042ec171a57fe3ce36c3</ra_hash>
 		<url>https://retroachievements.org/game/706/hashes</url>
 	</game>
-	<game name="Retail/Kirby's Dream Land/Kirby's Dream Land (USA, Europe) - DX (BGB and OG Hardware) (v1.3) (GreenAndACat)">
+	<game name="Retail/Hoshi no Kirby/Kirby's Dream Land (USA, Europe) - DX (BGB and OG Hardware) (v1.3) (GreenAndACat)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Kirby's Dream Land (USA, Europe) - DX (BGB and OG Hardware) (v1.3) (GreenAndACat)</description>
@@ -2441,13 +2490,30 @@
 		<ra_hash>e6af05e6e73a6f0b025f43d8f36fc1e4</ra_hash>
 		<url>https://retroachievements.org/game/706/hashes</url>
 	</game>
-	<game name="Retail/Kirby's Dream Land/Kirby's Dream Land (USA, Europe) - DX (Emulators with Saturated Color) (v1.3) (GreenAndACat)">
+	<game name="Retail/Hoshi no Kirby/Kirby's Dream Land (USA, Europe) - DX (Emulators with Saturated Color) (v1.3) (GreenAndACat)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Kirby's Dream Land (USA, Europe) - DX (Emulators with Saturated Color) (v1.3) (GreenAndACat)</description>
 		<rom name="Kirby's Dream Land (USA, Europe) - DX (Emulators with Saturated Color) (v1.3) (GreenAndACat).gb" size="262144" crc="4C5D5092" md5="e1d0ae20278df92dc51618b0fb381539" sha1="a739e240719cb2f8b7fc6cac0202b4ac276a8c24"/>
 		<ra_hash>e1d0ae20278df92dc51618b0fb381539</ra_hash>
 		<url>https://retroachievements.org/game/706/hashes</url>
+	</game>
+
+	<game name="Retail/Hugo 2/Hugo 2 (Germany)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Hugo 2 (Germany)</description>
+		<rom name="Hugo 2 (Germany).gb" size="131072" crc="67998FA4" md5="bf9334b9c902510cd9fe39af82b4b465" sha1="66324a9b4d6f8782b706e0d3942d7efdb2b1f141"/>
+		<ra_hash>bf9334b9c902510cd9fe39af82b4b465</ra_hash>
+		<url>https://retroachievements.org/game/22119/hashes</url>
+	</game>
+	<game name="Retail/Hugo 2/Hugo 2 (Germany) (En) (v1.0) (USC)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Hugo 2 (Germany) (En) (v1.0) (USC)</description>
+		<rom name="Hugo 2 (Germany) (En) (v1.0) (USC).gb" size="131072" crc="01A6391F" md5="1e211849c2de390070ca06fccabdd025" sha1="aec2a98dac3821c097374c85c40450a47f8de1ca"/>
+		<ra_hash>1e211849c2de390070ca06fccabdd025</ra_hash>
+		<url>https://retroachievements.org/game/22119/hashes</url>
 	</game>
 
 	<game name="Retail/Ikari no Yousai 2 (Japan)">
@@ -2466,6 +2532,24 @@
 		<rom name="Impossible Gameboy (World) (Aftermarket) (Unl).gb" size="131072" crc="AB65B738" md5="dd83f27a43bc5d571c86f979aac2e1dd" sha1="d31cedd6227b23cf3d8ef81c73f133ab0b57e4f4"/>
 		<ra_hash>dd83f27a43bc5d571c86f979aac2e1dd</ra_hash>
 		<url>https://retroachievements.org/game/7395/hashes</url>
+	</game>
+
+	<game name="Retail/Incredible Crash Dummies, The (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Incredible Crash Dummies, The (USA, Europe)</description>
+		<rom name="Incredible Crash Dummies, The (USA, Europe).gb" size="131072" crc="D81C08FA" md5="c21058af21efc29413797f0a2c532e16" sha1="f62d369b576cfd2882f8e03a5a32238eb1599477"/>
+		<ra_hash>c21058af21efc29413797f0a2c532e16</ra_hash>
+		<url>https://retroachievements.org/game/2462/hashes</url>
+	</game>
+
+	<game name="Retail/Initial D Gaiden (Japan) (SGB Enhanced)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Initial D Gaiden (Japan) (SGB Enhanced)</description>
+		<rom name="Initial D Gaiden (Japan) (SGB Enhanced).gb" size="262144" crc="6CC56612" md5="83ef6dc979ee752513a3b2c794d4cbff" sha1="1b3c4c1c4dfca46a009eb2e5cd45b343d7ee6681"/>
+		<ra_hash>83ef6dc979ee752513a3b2c794d4cbff</ra_hash>
+		<url>https://retroachievements.org/game/7689/hashes</url>
 	</game>
 
 	<game name="Homebrew/Jabberwocky (World) (Aftermarket) (Unl)">
@@ -2495,7 +2579,7 @@
 		<url>https://retroachievements.org/game/3686/hashes</url>
 	</game>
 
-	<game name="Retail/Joe &amp; Mac - Caveman Ninja/Joe &amp; Mac (USA)">
+	<game name="Retail/Joe &amp; Mac/Joe &amp; Mac (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Joe &amp; Mac (USA)</description>
@@ -2503,7 +2587,7 @@
 		<ra_hash>a4627fb86c2b91fc0ace4f628aa607e4</ra_hash>
 		<url>https://retroachievements.org/game/4745/hashes</url>
 	</game>
-	<game name="Retail/Joe &amp; Mac - Caveman Ninja/Joe &amp; Mac - Caveman Ninja (Europe) (En,Fr,De,Es,It,Nl,Sv)">
+	<game name="Retail/Joe &amp; Mac/Joe &amp; Mac - Caveman Ninja (Europe) (En,Fr,De,Es,It,Nl,Sv)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Joe &amp; Mac - Caveman Ninja (Europe) (En,Fr,De,Es,It,Nl,Sv)</description>
@@ -2606,7 +2690,7 @@
 		<ra_hash>73377222a76829e02c9a32b569862bde</ra_hash>
 		<url>https://retroachievements.org/game/2562/hashes</url>
 	</game>
-	<game name="Retail/Serpent/Serpent (USA)">
+	<game name="Retail/Kakomunja/Serpent (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Serpent (USA)</description>
@@ -2642,7 +2726,7 @@
 		<url>https://retroachievements.org/game/7405/hashes</url>
 	</game>
 
-	<game name="Retail/Nettou The King of Fighters '95/King of Fighters '95, The (Europe) (SGB Enhanced)">
+	<game name="Retail/King of Fighters '95, The/King of Fighters '95, The (Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>King of Fighters '95, The (Europe) (SGB Enhanced)</description>
@@ -2650,7 +2734,7 @@
 		<ra_hash>aa9d61a428c592030a88828ae80c8fb2</ra_hash>
 		<url>https://retroachievements.org/game/2409/hashes</url>
 	</game>
-	<game name="Retail/Nettou The King of Fighters '95/King of Fighters '95, The (USA) (SGB Enhanced)">
+	<game name="Retail/King of Fighters '95, The/King of Fighters '95, The (USA) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>King of Fighters '95, The (USA) (SGB Enhanced)</description>
@@ -2658,7 +2742,7 @@
 		<ra_hash>b68c4141b4c4f778bd13100b9a3db82c</ra_hash>
 		<url>https://retroachievements.org/game/2409/hashes</url>
 	</game>
-	<game name="Retail/Nettou The King of Fighters '95/Nettou The King of Fighters '95 (Japan) (SGB Enhanced)">
+	<game name="Retail/King of Fighters '95, The/Nettou The King of Fighters '95 (Japan) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Nettou The King of Fighters '95 (Japan) (SGB Enhanced)</description>
@@ -2667,7 +2751,7 @@
 		<url>https://retroachievements.org/game/2409/hashes</url>
 	</game>
 
-	<game name="Retail/Kininkou Maroku Oni/Kinin Koumaroku Oni (Japan)">
+	<game name="Retail/Kinin Koumaroku Oni/Kinin Koumaroku Oni (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kinin Koumaroku Oni (Japan)</description>
@@ -2675,7 +2759,7 @@
 		<ra_hash>a7594d0b4362a7e4325dd8ea913c4bf1</ra_hash>
 		<url>https://retroachievements.org/game/7008/hashes</url>
 	</game>
-	<game name="Retail/Kininkou Maroku Oni/Kinin Koumaroku Oni (Japan) (En) (v1.01) (Stardust Crusaders)">
+	<game name="Retail/Kinin Koumaroku Oni/Kinin Koumaroku Oni (Japan) (En) (v1.01) (Stardust Crusaders)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Kinin Koumaroku Oni (Japan) (En) (v1.01) (Stardust Crusaders)</description>
@@ -2692,7 +2776,7 @@
 		<ra_hash>c2de4b0c726b579012fef2be578b1920</ra_hash>
 		<url>https://retroachievements.org/game/708/hashes</url>
 	</game>
-	<game name="Retail/Kirby's Pinball Land/Kirby's Pinball Land (USA, Europe)">
+	<game name="Retail/Kirby no Pinball/Kirby's Pinball Land (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kirby's Pinball Land (USA, Europe)</description>
@@ -2746,6 +2830,15 @@
 		<url>https://retroachievements.org/game/2460/hashes</url>
 	</game>
 
+	<game name="Retail/Last Action Hero (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Last Action Hero (USA, Europe)</description>
+		<rom name="Last Action Hero (USA, Europe).gb" size="131072" crc="10499AF6" md5="36ce150459099b9a7fccbc2ee46ac22c" sha1="010eb2cbab987ec242cd0792c789a07c00106f48"/>
+		<ra_hash>36ce150459099b9a7fccbc2ee46ac22c</ra_hash>
+		<url>https://retroachievements.org/game/2459/hashes</url>
+	</game>
+
 	<game name="Retail/Lazlos' Leap (USA)">
 		<category></category>
 		<source>No-Intro</source>
@@ -2764,7 +2857,7 @@
 		<url>https://retroachievements.org/game/28900/hashes</url>
 	</game>
 
-	<game name="Retail/The Legend of Zelda - Link's Awakening/Legend of Zelda, The - Link's Awakening (France)">
+	<game name="Retail/Legend of Zelda, The - Link's Awakening/Legend of Zelda, The - Link's Awakening (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening (France)</description>
@@ -2772,7 +2865,7 @@
 		<ra_hash>5bc0913d533000522c7c9cac1ef6f97f</ra_hash>
 		<url>https://retroachievements.org/game/669/hashes</url>
 	</game>
-	<game name="Retail/The Legend of Zelda - Link's Awakening/Legend of Zelda, The - Link's Awakening (Germany)">
+	<game name="Retail/Legend of Zelda, The - Link's Awakening/Legend of Zelda, The - Link's Awakening (Germany)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening (Germany)</description>
@@ -2780,7 +2873,15 @@
 		<ra_hash>8b7af1a8ca96c74301d633e0ce83ba0b</ra_hash>
 		<url>https://retroachievements.org/game/669/hashes</url>
 	</game>
-	<game name="Retail/The Legend of Zelda - Link's Awakening/Legend of Zelda, The - Link's Awakening (USA, Europe) (Rev 2)">
+	<game name="Retail/Legend of Zelda, The - Link's Awakening/Legend of Zelda, The - Link's Awakening (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Legend of Zelda, The - Link's Awakening (USA, Europe)</description>
+		<rom name="Legend of Zelda, The - Link's Awakening (USA, Europe).gb" size="524288" crc="8CF27C90" md5="c4360f89e2b09a21307fe864258ecab7" sha1="602167f897b4f56fe8cee837933da3bed5882bbd"/>
+		<ra_hash>c4360f89e2b09a21307fe864258ecab7</ra_hash>
+		<url>https://retroachievements.org/game/669/hashes</url>
+	</game>
+	<game name="Retail/Legend of Zelda, The - Link's Awakening/Legend of Zelda, The - Link's Awakening (USA, Europe) (Rev 2)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening (USA, Europe) (Rev 2)</description>
@@ -2788,7 +2889,7 @@
 		<ra_hash>69d643bf4e37b3c133518517338b6a1c</ra_hash>
 		<url>https://retroachievements.org/game/669/hashes</url>
 	</game>
-	<game name="Retail/The Legend of Zelda - Link's Awakening/Zelda no Densetsu - Yume o Miru Shima (Japan)">
+	<game name="Retail/Legend of Zelda, The - Link's Awakening/Zelda no Densetsu - Yume o Miru Shima (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Zelda no Densetsu - Yume o Miru Shima (Japan)</description>
@@ -2832,7 +2933,7 @@
 		<url>https://retroachievements.org/game/8220/hashes</url>
 	</game>
 
-	<game name="Retail/The Little Mermaid/Little Mermaid, The (Europe)">
+	<game name="Retail/Little Mermaid, The/Little Mermaid, The (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Little Mermaid, The (Europe)</description>
@@ -2840,7 +2941,7 @@
 		<ra_hash>8cfce7b63aa070b5bcdc2e1bcb56e18e</ra_hash>
 		<url>https://retroachievements.org/game/6484/hashes</url>
 	</game>
-	<game name="Retail/The Little Mermaid/Little Mermaid, The (USA)">
+	<game name="Retail/Little Mermaid, The/Little Mermaid, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Little Mermaid, The (USA)</description>
@@ -2892,7 +2993,7 @@
 		<ra_hash>cc111bc1ee3e0ad566b8bc058372b6cd</ra_hash>
 		<url>https://retroachievements.org/game/2495/hashes</url>
 	</game>
-	<game name="Retail/Spanky's Quest/Spanky's Quest (USA)">
+	<game name="Retail/Lucky Monkey/Spanky's Quest (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Spanky's Quest (USA)</description>
@@ -2900,7 +3001,7 @@
 		<ra_hash>3c268409bf6869a8707839a7dd1ee1c7</ra_hash>
 		<url>https://retroachievements.org/game/2495/hashes</url>
 	</game>
-	<game name="Retail/Spanky's Quest/Spanky's Quest DX (v1.0) (marc_max)">
+	<game name="Retail/Lucky Monkey/Spanky's Quest DX (v1.0) (marc_max)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Spanky's Quest DX (v1.0) (marc_max)</description>
@@ -2987,7 +3088,7 @@
 		<ra_hash>defe3559ef5e8d69ca95289edb6f9f6e</ra_hash>
 		<url>https://retroachievements.org/game/2450/hashes</url>
 	</game>
-	<game name="Retail/Mario's Picross/Mario's Picross (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Mario no Picross/Mario's Picross (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mario's Picross (USA, Europe) (SGB Enhanced)</description>
@@ -2996,7 +3097,7 @@
 		<url>https://retroachievements.org/game/2450/hashes</url>
 	</game>
 
-	<game name="Retail/Picross 2/Mario's Picross 2 (Japan) (En) (v1.0) (Zed)">
+	<game name="Retail/Mario's Picross 2/Mario's Picross 2 (Japan) (En) (v1.0) (Zed)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mario's Picross 2 (Japan) (En) (v1.0) (Zed)</description>
@@ -3004,7 +3105,7 @@
 		<ra_hash>e8c6250592807a674b4235d06fb05357</ra_hash>
 		<url>https://retroachievements.org/game/6621/hashes</url>
 	</game>
-	<game name="Retail/Picross 2/Mario's Picross 2 (Japan) (En) (v1.0) (Zed) (Alt)">
+	<game name="Retail/Mario's Picross 2/Mario's Picross 2 (Japan) (En) (v1.0) (Zed) (Alt)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mario's Picross 2 (Japan) (En) (v1.0) (Zed) (Alt)</description>
@@ -3012,7 +3113,7 @@
 		<ra_hash>34bc051c58166d7bd1fc2540870edfdb</ra_hash>
 		<url>https://retroachievements.org/game/6621/hashes</url>
 	</game>
-	<game name="Retail/Picross 2/Picross 2 (Japan) (SGB Enhanced)">
+	<game name="Retail/Mario's Picross 2/Picross 2 (Japan) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Picross 2 (Japan) (SGB Enhanced)</description>
@@ -3359,7 +3460,7 @@
 		<url>https://retroachievements.org/game/712/hashes</url>
 	</game>
 
-	<game name="Retail/Mega Man V/Mega Man V (Europe) (SGB Enhanced)">
+	<game name="Retail/Mega Man V (USA) - World 5 DX/Mega Man V (Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mega Man V (Europe) (SGB Enhanced)</description>
@@ -3377,7 +3478,7 @@
 	</game>
 	<game name="Retail/Mega Man V/Mega Man V (USA) - World 5 DX (v1.6.2) (marc_max)">
 		<category></category>
-		<source>No-Intro</source>
+		<source>No-Intro, RAPatches</source>
 		<description>Mega Man V (USA) - World 5 DX (v1.6.2) (marc_max)</description>
 		<rom name="Mega Man V (USA) - World 5 DX (v1.6.2) (marc_max).gb" size="1048576" crc="D18B7A0C" md5="3337431936a2fab939142b4d32a01f82" sha1="8019af38b74a639727de44f529ffd8e4deb9aeac"/>
 		<ra_hash>3337431936a2fab939142b4d32a01f82</ra_hash>
@@ -3426,11 +3527,11 @@
 		<url>https://retroachievements.org/game/5215/hashes</url>
 	</game>
 
-	<game name="Homebrew/Melanie and the Magic Forest (World) (v2025) (GB Compatible) (Aftermarket) (Unl)">
+	<game name="Homebrew/Melanie and the Magic Forest (World) (2025 Update) (Aftermarket) (Unl)">
 		<category></category>
-		<source>itchio, Lost Level Archive</source>
-		<description>Melanie and the Magic Forest (World) (v2025) (GB Compatible) (Aftermarket) (Unl)</description>
-		<rom name="Melanie and the Magic Forest (World) (v2025) (GB Compatible) (Aftermarket) (Unl).gbc" size="524288" crc="2D0B4EBF" md5="6669ba8e9dcd087124ab657c8a8ad0db" sha1="fe106123c88c965fa23304caddfbfa3f64a46a31"/>
+		<source>No-Intro</source>
+		<description>Melanie and the Magic Forest (World) (2025 Update) (Aftermarket) (Unl)</description>
+		<rom name="Melanie and the Magic Forest (World) (2025 Update) (Aftermarket) (Unl).gbc" size="524288" crc="2D0B4EBF" md5="6669ba8e9dcd087124ab657c8a8ad0db" sha1="fe106123c88c965fa23304caddfbfa3f64a46a31"/>
 		<ra_hash>6669ba8e9dcd087124ab657c8a8ad0db</ra_hash>
 		<url>https://retroachievements.org/game/21558/hashes</url>
 	</game>
@@ -3504,7 +3605,7 @@
 		<ra_hash>9cd7f210ae2680349078aca844be5354</ra_hash>
 		<url>https://retroachievements.org/game/3687/hashes</url>
 	</game>
-	<game name="Retail/Mickey's Dangerous Chase/Mickey's Dangerous Chase (Europe)">
+	<game name="Retail/Mickey's Chase/Mickey's Dangerous Chase (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mickey's Dangerous Chase (Europe)</description>
@@ -3512,7 +3613,7 @@
 		<ra_hash>b0195767bf5d839e4cc4c837a4709b54</ra_hash>
 		<url>https://retroachievements.org/game/3687/hashes</url>
 	</game>
-	<game name="Retail/Mickey's Dangerous Chase/Mickey's Dangerous Chase (USA)">
+	<game name="Retail/Mickey's Chase/Mickey's Dangerous Chase (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mickey's Dangerous Chase (USA)</description>
@@ -3520,7 +3621,7 @@
 		<ra_hash>16bc18ef00088094e9fad502e613be5e</ra_hash>
 		<url>https://retroachievements.org/game/3687/hashes</url>
 	</game>
-	<game name="Retail/Mickey's Dangerous Chase/Mickey's Dangerous Chase (USA) (Fr) (v1.1) (YF06)">
+	<game name="Retail/Mickey's Chase/Mickey's Dangerous Chase (USA) (Fr) (v1.1) (YF06)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mickey's Dangerous Chase (USA) (Fr) (v1.1) (YF06)</description>
@@ -3583,7 +3684,7 @@
 		<url>https://retroachievements.org/game/7979/hashes</url>
 	</game>
 
-	<game name="Retail/Mini-Putt/Mini Putt (Europe) (Proto)">
+	<game name="Retail/Mini Putt/Mini Putt (Europe) (Proto)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mini Putt (Europe) (Proto)</description>
@@ -3591,7 +3692,7 @@
 		<ra_hash>d21322204e66c5f40ab3a86cbb63fccf</ra_hash>
 		<url>https://retroachievements.org/game/18326/hashes</url>
 	</game>
-	<game name="Retail/Mini-Putt/Mini Putt (USA) (Proto)">
+	<game name="Retail/Mini Putt/Mini Putt (USA) (Proto)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mini Putt (USA) (Proto)</description>
@@ -3599,7 +3700,7 @@
 		<ra_hash>db9e4e9d4a4b9f4e282448284ddea155</ra_hash>
 		<url>https://retroachievements.org/game/18326/hashes</url>
 	</game>
-	<game name="Retail/Mini-Putt/Mini-Putt (Japan)">
+	<game name="Retail/Mini Putt/Mini-Putt (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mini-Putt (Japan)</description>
@@ -3634,12 +3735,20 @@
 		<ra_hash>4ff223851bc7e3d19acdbf8034e4829f</ra_hash>
 		<url>https://retroachievements.org/game/2477/hashes</url>
 	</game>
-	<game name="Retail/Mole Mania/Mole Mania (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Moguranya/Mole Mania (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mole Mania (USA, Europe) (SGB Enhanced)</description>
 		<rom name="Mole Mania (USA, Europe) (SGB Enhanced).gb" size="524288" crc="2C36C74C" md5="f28ade3926852a8ad2e449c274683956" sha1="37085973519d61e17797693b23016493da56a462"/>
 		<ra_hash>f28ade3926852a8ad2e449c274683956</ra_hash>
+		<url>https://retroachievements.org/game/2477/hashes</url>
+	</game>
+	<game name="Retail/Moguranya/Mole Mania (USA, Europe) (SGB Enhanced) (DX) (v1.3) (marcmax)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mole Mania (USA, Europe) (SGB Enhanced) (DX) (v1.3) (marcmax)</description>
+		<rom name="Mole Mania (USA, Europe) (SGB Enhanced) (DX) (v1.3) (marcmax).gb" size="1048576" crc="636CE149" md5="28cd0de46215976d7d16c658e06e9a97" sha1="b21d338d59523642bbcf15a2f49dd931f6c46b32"/>
+		<ra_hash>28cd0de46215976d7d16c658e06e9a97</ra_hash>
 		<url>https://retroachievements.org/game/2477/hashes</url>
 	</game>
 
@@ -3695,6 +3804,15 @@
 		<url>https://retroachievements.org/game/4111/hashes</url>
 	</game>
 
+	<game name="Homebrew/Mortal Coil (World) (v1.0) (Aftermarket) (adrianusk)">
+		<category></category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Mortal Coil (World) (v1.0) (Aftermarket) (adrianusk)</description>
+		<rom name="Mortal Coil (World) (v1.0) (Aftermarket) (adrianusk).gb" size="32768" crc="AAFA7686" md5="f9bba2eb6e79512dbf387cfb8a8f25ae" sha1="c8758167487e863a0070545fdb02e9191bf67c2b"/>
+		<ra_hash>f9bba2eb6e79512dbf387cfb8a8f25ae</ra_hash>
+		<url>https://retroachievements.org/game/45174/hashes</url>
+	</game>
+
 	<game name="Retail/Mortal Kombat/Mortal Kombat (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
@@ -3728,15 +3846,6 @@
 		<rom name="Mortal Kombat II (USA, Europe).gb" size="262144" crc="BFAEADD0" md5="ce2927987765182b9c69f26f758656e9" sha1="b8d400ee3d78a38f721f97e5222108d3586d2e63"/>
 		<ra_hash>ce2927987765182b9c69f26f758656e9</ra_hash>
 		<url>https://retroachievements.org/game/717/hashes</url>
-	</game>
-
-	<game name="Homebrew/mortal-coil">
-		<category></category>
-		<source>itchio</source>
-		<description>mortal-coil</description>
-		<rom name="mortal-coil.gb" size="32768" crc="AAFA7686" md5="f9bba2eb6e79512dbf387cfb8a8f25ae" sha1="c8758167487e863a0070545fdb02e9191bf67c2b"/>
-		<ra_hash>f9bba2eb6e79512dbf387cfb8a8f25ae</ra_hash>
-		<url>https://retroachievements.org/game/45174/hashes</url>
 	</game>
 
 	<game name="Retail/Motocross Maniacs/Motocross Maniacs (Europe)">
@@ -3922,6 +4031,14 @@
 		<ra_hash>e12c5c2897ed095f8d26c7578afddfda</ra_hash>
 		<url>https://retroachievements.org/game/2561/hashes</url>
 	</game>
+	<game name="Retail/Ninja Gaiden Shadow/Ninja Gaiden Shadow (USA) (DX) (v1.0) (marcmax)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Ninja Gaiden Shadow (USA) (DX) (v1.0) (marcmax)</description>
+		<rom name="Ninja Gaiden Shadow (USA) (DX) (v1.0) (marcmax).gb" size="524288" crc="920421F3" md5="94767764273919e23c91542de3af8aa3" sha1="e360f52b685179d940111abb9dd19303e4cf84f0"/>
+		<ra_hash>94767764273919e23c91542de3af8aa3</ra_hash>
+		<url>https://retroachievements.org/game/2561/hashes</url>
+	</game>
 	<game name="Retail/Ninja Gaiden Shadow/Ninja Ryuuken Den - Matenrou Kessen (Japan)">
 		<category></category>
 		<source>No-Intro</source>
@@ -4052,7 +4169,7 @@
 		<url>https://retroachievements.org/game/13124/hashes</url>
 	</game>
 
-	<game name="Retail/Pac-in-Time/Pac-In-Time (Europe) (SGB Enhanced)">
+	<game name="Retail/Pac-In-Time/Pac-In-Time (Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pac-In-Time (Europe) (SGB Enhanced)</description>
@@ -4060,7 +4177,7 @@
 		<ra_hash>e3b7b3649e52ee6aa6fd98baf88d50de</ra_hash>
 		<url>https://retroachievements.org/game/4589/hashes</url>
 	</game>
-	<game name="Retail/Pac-in-Time/Pac-In-Time (USA) (SGB Enhanced)">
+	<game name="Retail/Pac-In-Time/Pac-In-Time (USA) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pac-In-Time (USA) (SGB Enhanced)</description>
@@ -4263,39 +4380,30 @@
 		<url>https://retroachievements.org/game/5732/hashes</url>
 	</game>
 
-	<game name="Subset/Pocket Monsters Midori [Subset - Monotype Challenge]/Pocket Monsters - Green Version (Japan) (En) (v1.0) (LandaR) (Subset - Monotype Challenge)">
+	<game name="Retail/Pocket Monsters - Ao (Japan) (SGB Enhanced)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Pocket Monsters - Ao (Japan) (SGB Enhanced)</description>
+		<rom name="Pocket Monsters - Ao (Japan) (SGB Enhanced).gb" size="524288" crc="E4468D14" md5="c1adf0a77809ac91d905a4828888a2f0" sha1="0da501e3e5c51ab8fef55b092dcdd7e6b050e424"/>
+		<ra_hash>c1adf0a77809ac91d905a4828888a2f0</ra_hash>
+		<url>https://retroachievements.org/game/16371/hashes</url>
+	</game>
+
+	<game name="Subset/Pocket Monsters - Green Version/Pocket Monsters - Green Version (Japan) (En) (v1.0) (LandaR)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pocket Monsters - Green Version (Japan) (En) (v1.0) (LandaR) (Subset - Monotype Challenge)</description>
-		<rom name="Pocket Monsters - Green Version (Japan) (En) (v1.0) (LandaR) (Subset - Monotype Challenge).gb" size="524288" crc="5B4CDEBB" md5="1af955dc4d4d7e02c3b5a051a54bd43a" sha1="a2fcbaeaeac0ca6ef13776147aeedba301775028"/>
+		<description>Pocket Monsters - Green Version (Japan) (En) (v1.0) (LandaR)</description>
+		<rom name="Pocket Monsters - Green Version (Japan) (En) (v1.0) (LandaR).gb" size="524288" crc="5B4CDEBB" md5="1af955dc4d4d7e02c3b5a051a54bd43a" sha1="a2fcbaeaeac0ca6ef13776147aeedba301775028"/>
 		<ra_hash>1af955dc4d4d7e02c3b5a051a54bd43a</ra_hash>
 		<url>https://retroachievements.org/game/5214/hashes</url>
 	</game>
-	<game name="Subset/Pocket Monsters Midori [Subset - Monotype Challenge]/Pocket Monsters - Midori (Japan) (SGB Enhanced) (Subset - Monotype Challenge)">
+	<game name="Subset/Pocket Monsters - Green Version/Pocket Monsters - Midori (Japan) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
-		<description>Pocket Monsters - Midori (Japan) (SGB Enhanced) (Subset - Monotype Challenge)</description>
-		<rom name="Pocket Monsters - Midori (Japan) (SGB Enhanced) (Subset - Monotype Challenge).gb" size="524288" crc="BAEACD2B" md5="e30ffbab1f239f09b226477d84db1368" sha1="82c0eef40a5e2423699d9fd8ba15dfaa8b51d196"/>
+		<description>Pocket Monsters - Midori (Japan) (SGB Enhanced)</description>
+		<rom name="Pocket Monsters - Midori (Japan) (SGB Enhanced).gb" size="524288" crc="BAEACD2B" md5="e30ffbab1f239f09b226477d84db1368" sha1="82c0eef40a5e2423699d9fd8ba15dfaa8b51d196"/>
 		<ra_hash>e30ffbab1f239f09b226477d84db1368</ra_hash>
 		<url>https://retroachievements.org/game/5214/hashes</url>
-	</game>
-
-	<game name="Subset/Pocket Monsters Ao (Subset - Professor Oak Challenge)">
-		<category></category>
-		<source>No-Intro, RAPatches</source>
-		<description>Pocket Monsters Ao (Subset - Professor Oak Challenge)</description>
-		<rom name="Pocket Monsters Ao (Subset - Professor Oak Challenge).gb" size="524288" crc="B8FEC709" md5="fa37cdb33108b88ade1a3d4a53a039e8" sha1="11d60e08b6aadf56e7ac4ef0d72f33e085f127f7"/>
-		<ra_hash>fa37cdb33108b88ade1a3d4a53a039e8</ra_hash>
-		<url>https://retroachievements.org/game/22854/hashes</url>
-	</game>
-
-	<game name="Subset/Pocket Monsters Ao (Subset - Speedrun)">
-		<category></category>
-		<source>No-Intro, RAPatches</source>
-		<description>Pocket Monsters Ao (Subset - Speedrun)</description>
-		<rom name="Pocket Monsters Ao (Subset - Speedrun).gb" size="524288" crc="9341BD82" md5="6c01085701b6fa219792acb64fc18a6d" sha1="460634aec55a55d8c3088b0618d21fb2ad5189f6"/>
-		<ra_hash>6c01085701b6fa219792acb64fc18a6d</ra_hash>
-		<url>https://retroachievements.org/game/15689/hashes</url>
 	</game>
 
 	<game name="Retail/Pocket Sonar (Japan)">
@@ -4307,7 +4415,7 @@
 		<url>https://retroachievements.org/game/27864/hashes</url>
 	</game>
 
-	<game name="Exclusive Subset/Pokémon Red Version - Pokémon Blue Version [Subset - Glitch Showcase]/Pokemon - Blue Version (Exclusive Subset - Glitch Showcase)">
+	<game name="Exclusive Subset/Pokemon - Blue Version/Pokemon - Blue Version (Exclusive Subset - Glitch Showcase)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Blue Version (Exclusive Subset - Glitch Showcase)</description>
@@ -4315,7 +4423,7 @@
 		<ra_hash>b309021c135c9967bfb2f16911061699</ra_hash>
 		<url>https://retroachievements.org/game/11632/hashes</url>
 	</game>
-	<game name="Exclusive Subset/Pokémon Red Version - Pokémon Blue Version [Subset - Glitch Showcase]/Pokemon - Blue Version (Fast Hack) (Exclusive Subset - Glitch Showcase)">
+	<game name="Exclusive Subset/Pokemon - Blue Version/Pokemon - Blue Version (Fast Hack) (Exclusive Subset - Glitch Showcase)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Blue Version (Fast Hack) (Exclusive Subset - Glitch Showcase)</description>
@@ -4323,7 +4431,7 @@
 		<ra_hash>6e36ce35a35942e17bf9a2544481d8ce</ra_hash>
 		<url>https://retroachievements.org/game/11632/hashes</url>
 	</game>
-	<game name="Exclusive Subset/Pokémon Red Version - Pokémon Blue Version [Subset - Glitch Showcase]/Pokemon - Red Version (Exclusive Subset - Glitch Showcase)">
+	<game name="Exclusive Subset/Pokemon - Blue Version/Pokemon - Red Version (Exclusive Subset - Glitch Showcase)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version (Exclusive Subset - Glitch Showcase)</description>
@@ -4331,7 +4439,7 @@
 		<ra_hash>25da61b495309bfb4d45ab54918d6135</ra_hash>
 		<url>https://retroachievements.org/game/11632/hashes</url>
 	</game>
-	<game name="Exclusive Subset/Pokémon Red Version - Pokémon Blue Version [Subset - Glitch Showcase]/Pokemon - Red Version (Fast Hack) (Exclusive Subset - Glitch Showcase)">
+	<game name="Exclusive Subset/Pokemon - Blue Version/Pokemon - Red Version (Fast Hack) (Exclusive Subset - Glitch Showcase)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version (Fast Hack) (Exclusive Subset - Glitch Showcase)</description>
@@ -4340,7 +4448,7 @@
 		<url>https://retroachievements.org/game/11632/hashes</url>
 	</game>
 
-	<game name="Retail/Pokémon Blue Version/Pokemon - Blue Version (USA, Europe) (Fast Blue) (v1.0) (80C)">
+	<game name="Retail/Pokemon - Blue Version/Pokemon - Blue Version (USA, Europe) (Fast Blue) (v1.0) (80C)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Blue Version (USA, Europe) (Fast Blue) (v1.0) (80C)</description>
@@ -4348,7 +4456,7 @@
 		<ra_hash>cbfa8ac9c2181eeca72ae2c8e6019f88</ra_hash>
 		<url>https://retroachievements.org/game/586/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Blue Version/Pokemon - Blue Version (USA, Europe) (Reduced Flashing) (v1.1) (Fast Blue) (v1.0) (80C)">
+	<game name="Retail/Pokemon - Blue Version/Pokemon - Blue Version (USA, Europe) (Reduced Flashing) (v1.1) (Fast Blue) (v1.0) (80C)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Blue Version (USA, Europe) (Reduced Flashing) (v1.1) (Fast Blue) (v1.0) (80C)</description>
@@ -4356,7 +4464,7 @@
 		<ra_hash>3fb4187d46d4ca2028cf3a00d286c35f</ra_hash>
 		<url>https://retroachievements.org/game/586/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Blue Version/Pokemon - Blue Version (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Pokemon - Blue Version/Pokemon - Blue Version (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Blue Version (USA, Europe) (SGB Enhanced)</description>
@@ -4365,7 +4473,7 @@
 		<url>https://retroachievements.org/game/586/hashes</url>
 	</game>
 
-	<game name="Hack/Pokémon Regulation Red - Regulation Blue/Pokemon - Blue Version (USA, Europe) (SGB Enhanced) (Regulation) (v8.0) (Rubicate)">
+	<game name="Hack/Pokemon - Blue Version/Pokemon - Blue Version (USA, Europe) (SGB Enhanced) (Regulation) (v8.0) (Rubicate)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Blue Version (USA, Europe) (SGB Enhanced) (Regulation) (v8.0) (Rubicate)</description>
@@ -4373,7 +4481,7 @@
 		<ra_hash>fb65ff217fb8245f194d7e984772d800</ra_hash>
 		<url>https://retroachievements.org/game/2491/hashes</url>
 	</game>
-	<game name="Hack/Pokémon Regulation Red - Regulation Blue/Pokemon - Blue Version (USA, Europe) (SGB Enhanced) (Regulation) (v9.0) (Rubicate)">
+	<game name="Hack/Pokemon - Blue Version/Pokemon - Blue Version (USA, Europe) (SGB Enhanced) (Regulation) (v9.0) (Rubicate)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Blue Version (USA, Europe) (SGB Enhanced) (Regulation) (v9.0) (Rubicate)</description>
@@ -4381,7 +4489,7 @@
 		<ra_hash>67338fd0327587195b91814439ed914c</ra_hash>
 		<url>https://retroachievements.org/game/2491/hashes</url>
 	</game>
-	<game name="Hack/Pokémon Regulation Red - Regulation Blue/Pokemon - Red Version (USA, Europe) (SGB Enhanced) (Regulation) (v8.0) (Rubicate)">
+	<game name="Hack/Pokemon - Blue Version/Pokemon - Red Version (USA, Europe) (SGB Enhanced) (Regulation) (v8.0) (Rubicate)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version (USA, Europe) (SGB Enhanced) (Regulation) (v8.0) (Rubicate)</description>
@@ -4389,7 +4497,7 @@
 		<ra_hash>7c10e851328433609444bc3e571b6748</ra_hash>
 		<url>https://retroachievements.org/game/2491/hashes</url>
 	</game>
-	<game name="Hack/Pokémon Regulation Red - Regulation Blue/Pokemon - Red Version (USA, Europe) (SGB Enhanced) (Regulation) (v9.0) (Rubicate)">
+	<game name="Hack/Pokemon - Blue Version/Pokemon - Red Version (USA, Europe) (SGB Enhanced) (Regulation) (v9.0) (Rubicate)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version (USA, Europe) (SGB Enhanced) (Regulation) (v9.0) (Rubicate)</description>
@@ -4416,7 +4524,7 @@
 		<url>https://retroachievements.org/game/8887/hashes</url>
 	</game>
 
-	<game name="Retail/Pokémon Red Version/Pokemon - Red Version (USA, Europe) (Fast Red) (v1.0) (80C)">
+	<game name="Retail/Pokemon - Red Version/Pokemon - Red Version (USA, Europe) (Fast Red) (v1.0) (80C)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version (USA, Europe) (Fast Red) (v1.0) (80C)</description>
@@ -4424,7 +4532,7 @@
 		<ra_hash>3132056c8f17e4088b95e4264ca59575</ra_hash>
 		<url>https://retroachievements.org/game/724/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Red Version/Pokemon - Red Version (USA, Europe) (SGB Enhanced)">
+	<game name="Retail/Pokemon - Red Version/Pokemon - Red Version (USA, Europe) (SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Red Version (USA, Europe) (SGB Enhanced)</description>
@@ -4433,7 +4541,7 @@
 		<url>https://retroachievements.org/game/724/hashes</url>
 	</game>
 
-	<game name="Hack/Twitch Plays Pokémon - Anniversary Red/Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red (v4.7.3) (TPPDevs)">
+	<game name="Hack/Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red/Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red (v4.7.3) (TPPDevs)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red (v4.7.3) (TPPDevs)</description>
@@ -4441,7 +4549,7 @@
 		<ra_hash>eb543a5e89d688f3f00175ce65e8cff9</ra_hash>
 		<url>https://retroachievements.org/game/17399/hashes</url>
 	</game>
-	<game name="Hack/Twitch Plays Pokémon - Anniversary Red/Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red (v4.7.3c) (TPPDevs)">
+	<game name="Hack/Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red/Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red (v4.7.3c) (TPPDevs)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Red Version - Twitch Plays Pokemon - Anniversary Red (v4.7.3c) (TPPDevs)</description>
@@ -4450,7 +4558,7 @@
 		<url>https://retroachievements.org/game/17399/hashes</url>
 	</game>
 
-	<game name="Subset/Pokémon Regulation Red - Regulation Blue [Subset - Solo Challenge]/Pokemon - Regulation Blue (Exclusive Subset - Solo Challenge)">
+	<game name="Exclusive Subset/Pokemon - Regulation Blue/Pokemon - Regulation Blue (Exclusive Subset - Solo Challenge)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Regulation Blue (Exclusive Subset - Solo Challenge)</description>
@@ -4458,7 +4566,7 @@
 		<ra_hash>4574f22a18859640dec5ca6a58dfa9c7</ra_hash>
 		<url>https://retroachievements.org/game/21533/hashes</url>
 	</game>
-	<game name="Subset/Pokémon Regulation Red - Regulation Blue [Subset - Solo Challenge]/Pokemon - Regulation Red (Exclusive Subset - Solo Challenge)">
+	<game name="Exclusive Subset/Pokemon - Regulation Blue/Pokemon - Regulation Red (Exclusive Subset - Solo Challenge)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Regulation Red (Exclusive Subset - Solo Challenge)</description>
@@ -4467,7 +4575,7 @@
 		<url>https://retroachievements.org/game/21533/hashes</url>
 	</game>
 
-	<game name="Retail/Pokémon Yellow Version - Special Pikachu Edition/Pokemon - Yellow Version - Special Pikachu Edition (Pokemon Playable Yellow) (v1.0) (alt)">
+	<game name="Retail/Pokemon - Yellow Version - Special Pikachu Edition/Pokemon - Yellow Version - Special Pikachu Edition (Pokemon Playable Yellow) (v1.0) (alt)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Yellow Version - Special Pikachu Edition (Pokemon Playable Yellow) (v1.0) (alt)</description>
@@ -4475,7 +4583,7 @@
 		<ra_hash>ebbe3e5c1a2834c9876aad387f817896</ra_hash>
 		<url>https://retroachievements.org/game/723/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Yellow Version - Special Pikachu Edition/Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced)">
+	<game name="Retail/Pokemon - Yellow Version - Special Pikachu Edition/Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced)</description>
@@ -4484,7 +4592,7 @@
 		<url>https://retroachievements.org/game/723/hashes</url>
 	</game>
 
-	<game name="Hack/Pokémon Professor Oak Challenge/Pokemon Blue - Professor Oak Challenge (v1.0) (Rubicate)">
+	<game name="Hack/Pokemon Blue - Professor Oak Challenge/Pokemon Blue - Professor Oak Challenge (v1.0) (Rubicate)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Blue - Professor Oak Challenge (v1.0) (Rubicate)</description>
@@ -4492,7 +4600,7 @@
 		<ra_hash>ac0b46cd9ccb9dda088a0e4e2de96a16</ra_hash>
 		<url>https://retroachievements.org/game/32928/hashes</url>
 	</game>
-	<game name="Hack/Pokémon Professor Oak Challenge/Pokemon Red - Professor Oak Challenge (v1.0) (Rubicate)">
+	<game name="Hack/Pokemon Blue - Professor Oak Challenge/Pokemon Red - Professor Oak Challenge (v1.0) (Rubicate)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Red - Professor Oak Challenge (v1.0) (Rubicate)</description>
@@ -4501,7 +4609,7 @@
 		<url>https://retroachievements.org/game/32928/hashes</url>
 	</game>
 
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureBlue (v2.6.2) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureBlue (v2.6.2) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureBlue (v2.6.2) (Vortyne)</description>
@@ -4509,7 +4617,7 @@
 		<ra_hash>3ab51f5f32df9ace20e3f469a4a09c23</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureBlue (v2.6.3) (Vortiene)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureBlue (v2.6.3) (Vortiene)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureBlue (v2.6.3) (Vortiene)</description>
@@ -4517,7 +4625,7 @@
 		<ra_hash>bd69d9c06fe77707c5b3ad1fe6f26041</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureBlue (v2.6.4) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureBlue (v2.6.4) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureBlue (v2.6.4) (Vortyne)</description>
@@ -4525,7 +4633,7 @@
 		<ra_hash>3d78ba61d68f59bd23727fc2c402fa7b</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureBlue (v2.7.4) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureBlue (v2.7.4) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureBlue (v2.7.4) (Vortyne)</description>
@@ -4533,7 +4641,7 @@
 		<ra_hash>3883544ce3f7043201d0a2c905c8534b</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureGreen (v2.6.2) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureGreen (v2.6.2) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureGreen (v2.6.2) (Vortyne)</description>
@@ -4541,7 +4649,7 @@
 		<ra_hash>0b5c445d36c2e6125917a6071656c1e4</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureGreen (v2.6.3) (Vortiene)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureGreen (v2.6.3) (Vortiene)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureGreen (v2.6.3) (Vortiene)</description>
@@ -4549,7 +4657,7 @@
 		<ra_hash>5d180f1df08f71ebc64f31721b95d201</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureGreen (v2.6.4) (Vortiene)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureGreen (v2.6.4) (Vortiene)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureGreen (v2.6.4) (Vortiene)</description>
@@ -4557,7 +4665,7 @@
 		<ra_hash>fb81050af0248b3f451944eb52fb9a14</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Blue - PureGreen (v2.7.4) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Blue - PureGreen (v2.7.4) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - PureGreen (v2.7.4) (Vortyne)</description>
@@ -4565,7 +4673,7 @@
 		<ra_hash>d9c5624053d9927b253361cf2abc6914</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Red - PureRed (v2.6.2) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Red - PureRed (v2.6.2) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Red - PureRed (v2.6.2) (Vortyne)</description>
@@ -4573,7 +4681,7 @@
 		<ra_hash>0ee583a9be10502141e07d214f84f6ba</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Red - PureRed (v2.6.3) (Vortiene)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Red - PureRed (v2.6.3) (Vortiene)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Red - PureRed (v2.6.3) (Vortiene)</description>
@@ -4581,7 +4689,7 @@
 		<ra_hash>d0b7052c5440dc7c63e81b55b1782ba5</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Red - PureRed (v2.6.4) (Vortiene)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Red - PureRed (v2.6.4) (Vortiene)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Red - PureRed (v2.6.4) (Vortiene)</description>
@@ -4589,7 +4697,7 @@
 		<ra_hash>3abfdb86bde17c9cc50d1b1b295de8e7</ra_hash>
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
-	<game name="Hack/Pokémon PureRGB/Pokemon Red - PureRed (v2.7.4) (Vortyne)">
+	<game name="Hack/Pokemon Blue - PureBlue/Pokemon Red - PureRed (v2.7.4) (Vortyne)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Red - PureRed (v2.7.4) (Vortyne)</description>
@@ -4598,7 +4706,7 @@
 		<url>https://retroachievements.org/game/32009/hashes</url>
 	</game>
 
-	<game name="Hack/Shin Pokémon Red, Blue, and Green/Pokemon Blue - Shin Pokemon Blue (v1.25.0.260318) (jojobear13)">
+	<game name="Hack/Pokemon Blue - Shin Pokemon Blue/Pokemon Blue - Shin Pokemon Blue (v1.25.0.260318) (jojobear13)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - Shin Pokemon Blue (v1.25.0.260318) (jojobear13)</description>
@@ -4606,7 +4714,7 @@
 		<ra_hash>450fd39c5a2d8f3ae5dd9c87d12b811c</ra_hash>
 		<url>https://retroachievements.org/game/27709/hashes</url>
 	</game>
-	<game name="Hack/Shin Pokémon Red, Blue, and Green/Pokemon Blue - Shin Pokemon Blue-JP (v1.25.0.260318) (jojobear13)">
+	<game name="Hack/Pokemon Blue - Shin Pokemon Blue/Pokemon Blue - Shin Pokemon Blue-JP (v1.25.0.260318) (jojobear13)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - Shin Pokemon Blue-JP (v1.25.0.260318) (jojobear13)</description>
@@ -4614,7 +4722,7 @@
 		<ra_hash>2728ad63067e07ca11273a147be8e7f6</ra_hash>
 		<url>https://retroachievements.org/game/27709/hashes</url>
 	</game>
-	<game name="Hack/Shin Pokémon Red, Blue, and Green/Pokemon Blue - Shin Pokemon Green (v1.25.0.260318) (jojobear13)">
+	<game name="Hack/Pokemon Blue - Shin Pokemon Blue/Pokemon Blue - Shin Pokemon Green (v1.25.0.260318) (jojobear13)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Blue - Shin Pokemon Green (v1.25.0.260318) (jojobear13)</description>
@@ -4622,7 +4730,7 @@
 		<ra_hash>eeda73918d947e71a1290b626ad97ea9</ra_hash>
 		<url>https://retroachievements.org/game/27709/hashes</url>
 	</game>
-	<game name="Hack/Shin Pokémon Red, Blue, and Green/Pokemon Red - Shin Pokemon Red (v1.25.0.260318) (jojobear13)">
+	<game name="Hack/Pokemon Blue - Shin Pokemon Blue/Pokemon Red - Shin Pokemon Red (v1.25.0.260318) (jojobear13)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Red - Shin Pokemon Red (v1.25.0.260318) (jojobear13)</description>
@@ -4630,7 +4738,7 @@
 		<ra_hash>e26319c7d5b15047a686008cb5b9588c</ra_hash>
 		<url>https://retroachievements.org/game/27709/hashes</url>
 	</game>
-	<game name="Hack/Shin Pokémon Red, Blue, and Green/Pokemon Red - Shin Pokemon Red-JP (v1.25.0.260318) (jojobear13)">
+	<game name="Hack/Pokemon Blue - Shin Pokemon Blue/Pokemon Red - Shin Pokemon Red-JP (v1.25.0.260318) (jojobear13)">
 		<category></category>
 		<source>No-Intro, RAPatches, github</source>
 		<description>Pokemon Red - Shin Pokemon Red-JP (v1.25.0.260318) (jojobear13)</description>
@@ -4648,7 +4756,7 @@
 		<url>https://retroachievements.org/game/6690/hashes</url>
 	</game>
 
-	<game name="Demo/Pocket Monsters Kin - Pocket Monsters Gin/Pokemon Gold - Spaceworld 1997 Demo (Debug) (Header Fixed)">
+	<game name="Demo/Pokemon Gold - Spaceworld 1997 Demo/Pokemon Gold - Spaceworld 1997 Demo (Debug) (Header Fixed)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Gold - Spaceworld 1997 Demo (Debug) (Header Fixed)</description>
@@ -4656,7 +4764,7 @@
 		<ra_hash>8e509301f6db1f89fee85aead8ebf8d4</ra_hash>
 		<url>https://retroachievements.org/game/12745/hashes</url>
 	</game>
-	<game name="Demo/Pocket Monsters Kin - Pocket Monsters Gin/Pokemon Gold - Spaceworld 1997 Demo (NonDebug) (Header Fixed)">
+	<game name="Demo/Pokemon Gold - Spaceworld 1997 Demo/Pokemon Gold - Spaceworld 1997 Demo (NonDebug) (Header Fixed)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Gold - Spaceworld 1997 Demo (NonDebug) (Header Fixed)</description>
@@ -4664,7 +4772,7 @@
 		<ra_hash>fd3819f2c0a9bc864c9c7eab107d4c7f</ra_hash>
 		<url>https://retroachievements.org/game/12745/hashes</url>
 	</game>
-	<game name="Demo/Pocket Monsters Kin - Pocket Monsters Gin/Pokemon Silver - Spaceworld 1997 Demo (Debug) (Header Fixed)">
+	<game name="Demo/Pokemon Gold - Spaceworld 1997 Demo/Pokemon Silver - Spaceworld 1997 Demo (Debug) (Header Fixed)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Silver - Spaceworld 1997 Demo (Debug) (Header Fixed)</description>
@@ -4672,7 +4780,7 @@
 		<ra_hash>ee3dcac13383404bd4178b4ca34e7e73</ra_hash>
 		<url>https://retroachievements.org/game/12745/hashes</url>
 	</game>
-	<game name="Demo/Pocket Monsters Kin - Pocket Monsters Gin/Pokemon Silver - Spaceworld 1997 Demo (NonDebug) (Header Fixed)">
+	<game name="Demo/Pokemon Gold - Spaceworld 1997 Demo/Pokemon Silver - Spaceworld 1997 Demo (NonDebug) (Header Fixed)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Silver - Spaceworld 1997 Demo (NonDebug) (Header Fixed)</description>
@@ -4708,7 +4816,7 @@
 		<url>https://retroachievements.org/game/18660/hashes</url>
 	</game>
 
-	<game name="Hack/Kanto Expansion Pak/Pokemon Red - Kanto Expansion Pak (v1.3.0) (MementoMartha)">
+	<game name="Hack/Pokemon Red - Kanto Expansion Pak/Pokemon Red - Kanto Expansion Pak (v1.3.0) (MementoMartha)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Red - Kanto Expansion Pak (v1.3.0) (MementoMartha)</description>
@@ -4716,7 +4824,7 @@
 		<ra_hash>185500ff85bd1ea1e87048c14de3b3e4</ra_hash>
 		<url>https://retroachievements.org/game/28237/hashes</url>
 	</game>
-	<game name="Hack/Kanto Expansion Pak/Pokemon Red - Kanto Expansion Pak (v1.3.1) (MementoMartha)">
+	<game name="Hack/Pokemon Red - Kanto Expansion Pak/Pokemon Red - Kanto Expansion Pak (v1.3.1) (MementoMartha)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Red - Kanto Expansion Pak (v1.3.1) (MementoMartha)</description>
@@ -4734,7 +4842,7 @@
 		<url>https://retroachievements.org/game/6684/hashes</url>
 	</game>
 
-	<game name="Hack/Pokémon Yellow - Cramorant Edition/Pokemon Yellow - Cramorant Edition (v1.5) (Alt Voice) (Cram-o-dev)">
+	<game name="Hack/Pokemon Yellow - Cramorant Edition/Pokemon Yellow - Cramorant Edition (v1.5) (Alt Voice) (Cram-o-dev)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Yellow - Cramorant Edition (v1.5) (Alt Voice) (Cram-o-dev)</description>
@@ -4742,7 +4850,7 @@
 		<ra_hash>8a02e978f2f413944cff4112b446e22c</ra_hash>
 		<url>https://retroachievements.org/game/24702/hashes</url>
 	</game>
-	<game name="Hack/Pokémon Yellow - Cramorant Edition/Pokemon Yellow - Cramorant Edition (v1.5) (Cram-o-dev)">
+	<game name="Hack/Pokemon Yellow - Cramorant Edition/Pokemon Yellow - Cramorant Edition (v1.5) (Cram-o-dev)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Yellow - Cramorant Edition (v1.5) (Cram-o-dev)</description>
@@ -4989,7 +5097,7 @@
 		<url>https://retroachievements.org/game/2563/hashes</url>
 	</game>
 
-	<game name="Subset/Sa-Ga 2 - A Haniwas Conteingency (Monotype) (v1.02) (Lightning Hunter) (Specialty Subset - Monotype Party)">
+	<game name="Specialty Subset/Sa-Ga 2 - A Haniwas Conteingency (Monotype) (v1.02) (Lightning Hunter) (Specialty Subset - Monotype Party)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sa-Ga 2 - A Haniwas Conteingency (Monotype) (v1.02) (Lightning Hunter) (Specialty Subset - Monotype Party)</description>
@@ -5007,7 +5115,7 @@
 		<url>https://retroachievements.org/game/34094/hashes</url>
 	</game>
 
-	<game name="Subset/Sa-Ga 2 - A Haniwas Contingency (Insane) (v1.02) (Lightning Hunter) (Specialty Subset - Insane Mode)">
+	<game name="Specialty Subset/Sa-Ga 2 - A Haniwas Contingency (Insane) (v1.02) (Lightning Hunter) (Specialty Subset - Insane Mode)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sa-Ga 2 - A Haniwas Contingency (Insane) (v1.02) (Lightning Hunter) (Specialty Subset - Insane Mode)</description>
@@ -5061,7 +5169,7 @@
 		<url>https://retroachievements.org/game/2473/hashes</url>
 	</game>
 
-	<game name="Retail/The Sword of Hope/Selection - Erabareshi Mono (Japan)">
+	<game name="Retail/Sword of Hope, The/Selection - Erabareshi Mono (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Selection - Erabareshi Mono (Japan)</description>
@@ -5069,7 +5177,7 @@
 		<ra_hash>9f2b62d971705e147745dc2bffb99cc1</ra_hash>
 		<url>https://retroachievements.org/game/733/hashes</url>
 	</game>
-	<game name="Retail/The Sword of Hope/Sword of Hope, The (Sweden)">
+	<game name="Retail/Selection - Erabareshi Mono/Sword of Hope, The (Sweden)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sword of Hope, The (Sweden)</description>
@@ -5077,7 +5185,7 @@
 		<ra_hash>b8de7e1ef842f68d1d33538e621a9248</ra_hash>
 		<url>https://retroachievements.org/game/733/hashes</url>
 	</game>
-	<game name="Retail/The Sword of Hope/Sword of Hope, The (USA)">
+	<game name="Retail/Selection - Erabareshi Mono/Sword of Hope, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sword of Hope, The (USA)</description>
@@ -5086,7 +5194,7 @@
 		<url>https://retroachievements.org/game/733/hashes</url>
 	</game>
 
-	<game name="Homebrew/Senshijidaino Kyoryu - DINOPREHIS!/Senshijidaino kyoryu - DINOPREHIS! (World) (1997 Beta) (En) (v1.0) (AgamemnonGaming)">
+	<game name="Homebrew/Senshijidaino kyoryu - DINOPREHIS!/Senshijidaino kyoryu - DINOPREHIS! (World) (1997 Beta) (En) (v1.0) (AgamemnonGaming)">
 		<category></category>
 		<source>itchio, Lost Level Archive, RAPatches</source>
 		<description>Senshijidaino kyoryu - DINOPREHIS! (World) (1997 Beta) (En) (v1.0) (AgamemnonGaming)</description>
@@ -5094,7 +5202,7 @@
 		<ra_hash>7936b12937a175abb39e199c9feed508</ra_hash>
 		<url>https://retroachievements.org/game/30164/hashes</url>
 	</game>
-	<game name="Homebrew/Senshijidaino Kyoryu - DINOPREHIS!/Senshijidaino kyoryu - DINOPREHIS! (World) (1997 Beta) (Es) (Aftermarket) (Unl)">
+	<game name="Homebrew/Senshijidaino kyoryu - DINOPREHIS!/Senshijidaino kyoryu - DINOPREHIS! (World) (1997 Beta) (Es) (Aftermarket) (Unl)">
 		<category></category>
 		<source>itchio, Lost Level Archive</source>
 		<description>Senshijidaino kyoryu - DINOPREHIS! (World) (1997 Beta) (Es) (Aftermarket) (Unl)</description>
@@ -5227,7 +5335,7 @@
 		<url>https://retroachievements.org/game/7411/hashes</url>
 	</game>
 
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/SML2 (Japan) - Super Mario Land 2 DX (v1.81) (toruzz)">
+	<game name="Retail/SML2 (USA) - Super Mario Land 2 DX/SML2 (Japan) - Super Mario Land 2 DX (v1.81) (toruzz)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>SML2 (Japan) - Super Mario Land 2 DX (v1.81) (toruzz)</description>
@@ -5235,7 +5343,7 @@
 		<ra_hash>55935b66d1a130967dffc6e911d4e42e</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/SML2 (USA) - Super Mario Land 2 DX (v1.81) (toruzz)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/SML2 (USA) - Super Mario Land 2 DX (v1.81) (toruzz)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>SML2 (USA) - Super Mario Land 2 DX (v1.81) (toruzz)</description>
@@ -5243,7 +5351,7 @@
 		<ra_hash>946a4a60bbd5328ca2250d5f9f0606c7</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/Super Mario Land 2 - 6 Golden Coins (USA, Europe)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/Super Mario Land 2 - 6 Golden Coins (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Mario Land 2 - 6 Golden Coins (USA, Europe)</description>
@@ -5251,7 +5359,7 @@
 		<ra_hash>a8413347d5df8c9d14f97f0330d67bce</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 1)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 1)</description>
@@ -5259,7 +5367,7 @@
 		<ra_hash>1d2c316f9f32727261328c7a49b22e2c</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2)</description>
@@ -5267,7 +5375,7 @@
 		<ra_hash>4bd6e929ec716a5c7fe7dc684860d551</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2) (Es) (v1.0) (PalKnights)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2) (Es) (v1.0) (PalKnights)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2) (Es) (v1.0) (PalKnights)</description>
@@ -5275,7 +5383,7 @@
 		<ra_hash>dfed3323300c23a691846291fdefb2b7</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/Super Mario Land 2 - 6-tsu no Kinka (Japan)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/Super Mario Land 2 - 6-tsu no Kinka (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Mario Land 2 - 6-tsu no Kinka (Japan)</description>
@@ -5283,7 +5391,7 @@
 		<ra_hash>98dab710bdf256c1f1cf92c31d58d632</ra_hash>
 		<url>https://retroachievements.org/game/540/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Land 2 - 6 Golden Coins/Super Mario Land 2 - 6-tsu no Kinka (Japan) (Rev 2)">
+	<game name="Retail/SML2 (Japan) - Super Mario Land 2 DX/Super Mario Land 2 - 6-tsu no Kinka (Japan) (Rev 2)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Mario Land 2 - 6-tsu no Kinka (Japan) (Rev 2)</description>
@@ -5319,7 +5427,7 @@
 		<url>https://retroachievements.org/game/6500/hashes</url>
 	</game>
 
-	<game name="Retail/Snoopy's Magic Show/Snoopy - Magic Show (Japan)">
+	<game name="Retail/Snoopy - Magic Show/Snoopy - Magic Show (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Snoopy - Magic Show (Japan)</description>
@@ -5327,7 +5435,7 @@
 		<ra_hash>3d8f6eccc13f3344c8d971b7e141f064</ra_hash>
 		<url>https://retroachievements.org/game/2558/hashes</url>
 	</game>
-	<game name="Retail/Snoopy's Magic Show/Snoopy - Magic Show (Japan) (En) (DX) (v1.0) (Jorge2D, marc_max).bps">
+	<game name="Retail/Snoopy - Magic Show/Snoopy - Magic Show (Japan) (En) (DX) (v1.0) (Jorge2D, marc_max).bps">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Snoopy - Magic Show (Japan) (En) (DX) (v1.0) (Jorge2D, marc_max).bps</description>
@@ -5335,7 +5443,7 @@
 		<ra_hash>6fd39be1e41aea4b354fd291d9677b39</ra_hash>
 		<url>https://retroachievements.org/game/2558/hashes</url>
 	</game>
-	<game name="Retail/Snoopy's Magic Show/Snoopy's Magic Show (USA, Europe)">
+	<game name="Retail/Snoopy - Magic Show/Snoopy's Magic Show (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Snoopy's Magic Show (USA, Europe)</description>
@@ -5530,7 +5638,7 @@
 		<url>https://retroachievements.org/game/16520/hashes</url>
 	</game>
 
-	<game name="Subset/Super Mario Land [Subset - Bonus]/Super Mario Land (DX) (Subset - Bonus)">
+	<game name="Subset/Super Mario Land/Super Mario Land (DX) (Subset - Bonus)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Mario Land (DX) (Subset - Bonus)</description>
@@ -5538,7 +5646,7 @@
 		<ra_hash>7d635b6861b35e28cefd433840efe1db</ra_hash>
 		<url>https://retroachievements.org/game/7596/hashes</url>
 	</game>
-	<game name="Subset/Super Mario Land [Subset - Bonus]/Super Mario Land (Subset - Bonus)">
+	<game name="Subset/Super Mario Land/Super Mario Land (Subset - Bonus)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Mario Land (Subset - Bonus)</description>
@@ -5607,7 +5715,7 @@
 		<url>https://retroachievements.org/game/14178/hashes</url>
 	</game>
 
-	<game name="Hack/Super Mario Land X/Super Mario Land X - Hard Mode (v1.0) (Ross Adkin aka TidusRenegade)">
+	<game name="Hack/Super Mario Land X - Hard Mode/Super Mario Land X - Hard Mode (v1.0) (Ross Adkin aka TidusRenegade)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Mario Land X - Hard Mode (v1.0) (Ross Adkin aka TidusRenegade)</description>
@@ -5615,7 +5723,7 @@
 		<ra_hash>ca4fd89cddf413327e1c27ee0a33f051</ra_hash>
 		<url>https://retroachievements.org/game/14179/hashes</url>
 	</game>
-	<game name="Hack/Super Mario Land X/Super Mario Land X - Normal Mode (v1.0) (Ross Adkin aka TidusRenegade)">
+	<game name="Hack/Super Mario Land X - Hard Mode/Super Mario Land X - Normal Mode (v1.0) (Ross Adkin aka TidusRenegade)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Mario Land X - Normal Mode (v1.0) (Ross Adkin aka TidusRenegade)</description>
@@ -5721,7 +5829,7 @@
 		<ra_hash>3172f2d0c417107da132f8437c43763b</ra_hash>
 		<url>https://retroachievements.org/game/735/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Ninja Turtles - Fall of the Foot Clan/Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA)">
+	<game name="Retail/Teenage Mutant Hero Turtles - Fall of the Foot Clan/Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA)</description>
@@ -5738,7 +5846,7 @@
 		<ra_hash>7768609b189e788ab08c8aac165b9f4c</ra_hash>
 		<url>https://retroachievements.org/game/5203/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Ninja Turtles III - Radical Rescue/Teenage Mutant Ninja Turtles III - Radical Rescue (USA)">
+	<game name="Retail/Teenage Mutant Hero Turtles III - Radical Rescue/Teenage Mutant Ninja Turtles III - Radical Rescue (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Teenage Mutant Ninja Turtles III - Radical Rescue (USA)</description>
@@ -5763,6 +5871,15 @@
 		<rom name="Tennis (World).gb" size="32768" crc="5009215F" md5="7d621dcbbce12b73574c42f40deec275" sha1="ec45a932fb3fc21394fef5e27e7fe9eccd0c7f70"/>
 		<ra_hash>7d621dcbbce12b73574c42f40deec275</ra_hash>
 		<url>https://retroachievements.org/game/5293/hashes</url>
+	</game>
+
+	<game name="Retail/Terminator 2 - Judgment Day (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Terminator 2 - Judgment Day (USA, Europe)</description>
+		<rom name="Terminator 2 - Judgment Day (USA, Europe).gb" size="131072" crc="21848101" md5="133ae23114bf442fef6acccd1b8e187a" sha1="d2b94304971900dc2ff4945ad5cb445bfe434a5c"/>
+		<ra_hash>133ae23114bf442fef6acccd1b8e187a</ra_hash>
+		<url>https://retroachievements.org/game/2574/hashes</url>
 	</game>
 
 	<game name="Retail/Tetris/Tetris (Japan) (En)">
@@ -5868,7 +5985,7 @@
 		<ra_hash>1ceb3148a1b68b2ba9eada0393f987fc</ra_hash>
 		<url>https://retroachievements.org/game/2498/hashes</url>
 	</game>
-	<game name="Retail/Tiny Toon Adventures - Babs' Big Break/Tiny Toon Adventures - Babs' Big Break (USA, Europe)">
+	<game name="Retail/Tiny Toon Adventures/Tiny Toon Adventures - Babs' Big Break (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Tiny Toon Adventures - Babs' Big Break (USA, Europe)</description>
@@ -6028,12 +6145,20 @@
 		<url>https://retroachievements.org/game/34313/hashes</url>
 	</game>
 
-	<game name="Retail/Undercover Cops Gaiden - Hakaishin Garumaa (Japan)">
+	<game name="Retail/Undercover Cops Gaiden - Hakaishin Garumaa/Undercover Cops Gaiden - Hakaishin Garumaa (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Undercover Cops Gaiden - Hakaishin Garumaa (Japan)</description>
 		<rom name="Undercover Cops Gaiden - Hakaishin Garumaa (Japan).gb" size="262144" crc="B7AF37F5" md5="5294a5fed7e88a6f76707979c83017d6" sha1="e391ea099ce371eef858d57e6c2da63a25944472"/>
 		<ra_hash>5294a5fed7e88a6f76707979c83017d6</ra_hash>
+		<url>https://retroachievements.org/game/6695/hashes</url>
+	</game>
+	<game name="Retail/Undercover Cops Gaiden - Hakaishin Garumaa/Undercover Cops Gaiden - Hakaishin Garumaa (Japan) (En) (v1.0) (Cabal Translations)">
+		<category></category>
+		<source>No-Intro, RAPatches</source>
+		<description>Undercover Cops Gaiden - Hakaishin Garumaa (Japan) (En) (v1.0) (Cabal Translations)</description>
+		<rom name="Undercover Cops Gaiden - Hakaishin Garumaa (Japan) (En) (v1.0) (Cabal Translations).gb" size="262144" crc="D93CCC2C" md5="cdfe58c81471d5b126d0cf7b20fd68b1" sha1="bc8486f66cd6b072205632010a891b9c3b227316"/>
+		<ra_hash>cdfe58c81471d5b126d0cf7b20fd68b1</ra_hash>
 		<url>https://retroachievements.org/game/6695/hashes</url>
 	</game>
 
@@ -6055,11 +6180,11 @@
 		<url>https://retroachievements.org/game/41261/hashes</url>
 	</game>
 
-	<game name="Homebrew/Unown Message (World) (v1.2) (Aftermarket) (Unl)">
+	<game name="Homebrew/Unown Message (World) (v1.2) (Aftermarket) (GBStudio) (Wrong Way Games)">
 		<category></category>
-		<source>Unknown</source>
-		<description>Unown Message (World) (v1.2) (Aftermarket) (Unl)</description>
-		<rom name="Unown Message (World) (v1.2) (Aftermarket) (Unl).gb" size="524288" crc="D4B15C14" md5="e51575af9a823e28b0b9078d00eef377" sha1="071923840b8c09d414134ab92d2b924829a2f690"/>
+		<source>itchio, Lost Level Archive</source>
+		<description>Unown Message (World) (v1.2) (Aftermarket) (GBStudio) (Wrong Way Games)</description>
+		<rom name="Unown Message (World) (v1.2) (Aftermarket) (GBStudio) (Wrong Way Games).gb" size="524288" crc="D4B15C14" md5="e51575af9a823e28b0b9078d00eef377" sha1="071923840b8c09d414134ab92d2b924829a2f690"/>
 		<ra_hash>e51575af9a823e28b0b9078d00eef377</ra_hash>
 		<url>https://retroachievements.org/game/45048/hashes</url>
 	</game>
@@ -6145,7 +6270,7 @@
 		<url>https://retroachievements.org/game/740/hashes</url>
 	</game>
 
-	<game name="Homebrew/The Warp Coin Catastrophe/Warp Coin Catastrophe, The (World) (GB Compatible) (Aftermarket) (Unl)">
+	<game name="Homebrew/Warp Coin Catastrophe, The/Warp Coin Catastrophe, The (World) (GB Compatible) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Warp Coin Catastrophe, The (World) (GB Compatible) (Aftermarket) (Unl)</description>
@@ -6153,7 +6278,7 @@
 		<ra_hash>c1ef769ab7525ca2b2c3b0eb88b1c49c</ra_hash>
 		<url>https://retroachievements.org/game/14747/hashes</url>
 	</game>
-	<game name="Homebrew/The Warp Coin Catastrophe/Warp Coin Catastrophe, The (World) (v1.1) (GB Compatible) (Aftermarket) (Unl)">
+	<game name="Homebrew/Warp Coin Catastrophe, The/Warp Coin Catastrophe, The (World) (v1.1) (GB Compatible) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Warp Coin Catastrophe, The (World) (v1.1) (GB Compatible) (Aftermarket) (Unl)</description>
@@ -6161,7 +6286,7 @@
 		<ra_hash>2295f4ef94f9b9a21dfc04259ab6d7bf</ra_hash>
 		<url>https://retroachievements.org/game/14747/hashes</url>
 	</game>
-	<game name="Homebrew/The Warp Coin Catastrophe/Warp Coin Catastrophe, The (World) (v1.1.2) (GB Compatible) (Aftermarket) (Unl)">
+	<game name="Homebrew/Warp Coin Catastrophe, The/Warp Coin Catastrophe, The (World) (v1.1.2) (GB Compatible) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Warp Coin Catastrophe, The (World) (v1.1.2) (GB Compatible) (Aftermarket) (Unl)</description>
@@ -6248,7 +6373,7 @@
 		<url>https://retroachievements.org/game/5465/hashes</url>
 	</game>
 
-	<game name="Retail/Wizardry Gaiden 3 - Scripture of the Dark/Wizardry Gaiden III - Scripture of the Dark (Japan) (En) (v1.03) (Tangyi_Chang)">
+	<game name="Retail/Wizardry Gaiden III - Scripture of the Dark/Wizardry Gaiden III - Scripture of the Dark (Japan) (En) (v1.03) (Tangyi_Chang)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wizardry Gaiden III - Scripture of the Dark (Japan) (En) (v1.03) (Tangyi_Chang)</description>
@@ -6256,7 +6381,7 @@
 		<ra_hash>e1f712b4d9d4496e679c736c15895772</ra_hash>
 		<url>https://retroachievements.org/game/5466/hashes</url>
 	</game>
-	<game name="Retail/Wizardry Gaiden 3 - Scripture of the Dark/Wizardry Gaiden III - Yami no Seiten (Japan)">
+	<game name="Retail/Wizardry Gaiden III - Scripture of the Dark/Wizardry Gaiden III - Yami no Seiten (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wizardry Gaiden III - Yami no Seiten (Japan)</description>
@@ -6272,6 +6397,15 @@
 		<rom name="Wizards &amp; Warriors X - The Fortress of Fear (USA, Europe).gb" size="65536" crc="104EB503" md5="f9445b104ebb70d8fb91c8c64452c0a4" sha1="22a514056e58263dc08602778bc3bf2c0ca6e681"/>
 		<ra_hash>f9445b104ebb70d8fb91c8c64452c0a4</ra_hash>
 		<url>https://retroachievements.org/game/6983/hashes</url>
+	</game>
+
+	<game name="Homebrew/Word-O (World) (v1.3) (Aftermarket) (32mbit)">
+		<category></category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Word-O (World) (v1.3) (Aftermarket) (32mbit)</description>
+		<rom name="Word-O (World) (v1.3) (Aftermarket) (32mbit).gb" size="32768" crc="53C82EAC" md5="2863835c2f892c3b0f34b8591415178a" sha1="bc24450fb1d6ed52a99b025d3d4106a1def53b56"/>
+		<ra_hash>2863835c2f892c3b0f34b8591415178a</ra_hash>
+		<url>https://retroachievements.org/game/45319/hashes</url>
 	</game>
 
 	<game name="Retail/World Bowling (USA)">
@@ -6292,15 +6426,7 @@
 		<url>https://retroachievements.org/game/2434/hashes</url>
 	</game>
 
-	<game name="Retail/WWF King of the Ring/WWF King of the Ring (Japan)">
-		<category></category>
-		<source>No-Intro</source>
-		<description>WWF King of the Ring (Japan)</description>
-		<rom name="WWF King of the Ring (Japan).gb" size="131072" crc="3AB55613" md5="dba637d1573394056a89cb97ec78000a" sha1="3751261d8113c7b937f9e077803af514f443afbc"/>
-		<ra_hash>dba637d1573394056a89cb97ec78000a</ra_hash>
-		<url>https://retroachievements.org/game/6316/hashes</url>
-	</game>
-	<game name="Retail/WWF King of the Ring/WWF King of the Ring (USA, Europe)">
+	<game name="Retail/WWF King of the Ring (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>WWF King of the Ring (USA, Europe)</description>
@@ -6406,7 +6532,7 @@
 
 	<game name="Homebrew/You Are a Skeleton &amp; That Is a Problem (World) (Aftermarket) (Unl)">
 		<category></category>
-		<source>Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>You Are a Skeleton &amp; That Is a Problem (World) (Aftermarket) (Unl)</description>
 		<rom name="You Are a Skeleton &amp; That Is a Problem (World) (Aftermarket) (Unl).gb" size="524288" crc="B5A7D219" md5="abbf60358879b6f47aa61e35695b4995" sha1="8e8248120652e22ebe59f7fa5be263e9f3d89b14"/>
 		<ra_hash>abbf60358879b6f47aa61e35695b4995</ra_hash>
@@ -6422,7 +6548,7 @@
 		<url>https://retroachievements.org/game/6051/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters/Yu-Gi-Oh! Duel Monsters (Japan) (En) (v1.0) (Darrman)">
+	<game name="Retail/Yu-Gi-Oh! Early Days Collection - Duel Monsters/Yu-Gi-Oh! Duel Monsters (Japan) (En) (v1.0) (Darrman)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Yu-Gi-Oh! Duel Monsters (Japan) (En) (v1.0) (Darrman)</description>
@@ -6516,7 +6642,7 @@
 
 	<game name="Homebrew/Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (Unl)">
 		<category></category>
-		<source>itchio, Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (Unl)</description>
 		<rom name="Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (Unl).gbc" size="2097152" crc="0EBD50FE" md5="9e679016b9d0e1e5a5039343b36a0a4d" sha1="59dd1d43576c56c8843df2307a5c2ae0ec5331f7"/>
 		<ra_hash>9e679016b9d0e1e5a5039343b36a0a4d</ra_hash>

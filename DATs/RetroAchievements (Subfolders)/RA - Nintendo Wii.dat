@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Wii</name>
 		<description>Nintendo Wii</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/19-wii/games</url>
-		<titlecount>396</titlecount>
-		<hashcount>396</hashcount>
+		<titlecount>410</titlecount>
+		<hashcount>410</hashcount>
 	</header>
 
 	<game name="Retail/3D Pixel Racing (USA) (WiiWare)">
@@ -22,7 +22,7 @@
 		<url>https://retroachievements.org/game/36128/hashes</url>
 	</game>
 
-	<game name="Retail/Aha! I Found It! Hidden Object Game/Aa! Mitsuketa! Item Sagashi Game (Japan) (WiiWare)">
+	<game name="Retail/Aha! I Found It! - Hidden Object Game/Aa! Mitsuketa! Item Sagashi Game (Japan) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Aa! Mitsuketa! Item Sagashi Game (Japan) (WiiWare)</description>
@@ -30,7 +30,7 @@
 		<ra_hash>80d5e21c786ad1239d2158c58e306fc2</ra_hash>
 		<url>https://retroachievements.org/game/38568/hashes</url>
 	</game>
-	<game name="Retail/Aha! I Found It! Hidden Object Game/Aha! I Found It! - Hidden Object Game (Europe) (WiiWare)">
+	<game name="Retail/Aa! Mitsuketa! Item Sagashi Game/Aha! I Found It! - Hidden Object Game (Europe) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Aha! I Found It! - Hidden Object Game (Europe) (WiiWare)</description>
@@ -38,7 +38,7 @@
 		<ra_hash>ab6a43800cf54d9ec5133f5fd5cb2231</ra_hash>
 		<url>https://retroachievements.org/game/38568/hashes</url>
 	</game>
-	<game name="Retail/Aha! I Found It! Hidden Object Game/Aha! I Found It! - Hidden Object Game (USA) (WiiWare)">
+	<game name="Retail/Aa! Mitsuketa! Item Sagashi Game/Aha! I Found It! - Hidden Object Game (USA) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Aha! I Found It! - Hidden Object Game (USA) (WiiWare)</description>
@@ -215,7 +215,7 @@
 		<ra_hash>27d0f180bb1f92eeb1edef671dfd421e</ra_hash>
 		<url>https://retroachievements.org/game/34615/hashes</url>
 	</game>
-	<game name="Retail/Rhythm Heaven Fever/Minna no Rhythm Tengoku (Japan)">
+	<game name="Retail/Beat the Beat - Rhythm Paradise/Minna no Rhythm Tengoku (Japan)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Minna no Rhythm Tengoku (Japan)</description>
@@ -223,7 +223,7 @@
 		<ra_hash>079704302bbb8e1e3c60386152f963b3</ra_hash>
 		<url>https://retroachievements.org/game/34615/hashes</url>
 	</game>
-	<game name="Retail/Rhythm Heaven Fever/Rhythm Heaven Fever (USA)">
+	<game name="Retail/Beat the Beat - Rhythm Paradise/Rhythm Heaven Fever (USA)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Rhythm Heaven Fever (USA)</description>
@@ -240,7 +240,7 @@
 		<ra_hash>d5b2f5cc83e7969c89bc2a5150c84f7c</ra_hash>
 		<url>https://retroachievements.org/game/97/hashes</url>
 	</game>
-	<game name="Retail/Resident Evil - The Umbrella Chronicles/Resident Evil - The Umbrella Chronicles (USA)">
+	<game name="Retail/Biohazard - Umbrella Chronicles/Resident Evil - The Umbrella Chronicles (USA)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Resident Evil - The Umbrella Chronicles (USA)</description>
@@ -248,7 +248,7 @@
 		<ra_hash>935314eae9d0f4648ab9e50e9f9b9aa4</ra_hash>
 		<url>https://retroachievements.org/game/97/hashes</url>
 	</game>
-	<game name="Retail/Resident Evil - The Umbrella Chronicles/Resident Evil - The Umbrella Chronicles (USA) (60 FPS) (solitarius)">
+	<game name="Retail/Biohazard - Umbrella Chronicles/Resident Evil - The Umbrella Chronicles (USA) (60 FPS) (solitarius)">
 		<category>Wii</category>
 		<source>Redump, RAPatches</source>
 		<description>Resident Evil - The Umbrella Chronicles (USA) (60 FPS) (solitarius)</description>
@@ -256,7 +256,7 @@
 		<ra_hash>da7d6b063351287b80d9dbfc4e0937d4</ra_hash>
 		<url>https://retroachievements.org/game/97/hashes</url>
 	</game>
-	<game name="Retail/Resident Evil - The Umbrella Chronicles/Resident Evil - The Umbrella Chronicles (USA) (Pt) (Lobo Nintendista)">
+	<game name="Retail/Biohazard - Umbrella Chronicles/Resident Evil - The Umbrella Chronicles (USA) (Pt) (Lobo Nintendista)">
 		<category>Wii</category>
 		<source>Redump, RAPatches</source>
 		<description>Resident Evil - The Umbrella Chronicles (USA) (Pt) (Lobo Nintendista)</description>
@@ -486,7 +486,7 @@
 		<ra_hash>8a2c99a51e9d6010873cdf6e77e8e1dd</ra_hash>
 		<url>https://retroachievements.org/game/35736/hashes</url>
 	</game>
-	<game name="Retail/Petz - Catz 2/Catz (Scandinavia) (En,Fr,De,Es,It,Nl,Sv,No,Da)">
+	<game name="Retail/Catz/Catz (Scandinavia) (En,Fr,De,Es,It,Nl,Sv,No,Da)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Catz (Scandinavia) (En,Fr,De,Es,It,Nl,Sv,No,Da)</description>
@@ -494,7 +494,7 @@
 		<ra_hash>2addb37845f122d6306061dd5358d323</ra_hash>
 		<url>https://retroachievements.org/game/35736/hashes</url>
 	</game>
-	<game name="Retail/Petz - Catz 2/Nyanko to Mahou no Boushi (Japan)">
+	<game name="Retail/Catz/Nyanko to Mahou no Boushi (Japan)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Nyanko to Mahou no Boushi (Japan)</description>
@@ -502,7 +502,7 @@
 		<ra_hash>e67d4ebda42913c4ad8969a84fc9d888</ra_hash>
 		<url>https://retroachievements.org/game/35736/hashes</url>
 	</game>
-	<game name="Retail/Petz - Catz 2/Petz - Catz 2 (USA) (En,Fr,Es)">
+	<game name="Retail/Catz/Petz - Catz 2 (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Petz - Catz 2 (USA) (En,Fr,Es)</description>
@@ -626,7 +626,7 @@
 
 	<game name="Retail/Crystal Defenders R2/Crystal Defenders R2 (Europe) (WiiWare)">
 		<category>WiiWare</category>
-		<source>Unknown</source>
+		<source>No-Intro</source>
 		<description>Crystal Defenders R2 (Europe) (WiiWare)</description>
 		<rom name="Crystal Defenders R2 (Europe) (WiiWare).wad" size="41129792" crc="2337877C" md5="24e4c1afac6381869227c162b0627231" sha1="f774824e85cd2495f650f54adcf5cb6e07c9ac55"/>
 		<ra_hash>80670a68e8f7135efa447e636249467b</ra_hash>
@@ -634,7 +634,7 @@
 	</game>
 	<game name="Retail/Crystal Defenders R2/Crystal Defenders R2 (Japan) (WiiWare)">
 		<category>WiiWare</category>
-		<source>Unknown</source>
+		<source>No-Intro</source>
 		<description>Crystal Defenders R2 (Japan) (WiiWare)</description>
 		<rom name="Crystal Defenders R2 (Japan) (WiiWare).wad" size="35587648" crc="FD637F70" md5="725736cff46da378d406bc07d30e73a7" sha1="530c739ebb265dd6993a3e1f30e7cc1605000918"/>
 		<ra_hash>33901026e6373c4e63f1133645614d27</ra_hash>
@@ -801,6 +801,15 @@
 		<url>https://retroachievements.org/game/34823/hashes</url>
 	</game>
 
+	<game name="Retail/DJ Hero 2 (USA) (En,Fr,Es)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>DJ Hero 2 (USA) (En,Fr,Es)</description>
+		<rom name="DJ Hero 2 (USA) (En,Fr,Es).rvz" size="1821375940" crc="C0143384" md5="bfbcf1e01ffcb9ae0d428d2147cff59b" sha1="fc703e134122ccc8dda7bd380c5cdd73433b457d"/>
+		<ra_hash>1185be1c51424f3e7c906ad840cfc03c</ra_hash>
+		<url>https://retroachievements.org/game/34567/hashes</url>
+	</game>
+
 	<game name="Retail/Doc Louis's Punch-Out!! (USA) (Club Nintendo) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
@@ -870,7 +879,7 @@
 		<ra_hash>417bd8f60baa0d61501198c806e04c75</ra_hash>
 		<url>https://retroachievements.org/game/34674/hashes</url>
 	</game>
-	<game name="Retail/Dr. Mario Online Rx/Dr. Mario &amp; Saikin Bokumetsu (Japan) (v256) (WiiWare)">
+	<game name="Retail/Dr. Mario &amp; Germ Buster/Dr. Mario &amp; Saikin Bokumetsu (Japan) (v256) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Dr. Mario &amp; Saikin Bokumetsu (Japan) (v256) (WiiWare)</description>
@@ -878,7 +887,7 @@
 		<ra_hash>7293d34d38f524cca91cabd29808e080</ra_hash>
 		<url>https://retroachievements.org/game/34674/hashes</url>
 	</game>
-	<game name="Retail/Dr. Mario Online Rx/Dr. Mario Online Rx (USA) (v256) (WiiWare)">
+	<game name="Retail/Dr. Mario &amp; Germ Buster/Dr. Mario Online Rx (USA) (v256) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Dr. Mario Online Rx (USA) (v256) (WiiWare)</description>
@@ -974,7 +983,7 @@
 		<url>https://retroachievements.org/game/34600/hashes</url>
 	</game>
 
-	<game name="Retail/Endless Ocean 2 - Adventures of the Deep/Endless Ocean - Blue World (USA)">
+	<game name="Retail/Endless Ocean - Blue World/Endless Ocean - Blue World (USA)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Endless Ocean - Blue World (USA)</description>
@@ -982,7 +991,7 @@
 		<ra_hash>9df5f52c738643dd3aca7ca7e313ec94</ra_hash>
 		<url>https://retroachievements.org/game/34632/hashes</url>
 	</game>
-	<game name="Retail/Endless Ocean 2 - Adventures of the Deep/Endless Ocean 2 - Adventures of the Deep (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Endless Ocean - Blue World/Endless Ocean 2 - Adventures of the Deep (Europe) (En,Fr,De,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Endless Ocean 2 - Adventures of the Deep (Europe) (En,Fr,De,Es,It)</description>
@@ -1185,6 +1194,15 @@
 		<url>https://retroachievements.org/game/34589/hashes</url>
 	</game>
 
+	<game name="Retail/Gnomz (USA) (WiiWare)">
+		<category>WiiWare</category>
+		<source>No-Intro</source>
+		<description>Gnomz (USA) (WiiWare)</description>
+		<rom name="Gnomz (USA) (WiiWare).wad" size="18109760" crc="64B05FD1" md5="770dda7ad021f18616720f8bd1746e51" sha1="9263a94cea628fb1d7213a3681ad8aac1c5e3bd6"/>
+		<ra_hash>11499eba4f42d3ddda1e4bbf1ae910d6</ra_hash>
+		<url>https://retroachievements.org/game/35725/hashes</url>
+	</game>
+
 	<game name="Retail/Go Vacation (Europe) (En,Fr,De,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
@@ -1300,7 +1318,7 @@
 		<url>https://retroachievements.org/game/34758/hashes</url>
 	</game>
 
-	<game name="Retail/Help Wanted - 50 Wacky Jobs!/Hataraku Hito (Japan)">
+	<game name="Retail/Help Wanted/Hataraku Hito (Japan)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Hataraku Hito (Japan)</description>
@@ -1308,7 +1326,7 @@
 		<ra_hash>c441c09807489d142409d1540353d5b6</ra_hash>
 		<url>https://retroachievements.org/game/34597/hashes</url>
 	</game>
-	<game name="Retail/Help Wanted - 50 Wacky Jobs!/Help Wanted (USA) (En,Fr,Es)">
+	<game name="Retail/Hataraku Hito/Help Wanted (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Help Wanted (USA) (En,Fr,Es)</description>
@@ -1343,7 +1361,7 @@
 		<url>https://retroachievements.org/game/35209/hashes</url>
 	</game>
 
-	<game name="Retail/The House of the Dead 2 &amp; 3 Return/House of the Dead 2 &amp; 3 Return, The (Europe) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/House of the Dead 2 &amp; 3 Return, The/House of the Dead 2 &amp; 3 Return, The (Europe) (En,Ja,Fr,De,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>House of the Dead 2 &amp; 3 Return, The (Europe) (En,Ja,Fr,De,Es,It)</description>
@@ -1351,7 +1369,7 @@
 		<ra_hash>9774362e1080e06acee2926486daa351</ra_hash>
 		<url>https://retroachievements.org/game/34724/hashes</url>
 	</game>
-	<game name="Retail/The House of the Dead 2 &amp; 3 Return/House of the Dead 2 &amp; 3 Return, The (Japan)">
+	<game name="Retail/House of the Dead 2 &amp; 3 Return, The/House of the Dead 2 &amp; 3 Return, The (Japan)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>House of the Dead 2 &amp; 3 Return, The (Japan)</description>
@@ -1359,7 +1377,7 @@
 		<ra_hash>21ef67f9936f94557ceeebb4762e0168</ra_hash>
 		<url>https://retroachievements.org/game/34724/hashes</url>
 	</game>
-	<game name="Retail/The House of the Dead 2 &amp; 3 Return/House of the Dead 2 &amp; 3 Return, The (USA) (En,Fr,Es)">
+	<game name="Retail/House of the Dead 2 &amp; 3 Return, The/House of the Dead 2 &amp; 3 Return, The (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>House of the Dead 2 &amp; 3 Return, The (USA) (En,Fr,Es)</description>
@@ -1368,7 +1386,7 @@
 		<url>https://retroachievements.org/game/34724/hashes</url>
 	</game>
 
-	<game name="Retail/The House of the Dead - Overkill/House of the Dead, The - Overkill (Europe) (En,Fr,Es,It)">
+	<game name="Retail/House of the Dead, The - Overkill/House of the Dead, The - Overkill (Europe) (En,Fr,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>House of the Dead, The - Overkill (Europe) (En,Fr,Es,It)</description>
@@ -1376,7 +1394,7 @@
 		<ra_hash>685ddeedbf8627ef4a12f10b4960d1c8</ra_hash>
 		<url>https://retroachievements.org/game/7740/hashes</url>
 	</game>
-	<game name="Retail/The House of the Dead - Overkill/House of the Dead, The - Overkill (USA) (En,Fr,Es)">
+	<game name="Retail/House of the Dead, The - Overkill/House of the Dead, The - Overkill (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>House of the Dead, The - Overkill (USA) (En,Fr,Es)</description>
@@ -1482,7 +1500,7 @@
 		<ra_hash>83afb3f324a5960dff775ea3671c6734</ra_hash>
 		<url>https://retroachievements.org/game/4118/hashes</url>
 	</game>
-	<game name="Retail/Lost in Shadow/Lost in Shadow (USA) (En,Fr,Es) (Rev 1)">
+	<game name="Retail/Kage no Tou/Lost in Shadow (USA) (En,Fr,Es) (Rev 1)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Lost in Shadow (USA) (En,Fr,Es) (Rev 1)</description>
@@ -1490,7 +1508,7 @@
 		<ra_hash>99c2579a1db6e97cdf7016545723e1d3</ra_hash>
 		<url>https://retroachievements.org/game/4118/hashes</url>
 	</game>
-	<game name="Retail/Lost in Shadow/Shadow's Tale, A (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Kage no Tou/Shadow's Tale, A (Europe) (En,Fr,De,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Shadow's Tale, A (Europe) (En,Fr,De,Es,It)</description>
@@ -1569,7 +1587,7 @@
 		<url>https://retroachievements.org/game/144/hashes</url>
 	</game>
 
-	<game name="Specialty Subset/La-Mulana [Subset - DLC]/La-Mulana (Japan) (WiiWare) (En) (Mulbruk) (Specialty Subset - DLC)">
+	<game name="Specialty Subset/La-Mulana/La-Mulana (Japan) (WiiWare) (En) (Mulbruk) (Specialty Subset - DLC)">
 		<category>WiiWare</category>
 		<source>No-Intro, RAPatches</source>
 		<description>La-Mulana (Japan) (WiiWare) (En) (Mulbruk) (Specialty Subset - DLC)</description>
@@ -1577,7 +1595,7 @@
 		<ra_hash>fc5926fc25a66da2ec1ae8fc8203a500</ra_hash>
 		<url>https://retroachievements.org/game/38087/hashes</url>
 	</game>
-	<game name="Specialty Subset/La-Mulana [Subset - DLC]/La-Mulana (Japan) (WiiWare) (Specialty Subset - DLC)">
+	<game name="Specialty Subset/La-Mulana/La-Mulana (Japan) (WiiWare) (Specialty Subset - DLC)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>La-Mulana (Japan) (WiiWare) (Specialty Subset - DLC)</description>
@@ -1595,7 +1613,16 @@
 		<url>https://retroachievements.org/game/38550/hashes</url>
 	</game>
 
-	<game name="Retail/The Last Story/Last Story, The (Europe) (En,Fr,De,Es,It)">
+	<game name="Hack/La-Mulana - One Hit Ruins (v1.01) (Mulbruk)">
+		<category>WiiWare</category>
+		<source>No-Intro, RAPatches</source>
+		<description>La-Mulana - One Hit Ruins (v1.01) (Mulbruk)</description>
+		<rom name="La-Mulana - One Hit Ruins (v1.01) (Mulbruk).wad" size="45344512" crc="B7513278" md5="18a054a54f79c204af8b80dc6a6839de" sha1="6b5205b49e73e4a89bfb98f5ec19beb66a8e6481"/>
+		<ra_hash>64b60dedf389b7b08fc1cea3b4ed0acd</ra_hash>
+		<url>https://retroachievements.org/game/46263/hashes</url>
+	</game>
+
+	<game name="Retail/Last Story, The/Last Story, The (Europe) (En,Fr,De,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Last Story, The (Europe) (En,Fr,De,Es,It)</description>
@@ -1603,7 +1630,7 @@
 		<ra_hash>c6ad0865f0abffc0e64cd26cd6ef3569</ra_hash>
 		<url>https://retroachievements.org/game/27/hashes</url>
 	</game>
-	<game name="Retail/The Last Story/Last Story, The (USA) (En,Fr,Es)">
+	<game name="Retail/Last Story, The/Last Story, The (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Last Story, The (USA) (En,Fr,Es)</description>
@@ -1637,6 +1664,15 @@
 		<rom name="Learning with the PooYoos - Episode 3 (USA) (WiiWare).wad" size="38571968" crc="D3E5C30F" md5="edf8f4caa1440924d343c41facdd34a2" sha1="f0a33c168b68410897fc38858a09cf5dc920d882"/>
 		<ra_hash>5db631900cb4e882943802b34fb02c80</ra_hash>
 		<url>https://retroachievements.org/game/38158/hashes</url>
+	</game>
+
+	<game name="Retail/Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)</description>
+		<rom name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2).rvz" size="4147465124" crc="CCEE717E" md5="58f92a628d1aac5a005dfd613f059f61" sha1="4fa7f73270ab97e18687198fed2b6f2ec91aec24"/>
+		<ra_hash>b3a051148a83b71bd93ec758b0571c79</ra_hash>
+		<url>https://retroachievements.org/game/202/hashes</url>
 	</game>
 
 	<game name="Retail/Legend of Zelda, The - Twilight Princess (Europe, Australia) (En,Fr,De,Es,It)">
@@ -1796,6 +1832,23 @@
 		<rom name="Mario &amp; Sonic at the Olympic Games (USA) (En,Fr,Es).rvz" size="2037363724" crc="843F5BB0" md5="006f3461d97eb49e32faf7d9270934a8" sha1="d614640e28b95a42c6715084f13ec50d795b2e10"/>
 		<ra_hash>6a59f4a8765c7bd458da26b3d9901d60</ra_hash>
 		<url>https://retroachievements.org/game/35126/hashes</url>
+	</game>
+
+	<game name="Retail/Mario &amp; Sonic at the Olympic Winter Games/Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)</description>
+		<rom name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko).rvz" size="2935044924" crc="BE5C0A3E" md5="1afcc4f2bf04f7c1066a18792c7b4637" sha1="8ea1ccbeb23276fc3efef9fbb2af0861751b2cba"/>
+		<ra_hash>717e552d333e86e0495c2a1f10d9cb7f</ra_hash>
+		<url>https://retroachievements.org/game/35127/hashes</url>
+	</game>
+	<game name="Retail/Mario &amp; Sonic at the Olympic Winter Games/Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)</description>
+		<rom name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es).rvz" size="2927254456" crc="42873FCD" md5="3477927994b60fdb80a799e4854d0678" sha1="8a87bac1e44cf0bcba96793fce8e05006b6841b3"/>
+		<ra_hash>67e58aa36abe18acaf00cafa171da4f6</ra_hash>
+		<url>https://retroachievements.org/game/35127/hashes</url>
 	</game>
 
 	<game name="Retail/Mario Kart Wii/Mario Kart Wii (Europe, Australia) (En,Fr,De,Es,It)">
@@ -2039,7 +2092,7 @@
 		<url>https://retroachievements.org/game/208/hashes</url>
 	</game>
 
-	<game name="Specialty Subset/Monster Hunter Tri [Subset - Loc Lac]/Monster Hunter Tri (Europe) (Specialty Subset - Loc Lac)">
+	<game name="Specialty Subset/Monster Hunter Tri/Monster Hunter Tri (Europe) (Specialty Subset - Loc Lac)">
 		<category>Wii</category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter Tri (Europe) (Specialty Subset - Loc Lac)</description>
@@ -2047,7 +2100,7 @@
 		<ra_hash>7692f4a261f3d48eaa650c42123c0748</ra_hash>
 		<url>https://retroachievements.org/game/36547/hashes</url>
 	</game>
-	<game name="Specialty Subset/Monster Hunter Tri [Subset - Loc Lac]/Monster Hunter Tri (USA) (Specialty Subset - Loc Lac)">
+	<game name="Specialty Subset/Monster Hunter Tri/Monster Hunter Tri (USA) (Specialty Subset - Loc Lac)">
 		<category>Wii</category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter Tri (USA) (Specialty Subset - Loc Lac)</description>
@@ -2152,7 +2205,7 @@
 		<url>https://retroachievements.org/game/34914/hashes</url>
 	</game>
 
-	<game name="Retail/MySims - Agents/MySims Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)">
+	<game name="Retail/MySims Agents/MySims Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>MySims Agents (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)</description>
@@ -2160,7 +2213,7 @@
 		<ra_hash>fa22537fb6f9b6ade59e6a9fbd126cdc</ra_hash>
 		<url>https://retroachievements.org/game/34800/hashes</url>
 	</game>
-	<game name="Retail/MySims - Agents/MySims Agents (USA) (En,Fr,Es)">
+	<game name="Retail/MySims Agents/MySims Agents (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>MySims Agents (USA) (En,Fr,Es)</description>
@@ -2169,7 +2222,7 @@
 		<url>https://retroachievements.org/game/34800/hashes</url>
 	</game>
 
-	<game name="Retail/MySims - Kingdom/MySims Kingdom (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Fi,Pl,Cs,Hu)">
+	<game name="Retail/MySims Kingdom/MySims Kingdom (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Fi,Pl,Cs,Hu)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>MySims Kingdom (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Fi,Pl,Cs,Hu)</description>
@@ -2177,7 +2230,7 @@
 		<ra_hash>e910ec103d7ccaf7c8a6a6690e27b589</ra_hash>
 		<url>https://retroachievements.org/game/34721/hashes</url>
 	</game>
-	<game name="Retail/MySims - Kingdom/MySims Kingdom (USA) (En,Fr,Es)">
+	<game name="Retail/MySims Kingdom/MySims Kingdom (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>MySims Kingdom (USA) (En,Fr,Es)</description>
@@ -2220,6 +2273,23 @@
 		<url>https://retroachievements.org/game/34699/hashes</url>
 	</game>
 
+	<game name="Retail/Naruto Shippuden - Clash of Ninja Revolution III/Naruto Shippuden - Clash of Ninja Revolution III (USA)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Naruto Shippuden - Clash of Ninja Revolution III (USA)</description>
+		<rom name="Naruto Shippuden - Clash of Ninja Revolution III (USA).rvz" size="2413297680" crc="2B2DE194" md5="7cd7bd660fc3d699637e2803dfc78bf3" sha1="2f90e03c65e2f108832108ba821c675477263f21"/>
+		<ra_hash>82a5cc35dab760fa342b693ffa21e163</ra_hash>
+		<url>https://retroachievements.org/game/35361/hashes</url>
+	</game>
+	<game name="Retail/Naruto Shippuden - Clash of Ninja Revolution III/Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)</description>
+		<rom name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It).rvz" size="2342970820" crc="EFD04A9C" md5="06fa041f7d3123199a1fbac93396d80b" sha1="9055cf4ee80b0e6d023991d11b785ef252d9fc5f"/>
+		<ra_hash>1ce46062f1737c512308f70c174799d4</ra_hash>
+		<url>https://retroachievements.org/game/35361/hashes</url>
+	</game>
+
 	<game name="Retail/Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>Wii</category>
 		<source>Redump</source>
@@ -2257,7 +2327,7 @@
 
 	<game name="Hack/Newer SMBW Falling Leaf EURv1 (KMWP03)">
 		<category>Wii</category>
-		<source>No-Intro, RAPatches</source>
+		<source>No-Intro, Lost Level Archive</source>
 		<description>Newer SMBW Falling Leaf EURv1 (KMWP03)</description>
 		<rom name="Newer SMBW Falling Leaf EURv1 [KMWP03].rvz" size="373707508" crc="03C6D194" md5="f14e4412e795e4bb73ac65840b47f345" sha1="21260b63c841c0c09b88531ef1b6b09b22d06e00"/>
 		<ra_hash>6cd07978f0764b61395d136250c0488b</ra_hash>
@@ -2345,7 +2415,16 @@
 		<url>https://retroachievements.org/game/34580/hashes</url>
 	</game>
 
-	<game name="Retail/OneChanbara - Bikini Zombie Slayers/Onechanbara - Bikini Zombie Slayers (Europe) (En,Fr) (Rev 1)">
+	<game name="Retail/Oekaki Logic (Japan) (WiiWare)">
+		<category>WiiWare</category>
+		<source>No-Intro</source>
+		<description>Oekaki Logic (Japan) (WiiWare)</description>
+		<rom name="Oekaki Logic (Japan) (WiiWare).wad" size="12882112" crc="E8C6CB14" md5="f34c961a09ea7493feeeb652bf188b2a" sha1="023962a43c8517c9c6b6fcc9400be6829062bc6e"/>
+		<ra_hash>2ae752236fac47d7dad3e23a2abaa8a4</ra_hash>
+		<url>https://retroachievements.org/game/38204/hashes</url>
+	</game>
+
+	<game name="Retail/Onechanbara - Bikini Zombie Slayers/Onechanbara - Bikini Zombie Slayers (Europe) (En,Fr) (Rev 1)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Onechanbara - Bikini Zombie Slayers (Europe) (En,Fr) (Rev 1)</description>
@@ -2353,7 +2432,7 @@
 		<ra_hash>cd9c0fe66accdf099152da95a7a236c8</ra_hash>
 		<url>https://retroachievements.org/game/34614/hashes</url>
 	</game>
-	<game name="Retail/OneChanbara - Bikini Zombie Slayers/Onechanbara - Bikini Zombie Slayers (USA) (En,Fr)">
+	<game name="Retail/Onechanbara - Bikini Zombie Slayers/Onechanbara - Bikini Zombie Slayers (USA) (En,Fr)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Onechanbara - Bikini Zombie Slayers (USA) (En,Fr)</description>
@@ -2361,7 +2440,7 @@
 		<ra_hash>e2700b20073b08dd8b601680e9125761</ra_hash>
 		<url>https://retroachievements.org/game/34614/hashes</url>
 	</game>
-	<game name="Retail/OneChanbara - Bikini Zombie Slayers/Oneechanbara Revolution (Japan)">
+	<game name="Retail/Onechanbara - Bikini Zombie Slayers/Oneechanbara Revolution (Japan)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Oneechanbara Revolution (Japan)</description>
@@ -2388,7 +2467,7 @@
 		<url>https://retroachievements.org/game/34693/hashes</url>
 	</game>
 
-	<game name="Retail/Phoenix Wright - Ace Attorney - Trials and Tribulations/Phoenix Wright - Ace Attorney - Trials and Tribulations (Italy) (WiiWare)">
+	<game name="Retail/Phoenix Wright - Ace Attorney Trials and Tribulations/Phoenix Wright - Ace Attorney - Trials and Tribulations (Italy) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Phoenix Wright - Ace Attorney - Trials and Tribulations (Italy) (WiiWare)</description>
@@ -2437,7 +2516,7 @@
 		<url>https://retroachievements.org/game/36067/hashes</url>
 	</game>
 
-	<game name="Retail/New Play Control! Pikmin/Pikmin (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Pikmin/Pikmin (Europe) (En,Fr,De,Es,It)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Pikmin (Europe) (En,Fr,De,Es,It)</description>
@@ -2445,7 +2524,7 @@
 		<ra_hash>8ad2f25fa2fa4522e484274f19d8a0c2</ra_hash>
 		<url>https://retroachievements.org/game/35989/hashes</url>
 	</game>
-	<game name="Retail/New Play Control! Pikmin/Pikmin (USA) (En,Fr,Es)">
+	<game name="Retail/Pikmin/Pikmin (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
 		<description>Pikmin (USA) (En,Fr,Es)</description>
@@ -2463,7 +2542,7 @@
 		<url>https://retroachievements.org/game/38162/hashes</url>
 	</game>
 
-	<game name="Retail/Pokémon Fushigi no Dungeon - Ikuzo! Arashi no Bokendan/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v1.03) (Specialagentape)">
+	<game name="Retail/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v1.03) (Specialagentape)">
 		<category>WiiWare</category>
 		<source>No-Intro, rhdn, RAPatches</source>
 		<description>Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v1.03) (Specialagentape)</description>
@@ -2471,7 +2550,7 @@
 		<ra_hash>999a4c66c6823170a5ce9aafdfb530f2</ra_hash>
 		<url>https://retroachievements.org/game/35257/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Fushigi no Dungeon - Ikuzo! Arashi no Bokendan/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v2.01) (Specialagentape)">
+	<game name="Retail/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v2.01) (Specialagentape)">
 		<category>WiiWare</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v2.01) (Specialagentape)</description>
@@ -2479,7 +2558,7 @@
 		<ra_hash>2c51b55dfb7f3b36a2790526c184d6df</ra_hash>
 		<url>https://retroachievements.org/game/35257/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Fushigi no Dungeon - Ikuzo! Arashi no Bokendan/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (WiiWare)">
+	<game name="Retail/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan/Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (WiiWare)</description>
@@ -2488,7 +2567,7 @@
 		<url>https://retroachievements.org/game/35257/hashes</url>
 	</game>
 
-	<game name="Retail/Pokémon Fushigi no Dungeon - Susume! Hono no Bokendan/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v1.03) (Specialagentape)">
+	<game name="Retail/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v1.03) (Specialagentape)">
 		<category>WiiWare</category>
 		<source>No-Intro, rhdn, RAPatches</source>
 		<description>Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v1.03) (Specialagentape)</description>
@@ -2496,7 +2575,7 @@
 		<ra_hash>58e96f7bd24f9d12cd3ca9d255ae1a7c</ra_hash>
 		<url>https://retroachievements.org/game/35259/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Fushigi no Dungeon - Susume! Hono no Bokendan/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v2.01) (Specialagentape)">
+	<game name="Retail/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v2.01) (Specialagentape)">
 		<category>WiiWare</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v2.01) (Specialagentape)</description>
@@ -2504,7 +2583,7 @@
 		<ra_hash>f8fddf8116ed892a3d5e1d77acc5e6b3</ra_hash>
 		<url>https://retroachievements.org/game/35259/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Fushigi no Dungeon - Susume! Hono no Bokendan/Pokemon Fushigi no Dungeon - Susume! Honou no Boukendan (Japan) (WiiWare)">
+	<game name="Retail/Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan/Pokemon Fushigi no Dungeon - Susume! Honou no Boukendan (Japan) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Pokemon Fushigi no Dungeon - Susume! Honou no Boukendan (Japan) (WiiWare)</description>
@@ -3070,7 +3149,7 @@
 		<url>https://retroachievements.org/game/35151/hashes</url>
 	</game>
 
-	<game name="Retail/Tales of Monkey Island/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal (USA) (WiiWare)">
+	<game name="Retail/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal (USA) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal (USA) (WiiWare)</description>
@@ -3078,7 +3157,7 @@
 		<ra_hash>a169143caf19fd6c2c24b06b4ba0e0b1</ra_hash>
 		<url>https://retroachievements.org/game/35531/hashes</url>
 	</game>
-	<game name="Retail/Tales of Monkey Island/Tales of Monkey Island - Chapter 2 - The Siege of Spinner Cay (USA) (WiiWare)">
+	<game name="Retail/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal/Tales of Monkey Island - Chapter 2 - The Siege of Spinner Cay (USA) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Tales of Monkey Island - Chapter 2 - The Siege of Spinner Cay (USA) (WiiWare)</description>
@@ -3086,7 +3165,7 @@
 		<ra_hash>7f60176e3868859e3484ea6092fb3a18</ra_hash>
 		<url>https://retroachievements.org/game/35531/hashes</url>
 	</game>
-	<game name="Retail/Tales of Monkey Island/Tales of Monkey Island - Chapter 3 - Lair of the Leviathan (USA) (WiiWare)">
+	<game name="Retail/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal/Tales of Monkey Island - Chapter 3 - Lair of the Leviathan (USA) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Tales of Monkey Island - Chapter 3 - Lair of the Leviathan (USA) (WiiWare)</description>
@@ -3094,7 +3173,7 @@
 		<ra_hash>f571f64af4818c003677d1b034489a04</ra_hash>
 		<url>https://retroachievements.org/game/35531/hashes</url>
 	</game>
-	<game name="Retail/Tales of Monkey Island/Tales of Monkey Island - Chapter 4 - The Trial and Execution of Guybrush Threepwood (USA) (WiiWare)">
+	<game name="Retail/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal/Tales of Monkey Island - Chapter 4 - The Trial and Execution of Guybrush Threepwood (USA) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Tales of Monkey Island - Chapter 4 - The Trial and Execution of Guybrush Threepwood (USA) (WiiWare)</description>
@@ -3102,7 +3181,7 @@
 		<ra_hash>11787391b0e3caba8ee7e980d03625db</ra_hash>
 		<url>https://retroachievements.org/game/35531/hashes</url>
 	</game>
-	<game name="Retail/Tales of Monkey Island/Tales of Monkey Island - Chapter 5 - Rise of the Pirate God (USA) (WiiWare)">
+	<game name="Retail/Tales of Monkey Island - Chapter 1 - Launch of the Screaming Narwhal/Tales of Monkey Island - Chapter 5 - Rise of the Pirate God (USA) (WiiWare)">
 		<category>WiiWare</category>
 		<source>No-Intro</source>
 		<description>Tales of Monkey Island - Chapter 5 - Rise of the Pirate God (USA) (WiiWare)</description>
@@ -3182,6 +3261,23 @@
 		<url>https://retroachievements.org/game/36138/hashes</url>
 	</game>
 
+	<game name="Retail/Tony Hawk's Downhill Jam/Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)</description>
+		<rom name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It).rvz" size="2000597328" crc="7CD38600" md5="5e33fc9f56d7eb12158c8a93f01d4a33" sha1="b29df5bab099e90dd3b149e4c671465cf6da3181"/>
+		<ra_hash>b18bd4a0b825b61c5e6cbdb878d20963</ra_hash>
+		<url>https://retroachievements.org/game/35499/hashes</url>
+	</game>
+	<game name="Retail/Tony Hawk's Downhill Jam/Tony Hawk's Downhill Jam (USA)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Tony Hawk's Downhill Jam (USA)</description>
+		<rom name="Tony Hawk's Downhill Jam (USA).rvz" size="2000592884" crc="B08234A1" md5="b4c0e5065844413e35f2d16d870ce827" sha1="5555adfa2172563b293ade183857db83b07c4a60"/>
+		<ra_hash>ec42afc9717a2dbc187bc9dde4b64edf</ra_hash>
+		<url>https://retroachievements.org/game/35499/hashes</url>
+	</game>
+
 	<game name="Retail/TrackMania - Build to Race (USA) (En,Fr,Es)">
 		<category>Wii</category>
 		<source>Redump</source>
@@ -3189,6 +3285,15 @@
 		<rom name="TrackMania - Build to Race (USA) (En,Fr,Es).rvz" size="753298804" crc="2572897E" md5="287c761679fd09061b943d84ec523f01" sha1="a1bf385a2a17d9ee5c48a2c5e482e9dfa3825ed7"/>
 		<ra_hash>a3132d549b21aab7abea70c52d351e2e</ra_hash>
 		<url>https://retroachievements.org/game/34619/hashes</url>
+	</game>
+
+	<game name="Retail/Trauma Center - New Blood (USA) (En,Ja)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Trauma Center - New Blood (USA) (En,Ja)</description>
+		<rom name="Trauma Center - New Blood (USA) (En,Ja).rvz" size="2926539476" crc="B1E11D6D" md5="40d3ba2a4d993f6434d5b8f64f33a9bb" sha1="a32fe20a5dd0d5bbaa3c125e83a67736d5de347c"/>
+		<ra_hash>a5b7a3e88c87b5eef568eb04bc207273</ra_hash>
+		<url>https://retroachievements.org/game/57/hashes</url>
 	</game>
 
 	<game name="Retail/Trauma Center - Second Opinion (USA)">
@@ -3348,6 +3453,23 @@
 		<rom name="Wii Play (USA) (Rev 1).rvz" size="235554716" crc="6D295904" md5="7389d2e424c8355bcf1798dd8431fae4" sha1="5a83f1f8b720627703c81b23fb8b9cf2da1f85c7"/>
 		<ra_hash>7eeb4d5958c26cde8469645c480f68a7</ra_hash>
 		<url>https://retroachievements.org/game/34879/hashes</url>
+	</game>
+
+	<game name="Retail/Wii Play - Motion/Wii Play - Motion (Europe) (En,Fr,De,Es,It)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Wii Play - Motion (Europe) (En,Fr,De,Es,It)</description>
+		<rom name="Wii Play - Motion (Europe) (En,Fr,De,Es,It).rvz" size="811965424" crc="42B10376" md5="9ea2912ed237ba8a3441391378711035" sha1="85712a560f20553e28d344b8ffd9aebf52918aa6"/>
+		<ra_hash>d51d306a65da0a7b2529bcf494440374</ra_hash>
+		<url>https://retroachievements.org/game/35965/hashes</url>
+	</game>
+	<game name="Retail/Wii Play - Motion/Wii Play - Motion (USA) (En,Fr,Es)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Wii Play - Motion (USA) (En,Fr,Es)</description>
+		<rom name="Wii Play - Motion (USA) (En,Fr,Es).rvz" size="646581200" crc="4B4378C3" md5="dba4fbf654e8c9134916f9bf3124db15" sha1="fde363bc53110c14f0df66e2a6922fd2b0c7ef9f"/>
+		<ra_hash>107f9bc96a9d84fab7e5111ab9b4129d</ra_hash>
+		<url>https://retroachievements.org/game/35965/hashes</url>
 	</game>
 
 	<game name="Retail/Wii Sports (Europe) (En,Fr,De,Es,It) (Rev 1)">

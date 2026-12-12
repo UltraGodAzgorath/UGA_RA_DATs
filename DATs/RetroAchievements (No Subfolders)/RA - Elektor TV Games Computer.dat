@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Elektor TV Games Computer</name>
 		<description>Elektor TV Games Computer</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/75-elektor-tv-games-computer/games</url>
-		<titlecount>29</titlecount>
-		<hashcount>30</hashcount>
+		<titlecount>30</titlecount>
+		<hashcount>31</hashcount>
 	</header>
 
 	<game name="Asteroids (Europe) (ESS-011-5)">
@@ -117,6 +117,16 @@
 		<rom name="Dragster (Europe) (ESS-011-6).tvc" size="4101" crc="7F67C41A" md5="3a15e7b4920fe8ebb3253b01a226ee32" sha1="b4ad7ba895fc566ab7d14b2bedee2ddfe8cc7279"/>
 		<ra_hash>3a15e7b4920fe8ebb3253b01a226ee32</ra_hash>
 		<url>https://retroachievements.org/game/24678/hashes</url>
+	</game>
+
+	<game name="Hard Nut (Europe) (ESS-010-4)">
+		<category>Retail</category>
+		<source>Lost Level Archive</source>
+		<description>Hard Nut (Europe) (ESS-010-4)</description>
+		<release name="Hard Nut (Europe) (ESS-010-4)" region="Europe"/>
+		<rom name="Hard Nut (Europe) (ESS-010-4).tvc" size="1797" crc="5B765DED" md5="f221b3ccad0254b74fd1b267d88475a1" sha1="fb73c5c0ce882008ee90dfa0885ac6468763d573"/>
+		<ra_hash>f221b3ccad0254b74fd1b267d88475a1</ra_hash>
+		<url>https://retroachievements.org/game/24648/hashes</url>
 	</game>
 
 	<game name="Helicopter (Europe) (ESS-010-3)">

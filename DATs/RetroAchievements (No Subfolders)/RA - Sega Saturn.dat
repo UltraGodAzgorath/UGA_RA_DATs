@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Saturn</name>
 		<description>Sega Saturn</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/39-saturn/games</url>
-		<titlecount>207</titlecount>
-		<hashcount>233</hashcount>
+		<titlecount>208</titlecount>
+		<hashcount>234</hashcount>
 	</header>
 
 	<machine name="Advanced V.G. (Japan)">
@@ -1882,6 +1882,16 @@
 		<disk name="Tenchi o Kurau II - Sekiheki no Tatakai (Japan).chd" sha1="ee36727e0523a45635ba181deb707d98d7e23d53"/>
 		<ra_hash>77a58abd4d641f32f913fab909c16008</ra_hash>
 		<url>https://retroachievements.org/game/26147/hashes</url>
+	</machine>
+
+	<machine name="Tetris Plus (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Tetris Plus (USA)</description>
+		<release name="Tetris Plus (USA)" region="USA"/>
+		<disk name="Tetris Plus (USA).chd" sha1="ce40b8a29fe3972525bac509a6067f599b67d00e"/>
+		<ra_hash>a3cdd0facec55b5c50fe09cc66fad07f</ra_hash>
+		<url>https://retroachievements.org/game/25761/hashes</url>
 	</machine>
 
 	<machine name="Three Dirty Dwarves (USA) (RE)">

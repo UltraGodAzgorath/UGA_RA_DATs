@@ -5,8 +5,8 @@
 		<name>RA - Arduboy</name>
 		<description>Arduboy</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/71-arduboy/games</url>
 		<titlecount>106</titlecount>
@@ -129,11 +129,11 @@
 		<url>https://retroachievements.org/game/19855/hashes</url>
 	</game>
 
-	<game name="Retail/ArduLifts">
+	<game name="Retail/ArduLifts (World) (v1.0) (RyCuLe)">
 		<category></category>
-		<source>Unknown</source>
-		<description>ArduLifts</description>
-		<rom name="ArduLifts.arduboy" size="43852" crc="7EE7F467" md5="3f9b7d05dd924f0204192a135a0e3ea2" sha1="0b63cbbf687c19eb259a0beaad9525ad9181efad"/>
+		<source>github, Lost Level Archive</source>
+		<description>ArduLifts (World) (v1.0) (RyCuLe)</description>
+		<rom name="ArduLifts (World) (v1.0) (RyCuLe).arduboy" size="43852" crc="7EE7F467" md5="3f9b7d05dd924f0204192a135a0e3ea2" sha1="0b63cbbf687c19eb259a0beaad9525ad9181efad"/>
 		<ra_hash>9a3745807add0bbf60c4754e7f369995</ra_hash>
 		<url>https://retroachievements.org/game/41280/hashes</url>
 	</game>

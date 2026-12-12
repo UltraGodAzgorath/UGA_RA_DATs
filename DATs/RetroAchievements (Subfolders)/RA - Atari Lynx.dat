@@ -5,8 +5,8 @@
 		<name>RA - Atari Lynx</name>
 		<description>Atari Lynx</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/13-atari-lynx/games</url>
 		<titlecount>42</titlecount>
@@ -130,7 +130,7 @@
 		<url>https://retroachievements.org/game/10862/hashes</url>
 	</game>
 
-	<game name="Homebrew/Flappy Bird - Testing/Flappy Bird (86) (World) (Aftermarket) (tonma)">
+	<game name="Homebrew/Flappy Bird/Flappy Bird (86) (World) (Aftermarket) (tonma)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Flappy Bird (86) (World) (Aftermarket) (tonma)</description>
@@ -138,7 +138,7 @@
 		<ra_hash>0173ec92e8e8a0359901f310c5f12bb1</ra_hash>
 		<url>https://retroachievements.org/game/19508/hashes</url>
 	</game>
-	<game name="Homebrew/Flappy Bird - Testing/Flappy Bird (EE) (World) (Aftermarket) (tonma)">
+	<game name="Homebrew/Flappy Bird/Flappy Bird (EE) (World) (Aftermarket) (tonma)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Flappy Bird (EE) (World) (Aftermarket) (tonma)</description>

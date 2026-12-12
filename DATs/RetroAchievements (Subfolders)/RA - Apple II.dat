@@ -5,8 +5,8 @@
 		<name>RA - Apple II</name>
 		<description>Apple II</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/38/games</url>
 		<titlecount>151</titlecount>
@@ -70,7 +70,7 @@
 		<url>https://retroachievements.org/game/37599/hashes</url>
 	</game>
 
-	<game name="Retail/Battle of Hoth (1980) (Tukumo)">
+	<game name="Unlicensed/Battle of Hoth (1980) (Tukumo)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Battle of Hoth (1980) (Tukumo)</description>
@@ -102,7 +102,7 @@
 		<url>https://retroachievements.org/game/14317/hashes</url>
 	</game>
 
-	<game name="Retail/The Black Cauldron/Black Cauldron, The">
+	<game name="Retail/Black Cauldron, The/Black Cauldron, The">
 		<category></category>
 		<source>appleasimov</source>
 		<description>Black Cauldron, The</description>
@@ -119,7 +119,7 @@
 		<ra_hash>0d0ef0cace8ccde940c06781efe2fd78</ra_hash>
 		<url>https://retroachievements.org/game/14478/hashes</url>
 	</game>
-	<game name="Retail/The Black Cauldron/The Black Cauldron (4am and san inc crack)">
+	<game name="Retail/Black Cauldron, The/The Black Cauldron (4am and san inc crack)">
 		<category></category>
 		<source>4amcrack</source>
 		<description>The Black Cauldron (4am and san inc crack)</description>
@@ -136,7 +136,7 @@
 		<ra_hash>3493f40aec829f98e4cf6ff739ff0f81</ra_hash>
 		<url>https://retroachievements.org/game/14478/hashes</url>
 	</game>
-	<game name="Retail/The Black Cauldron/The Black Cauldron">
+	<game name="Retail/Black Cauldron, The/The Black Cauldron">
 		<category></category>
 		<source>wozaday</source>
 		<description>The Black Cauldron</description>
@@ -334,7 +334,7 @@
 		<url>https://retroachievements.org/game/14184/hashes</url>
 	</game>
 
-	<game name="Retail/Eamon/Eamon 002 - The Lair of the Minotaur (1984) (Brown, D.) (no boot)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon 002 - The Lair of the Minotaur (1984) (Brown, D.) (no boot)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Eamon 002 - The Lair of the Minotaur (1984) (Brown, D.) (no boot)</description>
@@ -342,7 +342,7 @@
 		<ra_hash>d0547f0598246d18e59b64d42b9742bb</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon 003 - The Cave of the Mind (1984) (-) (no boot)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon 003 - The Cave of the Mind (1984) (-) (no boot)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Eamon 003 - The Cave of the Mind (1984) (-) (no boot)</description>
@@ -350,7 +350,7 @@
 		<ra_hash>3d593e026bd24e69d1ad69d0407475e6</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon Adventure #007 - The Devil's Tomb (1989-07-06) (Jacobson, Jim) (US) (Eamon Adventurer's Guild)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon Adventure #007 - The Devil's Tomb (1989-07-06) (Jacobson, Jim) (US) (Eamon Adventurer's Guild)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Eamon Adventure #007 - The Devil's Tomb (1989-07-06) (Jacobson, Jim) (US) (Eamon Adventurer's Guild)</description>
@@ -358,7 +358,7 @@
 		<ra_hash>87626d7c0a8df6ab4835e016664dfc46</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon Adventure #061 - The Harpy Cloud (1986-05-27) (Porter, Allan) (US) (Eamon Adventurer's Guild)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon Adventure #061 - The Harpy Cloud (1986-05-27) (Porter, Allan) (US) (Eamon Adventurer's Guild)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Eamon Adventure #061 - The Harpy Cloud (1986-05-27) (Porter, Allan) (US) (Eamon Adventurer's Guild)</description>
@@ -366,7 +366,7 @@
 		<ra_hash>cceba6ca3466b9b0f810bbba0e6e496f</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon Adventure - 001 - Main Hall &amp; Beginners Cave (1979) (Donald Brown)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon Adventure - 001 - Main Hall &amp; Beginners Cave (1979) (Donald Brown)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Eamon Adventure - 001 - Main Hall &amp; Beginners Cave (1979) (Donald Brown)</description>
@@ -374,7 +374,7 @@
 		<ra_hash>cd9606608fe597756ed837539abc15d2</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon Adventure - 006 - The Death Star (1985) (Donald Brown)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon Adventure - 006 - The Death Star (1985) (Donald Brown)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Eamon Adventure - 006 - The Death Star (1985) (Donald Brown)</description>
@@ -382,7 +382,7 @@
 		<ra_hash>fa24a35a016658170d6ed68f68c40771</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon Adventure - 044 - Escape From the Orc Lair (1990-05-03) (Hinkelman, Jay)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon Adventure - 044 - Escape From the Orc Lair (1990-05-03) (Hinkelman, Jay)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Eamon Adventure - 044 - Escape From the Orc Lair (1990-05-03) (Hinkelman, Jay)</description>
@@ -390,7 +390,7 @@
 		<ra_hash>9ac9538d6a05c356fb6f17b9b904f13d</ra_hash>
 		<url>https://retroachievements.org/game/14023/hashes</url>
 	</game>
-	<game name="Retail/Eamon/Eamon Adventure - 096 - The Chamber of the Dragons (1984-07-15) (Kondalski, Brian)">
+	<game name="Retail/Eamon 002 - The Lair of the Minotaur/Eamon Adventure - 096 - The Chamber of the Dragons (1984-07-15) (Kondalski, Brian)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Eamon Adventure - 096 - The Chamber of the Dragons (1984-07-15) (Kondalski, Brian)</description>
@@ -552,7 +552,7 @@
 		<url>https://retroachievements.org/game/14322/hashes</url>
 	</game>
 
-	<game name="Retail/Ulysses and the Golden Fleece/Hi-Res Adventure 4 - Ulysses and the Golden Fleece (1981) (On-Line Systems)">
+	<game name="Retail/Hi-Res Adventure 4 - Ulysses and the Golden Fleece/Hi-Res Adventure 4 - Ulysses and the Golden Fleece (1981) (On-Line Systems)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Hi-Res Adventure 4 - Ulysses and the Golden Fleece (1981) (On-Line Systems)</description>
@@ -563,7 +563,7 @@
 		<ra_hash>3fb477266fdced934332c803a78105b4</ra_hash>
 		<url>https://retroachievements.org/game/31999/hashes</url>
 	</game>
-	<game name="Retail/Ulysses and the Golden Fleece/Ulysses and the Golden Fleece">
+	<game name="Retail/Hi-Res Adventure 4 - Ulysses and the Golden Fleece/Ulysses and the Golden Fleece">
 		<category></category>
 		<source>wozaday</source>
 		<description>Ulysses and the Golden Fleece</description>
@@ -575,7 +575,7 @@
 		<url>https://retroachievements.org/game/31999/hashes</url>
 	</game>
 
-	<game name="Retail/Questprobe Featuring the Hulk/Hulk, The (1981) (Scott Adams) (cr Syndicate - Whip)">
+	<game name="Retail/Hulk, The/Hulk, The (1981) (Scott Adams) (cr Syndicate - Whip)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Hulk, The (1981) (Scott Adams) (cr Syndicate - Whip)</description>
@@ -586,7 +586,7 @@
 		<ra_hash>4211479afa2281582afd474bac7c863b</ra_hash>
 		<url>https://retroachievements.org/game/14320/hashes</url>
 	</game>
-	<game name="Retail/Questprobe Featuring the Hulk/Questprobe featuring The Hulk (4am crack) (Side A)">
+	<game name="Retail/Hulk, The/Questprobe featuring The Hulk (4am crack) (Side A)">
 		<category></category>
 		<source>4amcrack</source>
 		<description>Questprobe featuring The Hulk (4am crack) (Side A)</description>
@@ -625,7 +625,7 @@
 		<url>https://retroachievements.org/game/13936/hashes</url>
 	</game>
 
-	<game name="Retail/King's Quest/King Quest (1983) (Sierra)">
+	<game name="Retail/King Quest/King Quest (1983) (Sierra)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>King Quest (1983) (Sierra)</description>
@@ -640,7 +640,7 @@
 		<ra_hash>92088fe43463ece00e33e0cc150c4a0e</ra_hash>
 		<url>https://retroachievements.org/game/14398/hashes</url>
 	</game>
-	<game name="Retail/King's Quest/King's Quest (4am and san inc crack)">
+	<game name="Retail/King Quest/King's Quest (4am and san inc crack)">
 		<category></category>
 		<source>4amcrack</source>
 		<description>King's Quest (4am and san inc crack)</description>
@@ -653,7 +653,7 @@
 		<ra_hash>f4c6c8c11e3fab4fc22e44be3c535f67</ra_hash>
 		<url>https://retroachievements.org/game/14398/hashes</url>
 	</game>
-	<game name="Retail/King's Quest/King's Quest">
+	<game name="Retail/King Quest/King's Quest">
 		<category></category>
 		<source>appleasimov, theblade</source>
 		<description>King's Quest</description>
@@ -666,7 +666,7 @@
 		<ra_hash>c5c91d02d70478080f376e280592db9d</ra_hash>
 		<url>https://retroachievements.org/game/14398/hashes</url>
 	</game>
-	<game name="Retail/King's Quest/King's Quest (Alt)">
+	<game name="Retail/King Quest/King's Quest (Alt)">
 		<category></category>
 		<source>wozaday</source>
 		<description>King's Quest (Alt)</description>
@@ -680,7 +680,7 @@
 		<url>https://retroachievements.org/game/14398/hashes</url>
 	</game>
 
-	<game name="Retail/King's Quest II - Romancing the Throne/King's Quest 2 (1985) (Sierra OnLine) (The Blade)">
+	<game name="Retail/King's Quest 2/King's Quest 2 (1985) (Sierra OnLine) (The Blade)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>King's Quest 2 (1985) (Sierra OnLine) (The Blade)</description>
@@ -697,7 +697,7 @@
 		<ra_hash>0fe0171c101d92659530af44be9df553</ra_hash>
 		<url>https://retroachievements.org/game/17138/hashes</url>
 	</game>
-	<game name="Retail/King's Quest II - Romancing the Throne/King's Quest 2">
+	<game name="Retail/King's Quest 2/King's Quest 2">
 		<category></category>
 		<source>appleasimov</source>
 		<description>King's Quest 2</description>
@@ -714,7 +714,7 @@
 		<ra_hash>9998017630a30d635dff03bbd5515925</ra_hash>
 		<url>https://retroachievements.org/game/17138/hashes</url>
 	</game>
-	<game name="Retail/King's Quest II - Romancing the Throne/King's Quest II">
+	<game name="Retail/King's Quest 2/King's Quest II">
 		<category></category>
 		<source>wozaday</source>
 		<description>King's Quest II</description>
@@ -732,7 +732,7 @@
 		<url>https://retroachievements.org/game/17138/hashes</url>
 	</game>
 
-	<game name="Retail/King's Quest III - To Heir is Human/King's Quest 3">
+	<game name="Retail/King's Quest 3/King's Quest 3">
 		<category></category>
 		<source>appleasimov</source>
 		<description>King's Quest 3</description>
@@ -759,7 +759,7 @@
 		<ra_hash>7d9c8e44565f77a456edec06a7ab7522</ra_hash>
 		<url>https://retroachievements.org/game/17931/hashes</url>
 	</game>
-	<game name="Retail/King's Quest III - To Heir is Human/King's Quest III">
+	<game name="Retail/King's Quest 3/King's Quest III">
 		<category></category>
 		<source>4amcrack</source>
 		<description>King's Quest III</description>
@@ -977,7 +977,7 @@
 		<url>https://retroachievements.org/game/16360/hashes</url>
 	</game>
 
-	<game name="Retail/Mario Bros. (19xx) (Atari) (cr 202 Alliance) (p)">
+	<game name="Prototype/Mario Bros. (19xx) (Atari) (cr 202 Alliance) (p)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Mario Bros. (19xx) (Atari) (cr 202 Alliance) (p)</description>
@@ -1106,7 +1106,7 @@
 		<url>https://retroachievements.org/game/14034/hashes</url>
 	</game>
 
-	<game name="Retail/Pac-Man/Pacman (1983) (Atari)">
+	<game name="Retail/Pacman/Pacman (1983) (Atari)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Pacman (1983) (Atari)</description>
@@ -1114,7 +1114,7 @@
 		<ra_hash>6d323b42925299e361579b50c60bd32e</ra_hash>
 		<url>https://retroachievements.org/game/13932/hashes</url>
 	</game>
-	<game name="Retail/Pac-Man/Taxman (1981) (H.A.L. Labs) (m keyset)">
+	<game name="Retail/Pacman/Taxman (1981) (H.A.L. Labs) (m keyset)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Taxman (1981) (H.A.L. Labs) (m keyset)</description>
@@ -1235,7 +1235,7 @@
 		<url>https://retroachievements.org/game/31991/hashes</url>
 	</game>
 
-	<game name="Retail/Space Quest - Chapter 1 - The Sarien Encounter/Space Quest 1">
+	<game name="Retail/Space Quest 1/Space Quest 1">
 		<category></category>
 		<source>appleasimov, theblade</source>
 		<description>Space Quest 1</description>
@@ -1258,7 +1258,7 @@
 		<ra_hash>a6329c61ffe49b690bce3833a1c251c7</ra_hash>
 		<url>https://retroachievements.org/game/18951/hashes</url>
 	</game>
-	<game name="Retail/Space Quest - Chapter 1 - The Sarien Encounter/Space Quest I">
+	<game name="Retail/Space Quest 1/Space Quest I">
 		<category></category>
 		<source>4amcrack</source>
 		<description>Space Quest I</description>
@@ -1519,7 +1519,7 @@
 		<url>https://retroachievements.org/game/25627/hashes</url>
 	</game>
 
-	<game name="Retail/Ultima I - The First Age of Darkness/Ultima I (1981) (California Pacific Computer) (Disk 1 of 2) (cr Dark Logic)">
+	<game name="Retail/Ultima I/Ultima I (1981) (California Pacific Computer) (Disk 1 of 2) (cr Dark Logic)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Ultima I (1981) (California Pacific Computer) (Disk 1 of 2) (cr Dark Logic)</description>
@@ -1527,7 +1527,7 @@
 		<ra_hash>6531bea603d8e36665de43c8a306a355</ra_hash>
 		<url>https://retroachievements.org/game/13926/hashes</url>
 	</game>
-	<game name="Retail/Ultima I - The First Age of Darkness/Ultima I (1981) (Origin) (Single Sided)">
+	<game name="Retail/Ultima I/Ultima I (1981) (Origin) (Single Sided)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Ultima I (1981) (Origin) (Single Sided)</description>
@@ -1535,7 +1535,7 @@
 		<ra_hash>301a1f55e3ac6f5dd283fd199a380cc0</ra_hash>
 		<url>https://retroachievements.org/game/13926/hashes</url>
 	</game>
-	<game name="Retail/Ultima I - The First Age of Darkness/Ultima I - The First Age of Darkness (1986) (Origin Systems) (II+) (US) (64K)">
+	<game name="Retail/Ultima I/Ultima I - The First Age of Darkness (1986) (Origin Systems) (II+) (US) (64K)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Ultima I - The First Age of Darkness (1986) (Origin Systems) (II+) (US) (64K)</description>
@@ -1576,7 +1576,7 @@
 		<url>https://retroachievements.org/game/27573/hashes</url>
 	</game>
 
-	<game name="Retail/Ultima IV - Quest of the Avatar/Ultima IV (4am crack)">
+	<game name="Retail/Ultima IV/Ultima IV (4am crack)">
 		<category></category>
 		<source>4amcrack</source>
 		<description>Ultima IV (4am crack)</description>
@@ -1591,7 +1591,7 @@
 		<ra_hash>1609a5cb17140e694ca3e9041b2d3f50</ra_hash>
 		<url>https://retroachievements.org/game/27574/hashes</url>
 	</game>
-	<game name="Retail/Ultima IV - Quest of the Avatar/Ultima IV">
+	<game name="Retail/Ultima IV/Ultima IV">
 		<category></category>
 		<source>wozaday</source>
 		<description>Ultima IV</description>
@@ -1607,7 +1607,7 @@
 		<url>https://retroachievements.org/game/27574/hashes</url>
 	</game>
 
-	<game name="Retail/Ultima V - Warriors of Destiny/Ultima V (4am crack)">
+	<game name="Retail/Ultima V/Ultima V (4am crack)">
 		<category></category>
 		<source>4amcrack</source>
 		<description>Ultima V (4am crack)</description>
@@ -1630,7 +1630,7 @@
 		<ra_hash>182bf7619e91986d0ef77b923b98c167</ra_hash>
 		<url>https://retroachievements.org/game/27575/hashes</url>
 	</game>
-	<game name="Retail/Ultima V - Warriors of Destiny/Ultima V">
+	<game name="Retail/Ultima V/Ultima V">
 		<category></category>
 		<source>wozaday</source>
 		<description>Ultima V</description>

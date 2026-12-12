@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Mega Duck</name>
 		<description>Mega Duck</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/69-mega-duck/games</url>
-		<titlecount>35</titlecount>
-		<hashcount>38</hashcount>
+		<titlecount>36</titlecount>
+		<hashcount>39</hashcount>
 	</header>
 
 	<game name="2nd Space (World)">
@@ -29,6 +29,16 @@
 		<rom name="Aerial (World) (Inufuto) (Aftermarket).bin" size="16384" crc="6A324AC3" md5="b26307c090211b85672a3a71ef3bd53f" sha1="6028dd33cf97caffa9025010399127ee5fd75669"/>
 		<ra_hash>b26307c090211b85672a3a71ef3bd53f</ra_hash>
 		<url>https://retroachievements.org/game/31453/hashes</url>
+	</game>
+
+	<game name="Ant Soldiers (World)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Ant Soldiers (World)</description>
+		<release name="Ant Soldiers (World)" region="World"/>
+		<rom name="Ant Soldiers (World).bin" size="131072" crc="4907C1D8" md5="d446648d78544497d8a1f654ba19e423" sha1="52f087a0156c1ef42e03427b405911f5be423b16"/>
+		<ra_hash>d446648d78544497d8a1f654ba19e423</ra_hash>
+		<url>https://retroachievements.org/game/10792/hashes</url>
 	</game>
 
 	<game name="Arctic Zone (World)">

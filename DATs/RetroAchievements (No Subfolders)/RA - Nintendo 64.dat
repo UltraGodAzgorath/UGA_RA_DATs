@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo 64</name>
 		<description>Nintendo 64</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/2-nintendo-64/games</url>
-		<titlecount>842</titlecount>
-		<hashcount>842</hashcount>
+		<titlecount>846</titlecount>
+		<hashcount>846</hashcount>
 	</header>
 
 	<game name="007 - Goldfinger (Hack) (Various)">
@@ -51,17 +51,6 @@
 		<url>https://retroachievements.org/game/17816/hashes</url>
 	</game>
 
-	<game name="1080 Snowboarding (Europe) (En,Ja,Fr,De)" cloneof="1080 Snowboarding (Japan, USA) (En,Ja)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>1080 Snowboarding (Europe) (En,Ja,Fr,De)</description>
-		<release name="1080 Snowboarding (Europe) (En,Ja,Fr,De)" region="Europe"/>
-		<release name="1080 Snowboarding (Europe) (En,Ja,Fr,De)" region="France"/>
-		<release name="1080 Snowboarding (Europe) (En,Ja,Fr,De)" region="Germany"/>
-		<rom name="1080 Snowboarding (Europe) (En,Ja,Fr,De).z64" size="16777216" crc="75A21679" md5="632c98cf281cda776e66685b278a4fa6" sha1="637d92b08dbfe7c2f9d5e338835b1fce5f4a87d0"/>
-		<ra_hash>632C98CF281CDA776E66685B278A4FA6</ra_hash>
-		<url>https://retroachievements.org/game/10136/hashes</url>
-	</game>
 	<game name="1080 Snowboarding (Japan, USA) (En,Ja)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -267,18 +256,6 @@
 		<url>https://retroachievements.org/game/10147/hashes</url>
 	</game>
 
-	<game name="Army Men - Sarge's Heroes (Europe) (En,Fr,De)" cloneof="Army Men - Sarge's Heroes (USA)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Army Men - Sarge's Heroes (Europe) (En,Fr,De)</description>
-		<release name="Army Men - Sarge's Heroes (Europe) (En,Fr,De)" region="Europe"/>
-		<release name="Army Men - Sarge's Heroes (Europe) (En,Fr,De)" region="France"/>
-		<release name="Army Men - Sarge's Heroes (Europe) (En,Fr,De)" region="Germany"/>
-		<release name="Army Men - Sarge's Heroes (Europe) (En,Fr,De)" region="English"/>
-		<rom name="Army Men - Sarge's Heroes (Europe) (En,Fr,De).z64" size="8388608" crc="E79048E2" md5="53e2872612760133ab7b2cc2e22b847c" sha1="00e594fa64da61c2ad3138a31a22b9854bb3fafa"/>
-		<ra_hash>53E2872612760133AB7B2CC2E22B847C</ra_hash>
-		<url>https://retroachievements.org/game/10148/hashes</url>
-	</game>
 	<game name="Army Men - Sarge's Heroes (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -299,13 +276,13 @@
 		<url>https://retroachievements.org/game/10149/hashes</url>
 	</game>
 
-	<game name="Banjo Kazooie - The Corrupted Jiggies (v1.0) (Sorra1-Mods)">
+	<game name="Banjo Kazooie - The Corrupted Jiggies (v2.0) (Sorra1-Mods)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Banjo Kazooie - The Corrupted Jiggies (v1.0) (Sorra1-Mods)</description>
-		<release name="Banjo Kazooie - The Corrupted Jiggies (v1.0) (Sorra1-Mods)" region="World"/>
-		<rom name="Banjo Kazooie - The Corrupted Jiggies (v1.0) (Sorra1-Mods).z64" size="67108864" crc="968BB3A6" md5="295ddc270a3f55ef8acaab39f70c65bd" sha1="d60b514d8a67574ab9f0dcfccb530cf8160a7062"/>
-		<ra_hash>295ddc270a3f55ef8acaab39f70c65bd</ra_hash>
+		<description>Banjo Kazooie - The Corrupted Jiggies (v2.0) (Sorra1-Mods)</description>
+		<release name="Banjo Kazooie - The Corrupted Jiggies (v2.0) (Sorra1-Mods)" region="World"/>
+		<rom name="Banjo Kazooie - The Corrupted Jiggies (v2.0) (Sorra1-Mods).z64" size="67108864" crc="FB96C2D7" md5="5c8d245bcce0ad7afca94dd1c828d2a8" sha1="86d7972539757ec7c42975e17afdff3e57ba2c8c"/>
+		<ra_hash>5c8d245bcce0ad7afca94dd1c828d2a8</ra_hash>
 		<url>https://retroachievements.org/game/34487/hashes</url>
 	</game>
 
@@ -488,16 +465,6 @@
 		<url>https://retroachievements.org/game/10211/hashes</url>
 	</game>
 
-	<game name="Banjo-Tooie (USA) (Subset - Multiplayer)">
-		<category>Subset</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Banjo-Tooie (USA) (Subset - Multiplayer)</description>
-		<release name="Banjo-Tooie (USA) (Subset - Multiplayer)" region="USA"/>
-		<rom name="Banjo-Tooie (USA) (Subset - Multiplayer).z64" size="33554432" crc="A1469AE4" md5="cb5e422d0194a8b1ec56b801fb8145a6" sha1="fa2e48fc3399ff3d136704c7b9b593af9ddf6c41"/>
-		<ra_hash>cb5e422d0194a8b1ec56b801fb8145a6</ra_hash>
-		<url>https://retroachievements.org/game/10276/hashes</url>
-	</game>
-
 	<game name="BattleTanx (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -559,6 +526,26 @@
 		<rom name="Bio F.R.E.A.K.S. (USA).z64" size="16777216" crc="DFBF448C" md5="b90ab8f7605d971cc7a6d9ba5e67d1af" sha1="e20e9124480b559aa7148412c8993804501e180d"/>
 		<ra_hash>B90AB8F7605D971CC7A6D9BA5E67D1AF</ra_hash>
 		<url>https://retroachievements.org/game/10452/hashes</url>
+	</game>
+
+	<game name="BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)</description>
+		<release name="BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)" region="World"/>
+		<rom name="BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods).z64" size="67108864" crc="57A9F6E7" md5="4f1698ced7ad211a7a848bfbbe3b0e16" sha1="e8e62efd2996c7003edc5a26b9f04cf465208f7b"/>
+		<ra_hash>4f1698ced7ad211a7a848bfbbe3b0e16</ra_hash>
+		<url>https://retroachievements.org/game/37161/hashes</url>
+	</game>
+
+	<game name="Black Friday 64 v1.0ra">
+		<category>Hack</category>
+		<source>Unknown</source>
+		<description>Black Friday 64 v1.0ra</description>
+		<release name="Black Friday 64 v1.0ra" region="World"/>
+		<rom name="Black Friday 64 v1.0ra.z64" size="67108864" crc="CCEFFC5F" md5="2f1dbbe285d14c42026f673e03c8e096" sha1="816b0fa95418efeac3d3de492c38e73b7eea951e"/>
+		<ra_hash>2f1dbbe285d14c42026f673e03c8e096</ra_hash>
+		<url>https://retroachievements.org/game/49160/hashes</url>
 	</game>
 
 	<game name="Blast Corps (Europe) (En,De)" cloneof="Blast Corps (USA) (Rev 1)">
@@ -1197,12 +1184,12 @@
 		<url>https://retroachievements.org/game/10460/hashes</url>
 	</game>
 
-	<game name="F-Zero X (Japan) (Subset - Expansion Kit)">
+	<game name="F-Zero X (Japan)">
 		<category>Subset</category>
 		<source>No-Intro</source>
-		<description>F-Zero X (Japan) (Subset - Expansion Kit)</description>
-		<release name="F-Zero X (Japan) (Subset - Expansion Kit)" region="Japan"/>
-		<rom name="F-Zero X (Japan) (Subset - Expansion Kit).z64" size="16777216" crc="6B1CEF83" md5="58d200d43620007314304f4e6c9e6528" sha1="a418b0151521b76691fa03f8658c8b567c69498b"/>
+		<description>F-Zero X (Japan)</description>
+		<release name="F-Zero X (Japan)" region="Japan"/>
+		<rom name="F-Zero X (Japan).z64" size="16777216" crc="6B1CEF83" md5="58d200d43620007314304f4e6c9e6528" sha1="a418b0151521b76691fa03f8658c8b567c69498b"/>
 		<ra_hash>58D200D43620007314304F4E6C9E6528</ra_hash>
 		<url>https://retroachievements.org/game/10962/hashes</url>
 	</game>
@@ -2055,6 +2042,16 @@
 		<url>https://retroachievements.org/game/28310/hashes</url>
 	</game>
 
+	<game name="Legend of Zelda, The - Majora's Mask - Zelda Revival (v1.1) (doncamilo)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Legend of Zelda, The - Majora's Mask - Zelda Revival (v1.1) (doncamilo)</description>
+		<release name="Legend of Zelda, The - Majora's Mask - Zelda Revival (v1.1) (doncamilo)" region="World"/>
+		<rom name="Legend of Zelda, The - Majora's Mask - Zelda Revival (v1.1) (doncamilo).z64" size="33554432" crc="79045D46" md5="0364703ea861a5cf8beddb4a54ac3dac" sha1="ffec4b86f496aed64bbfc1d8e1273fab4a4e0f52"/>
+		<ra_hash>0364703ea861a5cf8beddb4a54ac3dac</ra_hash>
+		<url>https://retroachievements.org/game/27400/hashes</url>
+	</game>
+
 	<game name="Legend of Zelda, The - Master of Time (doncamilo)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -2543,6 +2540,16 @@
 		<rom name="LoZOoT - Hero of Law (v1.10) (Newer Team).z64" size="8388608" crc="BD599967" md5="3eba56d724a9b0c540ed62b9c878425a" sha1="82626e3db0fbdc3d6c96b668c9c25aa77713723a"/>
 		<ra_hash>3eba56d724a9b0c540ed62b9c878425a</ra_hash>
 		<url>https://retroachievements.org/game/34006/hashes</url>
+	</game>
+
+	<game name="LoZOoT - New Master Quest (En) (Master Mode Edition) (v2.9) (Euler)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches, rhdn</source>
+		<description>LoZOoT - New Master Quest (En) (Master Mode Edition) (v2.9) (Euler)</description>
+		<release name="LoZOoT - New Master Quest (En) (Master Mode Edition) (v2.9) (Euler)" region="English"/>
+		<rom name="LoZOoT - New Master Quest (En) (Master Mode Edition) (v2.9) (Euler).z64" size="33554432" crc="F80D2E61" md5="0620302a59c0a7cc67588a0444a19835" sha1="5bbea4786f70ade4bf6885b58e27510b8a84b0ad"/>
+		<ra_hash>0620302a59c0a7cc67588a0444a19835</ra_hash>
+		<url>https://retroachievements.org/game/36940/hashes</url>
 	</game>
 
 	<game name="LoZOoT - The Legend of Peach (Demo) (MelonSpeedruns)">
@@ -3636,6 +3643,16 @@
 		<url>https://retroachievements.org/game/10652/hashes</url>
 	</game>
 
+	<game name="Paper Mario - Star Nova (v1.3.0) (NicTube)">
+		<category>Hack</category>
+		<source>No-Intro, itchio, RAPatches</source>
+		<description>Paper Mario - Star Nova (v1.3.0) (NicTube)</description>
+		<release name="Paper Mario - Star Nova (v1.3.0) (NicTube)" region="World"/>
+		<rom name="Paper Mario - Star Nova (v1.3.0) (NicTube).z64" size="48738288" crc="32895CC3" md5="714720e1f459b08113d9d86541818989" sha1="a78ea3f55721727c0b2c317be959793fbf7ae865"/>
+		<ra_hash>714720e1f459b08113d9d86541818989</ra_hash>
+		<url>https://retroachievements.org/game/38482/hashes</url>
+	</game>
+
 	<game name="Paper Mario - Thamz in a Wheelchair (fish) (1.1.1)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -3714,6 +3731,25 @@
 		<url>https://retroachievements.org/game/10277/hashes</url>
 	</game>
 
+	<game name="Pocket Monsters Stadium (EN) (v1.1) (Patch Clan)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Pocket Monsters Stadium (EN) (v1.1) (Patch Clan)</description>
+		<release name="Pocket Monsters Stadium (EN) (v1.1) (Patch Clan)" region="English"/>
+		<rom name="Pocket Monsters Stadium (EN) (v1.1) (Patch Clan).z64" size="16777216" crc="88753910" md5="ea34a784b0f6380aedda81ef4cd3ece5" sha1="fcd789ded1a4592fd1255ca614516ad42caf7159"/>
+		<ra_hash>ea34a784b0f6380aedda81ef4cd3ece5</ra_hash>
+		<url>https://retroachievements.org/game/10650/hashes</url>
+	</game>
+	<game name="Pokemon Stadium (Japan)" cloneof="Pocket Monsters Stadium (EN) (v1.1) (Patch Clan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon Stadium (Japan)</description>
+		<release name="Pokemon Stadium (Japan)" region="Japan"/>
+		<rom name="Pokemon Stadium (Japan).z64" size="16777216" crc="3139189C" md5="c46e087d966a35095df96799b0b4ffae" sha1="8bc8d2ff7df25b26bd0c353d2adfe83e4e3a7a87"/>
+		<ra_hash>c46e087d966a35095df96799b0b4ffae</ra_hash>
+		<url>https://retroachievements.org/game/10650/hashes</url>
+	</game>
+
 	<game name="Pokemon Puzzle League (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -3752,16 +3788,6 @@
 		<url>https://retroachievements.org/game/15385/hashes</url>
 	</game>
 
-	<game name="Pokemon Stadium (Japan)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Pokemon Stadium (Japan)</description>
-		<release name="Pokemon Stadium (Japan)" region="Japan"/>
-		<rom name="Pokemon Stadium (Japan).z64" size="16777216" crc="3139189C" md5="c46e087d966a35095df96799b0b4ffae" sha1="8bc8d2ff7df25b26bd0c353d2adfe83e4e3a7a87"/>
-		<ra_hash>c46e087d966a35095df96799b0b4ffae</ra_hash>
-		<url>https://retroachievements.org/game/10650/hashes</url>
-	</game>
-
 	<game name="Pokemon Stadium (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -3790,6 +3816,16 @@
 		<rom name="Portal64 (World) (v0.13 - 2023-11-16) (Aftermarket) (Unl).z64" size="43974656" crc="90995D8F" md5="a1cc17627435a9bb10210d513b70143f" sha1="15d47ac86a9d4d97421958ef67361c0b845e5c28"/>
 		<ra_hash>a1cc17627435a9bb10210d513b70143f</ra_hash>
 		<url>https://retroachievements.org/game/27401/hashes</url>
+	</game>
+
+	<game name="Power Rangers - Lightspeed Rescue (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Power Rangers - Lightspeed Rescue (USA)</description>
+		<release name="Power Rangers - Lightspeed Rescue (USA)" region="USA"/>
+		<rom name="Power Rangers - Lightspeed Rescue (USA).z64" size="12582912" crc="A5033311" md5="91d74621ddef6d37fb845b3bc7059a38" sha1="9c0b970dfa344a8cdea9b775d7f95acec2ccf79f"/>
+		<ra_hash>91d74621ddef6d37fb845b3bc7059a38</ra_hash>
+		<url>https://retroachievements.org/game/25403/hashes</url>
 	</game>
 
 	<game name="Powerpuff Girls, The - Chemical X-Traction (USA)">
@@ -6650,7 +6686,7 @@
 		<url>https://retroachievements.org/game/22509/hashes</url>
 	</game>
 
-	<game name="SM64 - Super Mario Star Road (Final)" cloneof="SM64 - Super Mario Star Road (v1.02) (Skelux)">
+	<game name="SM64 - Super Mario Star Road (Final)" cloneof="SM64 - Super Mario Star Road (v1.01) (Skelux)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
 		<description>SM64 - Super Mario Star Road (Final)</description>
@@ -6658,7 +6694,7 @@
 		<ra_hash>5B5396190E4AFBB4D2D358A699522CB0</ra_hash>
 		<url>https://retroachievements.org/game/10206/hashes</url>
 	</game>
-	<game name="SM64 - Super Mario Star Road (Final) (Deluxe Edition) (Skelux)" cloneof="SM64 - Super Mario Star Road (v1.02) (Skelux)">
+	<game name="SM64 - Super Mario Star Road (Final) (Deluxe Edition) (Skelux)" cloneof="SM64 - Super Mario Star Road (v1.01) (Skelux)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
 		<description>SM64 - Super Mario Star Road (Final) (Deluxe Edition) (Skelux)</description>
@@ -6666,7 +6702,7 @@
 		<ra_hash>80E5019C9DD12648F909B3A5715ED580</ra_hash>
 		<url>https://retroachievements.org/game/10206/hashes</url>
 	</game>
-	<game name="SM64 - Super Mario Star Road (GT)" cloneof="SM64 - Super Mario Star Road (v1.02) (Skelux)">
+	<game name="SM64 - Super Mario Star Road (GT)" cloneof="SM64 - Super Mario Star Road (v1.01) (Skelux)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
 		<description>SM64 - Super Mario Star Road (GT)</description>
@@ -6674,7 +6710,7 @@
 		<ra_hash>da2689fb890854138c9390dd8f487cc0</ra_hash>
 		<url>https://retroachievements.org/game/10206/hashes</url>
 	</game>
-	<game name="SM64 - Super Mario Star Road (Unknown Rev)" cloneof="SM64 - Super Mario Star Road (v1.02) (Skelux)">
+	<game name="SM64 - Super Mario Star Road (Unknown Rev)" cloneof="SM64 - Super Mario Star Road (v1.01) (Skelux)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
 		<description>SM64 - Super Mario Star Road (Unknown Rev)</description>
@@ -6682,21 +6718,13 @@
 		<ra_hash>4f79367d5db29a00590377dba46e3b58</ra_hash>
 		<url>https://retroachievements.org/game/10206/hashes</url>
 	</game>
-	<game name="SM64 - Super Mario Star Road (v1.01) (Skelux)" cloneof="SM64 - Super Mario Star Road (v1.02) (Skelux)">
+	<game name="SM64 - Super Mario Star Road (v1.01) (Skelux)">
 		<category>Hack</category>
 		<source>No-Intro, rhdc, RAPatches</source>
 		<description>SM64 - Super Mario Star Road (v1.01) (Skelux)</description>
+		<release name="SM64 - Super Mario Star Road (v1.01) (Skelux)" region="World"/>
 		<rom name="SM64 - Super Mario Star Road (v1.01) (Skelux).z64" size="50331648" crc="5EC9D004" md5="dc25c74081244916a31472092d78a64d" sha1="09c0f5b64b34c8822af38385576d028ca8c6ccc0"/>
 		<ra_hash>dc25c74081244916a31472092d78a64d</ra_hash>
-		<url>https://retroachievements.org/game/10206/hashes</url>
-	</game>
-	<game name="SM64 - Super Mario Star Road (v1.02) (Skelux)">
-		<category>Hack</category>
-		<source>No-Intro, rhdc, RAPatches</source>
-		<description>SM64 - Super Mario Star Road (v1.02) (Skelux)</description>
-		<release name="SM64 - Super Mario Star Road (v1.02) (Skelux)" region="World"/>
-		<rom name="SM64 - Super Mario Star Road (v1.02) (Skelux).z64" size="12689288" crc="4EF38665" md5="b8d9edc42a0c58547469514b3b8e8234" sha1="c5839548bb5437937730e59823e33f476304aed1"/>
-		<ra_hash>b8d9edc42a0c58547469514b3b8e8234</ra_hash>
 		<url>https://retroachievements.org/game/10206/hashes</url>
 	</game>
 
@@ -7005,6 +7033,16 @@
 		<rom name="SM64 - Waluigi's Taco Stand (Kaze Emanuar).z64" size="20971520" crc="72E6D2C3" md5="e9013937e0025d305d35dbc259e54de1" sha1="9e609b72ab58f510a11d419114ee9e6be18ccc85"/>
 		<ra_hash>e9013937e0025d305d35dbc259e54de1</ra_hash>
 		<url>https://retroachievements.org/game/14157/hashes</url>
+	</game>
+
+	<game name="SM64 - Wega's Challenge 64 (v1.0) (kittrz)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>SM64 - Wega's Challenge 64 (v1.0) (kittrz)</description>
+		<release name="SM64 - Wega's Challenge 64 (v1.0) (kittrz)" region="World"/>
+		<rom name="SM64 - Wega's Challenge 64 (v1.0) (kittrz).z64" size="17076280" crc="1C0733C0" md5="9a79700de9615ead21ed47771514ceed" sha1="d704d081ba3f2e69e147682a334e1fadaae68a81"/>
+		<ra_hash>9a79700de9615ead21ed47771514ceed</ra_hash>
+		<url>https://retroachievements.org/game/46668/hashes</url>
 	</game>
 
 	<game name="SM64 - Yoshi Garden, The (Kaze Emanuar)">

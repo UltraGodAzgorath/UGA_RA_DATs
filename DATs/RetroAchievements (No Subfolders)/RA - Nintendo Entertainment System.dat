@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Entertainment System</name>
 		<description>Nintendo Entertainment System</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/7-nintendo-entertainment-system/games</url>
-		<titlecount>1988</titlecount>
-		<hashcount>1988</hashcount>
+		<titlecount>2001</titlecount>
+		<hashcount>2001</hashcount>
 	</header>
 
 	<game name="10-Yard Fight (USA, Europe)">
@@ -385,6 +385,15 @@
 		<ra_hash>1c23920f24486210043c074c0150ff6f</ra_hash>
 		<url>https://retroachievements.org/game/1528/hashes</url>
 	</game>
+	<game name="Adventures of Bayou Billy, The (USA) (Ru) (v1.1) (Dizzy)" cloneof="Adventures of Bayou Billy, The (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Adventures of Bayou Billy, The (USA) (Ru) (v1.1) (Dizzy)</description>
+		<release name="Adventures of Bayou Billy, The (USA) (Ru) (v1.1) (Dizzy)" region="Russia"/>
+		<rom name="Adventures of Bayou Billy, The (USA) (Ru) (v1.1) (Dizzy).nes" size="262160" crc="1C8DACB3" md5="0291779df3d22b1e0a0e44698d8f2ae5" sha1="be56b9853b329095574495ffc3d0ac8bf535c957"/>
+		<ra_hash>1b4a454ae4dc335185f65b6fa95a55ab</ra_hash>
+		<url>https://retroachievements.org/game/1528/hashes</url>
+	</game>
 
 	<game name="Adventures of Dino Riki (USA)">
 		<category>Retail</category>
@@ -405,6 +414,15 @@
 		<ra_hash>bd377b49dcc269c6270ec0ea6336baf5</ra_hash>
 		<url>https://retroachievements.org/game/1533/hashes</url>
 	</game>
+	<game name="Adventures of Lolo (USA) (Ru) (v1.1) (uBAH009, Greengh0st)" cloneof="Adventures of Lolo (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Adventures of Lolo (USA) (Ru) (v1.1) (uBAH009, Greengh0st)</description>
+		<release name="Adventures of Lolo (USA) (Ru) (v1.1) (uBAH009, Greengh0st)" region="Russia"/>
+		<rom name="Adventures of Lolo (USA) (Ru) (v1.1) (uBAH009, Greengh0st).nes" size="65552" crc="5A8BDE03" md5="8d9d984b24a5f6cec923f6025fada08b" sha1="96d1a95278ab62fde4740565f9197fd4b2db5c12"/>
+		<ra_hash>cde243538f11eb7a5593859b62155a96</ra_hash>
+		<url>https://retroachievements.org/game/1533/hashes</url>
+	</game>
 
 	<game name="Adventures of Lolo 2 (Europe)" cloneof="Adventures of Lolo 2 (USA)">
 		<category>Retail</category>
@@ -422,6 +440,15 @@
 		<release name="Adventures of Lolo 2 (USA)" region="USA"/>
 		<rom name="Adventures of Lolo 2 (USA).nes" size="65552" crc="F4CC279A" md5="da9b5dc883a456394ce7b65545ee0952" sha1="6e732ac696bb685f4a14879e32bb27d24759d88c"/>
 		<ra_hash>6ea5a463d04ddc42e9483dcfef86b0cf</ra_hash>
+		<url>https://retroachievements.org/game/1531/hashes</url>
+	</game>
+	<game name="Adventures of Lolo 2 (USA) (Ru) (v1.1) (uBAH009, Greengh0st)" cloneof="Adventures of Lolo 2 (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Adventures of Lolo 2 (USA) (Ru) (v1.1) (uBAH009, Greengh0st)</description>
+		<release name="Adventures of Lolo 2 (USA) (Ru) (v1.1) (uBAH009, Greengh0st)" region="Russia"/>
+		<rom name="Adventures of Lolo 2 (USA) (Ru) (v1.1) (uBAH009, Greengh0st).nes" size="65552" crc="67313E4C" md5="65bed020d6294228518d89dbff22c1c5" sha1="530d639189ceae98debccc8993c2bd5d3a6e797f"/>
+		<ra_hash>dacf3c2beb6ee817f609eee28012f197</ra_hash>
 		<url>https://retroachievements.org/game/1531/hashes</url>
 	</game>
 
@@ -454,6 +481,16 @@
 		<url>https://retroachievements.org/game/18372/hashes</url>
 	</game>
 
+	<game name="Adventures of Rad Gravity, The (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Adventures of Rad Gravity, The (USA)</description>
+		<release name="Adventures of Rad Gravity, The (USA)" region="USA"/>
+		<rom name="Adventures of Rad Gravity, The (USA).nes" size="262160" crc="2477BDEF" md5="c1c4ec5b61cd533c45a477c45cbfa7f4" sha1="2457e899ac869f204418ac4544df3892c103ae5b"/>
+		<ra_hash>37f89eee52ec642d38ff0ae3e2979c39</ra_hash>
+		<url>https://retroachievements.org/game/1534/hashes</url>
+	</game>
+
 	<game name="Adventures of Rocky and Bullwinkle and Friends, The (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -461,6 +498,15 @@
 		<release name="Adventures of Rocky and Bullwinkle and Friends, The (USA)" region="USA"/>
 		<rom name="Adventures of Rocky and Bullwinkle and Friends, The (USA).nes" size="262160" crc="99C5174D" md5="ae322fcf4102ed130c30c9a90faf652b" sha1="e663d58a89d57f360e97afd5b8544078a842c387"/>
 		<ra_hash>4d5d47ead8d560c919640c4fdadadfb5</ra_hash>
+		<url>https://retroachievements.org/game/4545/hashes</url>
+	</game>
+	<game name="Adventures of Rocky and Bullwinkle and Friends, The (USA) (Ru) (v1.00) (Chief-Net)" cloneof="Adventures of Rocky and Bullwinkle and Friends, The (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Adventures of Rocky and Bullwinkle and Friends, The (USA) (Ru) (v1.00) (Chief-Net)</description>
+		<release name="Adventures of Rocky and Bullwinkle and Friends, The (USA) (Ru) (v1.00) (Chief-Net)" region="Russia"/>
+		<rom name="Adventures of Rocky and Bullwinkle and Friends, The (USA) (Ru) (v1.00) (Chief-Net).nes" size="262160" crc="88480F68" md5="89ba5587503d5aaabc5f5d613518bc5c" sha1="19a1741a10983b1abdbf5cb1a8b4c20ba23335b5"/>
+		<ra_hash>125c7bf5dfca06ef233b86d8ff9b32ed</ra_hash>
 		<url>https://retroachievements.org/game/4545/hashes</url>
 	</game>
 
@@ -817,6 +863,16 @@
 		<rom name="Anguna - Scourge of the Goblin King (World) (Rev 1) (Aftermarket) (Unl).nes" size="524304" crc="B9387A4A" md5="b552a20659b051fea8b077f20a1e1469" sha1="fe3b40423198d4025ce95494496d7fe0185c8ee4"/>
 		<ra_hash>bccccf762a113e42923a20f592ff12fc</ra_hash>
 		<url>https://retroachievements.org/game/22519/hashes</url>
+	</game>
+
+	<game name="annalog-v1.0.0">
+		<category>Homebrew</category>
+		<source>Unknown</source>
+		<description>annalog-v1.0.0</description>
+		<release name="annalog-v1.0.0" region="World"/>
+		<rom name="annalog-v1.0.0.nes" size="393232" crc="FA06BBF5" md5="d84005749c8c64650bdb21df8e7956ae" sha1="3a99fd5f4628d83ec27dda745266dff48cfe6c87"/>
+		<ra_hash>3c04ebc483e21b5999336620db35646e</ra_hash>
+		<url>https://retroachievements.org/game/38175/hashes</url>
 	</game>
 
 	<game name="Anticipation (Europe)" cloneof="Anticipation (USA)">
@@ -1388,6 +1444,25 @@
 		<url>https://retroachievements.org/game/5003/hashes</url>
 	</game>
 
+	<game name="Battle Chess (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Battle Chess (USA)</description>
+		<release name="Battle Chess (USA)" region="USA"/>
+		<rom name="Battle Chess (USA).nes" size="262160" crc="A3029999" md5="22b1a3e7834ed9c8a79b9fb652af9230" sha1="0168acb3fdcd173d598960a677849bc5e7bdca20"/>
+		<ra_hash>8a67c9a6da2a20e6808a7c82a4839474</ra_hash>
+		<url>https://retroachievements.org/game/1570/hashes</url>
+	</game>
+	<game name="Battle Chess (USA) (Es) (v1.0) (Wave Translations)" cloneof="Battle Chess (USA)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Battle Chess (USA) (Es) (v1.0) (Wave Translations)</description>
+		<release name="Battle Chess (USA) (Es) (v1.0) (Wave Translations)" region="Spain"/>
+		<rom name="Battle Chess (USA) (Es) (v1.0) (Wave Translations).nes" size="262160" crc="34DD352F" md5="cf2de15516408473a6e27d0732b8be55" sha1="71a3a065ade738deb7fb9e007b966e9895663e0e"/>
+		<ra_hash>d7bc324c14363d3aaf58b3d3401e2aff</ra_hash>
+		<url>https://retroachievements.org/game/1570/hashes</url>
+	</game>
+
 	<game name="Battle Kid - Fortress of Peril (USA) (V1.100) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro</source>
@@ -1715,22 +1790,6 @@
 		<url>https://retroachievements.org/game/15983/hashes</url>
 	</game>
 
-	<game name="Blaster Master - The Lost Key (v1.0) (HalDanGhor)" cloneof="Blaster Master - The Lost Key (v1.06) (HalDanGhor)">
-		<category>Hack</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Blaster Master - The Lost Key (v1.0) (HalDanGhor)</description>
-		<rom name="Blaster Master - The Lost Key (v1.0) (HalDanGhor).nes" size="262160" crc="EB88E2A7" md5="17cabf408f69ccf520adcb831d7a781a" sha1="e2c5b15b93ef79d4845760620017c0c1557b75a2"/>
-		<ra_hash>0e171ee834dbf375ea3180cb661b2b71</ra_hash>
-		<url>https://retroachievements.org/game/28048/hashes</url>
-	</game>
-	<game name="Blaster Master - The Lost Key (v1.05) (HalDanGhor)" cloneof="Blaster Master - The Lost Key (v1.06) (HalDanGhor)">
-		<category>Hack</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Blaster Master - The Lost Key (v1.05) (HalDanGhor)</description>
-		<rom name="Blaster Master - The Lost Key (v1.05) (HalDanGhor).nes" size="262160" crc="C93105A0" md5="e78bec8301dbb265719c24a1e362b0b4" sha1="88c910cb37cfcf03c8ccbca8792c628238f7d8aa"/>
-		<ra_hash>6042c454fd87be069c3a616e2ec0fff1</ra_hash>
-		<url>https://retroachievements.org/game/28048/hashes</url>
-	</game>
 	<game name="Blaster Master - The Lost Key (v1.06) (HalDanGhor)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -1906,12 +1965,13 @@
 		<url>https://retroachievements.org/game/1593/hashes</url>
 	</game>
 
-	<game name="Brush Roller (Asia) (En) (Hwang Shinwei) (Unl)">
+	<game name="Brush Roller (Taiwan) (En) (Unl)">
 		<category>Unlicensed</category>
 		<source>No-Intro</source>
-		<description>Brush Roller (Asia) (En) (Hwang Shinwei) (Unl)</description>
-		<release name="Brush Roller (Asia) (En) (Hwang Shinwei) (Unl)" region="English"/>
-		<rom name="Brush Roller (Asia) (En) (Hwang Shinwei) (Unl).nes" size="24592" crc="82D58979" md5="a100b57d0ee91ad286f51e9be1f2e896" sha1="3bdd6929544b04c70376099515837c024d59f464"/>
+		<description>Brush Roller (Taiwan) (En) (Unl)</description>
+		<release name="Brush Roller (Taiwan) (En) (Unl)" region="Taiwan"/>
+		<release name="Brush Roller (Taiwan) (En) (Unl)" region="English"/>
+		<rom name="Brush Roller (Taiwan) (En) (Unl).nes" size="24592" crc="82D58979" md5="a100b57d0ee91ad286f51e9be1f2e896" sha1="3bdd6929544b04c70376099515837c024d59f464"/>
 		<ra_hash>5fb42111dad880fb6835fcb134ff99c1</ra_hash>
 		<url>https://retroachievements.org/game/7352/hashes</url>
 	</game>
@@ -2303,16 +2363,6 @@
 		<url>https://retroachievements.org/game/1611/hashes</url>
 	</game>
 
-	<game name="Castlevania (Subset - Extreme Challenges)">
-		<category>Subset</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Castlevania (Subset - Extreme Challenges)</description>
-		<release name="Castlevania (Subset - Extreme Challenges)" region="World"/>
-		<rom name="Castlevania (Subset - Extreme Challenges).nes" size="131088" crc="720AABEE" md5="cc0b84caf863637bb8a61bc071761c40" sha1="e472df16e20bc447de87674fc15d6bd43ead7ee1"/>
-		<ra_hash>18c676ea6195c865b892f8e03ef589e2</ra_hash>
-		<url>https://retroachievements.org/game/1865/hashes</url>
-	</game>
-
 	<game name="Castlevania (USA)" cloneof="Castlevania (USA) (Id) (v1.1) (Pi_Man)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -2603,6 +2653,16 @@
 		<url>https://retroachievements.org/game/2362/hashes</url>
 	</game>
 
+	<game name="Championship Lode Runner (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Championship Lode Runner (Japan)</description>
+		<release name="Championship Lode Runner (Japan)" region="Japan"/>
+		<rom name="Championship Lode Runner (Japan).nes" size="24592" crc="83F2B02A" md5="e31af5dd081b53bd05726100ade3438b" sha1="3632ea21f60be3ea861a566a4630a6bcd2b72353"/>
+		<ra_hash>e9127fa09b26138d70a4638d99e14429</ra_hash>
+		<url>https://retroachievements.org/game/4783/hashes</url>
+	</game>
+
 	<game name="Chaoji Zhan Hun - Super Contra 7 (China) (960418) (Pirate)" cloneof="Super Contra 8 (China) (En) (Pirate)">
 		<category>Unlicensed</category>
 		<source>No-Intro</source>
@@ -2770,11 +2830,11 @@
 		<ra_hash>d145af52544bd98c31a2da8956402b51</ra_hash>
 		<url>https://retroachievements.org/game/1616/hashes</url>
 	</game>
-	<game name="Chip 'n Dale Rescue Rangers 2 (USA) (Ru) (Shedevr) (Fixes) (Guyver)" cloneof="Chip 'n Dale Rescue Rangers 2 (USA) (Sv)">
+	<game name="Chip 'n Dale Rescue Rangers 2 (USA) (Ru) (v1.1) (Shedevr,Guyver)" cloneof="Chip 'n Dale Rescue Rangers 2 (USA) (Sv)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Chip 'n Dale Rescue Rangers 2 (USA) (Ru) (Shedevr) (Fixes) (Guyver)</description>
-		<rom name="Chip 'n Dale Rescue Rangers 2 (USA) (Ru) (Shedevr) (Fixes) (Guyver).nes" size="262160" crc="2329A8A9" md5="264a2d613fbfa628b3bf1cdec0c8a187" sha1="5d394d2516150d46cdd5efa404d212be66e59345"/>
+		<description>Chip 'n Dale Rescue Rangers 2 (USA) (Ru) (v1.1) (Shedevr,Guyver)</description>
+		<rom name="Chip 'n Dale Rescue Rangers 2 (USA) (Ru) (v1.1) (Shedevr,Guyver).nes" size="262160" crc="2329A8A9" md5="264a2d613fbfa628b3bf1cdec0c8a187" sha1="5d394d2516150d46cdd5efa404d212be66e59345"/>
 		<ra_hash>c96c89ef8cd2c2421fb586615bfa7fc5</ra_hash>
 		<url>https://retroachievements.org/game/1616/hashes</url>
 	</game>
@@ -3350,30 +3410,30 @@
 		<url>https://retroachievements.org/game/4598/hashes</url>
 	</game>
 
-	<game name="Daikaijuu Deburas (En) (v1.0) (BlackPaladin)" cloneof="Daikaijuu Deburas (En) (v1.01) (BlackPaladin)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Daikaijuu Deburas (En) (v1.0) (BlackPaladin)</description>
-		<rom name="Daikaijuu Deburas (En) (v1.0) (BlackPaladin).nes" size="524304" crc="C24206CD" md5="6dfaa66e3ce1fbb3eb4e2513706ff796" sha1="c179971d8b7c82335680915bbfbc98f4fc3a3fef"/>
-		<ra_hash>f625a52b8d34994fcf81d74163ab2dcf</ra_hash>
-		<url>https://retroachievements.org/game/7923/hashes</url>
-	</game>
-	<game name="Daikaijuu Deburas (En) (v1.01) (BlackPaladin)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Daikaijuu Deburas (En) (v1.01) (BlackPaladin)</description>
-		<release name="Daikaijuu Deburas (En) (v1.01) (BlackPaladin)" region="English"/>
-		<rom name="Daikaijuu Deburas (En) (v1.01) (BlackPaladin).nes" size="524304" crc="A129647C" md5="4bd6e94181d75e09f1b1cd5f16154784" sha1="6b12d851fb073b6fd088332e3d00f606e3cc1c88"/>
-		<ra_hash>0312557f6978f6ed5f22e8a8ad62b6b9</ra_hash>
-		<url>https://retroachievements.org/game/7923/hashes</url>
-	</game>
-	<game name="Daikaijuu Deburas (Japan)" cloneof="Daikaijuu Deburas (En) (v1.01) (BlackPaladin)">
+	<game name="Daikaijuu Deburas (Japan)" cloneof="Daikaijuu Deburas (Japan) (En) (v1.01) (BlackPaladin)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Daikaijuu Deburas (Japan)</description>
 		<release name="Daikaijuu Deburas (Japan)" region="Japan"/>
 		<rom name="Daikaijuu Deburas (Japan).nes" size="393232" crc="7FDF1BB3" md5="13b8206c2e0dcc0532ac355a4a2ee5f8" sha1="fa8f9a417161d1731e7f26bbd8ca13dd06963c4f"/>
 		<ra_hash>52c1ce5616a04f43a4b9df63e3d93a00</ra_hash>
+		<url>https://retroachievements.org/game/7923/hashes</url>
+	</game>
+	<game name="Daikaijuu Deburas (Japan) (En) (v1.0) (BlackPaladin)" cloneof="Daikaijuu Deburas (Japan) (En) (v1.01) (BlackPaladin)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Daikaijuu Deburas (Japan) (En) (v1.0) (BlackPaladin)</description>
+		<rom name="Daikaijuu Deburas (Japan) (En) (v1.0) (BlackPaladin).nes" size="524304" crc="C24206CD" md5="6dfaa66e3ce1fbb3eb4e2513706ff796" sha1="c179971d8b7c82335680915bbfbc98f4fc3a3fef"/>
+		<ra_hash>f625a52b8d34994fcf81d74163ab2dcf</ra_hash>
+		<url>https://retroachievements.org/game/7923/hashes</url>
+	</game>
+	<game name="Daikaijuu Deburas (Japan) (En) (v1.01) (BlackPaladin)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Daikaijuu Deburas (Japan) (En) (v1.01) (BlackPaladin)</description>
+		<release name="Daikaijuu Deburas (Japan) (En) (v1.01) (BlackPaladin)" region="English"/>
+		<rom name="Daikaijuu Deburas (Japan) (En) (v1.01) (BlackPaladin).nes" size="524304" crc="A129647C" md5="4bd6e94181d75e09f1b1cd5f16154784" sha1="6b12d851fb073b6fd088332e3d00f606e3cc1c88"/>
+		<ra_hash>0312557f6978f6ed5f22e8a8ad62b6b9</ra_hash>
 		<url>https://retroachievements.org/game/7923/hashes</url>
 	</game>
 
@@ -4311,7 +4371,7 @@
 		<url>https://retroachievements.org/game/5172/hashes</url>
 	</game>
 
-	<game name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan)" cloneof="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En)">
+	<game name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan)" cloneof="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dragon Ball Z - Kyoushuu! Saiya Jin (Japan)</description>
@@ -4320,21 +4380,21 @@
 		<ra_hash>efe4220028f9159b9c751033d0fe983a</ra_hash>
 		<url>https://retroachievements.org/game/5667/hashes</url>
 	</game>
-	<game name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En)</description>
-		<release name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En)" region="English"/>
-		<rom name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En).nes" size="524304" crc="B4054B51" md5="12c6fb8ed07f855a9ab024b8c84a28ac" sha1="36d18ee89a32f2f3d660e8279e8d647d96bb5537"/>
-		<ra_hash>50d43061ae602102445a200f674378e8</ra_hash>
-		<url>https://retroachievements.org/game/5667/hashes</url>
-	</game>
-	<game name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (Twilight Translations) (1.01)" cloneof="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En)">
+	<game name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (Twilight Translations) (1.01)" cloneof="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (Twilight Translations) (1.01)</description>
 		<rom name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (Twilight Translations) (1.01).nes" size="524304" crc="84AECEB7" md5="1a3776b6ed1ee974ecbb39c8c673c300" sha1="1885026ab0b3dd1fe33e140df7699766368deb29"/>
 		<ra_hash>939e7bebe89126d0a87fc767b93cc611</ra_hash>
+		<url>https://retroachievements.org/game/5667/hashes</url>
+	</game>
+	<game name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (v1.0) (Unknown)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (v1.0) (Unknown)</description>
+		<release name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (v1.0) (Unknown)" region="English"/>
+		<rom name="Dragon Ball Z - Kyoushuu! Saiya Jin (Japan) (En) (v1.0) (Unknown).nes" size="524304" crc="B4054B51" md5="12c6fb8ed07f855a9ab024b8c84a28ac" sha1="36d18ee89a32f2f3d660e8279e8d647d96bb5537"/>
+		<ra_hash>50d43061ae602102445a200f674378e8</ra_hash>
 		<url>https://retroachievements.org/game/5667/hashes</url>
 	</game>
 
@@ -4519,24 +4579,6 @@
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
 
-	<game name="Dragon Quest (USA) patched (Specialty Subset - Full Game Runs)" cloneof="Dragon Warrior (USA) (Rev 1) patched (Specialty Subset - Full Game Runs)">
-		<category>Specialty Subset</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Dragon Quest (USA) patched (Specialty Subset - Full Game Runs)</description>
-		<rom name="Dragon Quest (USA) patched (Specialty Subset - Full Game Runs).nes" size="81936" crc="97E38530" md5="3e273b24f768b2aef6820846500b25d7" sha1="36c877cb8e2a94cf50f61f95f3f548c327104ddb"/>
-		<ra_hash>8f6b74a007b2dc0d817f336c61d24ea6</ra_hash>
-		<url>https://retroachievements.org/game/38491/hashes</url>
-	</game>
-	<game name="Dragon Warrior (USA) (Rev 1) patched (Specialty Subset - Full Game Runs)">
-		<category>Specialty Subset</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Dragon Warrior (USA) (Rev 1) patched (Specialty Subset - Full Game Runs)</description>
-		<release name="Dragon Warrior (USA) (Rev 1) patched (Specialty Subset - Full Game Runs)" region="USA"/>
-		<rom name="Dragon Warrior (USA) (Rev 1) patched (Specialty Subset - Full Game Runs).nes" size="81936" crc="89992C8C" md5="68647a323382f723affed4473d520cbc" sha1="dc3a8eba51d300a15c2225180228f29a49f507eb"/>
-		<ra_hash>7245f7fd601a7ecef3d5d88343cb03e3</ra_hash>
-		<url>https://retroachievements.org/game/38491/hashes</url>
-	</game>
-
 	<game name="Dragon Quest II - Akuryou no Kamigami (Japan)" cloneof="Dragon Warrior II (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -4700,15 +4742,6 @@
 		<release name="Dragon's Lair (Europe)" region="Europe"/>
 		<rom name="Dragon's Lair (Europe).nes" size="262160" crc="864EBDC7" md5="eca56bcadb21e1bff5bc3ad62e2153b0" sha1="6b4c31ae5374232a0463321c409211289944193c"/>
 		<ra_hash>f92bd9ade4753cba85e4f5ad6e210446</ra_hash>
-		<url>https://retroachievements.org/game/1668/hashes</url>
-	</game>
-	<game name="Dragon's Lair (Japan)" cloneof="Dragon's Lair (Europe)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Dragon's Lair (Japan)</description>
-		<release name="Dragon's Lair (Japan)" region="Japan"/>
-		<rom name="Dragon's Lair (Japan).nes" size="262160" crc="7F343968" md5="a54e0bdacb3fd86d6c327c3d02245a60" sha1="365a75d779e2259306e4aa995faa4761a41a8a4d"/>
-		<ra_hash>e310e8e2a625cd71a698540cb529e2bc</ra_hash>
 		<url>https://retroachievements.org/game/1668/hashes</url>
 	</game>
 
@@ -5403,15 +5436,42 @@
 		<url>https://retroachievements.org/game/8356/hashes</url>
 	</game>
 
-	<game name="Final Fantasy (USA)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (Japan)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Final Fantasy (Japan)</description>
+		<release name="Final Fantasy (Japan)" region="Japan"/>
+		<rom name="Final Fantasy (Japan).nes" size="262160" crc="09F667EA" md5="81741b7847fa2afda6118df1ebc0bfc6" sha1="d32d1a93902115ff8261496c943caebff0ef046b"/>
+		<ra_hash>881ecc27f0d3b10ed63dcc68c2b20adc</ra_hash>
+		<url>https://retroachievements.org/game/1449/hashes</url>
+	</game>
+	<game name="Final Fantasy (Japan) (Rev 1)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Final Fantasy (Japan) (Rev 1)</description>
+		<rom name="Final Fantasy (Japan) (Rev 1).nes" size="262160" crc="B886E4F5" md5="1ed274535b951542b908d0e05743122f" sha1="0d13585f643f436c9a4193350395746b308032f2"/>
+		<ra_hash>4dd4c6f2ff32da4d75dcd139f75150ec</ra_hash>
+		<url>https://retroachievements.org/game/1449/hashes</url>
+	</game>
+	<game name="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)</description>
+		<release name="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)" region="English"/>
+		<rom name="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush).nes" size="262160" crc="84F03568" md5="2af4b3b653378631f15ea7ddeec2e582" sha1="68a3d4415870c8d2fb1e8344feccd4bcf57cfd02"/>
+		<ra_hash>9bae9e333a4ca19f3de62638960f9278</ra_hash>
+		<url>https://retroachievements.org/game/1449/hashes</url>
+	</game>
+	<game name="Final Fantasy (USA)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Final Fantasy (USA)</description>
+		<release name="Final Fantasy (USA)" region="USA"/>
 		<rom name="Final Fantasy (USA).nes" size="262160" crc="8125B019" md5="a475798cbd5787b3b9736f238b8032c1" sha1="e8f34d93576048528be4cb736f292edb431083e0"/>
 		<ra_hash>24ae5edf8375162f91a6846d3202e3d6</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (De) (v1.0) (StarTrans)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (De) (v1.0) (StarTrans)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy (USA) (De) (v1.0) (StarTrans)</description>
@@ -5420,25 +5480,24 @@
 		<ra_hash>afe22cc848201250ea320ad7b4d762a1</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (Eo) (v1.0) (Unknown)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Final Fantasy (USA) (Eo)</description>
-		<release name="Final Fantasy (USA) (Eo)" region="USA"/>
-		<rom name="Final Fantasy (USA) (Eo).nes" size="262160" crc="3757FBD6" md5="ff5e08a1b13bb94a36ce8610fc93a66d" sha1="4df0b27a89951858cbe8ec919de1d6eaaba6f40e"/>
+		<description>Final Fantasy (USA) (Eo) (v1.0) (Unknown)</description>
+		<rom name="Final Fantasy (USA) (Eo) (v1.0) (Unknown).nes" size="262160" crc="3757FBD6" md5="ff5e08a1b13bb94a36ce8610fc93a66d" sha1="4df0b27a89951858cbe8ec919de1d6eaaba6f40e"/>
 		<ra_hash>3e162f3968dc3d5de1ebce8456e6e44c</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (Es) (v2.0)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (Es) (v2.0) (Unknown)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Final Fantasy (USA) (Es) (v2.0)</description>
-		<release name="Final Fantasy (USA) (Es) (v2.0)" region="Spain"/>
-		<rom name="Final Fantasy (USA) (Es) (v2.0).nes" size="262160" crc="A6498EFE" md5="e48c04fb2b15e94b7aebfb182ef8a3c0" sha1="81d814c6566038c7ffa83d131cc07e634d457d0b"/>
+		<description>Final Fantasy (USA) (Es) (v2.0) (Unknown)</description>
+		<release name="Final Fantasy (USA) (Es) (v2.0) (Unknown)" region="Spain"/>
+		<rom name="Final Fantasy (USA) (Es) (v2.0) (Unknown).nes" size="262160" crc="A6498EFE" md5="e48c04fb2b15e94b7aebfb182ef8a3c0" sha1="81d814c6566038c7ffa83d131cc07e634d457d0b"/>
 		<ra_hash>405ea90c2615074ff0fbdda5dcc33ca3</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (Fr) (v2.1) (Wild Ham,T.R.A.F.)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (Fr) (v2.1) (Wild Ham,T.R.A.F.)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy (USA) (Fr) (v2.1) (Wild Ham,T.R.A.F.)</description>
@@ -5447,16 +5506,16 @@
 		<ra_hash>049bcc090c19306d5657fceac947a3f0</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (It)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (It) (v1.0) (Unknown)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Final Fantasy (USA) (It)</description>
-		<release name="Final Fantasy (USA) (It)" region="Italy"/>
-		<rom name="Final Fantasy (USA) (It).nes" size="262160" crc="F081DB7A" md5="cfc4de087a584be97832750211bf6772" sha1="70e9d7bb4ffee97491eb7d525f50d44fdcd68de1"/>
+		<description>Final Fantasy (USA) (It) (v1.0) (Unknown)</description>
+		<release name="Final Fantasy (USA) (It) (v1.0) (Unknown)" region="Italy"/>
+		<rom name="Final Fantasy (USA) (It) (v1.0) (Unknown).nes" size="262160" crc="F081DB7A" md5="cfc4de087a584be97832750211bf6772" sha1="70e9d7bb4ffee97491eb7d525f50d44fdcd68de1"/>
 		<ra_hash>04865335bd8e715c873d69e0aee8de01</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (Pt) (v1.3) (CBT)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (Pt) (v1.3) (CBT)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy (USA) (Pt) (v1.3) (CBT)</description>
@@ -5465,12 +5524,12 @@
 		<ra_hash>b3b22884e6eb8555eb74ed565a8a7a80</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
-	<game name="Final Fantasy (USA) (Ru) (ConsolGames)" cloneof="Final Fantasy (USA) (Eo)">
+	<game name="Final Fantasy (USA) (Ru) (v1.0) (ConsolGames)" cloneof="Final Fantasy (Japan) (Rev 1) (En) (v1.3 Chaos Edition) (Chaos Rush)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Final Fantasy (USA) (Ru) (ConsolGames)</description>
-		<release name="Final Fantasy (USA) (Ru) (ConsolGames)" region="Russia"/>
-		<rom name="Final Fantasy (USA) (Ru) (ConsolGames).nes" size="262160" crc="D5FDA0DD" md5="41203285f49239f0db388b4f9b044e51" sha1="d53e8f96592528206e73b3063fe5463f3dad09fe"/>
+		<description>Final Fantasy (USA) (Ru) (v1.0) (ConsolGames)</description>
+		<release name="Final Fantasy (USA) (Ru) (v1.0) (ConsolGames)" region="Russia"/>
+		<rom name="Final Fantasy (USA) (Ru) (v1.0) (ConsolGames).nes" size="262160" crc="D5FDA0DD" md5="41203285f49239f0db388b4f9b044e51" sha1="d53e8f96592528206e73b3063fe5463f3dad09fe"/>
 		<ra_hash>3ba1c398381f311c47c7bcb5a5d35b57</ra_hash>
 		<url>https://retroachievements.org/game/1449/hashes</url>
 	</game>
@@ -5716,20 +5775,20 @@
 		<ra_hash>94c6a27300859e0c88768690eaf3cf6f</ra_hash>
 		<url>https://retroachievements.org/game/5553/hashes</url>
 	</game>
-	<game name="Final Fantasy III (Japan) (En) (v1.3)" cloneof="Final Fantasy III (Japan) (En) (v3.1) (AkIlLa)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Final Fantasy III (Japan) (En) (v1.3)</description>
-		<rom name="Final Fantasy III (Japan) (En) (v1.3).nes" size="524304" crc="9BF6E9C9" md5="e71e22da7956a81753e03f8d33894312" sha1="9a1d40fc5bdaf3ccb513676c8a03066a1fcf4e54"/>
-		<ra_hash>2e517105c0084e36a8e7d47f941a2c8c</ra_hash>
-		<url>https://retroachievements.org/game/5553/hashes</url>
-	</game>
 	<game name="Final Fantasy III (Japan) (En) (v1.3) (Chaos Rush)" cloneof="Final Fantasy III (Japan) (En) (v3.1) (AkIlLa)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy III (Japan) (En) (v1.3) (Chaos Rush)</description>
 		<rom name="Final Fantasy III (Japan) (En) (v1.3) (Chaos Rush).nes" size="524304" crc="69EEB04C" md5="1d78d1303f9389611d9ed63e93ecf77b" sha1="c198fb94127bbe2247cc566cb0ac2fe15fade10e"/>
 		<ra_hash>14c569e7d65c8f8a2a967f6bbaa5a52c</ra_hash>
+		<url>https://retroachievements.org/game/5553/hashes</url>
+	</game>
+	<game name="Final Fantasy III (Japan) (En) (v1.3) (Unknown)" cloneof="Final Fantasy III (Japan) (En) (v3.1) (AkIlLa)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Final Fantasy III (Japan) (En) (v1.3) (Unknown)</description>
+		<rom name="Final Fantasy III (Japan) (En) (v1.3) (Unknown).nes" size="524304" crc="9BF6E9C9" md5="e71e22da7956a81753e03f8d33894312" sha1="9a1d40fc5bdaf3ccb513676c8a03066a1fcf4e54"/>
+		<ra_hash>2e517105c0084e36a8e7d47f941a2c8c</ra_hash>
 		<url>https://retroachievements.org/game/5553/hashes</url>
 	</game>
 	<game name="Final Fantasy III (Japan) (En) (v3.1) (AkIlLa)">
@@ -7112,6 +7171,16 @@
 		<url>https://retroachievements.org/game/4629/hashes</url>
 	</game>
 
+	<game name="Heracles no Eikou II - Titan no Metsubou (Japan) (En) (v1.31) (The Spoony Bard)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Heracles no Eikou II - Titan no Metsubou (Japan) (En) (v1.31) (The Spoony Bard)</description>
+		<release name="Heracles no Eikou II - Titan no Metsubou (Japan) (En) (v1.31) (The Spoony Bard)" region="English"/>
+		<rom name="Heracles no Eikou II - Titan no Metsubou (Japan) (En) (v1.31) (The Spoony Bard).nes" size="262160" crc="CE222646" md5="fdcaee1dd6e766aa196eb448618d4bdc" sha1="43ffaf7af10ed3fd5c1ef684348cb1408329d0fe"/>
+		<ra_hash>08ee0c40f7a8e804335ab12a28761cdd</ra_hash>
+		<url>https://retroachievements.org/game/6937/hashes</url>
+	</game>
+
 	<game name="Hi no Tori - Houou Hen - Gaou no Bouken (Japan)" cloneof="Hino Tori - Houou Hen - Gaou no Bouken (Japan) (En) (v1.01) (Pennywise)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -7581,6 +7650,16 @@
 		<url>https://retroachievements.org/game/1742/hashes</url>
 	</game>
 
+	<game name="Hyperbeatz (World) (v1.2.1) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>No-Intro</source>
+		<description>Hyperbeatz (World) (v1.2.1) (Aftermarket) (Unl)</description>
+		<release name="Hyperbeatz (World) (v1.2.1) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Hyperbeatz (World) (v1.2.1) (Aftermarket) (Unl).nes" size="40976" crc="F312583E" md5="70ae1fb3f1e1bd2e97556723caf969f7" sha1="07d78c3738e3a07fc483241b341dfa68ba58806b"/>
+		<ra_hash>47b32b45a5be030506d7d9496b7acc39</ra_hash>
+		<url>https://retroachievements.org/game/5839/hashes</url>
+	</game>
+
 	<game name="I Wanna Flip the Sky (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro</source>
@@ -7723,7 +7802,7 @@
 		<url>https://retroachievements.org/game/1745/hashes</url>
 	</game>
 
-	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Pl)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Pl)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Pl)</description>
@@ -7733,7 +7812,7 @@
 		<ra_hash>b276bb7c741eb956241e279d3bc50939</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Pl) (Alt)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Pl) (Alt)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Pl) (Alt)</description>
@@ -7741,7 +7820,7 @@
 		<ra_hash>69d90507fd21b8bb6c696cddb6c1d703</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Ru) (v0.72) (RTS)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Ru) (v0.72) (RTS)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Ru) (v0.72) (RTS)</description>
@@ -7750,7 +7829,7 @@
 		<ra_hash>ba8b025036f00d2e43ff62d7523badfb</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Ru) (v0.73a) (RTS)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Ru) (v0.73a) (RTS)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey Bu - Subette Koronde Dai Rantou (Japan) (Ru) (v0.73a) (RTS)</description>
@@ -7758,15 +7837,7 @@
 		<ra_hash>de8095634a427fce6f7c346f0d5e0312</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (Bugfix) (Challenge)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (Bugfix) (Challenge)</description>
-		<rom name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (Bugfix) (Challenge).nes" size="262160" crc="F695257F" md5="5dace94ba558b5ea05b646e91369a575" sha1="53b949c7e46f155c5209d93fa5d6ebd2679230ac"/>
-		<ra_hash>025d68550e4e27e5a4a70e7690c6f74d</ra_hash>
-		<url>https://retroachievements.org/game/6423/hashes</url>
-	</game>
-	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (GAFF Trans)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (GAFF Trans)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (GAFF Trans)</description>
@@ -7774,16 +7845,24 @@
 		<ra_hash>e70230770d5062c43e6cc0e51cce77d6</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)</description>
-		<release name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)" region="English"/>
 		<rom name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC).nes" size="262160" crc="D61C628E" md5="490b241134d9c52aa2490408f2c2f98b" sha1="b92dcfb693e6b1228ea7cc4104c308c048aad90b"/>
 		<ra_hash>279811a908b648d1cf7038639d3100ae</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (Ru) (2R Team)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)</description>
+		<release name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)" region="English"/>
+		<rom name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino).nes" size="262160" crc="F695257F" md5="5dace94ba558b5ea05b646e91369a575" sha1="53b949c7e46f155c5209d93fa5d6ebd2679230ac"/>
+		<ra_hash>025d68550e4e27e5a4a70e7690c6f74d</ra_hash>
+		<url>https://retroachievements.org/game/6423/hashes</url>
+	</game>
+	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (Ru) (2R Team)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (Ru) (2R Team)</description>
@@ -7791,7 +7870,7 @@
 		<ra_hash>d7ba223745590489737b4f8df1d75901</ra_hash>
 		<url>https://retroachievements.org/game/6423/hashes</url>
 	</game>
-	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dairantou (Japan)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.1) (TransBRC)">
+	<game name="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dairantou (Japan)" cloneof="Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dai Rantou (Japan) (En) (v1.2) (Disconnected,GAFF,El Duderino)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dairantou (Japan)</description>
@@ -7943,13 +8022,22 @@
 		<url>https://retroachievements.org/game/1756/hashes</url>
 	</game>
 
-	<game name="Itadaki Street - Watashi no Omise ni Yottette (Japan)">
+	<game name="Itadaki Street - Watashi no Omise ni Yottette (Japan)" cloneof="Itadaki Street - Watashi no Omise ni Yottette (Japan) (En) (v0.3) (RType88)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Itadaki Street - Watashi no Omise ni Yottette (Japan)</description>
 		<release name="Itadaki Street - Watashi no Omise ni Yottette (Japan)" region="Japan"/>
 		<rom name="Itadaki Street - Watashi no Omise ni Yottette (Japan).nes" size="262160" crc="4995D674" md5="87da8028fe2ad9d23a05d0ffb8c3a6fd" sha1="26df0d8221c1ca1dc387f49c84feb957d71ee071"/>
 		<ra_hash>edfdbe578d7728a4c8c03a7a15a6c21b</ra_hash>
+		<url>https://retroachievements.org/game/8157/hashes</url>
+	</game>
+	<game name="Itadaki Street - Watashi no Omise ni Yottette (Japan) (En) (v0.3) (RType88)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Itadaki Street - Watashi no Omise ni Yottette (Japan) (En) (v0.3) (RType88)</description>
+		<release name="Itadaki Street - Watashi no Omise ni Yottette (Japan) (En) (v0.3) (RType88)" region="English"/>
+		<rom name="Itadaki Street - Watashi no Omise ni Yottette (Japan) (En) (v0.3) (RType88).nes" size="262160" crc="D71A0A59" md5="2b0b81bb1edcc9c803f76e702bcff139" sha1="5285c658fd096b21691ac4a3669fc364f27a570c"/>
+		<ra_hash>d4346aedcee24ec00c77fa446f8ad5b9</ra_hash>
 		<url>https://retroachievements.org/game/8157/hashes</url>
 	</game>
 
@@ -8094,6 +8182,16 @@
 		<rom name="Jeopardy! (USA) (Rev 1).nes" size="131088" crc="BB63B0EE" md5="1f8e45933144a6e258faf689e276ac71" sha1="88dcee4a1fbc31ede1b3208de89e115a6acdc97b"/>
 		<ra_hash>07e06df6c282a244f0a6db679b7c0c3c</ra_hash>
 		<url>https://retroachievements.org/game/1762/hashes</url>
+	</game>
+
+	<game name="Jeopardy! Junior Edition (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Jeopardy! Junior Edition (USA)</description>
+		<release name="Jeopardy! Junior Edition (USA)" region="USA"/>
+		<rom name="Jeopardy! Junior Edition (USA).nes" size="131088" crc="FB8DCDB6" md5="e8b036f2612287ca05913537eff513c2" sha1="5b4a9d5f3f125740d7bbd582e54dc55714576289"/>
+		<ra_hash>0d84c3d797344533eb9e0e83d9cf4a5b</ra_hash>
+		<url>https://retroachievements.org/game/7045/hashes</url>
 	</game>
 
 	<game name="Jesus - Kyoufu no Bio Monster (Japan) (En) (3 Days Later Edition Rev 2) (Stardust Crusaders)">
@@ -8260,11 +8358,11 @@
 		<ra_hash>379045b4b699768bb66257c20a6f389e</ra_hash>
 		<url>https://retroachievements.org/game/1770/hashes</url>
 	</game>
-	<game name="Jungle Book (USA) (Ru) (v20151225) (Shedevr,PAUK) (Brightness Hack)" cloneof="Jungle Book, The (USA) (Brightness Hack) (v1.1) (Ti)">
+	<game name="Jungle Book (USA) (Ru) (v20151225) (Shedevr,PAUK) (Brightness Hack) (v1.0) (Ilya Indigo)" cloneof="Jungle Book, The (USA) (Brightness Hack) (v1.1) (Ti)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Jungle Book (USA) (Ru) (v20151225) (Shedevr,PAUK) (Brightness Hack)</description>
-		<rom name="Jungle Book (USA) (Ru) (v20151225) (Shedevr,PAUK) (Brightness Hack).nes" size="262160" crc="6561BDBE" md5="ba555a965f234f28766f2110be49b00a" sha1="e37055685dc9f8aaee74ccd72a70cb54c4533ae3"/>
+		<description>Jungle Book (USA) (Ru) (v20151225) (Shedevr,PAUK) (Brightness Hack) (v1.0) (Ilya Indigo)</description>
+		<rom name="Jungle Book (USA) (Ru) (v20151225) (Shedevr,PAUK) (Brightness Hack) (v1.0) (Ilya Indigo).nes" size="262160" crc="6561BDBE" md5="ba555a965f234f28766f2110be49b00a" sha1="e37055685dc9f8aaee74ccd72a70cb54c4533ae3"/>
 		<ra_hash>d30aaf58274edf1a1503e0b31ff60e99</ra_hash>
 		<url>https://retroachievements.org/game/1770/hashes</url>
 	</game>
@@ -9435,14 +9533,6 @@
 		<ra_hash>633497a49b262e5e28ae4901f3c9c1d8</ra_hash>
 		<url>https://retroachievements.org/game/1454/hashes</url>
 	</game>
-	<game name="Legend of Zelda, The (USA) (GameCube Edition)" cloneof="Legend of Zelda, The (USA) (El) (v1.1) (GreekRoms)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Legend of Zelda, The (USA) (GameCube Edition)</description>
-		<rom name="Legend of Zelda, The (USA) (GameCube Edition).nes" size="131088" crc="3ADA8E8A" md5="bf8266f0fa69a5a8daf5f23c2876a1ad" sha1="294279a526353f0705cfa18e0121840fb7f6b194"/>
-		<ra_hash>0b32851acecf93212b198e074c5e59bc</ra_hash>
-		<url>https://retroachievements.org/game/1454/hashes</url>
-	</game>
 	<game name="Legend of Zelda, The (USA) (Ir) (v1.1) (Flup an Seabhaic)" cloneof="Legend of Zelda, The (USA) (El) (v1.1) (GreekRoms)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
@@ -9688,7 +9778,7 @@
 		<url>https://retroachievements.org/game/13343/hashes</url>
 	</game>
 
-	<game name="Leidian Huang - Pikachu Chuanshuo (China) (Aftermarket) (Pirate)" cloneof="Pokemon Yellow (China) (En) (2015-09-23)">
+	<game name="Leidian Huang - Pikachu Chuanshuo (China) (Aftermarket) (Pirate)" cloneof="Pokemon Yellow (China) (En) (v20150923) (Unknown)">
 		<category>Unlicensed</category>
 		<source>No-Intro</source>
 		<description>Leidian Huang - Pikachu Chuanshuo (China) (Aftermarket) (Pirate)</description>
@@ -9696,13 +9786,13 @@
 		<ra_hash>187489cb099905016a16b73b2543ffb8</ra_hash>
 		<url>https://retroachievements.org/game/5777/hashes</url>
 	</game>
-	<game name="Pokemon Yellow (China) (En) (2015-09-23)">
+	<game name="Pokemon Yellow (China) (En) (v20150923) (Unknown)">
 		<category>Unlicensed</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pokemon Yellow (China) (En) (2015-09-23)</description>
-		<release name="Pokemon Yellow (China) (En) (2015-09-23)" region="China"/>
-		<release name="Pokemon Yellow (China) (En) (2015-09-23)" region="English"/>
-		<rom name="Pokemon Yellow (China) (En) (2015-09-23).nes" size="2097168" crc="8A16FD1A" md5="176e0e45778ba782dd86bd2309bb6573" sha1="e512f38d35704af197c4d4acf0de22b73e99de21"/>
+		<description>Pokemon Yellow (China) (En) (v20150923) (Unknown)</description>
+		<release name="Pokemon Yellow (China) (En) (v20150923) (Unknown)" region="China"/>
+		<release name="Pokemon Yellow (China) (En) (v20150923) (Unknown)" region="English"/>
+		<rom name="Pokemon Yellow (China) (En) (v20150923) (Unknown).nes" size="2097168" crc="8A16FD1A" md5="176e0e45778ba782dd86bd2309bb6573" sha1="e512f38d35704af197c4d4acf0de22b73e99de21"/>
 		<ra_hash>eae534e06c388ddf75188c75ba321545</ra_hash>
 		<url>https://retroachievements.org/game/5777/hashes</url>
 	</game>
@@ -9746,12 +9836,12 @@
 		<url>https://retroachievements.org/game/1800/hashes</url>
 	</game>
 
-	<game name="Lights Out (Mika Haarahiltunen) (v1.0)">
+	<game name="Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
-		<description>Lights Out (Mika Haarahiltunen) (v1.0)</description>
-		<release name="Lights Out (Mika Haarahiltunen) (v1.0)" region="World"/>
-		<rom name="Lights Out (Mika Haarahiltunen) (v1.0).nes" size="24592" crc="3D4AB74B" md5="f22ddb0ac786ef0ca59e5b87971f495e" sha1="4c8192a1adef7428109531cb60ed9a82c70df85f"/>
+		<source>itchio, Lost Level Archive</source>
+		<description>Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen)</description>
+		<release name="Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen)" region="World"/>
+		<rom name="Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen).nes" size="24592" crc="3D4AB74B" md5="f22ddb0ac786ef0ca59e5b87971f495e" sha1="4c8192a1adef7428109531cb60ed9a82c70df85f"/>
 		<ra_hash>00368948f69106dd06977da4e7903a24</ra_hash>
 		<url>https://retroachievements.org/game/41176/hashes</url>
 	</game>
@@ -9826,11 +9916,11 @@
 		<ra_hash>209c53ce857e3977637b7b09c6855322</ra_hash>
 		<url>https://retroachievements.org/game/1802/hashes</url>
 	</game>
-	<game name="Little Mermaid, The (USA) (Ru) (Kinaman,Magicteam)" cloneof="Little Mermaid, The (USA)">
+	<game name="Little Mermaid, The (USA) (Ru) (v1.0) (Kinaman,Magicteam)" cloneof="Little Mermaid, The (USA)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Little Mermaid, The (USA) (Ru) (Kinaman,Magicteam)</description>
-		<rom name="Little Mermaid, The (USA) (Ru) (Kinaman,Magicteam).nes" size="131088" crc="C9E87856" md5="752a30ccb03860f53d2298a899e92b11" sha1="dedd176b769bfd67a3cec450483a5f813606b776"/>
+		<description>Little Mermaid, The (USA) (Ru) (v1.0) (Kinaman,Magicteam)</description>
+		<rom name="Little Mermaid, The (USA) (Ru) (v1.0) (Kinaman,Magicteam).nes" size="131088" crc="C9E87856" md5="752a30ccb03860f53d2298a899e92b11" sha1="dedd176b769bfd67a3cec450483a5f813606b776"/>
 		<ra_hash>2b0548c776c304c5bba5117a21a4bbd1</ra_hash>
 		<url>https://retroachievements.org/game/1802/hashes</url>
 	</game>
@@ -10742,12 +10832,12 @@
 		<ra_hash>677983dc1df5304bb897f41c858f42b2</ra_hash>
 		<url>https://retroachievements.org/game/1829/hashes</url>
 	</game>
-	<game name="Mega Man 4 (USA) (Pt) (v0.25)" cloneof="Mega Man 4 (USA) (Rev 1)">
+	<game name="Mega Man 4 (USA) (Pt) (v0.25) (Unknown)" cloneof="Mega Man 4 (USA) (Rev 1)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Mega Man 4 (USA) (Pt) (v0.25)</description>
-		<release name="Mega Man 4 (USA) (Pt) (v0.25)" region="Portugal"/>
-		<rom name="Mega Man 4 (USA) (Pt) (v0.25).nes" size="524304" crc="112CE2E7" md5="b31234bf485753a743c9289404ee013c" sha1="b09f46e940ad4d1a46d22b1621ac91554667ef47"/>
+		<description>Mega Man 4 (USA) (Pt) (v0.25) (Unknown)</description>
+		<release name="Mega Man 4 (USA) (Pt) (v0.25) (Unknown)" region="Portugal"/>
+		<rom name="Mega Man 4 (USA) (Pt) (v0.25) (Unknown).nes" size="524304" crc="112CE2E7" md5="b31234bf485753a743c9289404ee013c" sha1="b09f46e940ad4d1a46d22b1621ac91554667ef47"/>
 		<ra_hash>f349808b9225a72788fbe00c5218460e</ra_hash>
 		<url>https://retroachievements.org/game/1829/hashes</url>
 	</game>
@@ -12272,27 +12362,11 @@
 		<ra_hash>dee31a4b15a1ee8541edf44665d11e5a</ra_hash>
 		<url>https://retroachievements.org/game/1859/hashes</url>
 	</game>
-	<game name="Ninja Gaiden (USA) (Pt) (Unknown)" cloneof="Ninja Gaiden (USA) (Zh) (v20030301) (TPU)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Ninja Gaiden (USA) (Pt) (Unknown)</description>
-		<release name="Ninja Gaiden (USA) (Pt) (Unknown)" region="Portugal"/>
-		<rom name="Ninja Gaiden (USA) (Pt) (Unknown).nes" size="262287" crc="73CBEF35" md5="13ac1b26bb154c525d3ba71376b2ddd6" sha1="3a1cb3aecfd8f19939ae8875af5c19cb65b0d7d1"/>
-		<ra_hash>d9d4089eb560810b15c0cfe0e17aa070</ra_hash>
-		<url>https://retroachievements.org/game/1859/hashes</url>
-	</game>
-	<game name="Ninja Gaiden (USA) (Pt) (v1.0)" cloneof="Ninja Gaiden (USA) (Zh) (v20030301) (TPU)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Ninja Gaiden (USA) (Pt) (v1.0)</description>
-		<rom name="Ninja Gaiden (USA) (Pt) (v1.0).nes" size="262160" crc="96A4DFD2" md5="c936099425e0167f241b13e7de234759" sha1="20408b510a7b0ec8c57db988333683f59405dfc4"/>
-		<ra_hash>e94e95a7f698ae09cb1f1117b195507b</ra_hash>
-		<url>https://retroachievements.org/game/1859/hashes</url>
-	</game>
 	<game name="Ninja Gaiden (USA) (Pt) (v1.0) (IPS Point)" cloneof="Ninja Gaiden (USA) (Zh) (v20030301) (TPU)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ninja Gaiden (USA) (Pt) (v1.0) (IPS Point)</description>
+		<release name="Ninja Gaiden (USA) (Pt) (v1.0) (IPS Point)" region="Portugal"/>
 		<rom name="Ninja Gaiden (USA) (Pt) (v1.0) (IPS Point).nes" size="262160" crc="8182B398" md5="9a62d5ff8da39cb7d94ceb1eb78fa133" sha1="eba34ee53daad9183d6fcd85d861e86bd4803958"/>
 		<ra_hash>5d15fe66d0745891a922bf5c55e2ab04</ra_hash>
 		<url>https://retroachievements.org/game/1859/hashes</url>
@@ -12448,13 +12522,32 @@
 		<url>https://retroachievements.org/game/6425/hashes</url>
 	</game>
 
-	<game name="Ninja Jajamaru-kun (Japan)">
+	<game name="Ninja Jajamaru-kun (Japan)" cloneof="Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Ninja Jajamaru-kun (Japan)</description>
 		<release name="Ninja Jajamaru-kun (Japan)" region="Japan"/>
 		<rom name="Ninja Jajamaru-kun (Japan).nes" size="32784" crc="734F7C07" md5="3f12956ecc46e43caf415abcd7af0eab" sha1="8cc58c63f19c6f213bfb2bcd5900104f6106fe35"/>
 		<ra_hash>421a0c4b0b148b0a7f214f6f1b9cccda</ra_hash>
+		<url>https://retroachievements.org/game/4803/hashes</url>
+	</game>
+	<game name="Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)</description>
+		<release name="Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)" region="USA"/>
+		<release name="Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)" region="Europe"/>
+		<rom name="Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch).nes" size="32784" crc="B9F60A8B" md5="9dfbafa9e3991f2089bda6c840d33fb4" sha1="525c1b25297a8143465ebc0c69c955153a13d103"/>
+		<ra_hash>00ca360f034ef9bfb2c0ff92562126c8</ra_hash>
+		<url>https://retroachievements.org/game/4803/hashes</url>
+	</game>
+	<game name="Ninja Jajamaru-kun (World) (Ja) (Virtual Console)" cloneof="Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Ninja Jajamaru-kun (World) (Ja) (Virtual Console)</description>
+		<release name="Ninja Jajamaru-kun (World) (Ja) (Virtual Console)" region="World"/>
+		<rom name="Ninja Jajamaru-kun (World) (Ja) (Virtual Console).nes" size="49168" crc="703B83D3" md5="6c2cd2ee1bbf8628c93dededf70e1a35" sha1="14ef4e991b6fec11e3ed19a003c60d85bd9776dd"/>
+		<ra_hash>cbe97b1824e59c5505c87a7254bae303</ra_hash>
 		<url>https://retroachievements.org/game/4803/hashes</url>
 	</game>
 
@@ -13067,13 +13160,22 @@
 		<url>https://retroachievements.org/game/1878/hashes</url>
 	</game>
 
-	<game name="Pizza Pop! (Japan)">
+	<game name="Pizza Pop! (Japan)" cloneof="Pizza Pop! (Japan) (En) (v1.0) (pacnsacdave)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Pizza Pop! (Japan)</description>
 		<release name="Pizza Pop! (Japan)" region="Japan"/>
 		<rom name="Pizza Pop! (Japan).nes" size="262160" crc="A73DC352" md5="9befb3ca6283b47b5edbb4cb4c875455" sha1="76dd18619ca780ca140555c2eb165623b6758bc1"/>
 		<ra_hash>0ba3d131e367a44bb1a6ff416869d4f7</ra_hash>
+		<url>https://retroachievements.org/game/4680/hashes</url>
+	</game>
+	<game name="Pizza Pop! (Japan) (En) (v1.0) (pacnsacdave)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Pizza Pop! (Japan) (En) (v1.0) (pacnsacdave)</description>
+		<release name="Pizza Pop! (Japan) (En) (v1.0) (pacnsacdave)" region="English"/>
+		<rom name="Pizza Pop! (Japan) (En) (v1.0) (pacnsacdave).nes" size="262160" crc="2DF48484" md5="d6c6ae69445e46a971162563a7f6a312" sha1="0bff758d12393c8ed3e0388970ce5bf2119ff20e"/>
+		<ra_hash>2c24658dcab6fd02e11d46e0cefd15c0</ra_hash>
 		<url>https://retroachievements.org/game/4680/hashes</url>
 	</game>
 
@@ -13162,15 +13264,6 @@
 		<url>https://retroachievements.org/game/4778/hashes</url>
 	</game>
 
-	<game name="Popeye (Japan)" cloneof="Popeye (World) (Rev 1)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Popeye (Japan)</description>
-		<release name="Popeye (Japan)" region="Japan"/>
-		<rom name="Popeye (Japan).nes" size="24592" crc="3F263BEB" md5="5354350cc2114434450b1a78cc4a563f" sha1="f77bc1a2d007f053c5646ebaaebfa917bd3cb65e"/>
-		<ra_hash>170adb71cbbaa754008345d623eb804c</ra_hash>
-		<url>https://retroachievements.org/game/1881/hashes</url>
-	</game>
 	<game name="Popeye (World) (Rev 1)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -13550,12 +13643,12 @@
 		<url>https://retroachievements.org/game/28260/hashes</url>
 	</game>
 
-	<game name="Punch-Out!! (USA)">
+	<game name="Punch-Out!! - Difficult Punch-Out!! (v1.1) (Hexadecimal Mantis)">
 		<category>Hack</category>
-		<source>Unknown</source>
-		<description>Punch-Out!! (USA)</description>
-		<release name="Punch-Out!! (USA)" region="USA"/>
-		<rom name="Punch-Out!! (USA).nes" size="262160" crc="4FB4E9A7" md5="57b63c4b0a3ef541d4f0c2b7b190c2ef" sha1="79dd411ec5c6d2291ceeb4c47db7d8b276de8eef"/>
+		<source>No-Intro, RAPatches</source>
+		<description>Punch-Out!! - Difficult Punch-Out!! (v1.1) (Hexadecimal Mantis)</description>
+		<release name="Punch-Out!! - Difficult Punch-Out!! (v1.1) (Hexadecimal Mantis)" region="World"/>
+		<rom name="Punch-Out!! - Difficult Punch-Out!! (v1.1) (Hexadecimal Mantis).nes" size="262160" crc="4FB4E9A7" md5="57b63c4b0a3ef541d4f0c2b7b190c2ef" sha1="79dd411ec5c6d2291ceeb4c47db7d8b276de8eef"/>
 		<ra_hash>3b0d04dadd76ac7228d2d6f62bd76cad</ra_hash>
 		<url>https://retroachievements.org/game/40860/hashes</url>
 	</game>
@@ -15333,6 +15426,16 @@
 		<url>https://retroachievements.org/game/10349/hashes</url>
 	</game>
 
+	<game name="SMB1 - Super Adef Bros. (v1.1) (adef)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>SMB1 - Super Adef Bros. (v1.1) (adef)</description>
+		<release name="SMB1 - Super Adef Bros. (v1.1) (adef)" region="World"/>
+		<rom name="SMB1 - Super Adef Bros. (v1.1) (adef).nes" size="262160" crc="A87D2715" md5="80c758f88b4f339ac4e8df228bd06078" sha1="85c50a8cf9a8e1e5cd623c0404dd5566332a5afb"/>
+		<ra_hash>8880161474e7a3594aa165ad818bfefc</ra_hash>
+		<url>https://retroachievements.org/game/49960/hashes</url>
+	</game>
+
 	<game name="SMB1 - Super Ale Bros. Redux (v1.0c) (AleFunky)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -15351,6 +15454,16 @@
 		<rom name="SMB1 - Super Mario Unlimited - Deluxe (v2.4) (frantik).nes" size="196624" crc="E4198A92" md5="8eed628200fd9607812708cf98e998b8" sha1="1c1df96d09189bdf26e30e1ec6acdc0e77cabd4c"/>
 		<ra_hash>ebf06e75cca0709f35f13f3cbf09b34f</ra_hash>
 		<url>https://retroachievements.org/game/9904/hashes</url>
+	</game>
+
+	<game name="SMB1 - Super Mr. Krabs (v1.0) (TESTMACARONI)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>SMB1 - Super Mr. Krabs (v1.0) (TESTMACARONI)</description>
+		<release name="SMB1 - Super Mr. Krabs (v1.0) (TESTMACARONI)" region="World"/>
+		<rom name="SMB1 - Super Mr. Krabs (v1.0) (TESTMACARONI).nes" size="40976" crc="141CA118" md5="c3aa2ca07497436bbcf915e0930e6400" sha1="c612d2acc7237397acb971614f74443b75d06cb4"/>
+		<ra_hash>8a08fd3eb396bd3014e62fee2da20d7e</ra_hash>
+		<url>https://retroachievements.org/game/16202/hashes</url>
 	</game>
 
 	<game name="SMB1 - Teenage Super Ninja Plumbers (Final) (Nesdraug)">
@@ -17135,6 +17248,25 @@
 		<url>https://retroachievements.org/game/2032/hashes</url>
 	</game>
 
+	<game name="Tiny Toon Adventures - Super Mario Bros. 6 (En) (v1.1) (Kensuyjin33)">
+		<category>Hack</category>
+		<source>No-Intro, rhdn, RAPatches</source>
+		<description>Tiny Toon Adventures - Super Mario Bros. 6 (En) (v1.1) (Kensuyjin33)</description>
+		<release name="Tiny Toon Adventures - Super Mario Bros. 6 (En) (v1.1) (Kensuyjin33)" region="English"/>
+		<rom name="Tiny Toon Adventures - Super Mario Bros. 6 (En) (v1.1) (Kensuyjin33).nes" size="262160" crc="851A4FBE" md5="e27c739c5d3f5f01e5f765eb83c5e8b0" sha1="afa0053b28c37c056f13a3ff1ca58e161bae1633"/>
+		<ra_hash>c006c042df789c3bd0cadc085e7e955c</ra_hash>
+		<url>https://retroachievements.org/game/17030/hashes</url>
+	</game>
+	<game name="Tiny Toon Adventures - Super Mario Bros. 6 (Es) (v1.1) (Kensuyjin33)" cloneof="Tiny Toon Adventures - Super Mario Bros. 6 (En) (v1.1) (Kensuyjin33)">
+		<category>Hack</category>
+		<source>No-Intro, rhdn, RAPatches</source>
+		<description>Tiny Toon Adventures - Super Mario Bros. 6 (Es) (v1.1) (Kensuyjin33)</description>
+		<release name="Tiny Toon Adventures - Super Mario Bros. 6 (Es) (v1.1) (Kensuyjin33)" region="Spain"/>
+		<rom name="Tiny Toon Adventures - Super Mario Bros. 6 (Es) (v1.1) (Kensuyjin33).nes" size="262160" crc="1404D663" md5="fb3b60ce9c08e46f8e89da32cdb10bd2" sha1="dcaa7cb9ba170b0d29539a29ecb365f53457c758"/>
+		<ra_hash>5465d2c74acb1a793286abb34286b014</ra_hash>
+		<url>https://retroachievements.org/game/17030/hashes</url>
+	</game>
+
 	<game name="Tiny Toon Adventures 2 - Montana Land e Youkoso (Japan)" cloneof="Tiny Toon Adventures 2 - Trouble in Wackyland (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -18501,11 +18633,11 @@
 		<ra_hash>5df477ffb9fcf57d8fc8b84d599d3aa0</ra_hash>
 		<url>https://retroachievements.org/game/1453/hashes</url>
 	</game>
-	<game name="Zelda II - The Adventure of Link (USA) (La) (abw)" cloneof="Zelda II - The Adventure of Link (USA) (Eo) (v1.0) (eokakto)">
+	<game name="Zelda II - The Adventure of Link (USA) (La) (v1.0) (abw)" cloneof="Zelda II - The Adventure of Link (USA) (Eo) (v1.0) (eokakto)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Zelda II - The Adventure of Link (USA) (La) (abw)</description>
-		<rom name="Zelda II - The Adventure of Link (USA) (La) (abw).nes" size="262160" crc="41A86D28" md5="fa64c169df66f78a3eb753a1bfd6df73" sha1="a9f772e8f06c6dbd76d27fb7db517dd561fb45bd"/>
+		<description>Zelda II - The Adventure of Link (USA) (La) (v1.0) (abw)</description>
+		<rom name="Zelda II - The Adventure of Link (USA) (La) (v1.0) (abw).nes" size="262160" crc="41A86D28" md5="fa64c169df66f78a3eb753a1bfd6df73" sha1="a9f772e8f06c6dbd76d27fb7db517dd561fb45bd"/>
 		<ra_hash>f240370ce4f22e3b6df1732c44317cd2</ra_hash>
 		<url>https://retroachievements.org/game/1453/hashes</url>
 	</game>
@@ -18561,13 +18693,13 @@
 		<url>https://retroachievements.org/game/1453/hashes</url>
 	</game>
 
-	<game name="Zelda II - The Adventure of Mario (v1.1.2) (jroweboy)">
+	<game name="Zelda II - The Adventure of Mario (v2.0.1) (jroweboy)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Zelda II - The Adventure of Mario (v1.1.2) (jroweboy)</description>
-		<release name="Zelda II - The Adventure of Mario (v1.1.2) (jroweboy)" region="World"/>
-		<rom name="Zelda II - The Adventure of Mario (v1.1.2) (jroweboy).nes" size="393232" crc="01AA0C76" md5="f5b370f4e46ad361e15cc075ecf2e518" sha1="089c0b3967ec001955dc5840c7f9ca956315ad0b"/>
-		<ra_hash>3e0682d5a63dcb83da3b7493d5fa2249</ra_hash>
+		<description>Zelda II - The Adventure of Mario (v2.0.1) (jroweboy)</description>
+		<release name="Zelda II - The Adventure of Mario (v2.0.1) (jroweboy)" region="World"/>
+		<rom name="Zelda II - The Adventure of Mario (v2.0.1) (jroweboy).nes" size="393232" crc="72BCF978" md5="7ae76ce9735e951368a3c5f3fb8aae6b" sha1="43a142fa275417e38490b320cecc0408ba246166"/>
+		<ra_hash>8be30481220cdaad9ed076239bf250f0</ra_hash>
 		<url>https://retroachievements.org/game/39071/hashes</url>
 	</game>
 

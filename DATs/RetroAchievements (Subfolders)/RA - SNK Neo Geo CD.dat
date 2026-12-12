@@ -5,8 +5,8 @@
 		<name>RA - SNK Neo Geo CD</name>
 		<description>SNK Neo Geo CD</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/56-neo-geo-cd/games</url>
 		<titlecount>44</titlecount>
@@ -121,7 +121,7 @@
 		<url>https://retroachievements.org/game/23857/hashes</url>
 	</machine>
 
-	<machine name="Retail/Savage Reign/Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign (Export) (En,Ja,Es,Pt) (Rev 1)">
+	<machine name="Retail/Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign/Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign (Export) (En,Ja,Es,Pt) (Rev 1)">
 		<category></category>
 		<source>Redump</source>
 		<description>Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign (Export) (En,Ja,Es,Pt) (Rev 1)</description>
@@ -129,7 +129,7 @@
 		<ra_hash>bee0fde4249b86e9f2c1c8849e918e90</ra_hash>
 		<url>https://retroachievements.org/game/23866/hashes</url>
 	</machine>
-	<machine name="Retail/Savage Reign/Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign (World) (En,Ja,Es,Pt)">
+	<machine name="Retail/Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign/Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign (World) (En,Ja,Es,Pt)">
 		<category></category>
 		<source>Redump</source>
 		<description>Fuuun Mokushiroku - Kakutou Sousei ~ Savage Reign (World) (En,Ja,Es,Pt)</description>
@@ -352,7 +352,7 @@
 		<url>https://retroachievements.org/game/23838/hashes</url>
 	</machine>
 
-	<machine name="Subset/Super Sidekicks 3 - The Next Glory (Exclusive Subset - Post '98 Champions)">
+	<machine name="Exclusive Subset/Super Sidekicks 3 - The Next Glory (Exclusive Subset - Post '98 Champions)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Super Sidekicks 3 - The Next Glory (Exclusive Subset - Post '98 Champions)</description>

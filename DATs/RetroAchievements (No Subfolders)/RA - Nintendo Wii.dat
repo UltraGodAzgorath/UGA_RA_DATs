@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Wii</name>
 		<description>Nintendo Wii</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/19-wii/games</url>
-		<titlecount>396</titlecount>
-		<hashcount>396</hashcount>
+		<titlecount>410</titlecount>
+		<hashcount>410</hashcount>
 	</header>
 
 	<game name="3D Pixel Racing (USA) (WiiWare)">
@@ -749,7 +749,7 @@
 
 	<game name="Crystal Defenders R2 (Europe) (WiiWare)" cloneof="Crystal Defenders R2 (USA) (WiiWare)">
 		<category>Retail</category>
-		<source>Unknown</source>
+		<source>No-Intro</source>
 		<description>Crystal Defenders R2 (Europe) (WiiWare)</description>
 		<release name="Crystal Defenders R2 (Europe) (WiiWare)" region="Europe"/>
 		<rom name="Crystal Defenders R2 (Europe) (WiiWare).wad" size="41129792" crc="2337877C" md5="24e4c1afac6381869227c162b0627231" sha1="f774824e85cd2495f650f54adcf5cb6e07c9ac55"/>
@@ -758,7 +758,7 @@
 	</game>
 	<game name="Crystal Defenders R2 (Japan) (WiiWare)" cloneof="Crystal Defenders R2 (USA) (WiiWare)">
 		<category>Retail</category>
-		<source>Unknown</source>
+		<source>No-Intro</source>
 		<description>Crystal Defenders R2 (Japan) (WiiWare)</description>
 		<release name="Crystal Defenders R2 (Japan) (WiiWare)" region="Japan"/>
 		<rom name="Crystal Defenders R2 (Japan) (WiiWare).wad" size="35587648" crc="FD637F70" md5="725736cff46da378d406bc07d30e73a7" sha1="530c739ebb265dd6993a3e1f30e7cc1605000918"/>
@@ -985,6 +985,19 @@
 		<rom name="DJ Hero (USA) (En,Fr).rvz" size="1947343796" crc="1538E933" md5="d07a85031e8de2253453204f6fae577c" sha1="f7c5d2f5f985c7986c16611cdcc578724204765a"/>
 		<ra_hash>51a5b62354504385425aaecbd1b74e5b</ra_hash>
 		<url>https://retroachievements.org/game/34823/hashes</url>
+	</game>
+
+	<game name="DJ Hero 2 (USA) (En,Fr,Es)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>DJ Hero 2 (USA) (En,Fr,Es)</description>
+		<release name="DJ Hero 2 (USA) (En,Fr,Es)" region="USA"/>
+		<release name="DJ Hero 2 (USA) (En,Fr,Es)" region="France"/>
+		<release name="DJ Hero 2 (USA) (En,Fr,Es)" region="Spain"/>
+		<release name="DJ Hero 2 (USA) (En,Fr,Es)" region="English"/>
+		<rom name="DJ Hero 2 (USA) (En,Fr,Es).rvz" size="1821375940" crc="C0143384" md5="bfbcf1e01ffcb9ae0d428d2147cff59b" sha1="fc703e134122ccc8dda7bd380c5cdd73433b457d"/>
+		<ra_hash>1185be1c51424f3e7c906ad840cfc03c</ra_hash>
+		<url>https://retroachievements.org/game/34567/hashes</url>
 	</game>
 
 	<game name="Doc Louis's Punch-Out!! (USA) (Club Nintendo) (WiiWare)">
@@ -1467,6 +1480,16 @@
 		<rom name="Ghost Squad (USA).rvz" size="374775820" crc="4B96C0E1" md5="17c8ba462413f8e0bef04cb881e26585" sha1="435dced4f26e3615364809d5e73db74cf0a2cb03"/>
 		<ra_hash>c2ea9a622d442a0d643ca4f078af2801</ra_hash>
 		<url>https://retroachievements.org/game/34589/hashes</url>
+	</game>
+
+	<game name="Gnomz (USA) (WiiWare)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gnomz (USA) (WiiWare)</description>
+		<release name="Gnomz (USA) (WiiWare)" region="USA"/>
+		<rom name="Gnomz (USA) (WiiWare).wad" size="18109760" crc="64B05FD1" md5="770dda7ad021f18616720f8bd1746e51" sha1="9263a94cea628fb1d7213a3681ad8aac1c5e3bd6"/>
+		<ra_hash>11499eba4f42d3ddda1e4bbf1ae910d6</ra_hash>
+		<url>https://retroachievements.org/game/35725/hashes</url>
 	</game>
 
 	<game name="Go Vacation (Europe) (En,Fr,De,Es,It)">
@@ -2018,6 +2041,16 @@
 		<url>https://retroachievements.org/game/38550/hashes</url>
 	</game>
 
+	<game name="La-Mulana - One Hit Ruins (v1.01) (Mulbruk)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>La-Mulana - One Hit Ruins (v1.01) (Mulbruk)</description>
+		<release name="La-Mulana - One Hit Ruins (v1.01) (Mulbruk)" region="World"/>
+		<rom name="La-Mulana - One Hit Ruins (v1.01) (Mulbruk).wad" size="45344512" crc="B7513278" md5="18a054a54f79c204af8b80dc6a6839de" sha1="6b5205b49e73e4a89bfb98f5ec19beb66a8e6481"/>
+		<ra_hash>64b60dedf389b7b08fc1cea3b4ed0acd</ra_hash>
+		<url>https://retroachievements.org/game/46263/hashes</url>
+	</game>
+
 	<game name="Last Story, The (Europe) (En,Fr,De,Es,It)" cloneof="Last Story, The (USA) (En,Fr,Es)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -2070,6 +2103,21 @@
 		<rom name="Learning with the PooYoos - Episode 3 (USA) (WiiWare).wad" size="38571968" crc="D3E5C30F" md5="edf8f4caa1440924d343c41facdd34a2" sha1="f0a33c168b68410897fc38858a09cf5dc920d882"/>
 		<ra_hash>5db631900cb4e882943802b34fb02c80</ra_hash>
 		<url>https://retroachievements.org/game/38158/hashes</url>
+	</game>
+
+	<game name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)</description>
+		<release name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)" region="Europe"/>
+		<release name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)" region="France"/>
+		<release name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)" region="Germany"/>
+		<release name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)" region="Italy"/>
+		<release name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)" region="Spain"/>
+		<release name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)" region="English"/>
+		<rom name="Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2).rvz" size="4147465124" crc="CCEE717E" md5="58f92a628d1aac5a005dfd613f059f61" sha1="4fa7f73270ab97e18687198fed2b6f2ec91aec24"/>
+		<ra_hash>b3a051148a83b71bd93ec758b0571c79</ra_hash>
+		<url>https://retroachievements.org/game/202/hashes</url>
 	</game>
 
 	<game name="Legend of Zelda, The - Twilight Princess (Europe, Australia) (En,Fr,De,Es,It)">
@@ -2318,6 +2366,33 @@
 		<rom name="Mario &amp; Sonic at the Olympic Games (USA) (En,Fr,Es).rvz" size="2037363724" crc="843F5BB0" md5="006f3461d97eb49e32faf7d9270934a8" sha1="d614640e28b95a42c6715084f13ec50d795b2e10"/>
 		<ra_hash>6a59f4a8765c7bd458da26b3d9901d60</ra_hash>
 		<url>https://retroachievements.org/game/35126/hashes</url>
+	</game>
+
+	<game name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)</description>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Europe"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="France"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Germany"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Italy"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Spain"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Netherlands"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Japan"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Korea"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="English"/>
+		<rom name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko).rvz" size="2935044924" crc="BE5C0A3E" md5="1afcc4f2bf04f7c1066a18792c7b4637" sha1="8ea1ccbeb23276fc3efef9fbb2af0861751b2cba"/>
+		<ra_hash>717e552d333e86e0495c2a1f10d9cb7f</ra_hash>
+		<url>https://retroachievements.org/game/35127/hashes</url>
+	</game>
+	<game name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)" cloneof="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)</description>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)" region="USA"/>
+		<rom name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es).rvz" size="2927254456" crc="42873FCD" md5="3477927994b60fdb80a799e4854d0678" sha1="8a87bac1e44cf0bcba96793fce8e05006b6841b3"/>
+		<ra_hash>67e58aa36abe18acaf00cafa171da4f6</ra_hash>
+		<url>https://retroachievements.org/game/35127/hashes</url>
 	</game>
 
 	<game name="Mario Kart Wii (Europe, Australia) (En,Fr,De,Es,It)" cloneof="Mario Kart Wii (USA) (En,Fr,Es)">
@@ -2894,6 +2969,30 @@
 		<url>https://retroachievements.org/game/34699/hashes</url>
 	</game>
 
+	<game name="Naruto Shippuden - Clash of Ninja Revolution III (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Naruto Shippuden - Clash of Ninja Revolution III (USA)</description>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III (USA)" region="USA"/>
+		<rom name="Naruto Shippuden - Clash of Ninja Revolution III (USA).rvz" size="2413297680" crc="2B2DE194" md5="7cd7bd660fc3d699637e2803dfc78bf3" sha1="2f90e03c65e2f108832108ba821c675477263f21"/>
+		<ra_hash>82a5cc35dab760fa342b693ffa21e163</ra_hash>
+		<url>https://retroachievements.org/game/35361/hashes</url>
+	</game>
+	<game name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" cloneof="Naruto Shippuden - Clash of Ninja Revolution III (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Naruto Shippuden - Clash of Ninja Revolution III - European Version (Europe) (En,Fr,De,Es,It).rvz" size="2342970820" crc="EFD04A9C" md5="06fa041f7d3123199a1fbac93396d80b" sha1="9055cf4ee80b0e6d023991d11b785ef252d9fc5f"/>
+		<ra_hash>1ce46062f1737c512308f70c174799d4</ra_hash>
+		<url>https://retroachievements.org/game/35361/hashes</url>
+	</game>
+
 	<game name="Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -2946,7 +3045,7 @@
 
 	<game name="Newer SMBW Falling Leaf EURv1 (KMWP03)">
 		<category>Hack</category>
-		<source>No-Intro, RAPatches</source>
+		<source>No-Intro, Lost Level Archive</source>
 		<description>Newer SMBW Falling Leaf EURv1 (KMWP03)</description>
 		<release name="Newer SMBW Falling Leaf EURv1 (KMWP03)" region="World"/>
 		<rom name="Newer SMBW Falling Leaf EURv1 [KMWP03].rvz" size="373707508" crc="03C6D194" md5="f14e4412e795e4bb73ac65840b47f345" sha1="21260b63c841c0c09b88531ef1b6b09b22d06e00"/>
@@ -3057,6 +3156,16 @@
 		<rom name="Octomania (USA).rvz" size="455804212" crc="80B68E64" md5="1860a3c9834411244dfbc0b4592f7924" sha1="79bb62d558ce90b443709f69d6d96ce0d6b8c24f"/>
 		<ra_hash>25790cef29e710d145c7760608a3a7f0</ra_hash>
 		<url>https://retroachievements.org/game/34580/hashes</url>
+	</game>
+
+	<game name="Oekaki Logic (Japan) (WiiWare)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Oekaki Logic (Japan) (WiiWare)</description>
+		<release name="Oekaki Logic (Japan) (WiiWare)" region="Japan"/>
+		<rom name="Oekaki Logic (Japan) (WiiWare).wad" size="12882112" crc="E8C6CB14" md5="f34c961a09ea7493feeeb652bf188b2a" sha1="023962a43c8517c9c6b6fcc9400be6829062bc6e"/>
+		<ra_hash>2ae752236fac47d7dad3e23a2abaa8a4</ra_hash>
+		<url>https://retroachievements.org/game/38204/hashes</url>
 	</game>
 
 	<game name="Onechanbara - Bikini Zombie Slayers (Europe) (En,Fr) (Rev 1)" cloneof="Onechanbara - Bikini Zombie Slayers (USA) (En,Fr)">
@@ -4159,6 +4268,30 @@
 		<url>https://retroachievements.org/game/36138/hashes</url>
 	</game>
 
+	<game name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" cloneof="Tony Hawk's Downhill Jam (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It).rvz" size="2000597328" crc="7CD38600" md5="5e33fc9f56d7eb12158c8a93f01d4a33" sha1="b29df5bab099e90dd3b149e4c671465cf6da3181"/>
+		<ra_hash>b18bd4a0b825b61c5e6cbdb878d20963</ra_hash>
+		<url>https://retroachievements.org/game/35499/hashes</url>
+	</game>
+	<game name="Tony Hawk's Downhill Jam (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Tony Hawk's Downhill Jam (USA)</description>
+		<release name="Tony Hawk's Downhill Jam (USA)" region="USA"/>
+		<rom name="Tony Hawk's Downhill Jam (USA).rvz" size="2000592884" crc="B08234A1" md5="b4c0e5065844413e35f2d16d870ce827" sha1="5555adfa2172563b293ade183857db83b07c4a60"/>
+		<ra_hash>ec42afc9717a2dbc187bc9dde4b64edf</ra_hash>
+		<url>https://retroachievements.org/game/35499/hashes</url>
+	</game>
+
 	<game name="TrackMania - Build to Race (USA) (En,Fr,Es)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -4170,6 +4303,18 @@
 		<rom name="TrackMania - Build to Race (USA) (En,Fr,Es).rvz" size="753298804" crc="2572897E" md5="287c761679fd09061b943d84ec523f01" sha1="a1bf385a2a17d9ee5c48a2c5e482e9dfa3825ed7"/>
 		<ra_hash>a3132d549b21aab7abea70c52d351e2e</ra_hash>
 		<url>https://retroachievements.org/game/34619/hashes</url>
+	</game>
+
+	<game name="Trauma Center - New Blood (USA) (En,Ja)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Trauma Center - New Blood (USA) (En,Ja)</description>
+		<release name="Trauma Center - New Blood (USA) (En,Ja)" region="USA"/>
+		<release name="Trauma Center - New Blood (USA) (En,Ja)" region="Japan"/>
+		<release name="Trauma Center - New Blood (USA) (En,Ja)" region="English"/>
+		<rom name="Trauma Center - New Blood (USA) (En,Ja).rvz" size="2926539476" crc="B1E11D6D" md5="40d3ba2a4d993f6434d5b8f64f33a9bb" sha1="a32fe20a5dd0d5bbaa3c125e83a67736d5de347c"/>
+		<ra_hash>a5b7a3e88c87b5eef568eb04bc207273</ra_hash>
+		<url>https://retroachievements.org/game/57/hashes</url>
 	</game>
 
 	<game name="Trauma Center - Second Opinion (USA)">
@@ -4385,6 +4530,30 @@
 		<rom name="Wii Play (USA) (Rev 1).rvz" size="235554716" crc="6D295904" md5="7389d2e424c8355bcf1798dd8431fae4" sha1="5a83f1f8b720627703c81b23fb8b9cf2da1f85c7"/>
 		<ra_hash>7eeb4d5958c26cde8469645c480f68a7</ra_hash>
 		<url>https://retroachievements.org/game/34879/hashes</url>
+	</game>
+
+	<game name="Wii Play - Motion (Europe) (En,Fr,De,Es,It)" cloneof="Wii Play - Motion (USA) (En,Fr,Es)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Wii Play - Motion (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Wii Play - Motion (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Wii Play - Motion (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Wii Play - Motion (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<rom name="Wii Play - Motion (Europe) (En,Fr,De,Es,It).rvz" size="811965424" crc="42B10376" md5="9ea2912ed237ba8a3441391378711035" sha1="85712a560f20553e28d344b8ffd9aebf52918aa6"/>
+		<ra_hash>d51d306a65da0a7b2529bcf494440374</ra_hash>
+		<url>https://retroachievements.org/game/35965/hashes</url>
+	</game>
+	<game name="Wii Play - Motion (USA) (En,Fr,Es)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Wii Play - Motion (USA) (En,Fr,Es)</description>
+		<release name="Wii Play - Motion (USA) (En,Fr,Es)" region="USA"/>
+		<release name="Wii Play - Motion (USA) (En,Fr,Es)" region="France"/>
+		<release name="Wii Play - Motion (USA) (En,Fr,Es)" region="Spain"/>
+		<release name="Wii Play - Motion (USA) (En,Fr,Es)" region="English"/>
+		<rom name="Wii Play - Motion (USA) (En,Fr,Es).rvz" size="646581200" crc="4B4378C3" md5="dba4fbf654e8c9134916f9bf3124db15" sha1="fde363bc53110c14f0df66e2a6922fd2b0c7ef9f"/>
+		<ra_hash>107f9bc96a9d84fab7e5111ab9b4129d</ra_hash>
+		<url>https://retroachievements.org/game/35965/hashes</url>
 	</game>
 
 	<game name="Wii Sports (Europe) (En,Fr,De,Es,It) (Rev 1)">

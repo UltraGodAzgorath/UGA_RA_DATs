@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - ColecoVision</name>
 		<description>ColecoVision</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/44-colecovision/games</url>
-		<titlecount>48</titlecount>
-		<hashcount>50</hashcount>
+		<titlecount>49</titlecount>
+		<hashcount>51</hashcount>
 	</header>
 
 	<game name="Alcazar - The Forgotten Fortress (USA)">
@@ -349,6 +349,17 @@
 		<rom name="Pepper II (USA, Europe).col" size="16384" crc="53B85E20" md5="679f02b1d1a7d68af42735d67cbccaff" sha1="0983d0a562ccb3d4ac88d8ae26cf29a465075067"/>
 		<ra_hash>679f02b1d1a7d68af42735d67cbccaff</ra_hash>
 		<url>https://retroachievements.org/game/14002/hashes</url>
+	</game>
+
+	<game name="Pitstop (USA, Europe) (v1.1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pitstop (USA, Europe) (v1.1)</description>
+		<release name="Pitstop (USA, Europe) (v1.1)" region="USA"/>
+		<release name="Pitstop (USA, Europe) (v1.1)" region="Europe"/>
+		<rom name="Pitstop (USA, Europe) (v1.1).col" size="16384" crc="81BE4F55" md5="871bc6498639031d782f84775cb3745c" sha1="bc449bf923cc6b1695598b1ffa7a328618a4ad85"/>
+		<ra_hash>871bc6498639031d782f84775cb3745c</ra_hash>
+		<url>https://retroachievements.org/game/34475/hashes</url>
 	</game>
 
 	<game name="Popeye (USA)">

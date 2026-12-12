@@ -5,15 +5,15 @@
 		<name>RA - Fairchild Channel F</name>
 		<description>Fairchild Channel F</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/57-fairchild-channel-f/games</url>
 		<titlecount>37</titlecount>
 		<hashcount>42</hashcount>
 	</header>
 
-	<game name="Retail/Hockey &amp; Tennis/(BIOS) Fairchild Channel F (USA) (SL31253)">
+	<game name="Retail/(BIOS) Fairchild Channel F/(BIOS) Fairchild Channel F (USA) (SL31253)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>(BIOS) Fairchild Channel F (USA) (SL31253)</description>
@@ -21,7 +21,7 @@
 		<ra_hash>ac9804d4c0e9d07e33472e3726ed15c3</ra_hash>
 		<url>https://retroachievements.org/game/9072/hashes</url>
 	</game>
-	<game name="Retail/Hockey &amp; Tennis/(BIOS) Fairchild Channel F (USA) (SL31254)">
+	<game name="Retail/(BIOS) Fairchild Channel F/(BIOS) Fairchild Channel F (USA) (SL31254)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>(BIOS) Fairchild Channel F (USA) (SL31254)</description>
@@ -29,7 +29,7 @@
 		<ra_hash>da98f4bb3242ab80d76629021bb27585</ra_hash>
 		<url>https://retroachievements.org/game/9072/hashes</url>
 	</game>
-	<game name="Retail/Hockey &amp; Tennis/(BIOS) Fairchild Channel F (USA) (SL90025)">
+	<game name="Retail/(BIOS) Fairchild Channel F/(BIOS) Fairchild Channel F (USA) (SL90025)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>(BIOS) Fairchild Channel F (USA) (SL90025)</description>
@@ -164,7 +164,7 @@
 		<url>https://retroachievements.org/game/10306/hashes</url>
 	</game>
 
-	<game name="Retail/Videocart-18 - Hangman/Hangman (USA)">
+	<game name="Retail/Hangman/Hangman (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hangman (USA)</description>
@@ -172,7 +172,7 @@
 		<ra_hash>0124cd0b61df5502aabd59029ccb6d5a</ra_hash>
 		<url>https://retroachievements.org/game/10305/hashes</url>
 	</game>
-	<game name="Retail/Videocart-18 - Hangman/Ordtaevling (Sweden)">
+	<game name="Retail/Hangman/Ordtaevling (Sweden)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ordtaevling (Sweden)</description>
@@ -180,7 +180,7 @@
 		<ra_hash>c2a44d22d3865b036479e9311c74d3ad</ra_hash>
 		<url>https://retroachievements.org/game/10305/hashes</url>
 	</game>
-	<game name="Retail/Videocart-18 - Hangman/Rat' Mal (Germany)">
+	<game name="Retail/Hangman/Rat' Mal (Germany)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Rat' Mal (Germany)</description>

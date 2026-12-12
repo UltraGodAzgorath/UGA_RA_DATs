@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Game Boy Color</name>
 		<description>Nintendo Game Boy Color</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/6-game-boy-color/games</url>
-		<titlecount>614</titlecount>
-		<hashcount>614</hashcount>
+		<titlecount>623</titlecount>
+		<hashcount>623</hashcount>
 	</header>
 
 	<game name="007 - The World Is Not Enough (USA, Europe)">
@@ -83,12 +83,12 @@
 		<url>https://retroachievements.org/game/8550/hashes</url>
 	</game>
 
-	<game name="Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin)">
+	<game name="Akumanor Gaiden DX (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>Lost Level Archive</source>
-		<description>Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin)</description>
-		<release name="Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin)" region="World"/>
-		<rom name="Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin).gbc" size="1048576" crc="66F59440" md5="396e507b1870779bd3c2aa7bd6f0132a" sha1="78331e3a6d3757eefb7696958ce854779878279e"/>
+		<source>No-Intro</source>
+		<description>Akumanor Gaiden DX (World) (Aftermarket) (Unl)</description>
+		<release name="Akumanor Gaiden DX (World) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Akumanor Gaiden DX (World) (Aftermarket) (Unl).gbc" size="1048576" crc="66F59440" md5="396e507b1870779bd3c2aa7bd6f0132a" sha1="78331e3a6d3757eefb7696958ce854779878279e"/>
 		<ra_hash>396e507b1870779bd3c2aa7bd6f0132a</ra_hash>
 		<url>https://retroachievements.org/game/38159/hashes</url>
 	</game>
@@ -206,12 +206,12 @@
 		<url>https://retroachievements.org/game/4950/hashes</url>
 	</game>
 
-	<game name="Ao Oni - V4">
+	<game name="Ao Oni (World) (v4.0) (Aftermarket) (Aki)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
-		<description>Ao Oni - V4</description>
-		<release name="Ao Oni - V4" region="World"/>
-		<rom name="Ao Oni - V4.gb" size="131072" crc="BFD186EA" md5="bffe620cc51fd5ba14ccc54a03f282fc" sha1="0e16f6586a12ef4e5aefd6717ed313af5f9ec60f"/>
+		<source>Lost Level Archive</source>
+		<description>Ao Oni (World) (v4.0) (Aftermarket) (Aki)</description>
+		<release name="Ao Oni (World) (v4.0) (Aftermarket) (Aki)" region="World"/>
+		<rom name="Ao Oni (World) (v4.0) (Aftermarket) (Aki).gbc" size="131072" crc="BFD186EA" md5="bffe620cc51fd5ba14ccc54a03f282fc" sha1="0e16f6586a12ef4e5aefd6717ed313af5f9ec60f"/>
 		<ra_hash>bffe620cc51fd5ba14ccc54a03f282fc</ra_hash>
 		<url>https://retroachievements.org/game/42740/hashes</url>
 	</game>
@@ -555,6 +555,16 @@
 		<url>https://retroachievements.org/game/22124/hashes</url>
 	</game>
 
+	<game name="Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes)</description>
+		<release name="Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes)" region="World"/>
+		<rom name="Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes).gbc" size="262144" crc="974F7790" md5="eb235b01ab02463a92e2080d7addf7d9" sha1="9d1f95ec5c4682925aaaf5dc213a84fea308c50f"/>
+		<ra_hash>eb235b01ab02463a92e2080d7addf7d9</ra_hash>
+		<url>https://retroachievements.org/game/37962/hashes</url>
+	</game>
+
 	<game name="Blue's Clues - Blue's Alphabet Book (USA)" cloneof="Blue's Clues - Blue's Alphabet Book (USA) (Rev 1) (Proto)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -863,13 +873,13 @@
 		<url>https://retroachievements.org/game/4182/hashes</url>
 	</game>
 
-	<game name="Combo Fishing (World) (Aftermarket) (Unl)">
+	<game name="Combo Fishing (World) (2026) (Aftermarket) (GB Studio) (WilbosWorld)">
 		<category>Homebrew</category>
 		<source>itchio, Lost Level Archive</source>
-		<description>Combo Fishing (World) (Aftermarket) (Unl)</description>
-		<release name="Combo Fishing (World) (Aftermarket) (Unl)" region="World"/>
-		<rom name="Combo Fishing (World) (Aftermarket) (Unl).gbc" size="524288" crc="5C307010" md5="029cd8ae6b130b91918597239464cc35" sha1="61217782f0947a6c947c8a12eff12a8b9ce6d120"/>
-		<ra_hash>029cd8ae6b130b91918597239464cc35</ra_hash>
+		<description>Combo Fishing (World) (2026) (Aftermarket) (GB Studio) (WilbosWorld)</description>
+		<release name="Combo Fishing (World) (2026) (Aftermarket) (GB Studio) (WilbosWorld)" region="World"/>
+		<rom name="Combo Fishing (World) (2026) (Aftermarket) (GB Studio) (WilbosWorld).gbc" size="524288" crc="C1575B3C" md5="7fa88d27169175b80fd330e16e9787db" sha1="3745676bdd5faacce19617cba48760eabcab30a3"/>
+		<ra_hash>7fa88d27169175b80fd330e16e9787db</ra_hash>
 		<url>https://retroachievements.org/game/31934/hashes</url>
 	</game>
 
@@ -1290,21 +1300,13 @@
 		<ra_hash>f71ac6ac4bb335f59bfd2b594d47ab49</ra_hash>
 		<url>https://retroachievements.org/game/5105/hashes</url>
 	</game>
-	<game name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced) (GB Compatible)" cloneof="Dragon Warrior Monsters 2 - Cobi's Journey (USA) (SGB Enhanced) (GB Compatible)">
+
+	<game name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced) (GB Compatible)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced) (GB Compatible)</description>
+		<release name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced) (GB Compatible)" region="USA"/>
 		<rom name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced) (GB Compatible).gbc" size="4194304" crc="35EC5FB2" md5="8e79dcdee0e15ef069b3f376a0fee37d" sha1="a68451e7d3accd81b240c4b60a1f552e39211ede"/>
-		<ra_hash>8e79dcdee0e15ef069b3f376a0fee37d</ra_hash>
-		<url>https://retroachievements.org/game/5105/hashes</url>
-	</game>
-
-	<game name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced)">
-		<category>Retail</category>
-		<source>Unknown</source>
-		<description>Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced)</description>
-		<release name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced)" region="USA"/>
-		<rom name="Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced).gbc" size="4194304" crc="35EC5FB2" md5="8e79dcdee0e15ef069b3f376a0fee37d" sha1="a68451e7d3accd81b240c4b60a1f552e39211ede"/>
 		<ra_hash>8e79dcdee0e15ef069b3f376a0fee37d</ra_hash>
 		<url>https://retroachievements.org/game/41277/hashes</url>
 	</game>
@@ -1377,7 +1379,7 @@
 
 	<game name="Fear and Hunger (World) (Aftermarket) (darkclaw616)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
+		<source>No-Intro</source>
 		<description>Fear and Hunger (World) (Aftermarket) (darkclaw616)</description>
 		<release name="Fear and Hunger (World) (Aftermarket) (darkclaw616)" region="World"/>
 		<rom name="Fear and Hunger (World) (Aftermarket) (darkclaw616).gbc" size="524288" crc="656B42FE" md5="bbad259d61cfd1fee30578b6214d7891" sha1="735c786cbf8f60b51188527286b94ea31229e29e"/>
@@ -1441,12 +1443,12 @@
 		<url>https://retroachievements.org/game/4302/hashes</url>
 	</game>
 
-	<game name="Five Nights at Freddy's (World) (v0.5) (Aftermarket) (Unl)">
+	<game name="Five Nights at Freddy's (World) (v0.5) (Aftermarket) (KBLM Studio)">
 		<category>Homebrew</category>
 		<source>itchio, Lost Level Archive</source>
-		<description>Five Nights at Freddy's (World) (v0.5) (Aftermarket) (Unl)</description>
-		<release name="Five Nights at Freddy's (World) (v0.5) (Aftermarket) (Unl)" region="World"/>
-		<rom name="Five Nights at Freddy's (World) (v0.5) (Aftermarket) (Unl).gbc" size="524288" crc="B5D08D14" md5="59e32f8c38b3400bc147a470c88fb582" sha1="cbb21e03b63f72648ac3dfbc5fc5818fd15b6d3c"/>
+		<description>Five Nights at Freddy's (World) (v0.5) (Aftermarket) (KBLM Studio)</description>
+		<release name="Five Nights at Freddy's (World) (v0.5) (Aftermarket) (KBLM Studio)" region="World"/>
+		<rom name="Five Nights at Freddy's (World) (v0.5) (Aftermarket) (KBLM Studio).gbc" size="524288" crc="B5D08D14" md5="59e32f8c38b3400bc147a470c88fb582" sha1="cbb21e03b63f72648ac3dfbc5fc5818fd15b6d3c"/>
 		<ra_hash>59e32f8c38b3400bc147a470c88fb582</ra_hash>
 		<url>https://retroachievements.org/game/25397/hashes</url>
 	</game>
@@ -1586,7 +1588,7 @@
 		<url>https://retroachievements.org/game/6533/hashes</url>
 	</game>
 
-	<game name="Geheimnis der Happy Hippo-Insel, Das (Germany)" cloneof="Geheimnis der Happy Hippo-Insel, Das (Germany) (En)">
+	<game name="Geheimnis der Happy Hippo-Insel, Das (Germany)" cloneof="Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Geheimnis der Happy Hippo-Insel, Das (Germany)</description>
@@ -1594,13 +1596,13 @@
 		<ra_hash>3bc2db27baff012307501c31d49922ac</ra_hash>
 		<url>https://retroachievements.org/game/17975/hashes</url>
 	</game>
-	<game name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En)">
+	<game name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Geheimnis der Happy Hippo-Insel, Das (Germany) (En)</description>
-		<release name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En)" region="Germany"/>
-		<release name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En)" region="English"/>
-		<rom name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En).gbc" size="1048576" crc="4657321D" md5="5535a76f0ee88d244edbbf3c843eb72f" sha1="2364cf19eb9c0f46542fedfe9502494345dc6971"/>
+		<description>Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)</description>
+		<release name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)" region="Germany"/>
+		<release name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)" region="English"/>
+		<rom name="Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown).gbc" size="1048576" crc="4657321D" md5="5535a76f0ee88d244edbbf3c843eb72f" sha1="2364cf19eb9c0f46542fedfe9502494345dc6971"/>
 		<ra_hash>5535a76f0ee88d244edbbf3c843eb72f</ra_hash>
 		<url>https://retroachievements.org/game/17975/hashes</url>
 	</game>
@@ -1873,12 +1875,12 @@
 		<ra_hash>121cec82c0c9e7c476060ad2521739d4</ra_hash>
 		<url>https://retroachievements.org/game/5155/hashes</url>
 	</game>
-	<game name="Harvest Moon 2 GBC (USA) (Fr) (v0.95)" cloneof="Harvest Moon 2 GBC (USA) (SGB Enhanced) (GB Compatible)">
+	<game name="Harvest Moon 2 GBC (USA) (Fr) (v0.95) (BahaBulle,Happexamendios)" cloneof="Harvest Moon 2 GBC (USA) (SGB Enhanced) (GB Compatible)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Harvest Moon 2 GBC (USA) (Fr) (v0.95)</description>
-		<release name="Harvest Moon 2 GBC (USA) (Fr) (v0.95)" region="France"/>
-		<rom name="Harvest Moon 2 GBC (USA) (Fr) (v0.95).gbc" size="2097152" crc="BCAFB9B1" md5="2b853ce3d85f790cc101c7bd6f8f1b91" sha1="0863248dd55058167dfa67185ba9dc0db08ff6f3"/>
+		<description>Harvest Moon 2 GBC (USA) (Fr) (v0.95) (BahaBulle,Happexamendios)</description>
+		<release name="Harvest Moon 2 GBC (USA) (Fr) (v0.95) (BahaBulle,Happexamendios)" region="France"/>
+		<rom name="Harvest Moon 2 GBC (USA) (Fr) (v0.95) (BahaBulle,Happexamendios).gbc" size="2097152" crc="BCAFB9B1" md5="2b853ce3d85f790cc101c7bd6f8f1b91" sha1="0863248dd55058167dfa67185ba9dc0db08ff6f3"/>
 		<ra_hash>2b853ce3d85f790cc101c7bd6f8f1b91</ra_hash>
 		<url>https://retroachievements.org/game/5155/hashes</url>
 	</game>
@@ -1902,26 +1904,26 @@
 		<url>https://retroachievements.org/game/5143/hashes</url>
 	</game>
 
-	<game name="Harvest Moon GB (USA) (Pl) (v0.97)" cloneof="Harvest Moon GB (USA) (Zh)">
+	<game name="Harvest Moon GB (USA) (Pl) (v0.97) (Unknown)" cloneof="Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Harvest Moon GB (USA) (Pl) (v0.97)</description>
-		<release name="Harvest Moon GB (USA) (Pl) (v0.97)" region="Poland"/>
-		<rom name="Harvest Moon GB (USA) (Pl) (v0.97).gbc" size="1048576" crc="FC1A7410" md5="cef633780478127fd5cd3b040e2504fc" sha1="97da97aea353e629085a910fff88eb2b30f9950c"/>
+		<description>Harvest Moon GB (USA) (Pl) (v0.97) (Unknown)</description>
+		<release name="Harvest Moon GB (USA) (Pl) (v0.97) (Unknown)" region="Poland"/>
+		<rom name="Harvest Moon GB (USA) (Pl) (v0.97) (Unknown).gbc" size="1048576" crc="FC1A7410" md5="cef633780478127fd5cd3b040e2504fc" sha1="97da97aea353e629085a910fff88eb2b30f9950c"/>
 		<ra_hash>cef633780478127fd5cd3b040e2504fc</ra_hash>
 		<url>https://retroachievements.org/game/5151/hashes</url>
 	</game>
-	<game name="Harvest Moon GB (USA) (Zh)">
+	<game name="Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Harvest Moon GB (USA) (Zh)</description>
-		<release name="Harvest Moon GB (USA) (Zh)" region="USA"/>
-		<release name="Harvest Moon GB (USA) (Zh)" region="China"/>
-		<rom name="Harvest Moon GB (USA) (Zh).gbc" size="1048576" crc="D6D16884" md5="c1fe25c0a347903e391fd3d0d584316d" sha1="8f42572b6a0c6ec488985133c1d1bf26013fa026"/>
+		<description>Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)</description>
+		<release name="Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)" region="USA"/>
+		<release name="Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)" region="China"/>
+		<rom name="Harvest Moon GB (USA) (Zh) (v1.0) (Unknown).gbc" size="1048576" crc="D6D16884" md5="c1fe25c0a347903e391fd3d0d584316d" sha1="8f42572b6a0c6ec488985133c1d1bf26013fa026"/>
 		<ra_hash>c1fe25c0a347903e391fd3d0d584316d</ra_hash>
 		<url>https://retroachievements.org/game/5151/hashes</url>
 	</game>
-	<game name="Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)" cloneof="Harvest Moon GB (USA) (Zh)">
+	<game name="Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)" cloneof="Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)</description>
@@ -1930,12 +1932,12 @@
 		<url>https://retroachievements.org/game/5151/hashes</url>
 	</game>
 
-	<game name="Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl)">
+	<game name="Hatsune Miku Bomb Squad! (World) (v1.3) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
-		<description>Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl)</description>
-		<release name="Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl)" region="World"/>
-		<rom name="Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl).gbc" size="524288" crc="B5465484" md5="6364d4ca7ea0f83981e97c12fd08ea97" sha1="4592070930a50e7f21ec10ecf0ef3d2365aec9a7"/>
+		<source>No-Intro</source>
+		<description>Hatsune Miku Bomb Squad! (World) (v1.3) (Aftermarket) (Unl)</description>
+		<release name="Hatsune Miku Bomb Squad! (World) (v1.3) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Hatsune Miku Bomb Squad! (World) (v1.3) (Aftermarket) (Unl).gbc" size="524288" crc="B5465484" md5="6364d4ca7ea0f83981e97c12fd08ea97" sha1="4592070930a50e7f21ec10ecf0ef3d2365aec9a7"/>
 		<ra_hash>6364d4ca7ea0f83981e97c12fd08ea97</ra_hash>
 		<url>https://retroachievements.org/game/30725/hashes</url>
 	</game>
@@ -2122,6 +2124,16 @@
 		<url>https://retroachievements.org/game/3819/hashes</url>
 	</game>
 
+	<game name="JumpStart Dino Adventure - Field Trip (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>JumpStart Dino Adventure - Field Trip (USA)</description>
+		<release name="JumpStart Dino Adventure - Field Trip (USA)" region="USA"/>
+		<rom name="JumpStart Dino Adventure - Field Trip (USA).gbc" size="1048576" crc="6D50772D" md5="cc5a11a92e0a0f6f476341237efa4b10" sha1="97d328c36fcb17a65d398f0696c819136d1b03dc"/>
+		<ra_hash>cc5a11a92e0a0f6f476341237efa4b10</ra_hash>
+		<url>https://retroachievements.org/game/39393/hashes</url>
+	</game>
+
 	<game name="Kaept'n Blaubaer - Die verrueckte Schatzsuche (Germany)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -2170,13 +2182,30 @@
 		<url>https://retroachievements.org/game/34054/hashes</url>
 	</game>
 
-	<game name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan)">
+	<game name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan)" cloneof="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-UK) (v1.0) (zbessinger)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan)</description>
-		<release name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan)" region="Japan"/>
 		<rom name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan).gbc" size="1048576" crc="223BB19C" md5="1a0aac7a746e247879d6b970bf9a9f32" sha1="8abd4406ec19bfecd6d675285fa73ef2d5ea622e"/>
 		<ra_hash>1a0aac7a746e247879d6b970bf9a9f32</ra_hash>
+		<url>https://retroachievements.org/game/6082/hashes</url>
+	</game>
+	<game name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-UK) (v1.0) (zbessinger)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches, github</source>
+		<description>Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-UK) (v1.0) (zbessinger)</description>
+		<release name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-UK) (v1.0) (zbessinger)" region="Japan"/>
+		<rom name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-UK) (v1.0) (zbessinger).gb" size="1048576" crc="E8D2DE8B" md5="7e178533e37b3768a3740ffd8f167825" sha1="b4d4e3382d609e799a86e3731f60be1b4756dee1"/>
+		<ra_hash>7e178533e37b3768a3740ffd8f167825</ra_hash>
+		<url>https://retroachievements.org/game/6082/hashes</url>
+	</game>
+	<game name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-US) (v1.0) (zbessinger)" cloneof="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-UK) (v1.0) (zbessinger)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches, github</source>
+		<description>Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-US) (v1.0) (zbessinger)</description>
+		<release name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-US) (v1.0) (zbessinger)" region="USA"/>
+		<rom name="Kikansha Thomas - Sodor-tou no Nakama-tachi (Japan) (En-US) (v1.0) (zbessinger).gb" size="1048576" crc="D092EC5A" md5="a7e86e0234382359a9646c8003264f9a" sha1="c7f01e696329601fd49f90fc84c8aadc4d4517b9"/>
+		<ra_hash>a7e86e0234382359a9646c8003264f9a</ra_hash>
 		<url>https://retroachievements.org/game/6082/hashes</url>
 	</game>
 
@@ -2563,12 +2592,12 @@
 		<url>https://retroachievements.org/game/4924/hashes</url>
 	</game>
 
-	<game name="Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (Unl)">
+	<game name="Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (MashinN)">
 		<category>Homebrew</category>
-		<source>itchio</source>
-		<description>Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (Unl)</description>
-		<release name="Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (Unl)" region="World"/>
-		<rom name="Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (Unl).gbc" size="524288" crc="F444776C" md5="feaae5f0140035838a00173969d6c012" sha1="0da1ba1120c5cf86387129d543d88cff67136dc9"/>
+		<source>itchio, Lost Level Archive</source>
+		<description>Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (MashinN)</description>
+		<release name="Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (MashinN)" region="World"/>
+		<rom name="Little Dungeon Renovator (World) (v2.0) (GBCompo2023) (Aftermarket) (MashinN).gbc" size="524288" crc="F444776C" md5="feaae5f0140035838a00173969d6c012" sha1="0da1ba1120c5cf86387129d543d88cff67136dc9"/>
 		<ra_hash>feaae5f0140035838a00173969d6c012</ra_hash>
 		<url>https://retroachievements.org/game/30882/hashes</url>
 	</game>
@@ -2743,12 +2772,12 @@
 		<url>https://retroachievements.org/game/15925/hashes</url>
 	</game>
 
-	<game name="Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (hatsvin)">
+	<game name="Loveless Losers (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
-		<description>Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (hatsvin)</description>
-		<release name="Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (hatsvin)" region="World"/>
-		<rom name="Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (hatsvin).gbc" size="1048576" crc="7DB0A6EF" md5="75678f36af1d1678ee0c3e92ed9032e6" sha1="846593b915dc7961805b5f5cdabdba95d57bc047"/>
+		<source>No-Intro</source>
+		<description>Loveless Losers (World) (Aftermarket) (Unl)</description>
+		<release name="Loveless Losers (World) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Loveless Losers (World) (Aftermarket) (Unl).gbc" size="1048576" crc="7DB0A6EF" md5="75678f36af1d1678ee0c3e92ed9032e6" sha1="846593b915dc7961805b5f5cdabdba95d57bc047"/>
 		<ra_hash>75678f36af1d1678ee0c3e92ed9032e6</ra_hash>
 		<url>https://retroachievements.org/game/41264/hashes</url>
 	</game>
@@ -2849,14 +2878,13 @@
 		<url>https://retroachievements.org/game/3625/hashes</url>
 	</game>
 
-	<game name="Mage and the Grimoire of Beast (World) (En) (v1.01) (GB Compatible) (Aftermarket) (Unl)">
+	<game name="Mage and the Grimoire of Beast (World) (v1.1) (Aftermarket) (Circle Yousu ga Okashii)">
 		<category>Homebrew</category>
-		<source>No-Intro, itchio</source>
-		<description>Mage and the Grimoire of Beast (World) (En) (v1.01) (GB Compatible) (Aftermarket) (Unl)</description>
-		<release name="Mage and the Grimoire of Beast (World) (En) (v1.01) (GB Compatible) (Aftermarket) (Unl)" region="World"/>
-		<release name="Mage and the Grimoire of Beast (World) (En) (v1.01) (GB Compatible) (Aftermarket) (Unl)" region="English"/>
-		<rom name="Mage and the Grimoire of Beast (World) (En) (v1.01) (GB Compatible) (Aftermarket) (Unl).gbc" size="524288" crc="4197BFD5" md5="afe14eef683f3eb910b67ea2e3feb124" sha1="83f15e10963a2991636a382168aa035c7f340b3c"/>
-		<ra_hash>afe14eef683f3eb910b67ea2e3feb124</ra_hash>
+		<source>itchio, Lost Level Archive</source>
+		<description>Mage and the Grimoire of Beast (World) (v1.1) (Aftermarket) (Circle Yousu ga Okashii)</description>
+		<release name="Mage and the Grimoire of Beast (World) (v1.1) (Aftermarket) (Circle Yousu ga Okashii)" region="World"/>
+		<rom name="Mage and the Grimoire of Beast (World) (v1.1) (Aftermarket) (Circle Yousu ga Okashii).gbc" size="524288" crc="2D007C78" md5="9933a47f570777a1d15eb4d6e44e70d0" sha1="544acb5a56ff2efffb34eb8b4331d42550a45b8e"/>
+		<ra_hash>9933a47f570777a1d15eb4d6e44e70d0</ra_hash>
 		<url>https://retroachievements.org/game/30726/hashes</url>
 	</game>
 
@@ -3050,13 +3078,13 @@
 		<url>https://retroachievements.org/game/11592/hashes</url>
 	</game>
 
-	<game name="Masturbrowse (World) (Aftermarket) (GB Studio) (Jonotastic)">
+	<game name="Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
-		<description>Masturbrowse (World) (Aftermarket) (GB Studio) (Jonotastic)</description>
-		<release name="Masturbrowse (World) (Aftermarket) (GB Studio) (Jonotastic)" region="World"/>
-		<rom name="Masturbrowse (World) (Aftermarket) (GB Studio) (Jonotastic).gbc" size="1048576" crc="CF9823BE" md5="fefb4d5e54d2bf6419a12638b1bef7e7" sha1="274325a548549fd6e6abace2c395bf489e1e64f0"/>
-		<ra_hash>fefb4d5e54d2bf6419a12638b1bef7e7</ra_hash>
+		<source>Lost Level Archive</source>
+		<description>Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic)</description>
+		<release name="Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic)" region="World"/>
+		<rom name="Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic).gbc" size="2097152" crc="107E91BC" md5="d00144b1ee100e1ce9d39747e510f25f" sha1="53d3d75b6113adfef2932789809f53d5c3dac8e6"/>
+		<ra_hash>d00144b1ee100e1ce9d39747e510f25f</ra_hash>
 		<url>https://retroachievements.org/game/38109/hashes</url>
 	</game>
 
@@ -3103,46 +3131,30 @@
 		<ra_hash>cbc55f3bb98f8c0443917ae477e56e51</ra_hash>
 		<url>https://retroachievements.org/game/16089/hashes</url>
 	</game>
-	<game name="Medarot 3 - Kabuto Version (Japan) (En) (20250225) (Cash Medal Chameleon)" cloneof="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
+	<game name="Medarot 3 - Kabuto Version (Japan) (En) (20260922) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
 		<category>Retail</category>
-		<source>No-Intro, rhdn, RAPatches</source>
-		<description>Medarot 3 - Kabuto Version (Japan) (En) (20250225) (Cash Medal Chameleon)</description>
-		<rom name="Medarot 3 - Kabuto Version (Japan) (En) (20250225) (Cash Medal Chameleon).gbc" size="4194304" crc="617B545E" md5="0ca36ed6f60bd296619be20a1ea046f7" sha1="a9980c46492598ab0557b2dae0d9d91e1017f0a7"/>
-		<ra_hash>0ca36ed6f60bd296619be20a1ea046f7</ra_hash>
-		<url>https://retroachievements.org/game/16089/hashes</url>
-	</game>
-	<game name="Medarot 3 - Kabuto Version (Japan) (En) (20250714) (Cash Medal Chameleon)" cloneof="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
-		<category>Retail</category>
-		<source>No-Intro, rhdn, RAPatches</source>
-		<description>Medarot 3 - Kabuto Version (Japan) (En) (20250714) (Cash Medal Chameleon)</description>
-		<rom name="Medarot 3 - Kabuto Version (Japan) (En) (20250714) (Cash Medal Chameleon).gbc" size="4194304" crc="038940FF" md5="6ecf562c4b58d714473106a82a053701" sha1="bb375cab6b6563117da3a6206704410cb42eb196"/>
-		<ra_hash>6ecf562c4b58d714473106a82a053701</ra_hash>
-		<url>https://retroachievements.org/game/16089/hashes</url>
-	</game>
-	<game name="Medarot 3 - Kabuto Version (Japan) (En) (20260228) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Medarot 3 - Kabuto Version (Japan) (En) (20260228) (Cash Medal Chamaleon)</description>
-		<rom name="Medarot 3 - Kabuto Version (Japan) (En) (20260228) (Cash Medal Chamaleon).gbc" size="4194304" crc="E863EE5E" md5="a1e8e2e7f5dd8bafd6bfeef22c960622" sha1="83946d3fd57b0fd543aeff2432b60db0a853e943"/>
-		<ra_hash>a1e8e2e7f5dd8bafd6bfeef22c960622</ra_hash>
+		<source>No-Intro, github, RAPatches</source>
+		<description>Medarot 3 - Kabuto Version (Japan) (En) (20260922) (Cash Medal Chamaleon)</description>
+		<rom name="Medarot 3 - Kabuto Version (Japan) (En) (20260922) (Cash Medal Chamaleon).gbc" size="4194304" crc="4BA09666" md5="0e4961c33a0d7e2a40529d35fefab20d" sha1="c5575a2c6d495166fc39ca76e3462ca4b87980ac"/>
+		<ra_hash>0e4961c33a0d7e2a40529d35fefab20d</ra_hash>
 		<url>https://retroachievements.org/game/16089/hashes</url>
 	</game>
 	<game name="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
 		<category>Retail</category>
-		<source>No-Intro, rhdn, RAPatches</source>
+		<source>No-Intro, github, RAPatches</source>
 		<description>Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)</description>
 		<release name="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)" region="English"/>
 		<rom name="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon).gbc" size="4194304" crc="A744F9C9" md5="66039ffd2bd4ec27b8dd43c3ee0b7b7c" sha1="11ba564b3dd09df5838c68d0be765d7cd34117f9"/>
 		<ra_hash>66039ffd2bd4ec27b8dd43c3ee0b7b7c</ra_hash>
 		<url>https://retroachievements.org/game/16089/hashes</url>
 	</game>
-	<game name="Medarot 3 - Kabuto Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
+	<game name="Medarot 3 - Kabuto Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kabuto Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
 		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Medarot 3 - Kabuto Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon)</description>
-		<release name="Medarot 3 - Kabuto Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon)" region="USA"/>
-		<rom name="Medarot 3 - Kabuto Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon).gbc" size="4194304" crc="34F153C7" md5="2d0e26e67a79b8315f27201613317d98" sha1="22c719fbbfdef612f6d523f9c67f7c9bc8adbc43"/>
-		<ra_hash>2d0e26e67a79b8315f27201613317d98</ra_hash>
+		<source>No-Intro, github, RAPatches</source>
+		<description>Medarot 3 - Kabuto Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon)</description>
+		<release name="Medarot 3 - Kabuto Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon)" region="USA"/>
+		<rom name="Medarot 3 - Kabuto Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon).gbc" size="4194304" crc="27931D0A" md5="22ab154e4ce5902685b2b76ab1cb1ec6" sha1="ed4e030083b89697bd7822b7e9b66730939ede0f"/>
+		<ra_hash>22ab154e4ce5902685b2b76ab1cb1ec6</ra_hash>
 		<url>https://retroachievements.org/game/16089/hashes</url>
 	</game>
 
@@ -3155,46 +3167,30 @@
 		<ra_hash>dabfbdc9aba5f2edc21f884c52881e0d</ra_hash>
 		<url>https://retroachievements.org/game/16090/hashes</url>
 	</game>
-	<game name="Medarot 3 - Kuwagata Version (Japan) (En) (20250225) (Cash Medal Chameleon)" cloneof="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
+	<game name="Medarot 3 - Kuwagata Version (Japan) (En) (20260922) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
 		<category>Retail</category>
-		<source>No-Intro, rhdn, RAPatches</source>
-		<description>Medarot 3 - Kuwagata Version (Japan) (En) (20250225) (Cash Medal Chameleon)</description>
-		<rom name="Medarot 3 - Kuwagata Version (Japan) (En) (20250225) (Cash Medal Chameleon).gbc" size="4194304" crc="1E1FA29E" md5="b378d40a74b79cfcc58984534c4ca25a" sha1="4146880b9ff106f2c0d83067198aacca24930b2e"/>
-		<ra_hash>b378d40a74b79cfcc58984534c4ca25a</ra_hash>
-		<url>https://retroachievements.org/game/16090/hashes</url>
-	</game>
-	<game name="Medarot 3 - Kuwagata Version (Japan) (En) (20250714) (Cash Medal Chameleon)" cloneof="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
-		<category>Retail</category>
-		<source>No-Intro, rhdn, RAPatches</source>
-		<description>Medarot 3 - Kuwagata Version (Japan) (En) (20250714) (Cash Medal Chameleon)</description>
-		<rom name="Medarot 3 - Kuwagata Version (Japan) (En) (20250714) (Cash Medal Chameleon).gbc" size="4194304" crc="23056B3A" md5="78e8483109e9c5ca67cbae6e4f33b20f" sha1="defbc54a512908e3ead5ce9de0f6a8e399ad0bee"/>
-		<ra_hash>78e8483109e9c5ca67cbae6e4f33b20f</ra_hash>
-		<url>https://retroachievements.org/game/16090/hashes</url>
-	</game>
-	<game name="Medarot 3 - Kuwagata Version (Japan) (En) (20260228) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
-		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Medarot 3 - Kuwagata Version (Japan) (En) (20260228) (Cash Medal Chamaleon)</description>
-		<rom name="Medarot 3 - Kuwagata Version (Japan) (En) (20260228) (Cash Medal Chamaleon).gbc" size="4194304" crc="AA0C21D1" md5="67d2e09c73913a919285177e23c61b52" sha1="039fc1fa585992f7ec31bd967dfa73f6e34dc4ba"/>
-		<ra_hash>67d2e09c73913a919285177e23c61b52</ra_hash>
+		<source>No-Intro, github, RAPatches</source>
+		<description>Medarot 3 - Kuwagata Version (Japan) (En) (20260922) (Cash Medal Chamaleon)</description>
+		<rom name="Medarot 3 - Kuwagata Version (Japan) (En) (20260922) (Cash Medal Chamaleon).gbc" size="4194304" crc="8A60F159" md5="4d9c2125fd5b35dac9e39d440b90693b" sha1="95299f93cd0ff76a62beca8f566d0bbdc9a1969f"/>
+		<ra_hash>4d9c2125fd5b35dac9e39d440b90693b</ra_hash>
 		<url>https://retroachievements.org/game/16090/hashes</url>
 	</game>
 	<game name="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
 		<category>Retail</category>
-		<source>No-Intro, rhdn, RAPatches</source>
+		<source>No-Intro, github, RAPatches</source>
 		<description>Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)</description>
 		<release name="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)" region="English"/>
 		<rom name="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon).gbc" size="4194304" crc="BEF23A92" md5="debaaabe98cfca4555b1f775d5ea35a2" sha1="435b8d0a2292c9f32fc9bdc1dab65bcf476948bb"/>
 		<ra_hash>debaaabe98cfca4555b1f775d5ea35a2</ra_hash>
 		<url>https://retroachievements.org/game/16090/hashes</url>
 	</game>
-	<game name="Medarot 3 - Kuwagata Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
+	<game name="Medarot 3 - Kuwagata Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon)" cloneof="Medarot 3 - Kuwagata Version (Japan) (En) (v1.0) (Cash Medal Chameleon)">
 		<category>Retail</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Medarot 3 - Kuwagata Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon)</description>
-		<release name="Medarot 3 - Kuwagata Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon)" region="USA"/>
-		<rom name="Medarot 3 - Kuwagata Version (Japan) (En-Us) (20260228) (Cash Medal Chamaleon).gbc" size="4194304" crc="E1B26D14" md5="497e4cc5b0064617965aa70ab6d22d4d" sha1="aed083dce9307e01069e74903d7ce288479e91d0"/>
-		<ra_hash>497e4cc5b0064617965aa70ab6d22d4d</ra_hash>
+		<source>No-Intro, github, RAPatches</source>
+		<description>Medarot 3 - Kuwagata Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon)</description>
+		<release name="Medarot 3 - Kuwagata Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon)" region="USA"/>
+		<rom name="Medarot 3 - Kuwagata Version (Japan) (En-Us) (20261012) (Cash Medal Chamaleon).gbc" size="4194304" crc="C9A7BCE6" md5="535c98b54ede97e026f8d9fb23ac945c" sha1="1b79c978f212041f468f30d2bb9cb85f441db065"/>
+		<ra_hash>535c98b54ede97e026f8d9fb23ac945c</ra_hash>
 		<url>https://retroachievements.org/game/16090/hashes</url>
 	</game>
 
@@ -3707,6 +3703,16 @@
 		<url>https://retroachievements.org/game/2500/hashes</url>
 	</game>
 
+	<game name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>Unknown</source>
+		<description>Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)</description>
+		<release name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="431E32C0" md5="3ab1c7333497a3ebab4de48c3c4a33ad" sha1="d89d8fdbdeccaa960043ea871d26535d304f7c09"/>
+		<ra_hash>3ab1c7333497a3ebab4de48c3c4a33ad</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+
 	<game name="Office Combat (World) (GB Compatible) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro, itchio</source>
@@ -3747,12 +3753,14 @@
 		<url>https://retroachievements.org/game/4702/hashes</url>
 	</game>
 
-	<game name="Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz)">
+	<game name="Oshinui Tune (World) (En,Ja) (v1.0.3) (GB Compatible) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
-		<description>Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz)</description>
-		<release name="Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz)" region="World"/>
-		<rom name="Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz).gbc" size="1048576" crc="BA77E1FA" md5="0a23d354e139f40fe409fce3fc1f503c" sha1="09b35cfab7ee7f5c7f08887e1ffda255b58c3c6a"/>
+		<source>No-Intro</source>
+		<description>Oshinui Tune (World) (En,Ja) (v1.0.3) (GB Compatible) (Aftermarket) (Unl)</description>
+		<release name="Oshinui Tune (World) (En,Ja) (v1.0.3) (GB Compatible) (Aftermarket) (Unl)" region="Japan"/>
+		<release name="Oshinui Tune (World) (En,Ja) (v1.0.3) (GB Compatible) (Aftermarket) (Unl)" region="World"/>
+		<release name="Oshinui Tune (World) (En,Ja) (v1.0.3) (GB Compatible) (Aftermarket) (Unl)" region="English"/>
+		<rom name="Oshinui Tune (World) (En,Ja) (v1.0.3) (GB Compatible) (Aftermarket) (Unl).gbc" size="1048576" crc="BA77E1FA" md5="0a23d354e139f40fe409fce3fc1f503c" sha1="09b35cfab7ee7f5c7f08887e1ffda255b58c3c6a"/>
 		<ra_hash>0a23d354e139f40fe409fce3fc1f503c</ra_hash>
 		<url>https://retroachievements.org/game/33660/hashes</url>
 	</game>
@@ -4004,6 +4012,15 @@
 		<ra_hash>a6924ce1f9ad2228e1c6580779b23878</ra_hash>
 		<url>https://retroachievements.org/game/576/hashes</url>
 	</game>
+	<game name="Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)" cloneof="Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)</description>
+		<release name="Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)" region="Germany"/>
+		<rom name="Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible).gbc" size="2097152" crc="4889DFAA" md5="7542ec9b695d4fe38adfdaaa57364d83" sha1="9254195d461ea942eaaa08cc4b83de3cf82aea0d"/>
+		<ra_hash>7542ec9b695d4fe38adfdaaa57364d83</ra_hash>
+		<url>https://retroachievements.org/game/576/hashes</url>
+	</game>
 
 	<game name="Pokemon - Kalos Crystal (Azure_Keys)">
 		<category>Hack</category>
@@ -4226,6 +4243,16 @@
 		<rom name="Pokemon Puzzle Challenge (USA, Australia).gbc" size="2097152" crc="D06BBA96" md5="f9ec4cc3c9df3887dc731ccf53663ffb" sha1="bbf952412250ae511b3b862566e424ce6a672f99"/>
 		<ra_hash>f9ec4cc3c9df3887dc731ccf53663ffb</ra_hash>
 		<url>https://retroachievements.org/game/726/hashes</url>
+	</game>
+
+	<game name="Pokemon Silver - Lost Silver (v1.0) (Cello2WC)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Pokemon Silver - Lost Silver (v1.0) (Cello2WC)</description>
+		<release name="Pokemon Silver - Lost Silver (v1.0) (Cello2WC)" region="World"/>
+		<rom name="Pokemon Silver - Lost Silver (v1.0) (Cello2WC).gbc" size="2097152" crc="90CD575E" md5="d5304197ef20ddcb6c3685190d08066e" sha1="76446d515ab1932c940ec1935a32efae63d3e8fa"/>
+		<ra_hash>d5304197ef20ddcb6c3685190d08066e</ra_hash>
+		<url>https://retroachievements.org/game/45169/hashes</url>
 	</game>
 
 	<game name="Pokemon Silver - Touhoumon Ordinary Version (v1.3) (GeminiRage)">
@@ -4972,12 +4999,12 @@
 		<ra_hash>f96e6e8748f92aef50eae527056aeecd</ra_hash>
 		<url>https://retroachievements.org/game/728/hashes</url>
 	</game>
-	<game name="Shantae (USA) (Ru)" cloneof="Shantae (USA) (GBC Palettes) (v1.1) (Drenn)">
+	<game name="Shantae (USA) (Ru) (v1.0) (Unknown)" cloneof="Shantae (USA) (GBC Palettes) (v1.1) (Drenn)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shantae (USA) (Ru)</description>
-		<release name="Shantae (USA) (Ru)" region="Russia"/>
-		<rom name="Shantae (USA) (Ru).gbc" size="4194304" crc="609DA822" md5="4a278dd6cf21a5e50c41c01e76ea1106" sha1="d9256d535699aff01f6dba2a3caf82f2589cc46d"/>
+		<description>Shantae (USA) (Ru) (v1.0) (Unknown)</description>
+		<release name="Shantae (USA) (Ru) (v1.0) (Unknown)" region="Russia"/>
+		<rom name="Shantae (USA) (Ru) (v1.0) (Unknown).gbc" size="4194304" crc="609DA822" md5="4a278dd6cf21a5e50c41c01e76ea1106" sha1="d9256d535699aff01f6dba2a3caf82f2589cc46d"/>
 		<ra_hash>4a278dd6cf21a5e50c41c01e76ea1106</ra_hash>
 		<url>https://retroachievements.org/game/728/hashes</url>
 	</game>
@@ -5009,29 +5036,28 @@
 		<url>https://retroachievements.org/game/4107/hashes</url>
 	</game>
 
-	<game name="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)">
+	<game name="Skinner &amp; The Superintendent (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
-		<description>Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)</description>
-		<release name="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)" region="World"/>
-		<release name="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)" region="English"/>
-		<rom name="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl).gbc" size="524288" crc="C620E4E6" md5="df2e5192e40caf52dd514895255fd5e5" sha1="546ff05f5803a31936c403988b36a804ad1dccd7"/>
+		<source>No-Intro</source>
+		<description>Skinner &amp; The Superintendent (World) (Aftermarket) (Unl)</description>
+		<release name="Skinner &amp; The Superintendent (World) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Skinner &amp; The Superintendent (World) (Aftermarket) (Unl).gbc" size="524288" crc="C620E4E6" md5="df2e5192e40caf52dd514895255fd5e5" sha1="546ff05f5803a31936c403988b36a804ad1dccd7"/>
 		<ra_hash>df2e5192e40caf52dd514895255fd5e5</ra_hash>
 		<url>https://retroachievements.org/game/24006/hashes</url>
 	</game>
-	<game name="Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl)" cloneof="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)">
+	<game name="Skinner &amp; The Superintendent (World) (Pt) (Aftermarket) (Unl)" cloneof="Skinner &amp; The Superintendent (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
-		<description>Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl)</description>
-		<release name="Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl)" region="Portugal"/>
-		<rom name="Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl).gbc" size="524288" crc="BCE552A7" md5="ea90aa4b07d6e1e43434b1ed1b471f4e" sha1="a6a6e3fef9bd3d8344229b9654c8ee8c88f6a864"/>
+		<source>No-Intro</source>
+		<description>Skinner &amp; The Superintendent (World) (Pt) (Aftermarket) (Unl)</description>
+		<release name="Skinner &amp; The Superintendent (World) (Pt) (Aftermarket) (Unl)" region="Portugal"/>
+		<rom name="Skinner &amp; The Superintendent (World) (Pt) (Aftermarket) (Unl).gbc" size="524288" crc="BCE552A7" md5="ea90aa4b07d6e1e43434b1ed1b471f4e" sha1="a6a6e3fef9bd3d8344229b9654c8ee8c88f6a864"/>
 		<ra_hash>ea90aa4b07d6e1e43434b1ed1b471f4e</ra_hash>
 		<url>https://retroachievements.org/game/24006/hashes</url>
 	</game>
 
 	<game name="Slender - The 8 Pages (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>Lost Level Archive</source>
+		<source>No-Intro</source>
 		<description>Slender - The 8 Pages (World) (Aftermarket) (Unl)</description>
 		<release name="Slender - The 8 Pages (World) (Aftermarket) (Unl)" region="World"/>
 		<rom name="Slender - The 8 Pages (World) (Aftermarket) (Unl).gbc" size="524288" crc="350F7FE6" md5="4165032fb478ebda7e15d35deb5937a8" sha1="e864bd35bf80cf03a45f39111a6b9648df8b7f46"/>
@@ -5073,6 +5099,16 @@
 		<rom name="Snow White and the Seven Dwarfs (USA).gbc" size="1048576" crc="8DD38534" md5="0c1c350ce431ace4328c0e935fa2f41b" sha1="865e5bd17e336b4696fb891bc21c966ef2e186c9"/>
 		<ra_hash>0c1c350ce431ace4328c0e935fa2f41b</ra_hash>
 		<url>https://retroachievements.org/game/3673/hashes</url>
+	</game>
+
+	<game name="Sofia the Witch - Curse of the Monster Moon (World) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>No-Intro</source>
+		<description>Sofia the Witch - Curse of the Monster Moon (World) (Aftermarket) (Unl)</description>
+		<release name="Sofia the Witch - Curse of the Monster Moon (World) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Sofia the Witch - Curse of the Monster Moon (World) (Aftermarket) (Unl).gbc" size="2097152" crc="83BB62F8" md5="ea1d92074995590ebe4766f28f476db9" sha1="5603bae1264138cfb6a06b97660981eafbdf9535"/>
+		<ra_hash>ea1d92074995590ebe4766f28f476db9</ra_hash>
+		<url>https://retroachievements.org/game/38357/hashes</url>
 	</game>
 
 	<game name="South Park (USA) (Proto)">
@@ -5337,6 +5373,16 @@
 		<url>https://retroachievements.org/game/20371/hashes</url>
 	</game>
 
+	<game name="Super JetPak DX (World) (GB Compatible) (Aftermarket)">
+		<category>Homebrew</category>
+		<source>No-Intro</source>
+		<description>Super JetPak DX (World) (GB Compatible) (Aftermarket)</description>
+		<release name="Super JetPak DX (World) (GB Compatible) (Aftermarket)" region="World"/>
+		<rom name="Super JetPak DX (World) (GB Compatible) (Aftermarket).gbc" size="131072" crc="22DEF6F9" md5="e5bfbe8dd1f3017834496626208b9d7d" sha1="e7438db01fbbdeea2404dbf3d093370421ec4e1c"/>
+		<ra_hash>e5bfbe8dd1f3017834496626208b9d7d</ra_hash>
+		<url>https://retroachievements.org/game/22582/hashes</url>
+	</game>
+
 	<game name="Super Mario Bros Mini (World) (v2.0.8) (GB Compatible) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro, itchio</source>
@@ -5466,6 +5512,26 @@
 		<url>https://retroachievements.org/game/32004/hashes</url>
 	</game>
 
+	<game name="Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret)</description>
+		<release name="Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret)" region="World"/>
+		<rom name="Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret).gbc" size="2097152" crc="B664E55C" md5="6beb659cc4e833960cbf680bc7bafe00" sha1="77bdb273442707f363fd1eebb02456ffd227622b"/>
+		<ra_hash>6beb659cc4e833960cbf680bc7bafe00</ra_hash>
+		<url>https://retroachievements.org/game/48021/hashes</url>
+	</game>
+
+	<game name="Taiyaki Fabulous Test Kitchen Plus (World) (v1.0.2) (Aftermarket) (Unl) (Specialty Subset - Premium Ship)">
+		<category>Specialty Subset</category>
+		<source>itchio</source>
+		<description>Taiyaki Fabulous Test Kitchen Plus (World) (v1.0.2) (Aftermarket) (Unl) (Specialty Subset - Premium Ship)</description>
+		<release name="Taiyaki Fabulous Test Kitchen Plus (World) (v1.0.2) (Aftermarket) (Unl) (Specialty Subset - Premium Ship)" region="World"/>
+		<rom name="Taiyaki Fabulous Test Kitchen Plus (World) (v1.0.2) (Aftermarket) (Unl) (Specialty Subset - Premium Ship).gbc" size="2097152" crc="22E41383" md5="bc1c46c7ed29e0750bd1b4616eb9cb39" sha1="eccabd81095c13c37eac881a0cd5f55b94e832bd"/>
+		<ra_hash>bc1c46c7ed29e0750bd1b4616eb9cb39</ra_hash>
+		<url>https://retroachievements.org/game/49433/hashes</url>
+	</game>
+
 	<game name="Terrifying 911 (China) (En) (Unl)">
 		<category>Unlicensed</category>
 		<source>No-Intro</source>
@@ -5485,11 +5551,11 @@
 		<ra_hash>bdc0d61bf526990fda1fd569af8e8ff8</ra_hash>
 		<url>https://retroachievements.org/game/8926/hashes</url>
 	</game>
-	<game name="Terrifying 911 (Unl) (Zh)" cloneof="Terrifying 911 (China) (En) (Unl)">
+	<game name="Terrifying 911 (Unl) (Zh) (v1.0) (Unknown)" cloneof="Terrifying 911 (China) (En) (Unl)">
 		<category>Unlicensed</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Terrifying 911 (Unl) (Zh)</description>
-		<rom name="Terrifying 911 (Unl) (Zh).gbc" size="2097152" crc="0D17E940" md5="a6051d0058be5b2f3be03c87e51efcf1" sha1="d1fdd5b289165126091f5fba3da05903198a8620"/>
+		<description>Terrifying 911 (Unl) (Zh) (v1.0) (Unknown)</description>
+		<rom name="Terrifying 911 (Unl) (Zh) (v1.0) (Unknown).gbc" size="2097152" crc="0D17E940" md5="a6051d0058be5b2f3be03c87e51efcf1" sha1="d1fdd5b289165126091f5fba3da05903198a8620"/>
 		<ra_hash>a6051d0058be5b2f3be03c87e51efcf1</ra_hash>
 		<url>https://retroachievements.org/game/8926/hashes</url>
 	</game>
@@ -5799,14 +5865,24 @@
 		<url>https://retroachievements.org/game/13829/hashes</url>
 	</game>
 
-	<game name="TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV)">
+	<game name="TV-Chan's Great Escape! (World) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>itchio, Lost Level Archive</source>
-		<description>TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV)</description>
-		<release name="TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV)" region="World"/>
-		<rom name="TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV).gbc" size="524288" crc="146FA781" md5="1a3ddd2e8430ee7f754196f6b5202432" sha1="7d6c0b2fa6a211d1a9e3e41edeb3b9c921c4ceb3"/>
+		<source>No-Intro</source>
+		<description>TV-Chan's Great Escape! (World) (Aftermarket) (Unl)</description>
+		<release name="TV-Chan's Great Escape! (World) (Aftermarket) (Unl)" region="World"/>
+		<rom name="TV-Chan's Great Escape! (World) (Aftermarket) (Unl).gbc" size="524288" crc="146FA781" md5="1a3ddd2e8430ee7f754196f6b5202432" sha1="7d6c0b2fa6a211d1a9e3e41edeb3b9c921c4ceb3"/>
 		<ra_hash>1a3ddd2e8430ee7f754196f6b5202432</ra_hash>
 		<url>https://retroachievements.org/game/33642/hashes</url>
+	</game>
+
+	<game name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)</description>
+		<release name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)" region="World"/>
+		<rom name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca).gbc" size="524288" crc="09225752" md5="d715542e5f6f00884154d0fb8cbc9cb4" sha1="5046b1a1a2f14242d8edd990311ada1ee9e4757b"/>
+		<ra_hash>d715542e5f6f00884154d0fb8cbc9cb4</ra_hash>
+		<url>https://retroachievements.org/game/45231/hashes</url>
 	</game>
 
 	<game name="Ultimate Fighting Championship (USA)">
@@ -5853,6 +5929,16 @@
 		<rom name="Vigilante 8 (USA) (Rumble Version).gbc" size="1048576" crc="D1A188DC" md5="cb5348c1b469d698eccddce99a16d384" sha1="4e4ce54c06e8f71ba6e0d8fc8550c177dcf660fd"/>
 		<ra_hash>cb5348c1b469d698eccddce99a16d384</ra_hash>
 		<url>https://retroachievements.org/game/9109/hashes</url>
+	</game>
+
+	<game name="Volvy's Adventure - DX (World) (Proto)">
+		<category>Homebrew</category>
+		<source>Lost Level Archive</source>
+		<description>Volvy's Adventure - DX (World) (Proto)</description>
+		<release name="Volvy's Adventure - DX (World) (Proto)" region="World"/>
+		<rom name="Volvy's Adventure - DX (World) (Proto).gbc" size="524288" crc="D18FDFED" md5="03c0e4090b71735a9b629e0d5ac6dd1b" sha1="e3391178094a144ffa90d6e15b137e8490baf2ca"/>
+		<ra_hash>03c0e4090b71735a9b629e0d5ac6dd1b</ra_hash>
+		<url>https://retroachievements.org/game/49391/hashes</url>
 	</game>
 
 	<game name="Walfie's Nonograms (World) (v1.1.0) (GB Compatible) (Aftermarket) (Unl)">
@@ -5945,6 +6031,16 @@
 		<rom name="Who Wants to Be a Millionaire - 2nd Edition (USA).gbc" size="1048576" crc="6830B7AF" md5="866dca02365fd72f9ad396dca758d8b5" sha1="1fd2c608231e6f919fee05da91418e05c502ef61"/>
 		<ra_hash>866dca02365fd72f9ad396dca758d8b5</ra_hash>
 		<url>https://retroachievements.org/game/5514/hashes</url>
+	</game>
+
+	<game name="Wild Thornberrys, The - Rambler (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Wild Thornberrys, The - Rambler (USA)</description>
+		<release name="Wild Thornberrys, The - Rambler (USA)" region="USA"/>
+		<rom name="Wild Thornberrys, The - Rambler (USA).gbc" size="1048576" crc="0E1465CB" md5="f32210eedc7a619a09339764887e2b93" sha1="0e806f0e6c1a41e764683850a3c15a80ac7fc9a5"/>
+		<ra_hash>f32210eedc7a619a09339764887e2b93</ra_hash>
+		<url>https://retroachievements.org/game/32075/hashes</url>
 	</game>
 
 	<game name="Winnie the Pooh - Adventures in the 100 Acre Wood (Europe) (En,Fr,De,Es,It,Nl,Da)">
@@ -6408,12 +6504,12 @@
 		<url>https://retroachievements.org/game/14123/hashes</url>
 	</game>
 
-	<game name="Yume Tenshi v.7.4.3">
+	<game name="Yume Tenshi (World) (v7.4.3) (Demo) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
-		<description>Yume Tenshi v.7.4.3</description>
-		<release name="Yume Tenshi v.7.4.3" region="World"/>
-		<rom name="Yume Tenshi v.7.4.3.gbc" size="4194304" crc="521109D4" md5="ec2544c37e506602eeacceaa2f7c843c" sha1="18e24d86c99b04224cdc0fa3c2ff8225eb72cbe4"/>
+		<source>No-Intro</source>
+		<description>Yume Tenshi (World) (v7.4.3) (Demo) (Aftermarket) (Unl)</description>
+		<release name="Yume Tenshi (World) (v7.4.3) (Demo) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Yume Tenshi (World) (v7.4.3) (Demo) (Aftermarket) (Unl).gbc" size="4194304" crc="521109D4" md5="ec2544c37e506602eeacceaa2f7c843c" sha1="18e24d86c99b04224cdc0fa3c2ff8225eb72cbe4"/>
 		<ra_hash>ec2544c37e506602eeacceaa2f7c843c</ra_hash>
 		<url>https://retroachievements.org/game/42846/hashes</url>
 	</game>

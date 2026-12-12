@@ -5,12 +5,12 @@
 		<name>RA - NEC TurboGrafx-CD</name>
 		<description>NEC TurboGrafx-CD</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/76-pc-engine-cd-turbografx-cd/games</url>
 		<titlecount>82</titlecount>
-		<hashcount>88</hashcount>
+		<hashcount>89</hashcount>
 	</header>
 
 	<machine name="Retail/Advanced V.G. (Japan)">
@@ -58,12 +58,20 @@
 		<url>https://retroachievements.org/game/13309/hashes</url>
 	</machine>
 
-	<machine name="Retail/Bazar de Gozarre no Game de Gozarre (Japan)">
+	<machine name="Retail/Bazar de Gozarre no Game de Gozarre/Bazar de Gozarre no Game de Gozarre (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Bazar de Gozarre no Game de Gozarre (Japan)</description>
 		<disk name="Bazar de Gozarre no Game de Gozarre (Japan).chd" sha1="7dbe9ae0ed38b2c5e790d1ad740a3d6ee2515feb"/>
 		<ra_hash>141d90fa244e3d90c03bb2d735afdaaf</ra_hash>
+		<url>https://retroachievements.org/game/17137/hashes</url>
+	</machine>
+	<machine name="Retail/Bazar de Gozarre no Game de Gozarre/Bazar de Gozarre no Game de Gozarre (Japan) (En) (v1.0) (Unknown)">
+		<category></category>
+		<source>Redump, RAPatches</source>
+		<description>Bazar de Gozarre no Game de Gozarre (Japan) (En) (v1.0) (Unknown)</description>
+		<disk name="Bazar de Gozarre no Game de Gozarre (Japan) (En) (v1.0) (Unknown).chd" sha1="583f51822ddb598c1fd3f4b8ba079528695303e7"/>
+		<ra_hash>c6cb588351aaf3e6231e96cd0e820223</ra_hash>
 		<url>https://retroachievements.org/game/17137/hashes</url>
 	</machine>
 
@@ -84,11 +92,11 @@
 		<ra_hash>4e578af4d6439c42c4f59ff25b7997d4</ra_hash>
 		<url>https://retroachievements.org/game/18279/hashes</url>
 	</machine>
-	<machine name="Retail/Bishoujo Senshi Sailor Moon/Bishoujo Senshi Sailor Moon (Japan) (En) (v1.1)">
+	<machine name="Retail/Bishoujo Senshi Sailor Moon/Bishoujo Senshi Sailor Moon (Japan) (En) (v1.1) (TheMajinZenki)">
 		<category></category>
 		<source>Redump, RAPatches</source>
-		<description>Bishoujo Senshi Sailor Moon (Japan) (En) (v1.1)</description>
-		<disk name="Bishoujo Senshi Sailor Moon (Japan) (En) (v1.1).chd" sha1="a00d3c5570d3a74b1a6d1c8fb2e1f01c79d2bb59"/>
+		<description>Bishoujo Senshi Sailor Moon (Japan) (En) (v1.1) (TheMajinZenki)</description>
+		<disk name="Bishoujo Senshi Sailor Moon (Japan) (En) (v1.1) (TheMajinZenki).chd" sha1="a00d3c5570d3a74b1a6d1c8fb2e1f01c79d2bb59"/>
 		<ra_hash>fe14d7bb1b96753954cc7cdab3577d00</ra_hash>
 		<url>https://retroachievements.org/game/18279/hashes</url>
 	</machine>
@@ -174,7 +182,7 @@
 		<url>https://retroachievements.org/game/12890/hashes</url>
 	</machine>
 
-	<machine name="Retail/Dead of the Brain 1 and 2/Dead of the Brain 1&amp;2 (Japan)">
+	<machine name="Retail/Dead of the Brain 1&amp;2/Dead of the Brain 1&amp;2 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Dead of the Brain 1&amp;2 (Japan)</description>
@@ -182,7 +190,7 @@
 		<ra_hash>e441fad7de8fdc71d25b104ae45d90fb</ra_hash>
 		<url>https://retroachievements.org/game/13166/hashes</url>
 	</machine>
-	<machine name="Retail/Dead of the Brain 1 and 2/Dead of the Brain 1&amp;2 (Japan) (En) (v1.0e) (Dave Shadoff)">
+	<machine name="Retail/Dead of the Brain 1&amp;2/Dead of the Brain 1&amp;2 (Japan) (En) (v1.0e) (Dave Shadoff)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Dead of the Brain 1&amp;2 (Japan) (En) (v1.0e) (Dave Shadoff)</description>
@@ -254,7 +262,7 @@
 		<url>https://retroachievements.org/game/9174/hashes</url>
 	</machine>
 
-	<machine name="Retail/Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7)">
+	<machine name="Retail/Far East of Eden - Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7)">
 		<category></category>
 		<source>Redump</source>
 		<description>Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7)</description>
@@ -262,7 +270,7 @@
 		<ra_hash>6a5357c92dd8313ca3ebc80593f77cea</ra_hash>
 		<url>https://retroachievements.org/game/27679/hashes</url>
 	</machine>
-	<machine name="Retail/Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.0) (LIPEMCO! Translations)">
+	<machine name="Retail/Far East of Eden - Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.0) (LIPEMCO! Translations)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.0) (LIPEMCO! Translations)</description>
@@ -270,7 +278,7 @@
 		<ra_hash>80703df09e4bfb3f46fabd4cc1c359ce</ra_hash>
 		<url>https://retroachievements.org/game/27679/hashes</url>
 	</machine>
-	<machine name="Retail/Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.2) (LIPEMCO! Translations)">
+	<machine name="Retail/Far East of Eden - Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.2) (LIPEMCO! Translations)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.2) (LIPEMCO! Translations)</description>
@@ -781,20 +789,20 @@
 		<url>https://retroachievements.org/game/8838/hashes</url>
 	</machine>
 
+	<machine name="Retail/Ys IV - The Dawn of Ys/Ys IV - The Dawn of Ys (Japan) (En) (v0.95) (NightWolve)">
+		<category></category>
+		<source>Redump, RAPatches</source>
+		<description>Ys IV - The Dawn of Ys (Japan) (En) (v0.95) (NightWolve)</description>
+		<disk name="Ys IV - The Dawn of Ys (Japan) (En) (v0.95) (NightWolve).chd" sha1="a6eaba07fed8a9637e44ccaf0b4e6e5a3489f873"/>
+		<ra_hash>f17f1c4108d55ca132515fa0bab27088</ra_hash>
+		<url>https://retroachievements.org/game/8839/hashes</url>
+	</machine>
 	<machine name="Retail/Ys IV - The Dawn of Ys/Ys IV - The Dawn of Ys (Japan) (Rev 3)">
 		<category></category>
 		<source>Redump</source>
 		<description>Ys IV - The Dawn of Ys (Japan) (Rev 3)</description>
 		<disk name="Ys IV - The Dawn of Ys (Japan) (Rev 3).chd" sha1="3e59177179261199cc5b4f61c89866d83cb2be57"/>
 		<ra_hash>b77ae59195812ed30d1d5dd29cee1510</ra_hash>
-		<url>https://retroachievements.org/game/8839/hashes</url>
-	</machine>
-	<machine name="Retail/Ys IV - The Dawn of Ys/Ys IV - The Dawn of Ys (Japan) (En) (v0.95) (NightWolve)">
-		<category></category>
-		<source>Lost Level Archive</source>
-		<description>Ys IV - The Dawn of Ys (Japan) (En) (v0.95) (NightWolve)</description>
-		<disk name="Ys IV - The Dawn of Ys (Japan) (En) (v0.95) (NightWolve).chd" sha1="bb8b74829aba35ade56377e8dc87749c6f265806"/>
-		<ra_hash>f17f1c4108d55ca132515fa0bab27088</ra_hash>
 		<url>https://retroachievements.org/game/8839/hashes</url>
 	</machine>
 </datafile>

@@ -5,12 +5,12 @@
 		<name>RA - Sony PlayStation Portable</name>
 		<description>Sony PlayStation Portable</description>
 		<category>Subfolders</category>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/41-playstation-portable/games</url>
-		<titlecount>357</titlecount>
-		<hashcount>453</hashcount>
+		<titlecount>369</titlecount>
+		<hashcount>464</hashcount>
 	</header>
 
 	<machine name="Retail/hack--Link (Japan) (En)">
@@ -135,6 +135,15 @@
 		<disk name="Angry Birds (USA) (v2) (minis) (PSN).chd" sha1="e7e61c115a5db5c200a5208ed40b80f125227f49"/>
 		<ra_hash>4cd4ae4f1ece0695c18ce1eebc441159</ra_hash>
 		<url>https://retroachievements.org/game/5360/hashes</url>
+	</machine>
+
+	<machine name="Retail/Angus Hates Aliens (Europe) (minis) (PSN)">
+		<category>Minis</category>
+		<source>No-Intro</source>
+		<description>Angus Hates Aliens (Europe) (minis) (PSN)</description>
+		<disk name="Angus Hates Aliens (Europe) (minis) (PSN).chd" sha1="5a04e184b4768181e0946a26e915a65bed41c02d"/>
+		<ra_hash>e763bbb178348b5695bd0c4a712433cb</ra_hash>
+		<url>https://retroachievements.org/game/18503/hashes</url>
 	</machine>
 
 	<machine name="Retail/Ape Academy (Europe) (En,Fr,De,Es,It)">
@@ -442,7 +451,7 @@
 	</machine>
 
 	<machine name="Retail/Carnivores - Dinosaur Hunter (Europe) (v3.00) (minis) (PSN)">
-		<category>PSP</category>
+		<category>Minis</category>
 		<source>No-Intro</source>
 		<description>Carnivores - Dinosaur Hunter (Europe) (v3.00) (minis) (PSN)</description>
 		<disk name="Carnivores - Dinosaur Hunter (Europe) (v3.00) (minis) (PSN).chd" sha1="c76df05ee30e4f4501b8ac89d1b2f7c02748d003"/>
@@ -548,7 +557,7 @@
 		<url>https://retroachievements.org/game/3980/hashes</url>
 	</machine>
 
-	<machine name="Retail/Corpse Party -THE ANTHOLOGY- Sachiko no Renai Yugi - Hysteric Birthday 2U/Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U (Japan) (v1.01) (En) (v20260429) (Leah)">
+	<machine name="Retail/Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U/Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U (Japan) (v1.01) (En) (v20260429) (Leah)">
 		<category>PSP</category>
 		<source>No-Intro, nonredump, RAPatches</source>
 		<description>Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U (Japan) (v1.01) (En) (v20260429) (Leah)</description>
@@ -556,7 +565,7 @@
 		<ra_hash>03d394421dea1cfbc260b429cf109284</ra_hash>
 		<url>https://retroachievements.org/game/18368/hashes</url>
 	</machine>
-	<machine name="Retail/Corpse Party -THE ANTHOLOGY- Sachiko no Renai Yugi - Hysteric Birthday 2U/Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U (Japan) (v1.01)">
+	<machine name="Retail/Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U/Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U (Japan) (v1.01)">
 		<category>PSP</category>
 		<source>No-Intro, nonredump</source>
 		<description>Corpse Party - The Anthology - Sachiko no Renai Yuugi - Hysteric Birthday 2U (Japan) (v1.01)</description>
@@ -764,7 +773,7 @@
 		<ra_hash>da6a7179e27a8d1c264deb89121361f4</ra_hash>
 		<url>https://retroachievements.org/game/3935/hashes</url>
 	</machine>
-	<machine name="Retail/Digimon World Re - Digitize/Digimon World Re - Digitize (Japan) (En) (v1.1) (Operation Decoded)">
+	<machine name="Retail/Digimon World Re-Digitize/Digimon World Re - Digitize (Japan) (En) (v1.1) (Operation Decoded)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Digimon World Re:Digitize (Japan) (En) (v1.1) (Operation Decoded)</description>
@@ -773,7 +782,7 @@
 		<url>https://retroachievements.org/game/3935/hashes</url>
 	</machine>
 
-	<machine name="Retail/Digivice Ver. Portable/Digivice Ver Portable (Japan) (PSN) (Es) (v1.0) (Bunkai)">
+	<machine name="Retail/Digivice Ver Portable/Digivice Ver Portable (Japan) (PSN) (Es) (v1.0) (Bunkai)">
 		<category>PSP</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Digivice Ver Portable (Japan) (PSN) (Es) (v1.0) (Bunkai)</description>
@@ -781,7 +790,7 @@
 		<ra_hash>6ed5c568614941f02c240fa756319e81</ra_hash>
 		<url>https://retroachievements.org/game/18366/hashes</url>
 	</machine>
-	<machine name="Retail/Digivice Ver. Portable/Digivice Ver Portable (Japan) (PSN)">
+	<machine name="Retail/Digivice Ver Portable/Digivice Ver Portable (Japan) (PSN)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Digivice Ver Portable (Japan) (PSN)</description>
@@ -826,7 +835,7 @@
 		<url>https://retroachievements.org/game/22482/hashes</url>
 	</machine>
 
-	<machine name="Retail/Toy Story 3/Disney-Pixar Toy Story 3 (Europe) (En,Es) (v2.00)">
+	<machine name="Retail/Disney-Pixar Toy Story 3/Disney-Pixar Toy Story 3 (Europe) (En,Es) (v2.00)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Disney-Pixar Toy Story 3 (Europe) (En,Es) (v2.00)</description>
@@ -834,7 +843,7 @@
 		<ra_hash>0309310218ef26f6b2a07b2c508d29a8</ra_hash>
 		<url>https://retroachievements.org/game/18163/hashes</url>
 	</machine>
-	<machine name="Retail/Toy Story 3/Disney-Pixar Toy Story 3 (Europe) (Fr,De,It,Nl)">
+	<machine name="Retail/Disney-Pixar Toy Story 3/Disney-Pixar Toy Story 3 (Europe) (Fr,De,It,Nl)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Disney-Pixar Toy Story 3 (Europe) (Fr,De,It,Nl)</description>
@@ -842,7 +851,7 @@
 		<ra_hash>e31859cd0144debb1cfe547da7cbf088</ra_hash>
 		<url>https://retroachievements.org/game/18163/hashes</url>
 	</machine>
-	<machine name="Retail/Toy Story 3/Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)">
+	<machine name="Retail/Disney-Pixar Toy Story 3/Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)</description>
@@ -850,7 +859,7 @@
 		<ra_hash>27820462320aa611bc43d97ccfc5db49</ra_hash>
 		<url>https://retroachievements.org/game/18163/hashes</url>
 	</machine>
-	<machine name="Retail/Toy Story 3/Toy Story 3 (Europe) (PSN)">
+	<machine name="Retail/Disney-Pixar Toy Story 3/Toy Story 3 (Europe) (PSN)">
 		<category>PSP</category>
 		<source>Unknown</source>
 		<description>Toy Story 3 (Europe) (PSN)</description>
@@ -858,7 +867,7 @@
 		<ra_hash>95f40dd151f9a34f301f393701212717</ra_hash>
 		<url>https://retroachievements.org/game/18163/hashes</url>
 	</machine>
-	<machine name="Retail/Toy Story 3/Toy Story 3 (Russia) (PSP) (PSN)">
+	<machine name="Retail/Disney-Pixar Toy Story 3/Toy Story 3 (Russia) (PSP) (PSN)">
 		<category>PSP</category>
 		<source>Unknown</source>
 		<description>Toy Story 3 (Russia) (PSP) (PSN)</description>
@@ -1054,7 +1063,7 @@
 		<url>https://retroachievements.org/game/3568/hashes</url>
 	</machine>
 
-	<machine name="Retail/The Legend of Heroes - Trails from Zero/Eiyuu Densetsu - Zero no Kiseki (Japan) (En) (v1.0) (GeoFront Port - WanderingHeiHo)">
+	<machine name="Retail/Eiyuu Densetsu - Zero no Kiseki/Eiyuu Densetsu - Zero no Kiseki (Japan) (En) (v1.0) (GeoFront Port - WanderingHeiHo)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Eiyuu Densetsu - Zero no Kiseki (Japan) (En) (v1.0) (GeoFront Port - WanderingHeiHo)</description>
@@ -1062,7 +1071,7 @@
 		<ra_hash>8f9e8549bbbd24e71a477c53403fff74</ra_hash>
 		<url>https://retroachievements.org/game/10521/hashes</url>
 	</machine>
-	<machine name="Retail/The Legend of Heroes - Trails from Zero/Eiyuu Densetsu - Zero no Kiseki (Japan) (En) (v1.1) (GeoFront Port - WanderingHeiHo)">
+	<machine name="Retail/Eiyuu Densetsu - Zero no Kiseki/Eiyuu Densetsu - Zero no Kiseki (Japan) (En) (v1.1) (GeoFront Port - WanderingHeiHo)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Eiyuu Densetsu - Zero no Kiseki (Japan) (En) (v1.1) (GeoFront Port - WanderingHeiHo)</description>
@@ -1089,7 +1098,7 @@
 		<url>https://retroachievements.org/game/2922/hashes</url>
 	</machine>
 
-	<machine name="Retail/Everybody's Tennis/Everybody's Tennis (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Hot Shots Tennis - Get a Grip/Everybody's Tennis (Europe) (En,Fr,De,Es,It)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Everybody's Tennis (Europe) (En,Fr,De,Es,It)</description>
@@ -1174,7 +1183,7 @@
 		<url>https://retroachievements.org/game/18804/hashes</url>
 	</machine>
 
-	<machine name="Retail/Fate - Extra CCC/Fate Extra CCC (Japan) (En) (v1.0) (iwakura.productions)">
+	<machine name="Retail/Fate Extra CCC/Fate Extra CCC (Japan) (En) (v1.0) (iwakura.productions)">
 		<category>PSP</category>
 		<source>Lost Level Archive</source>
 		<description>Fate Extra CCC (Japan) (En) (v1.0) (iwakura.productions)</description>
@@ -1182,7 +1191,7 @@
 		<ra_hash>ac9f138b450a32db802abcc1f135265a</ra_hash>
 		<url>https://retroachievements.org/game/18760/hashes</url>
 	</machine>
-	<machine name="Retail/Fate - Extra CCC/Fate-Extra CCC (Japan) (PSP) (PSN)">
+	<machine name="Retail/Fate Extra CCC/Fate-Extra CCC (Japan) (PSP) (PSN)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Fate-Extra CCC (Japan) (PSP) (PSN)</description>
@@ -1191,7 +1200,7 @@
 		<url>https://retroachievements.org/game/18760/hashes</url>
 	</machine>
 
-	<machine name="Retail/Fate - Extra/Fate-Extra (Perfect Patch)">
+	<machine name="Retail/Fate-Extra/Fate-Extra (Perfect Patch)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Fate-Extra (Perfect Patch)</description>
@@ -1199,7 +1208,7 @@
 		<ra_hash>0a2e1e58a25d1c910222a6d094264600</ra_hash>
 		<url>https://retroachievements.org/game/18159/hashes</url>
 	</machine>
-	<machine name="Retail/Fate - Extra/Fate-Extra (USA) (Perfect Patch Plus) (iwakura productions)">
+	<machine name="Retail/Fate-Extra/Fate-Extra (USA) (Perfect Patch Plus) (iwakura productions)">
 		<category>PSP</category>
 		<source>Lost Level Archive</source>
 		<description>Fate-Extra (USA) (Perfect Patch Plus) (iwakura productions)</description>
@@ -1207,7 +1216,7 @@
 		<ra_hash>84dd74a9c71f301a802e67cc91a879c8</ra_hash>
 		<url>https://retroachievements.org/game/18159/hashes</url>
 	</machine>
-	<machine name="Retail/Fate - Extra/Fate-Extra (USA)">
+	<machine name="Retail/Fate-Extra/Fate-Extra (USA)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Fate-Extra (USA)</description>
@@ -1234,11 +1243,11 @@
 		<url>https://retroachievements.org/game/23962/hashes</url>
 	</machine>
 
-	<machine name="Subset/Final Fantasy - 20th Anniversary Edition (Europe) (En,Ja) (Subset - Solo Class)">
+	<machine name="Subset/Final Fantasy - 20th Anniversary Edition (Europe) (En,Ja)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
-		<description>Final Fantasy - 20th Anniversary Edition (Europe) (En,Ja) (Subset - Solo Class)</description>
-		<disk name="Final Fantasy - 20th Anniversary Edition (Europe) (En,Ja) (Subset - Solo Class).chd" sha1="9aa46b48c25888e66878b707c8bb7e143a99fe98"/>
+		<description>Final Fantasy - 20th Anniversary Edition (Europe) (En,Ja)</description>
+		<disk name="Final Fantasy - 20th Anniversary Edition (Europe) (En,Ja).chd" sha1="9aa46b48c25888e66878b707c8bb7e143a99fe98"/>
 		<ra_hash>dfa098f5e2db7645830718281bdc8ed3</ra_hash>
 		<url>https://retroachievements.org/game/17996/hashes</url>
 	</machine>
@@ -1252,7 +1261,7 @@
 		<url>https://retroachievements.org/game/3215/hashes</url>
 	</machine>
 
-	<machine name="Retail/Final Fantasy II/Final Fantasy II - 20th Anniversary Edition (Europe) (En,Ja)">
+	<machine name="Retail/Final Fantasy II - 20th Anniversary Edition/Final Fantasy II - 20th Anniversary Edition (Europe) (En,Ja)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Final Fantasy II - 20th Anniversary Edition (Europe) (En,Ja)</description>
@@ -1260,7 +1269,7 @@
 		<ra_hash>7be3422de665105cc581d59eaa723b4a</ra_hash>
 		<url>https://retroachievements.org/game/3822/hashes</url>
 	</machine>
-	<machine name="Retail/Final Fantasy II/Final Fantasy II - 20th Anniversary Edition (USA) (En,Ja)">
+	<machine name="Retail/Final Fantasy II - 20th Anniversary Edition/Final Fantasy II - 20th Anniversary Edition (USA) (En,Ja)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Final Fantasy II - 20th Anniversary Edition (USA) (En,Ja)</description>
@@ -1549,6 +1558,15 @@
 		<url>https://retroachievements.org/game/3539/hashes</url>
 	</machine>
 
+	<machine name="Retail/Hammerin' Hero (USA)">
+		<category>PSP</category>
+		<source>Redump</source>
+		<description>Hammerin' Hero (USA)</description>
+		<disk name="Hammerin' Hero (USA).chd" sha1="5d7a255da48c79ff802cd84cd55d5600fd6fc3c2"/>
+		<ra_hash>80785b10b7c3c555f5704ddd940d70c5</ra_hash>
+		<url>https://retroachievements.org/game/3550/hashes</url>
+	</machine>
+
 	<machine name="Retail/Harvest Moon - Hero of Leaf Valley (Europe)">
 		<category>PSP</category>
 		<source>Redump</source>
@@ -1558,7 +1576,7 @@
 		<url>https://retroachievements.org/game/2919/hashes</url>
 	</machine>
 
-	<machine name="Retail/Hatsune Miku - Project DIVA/Hatsune Miku - Project DIVA (Japan) (En) (v1.0) (R1K4RD)">
+	<machine name="Retail/Hatsune Miku - Project Diva/Hatsune Miku - Project DIVA (Japan) (En) (v1.0) (R1K4RD)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project DIVA (Japan) (En) (v1.0) (R1K4RD)</description>
@@ -1591,7 +1609,7 @@
 		<url>https://retroachievements.org/game/3921/hashes</url>
 	</machine>
 
-	<machine name="Retail/Hatsune Miku - Project DIVA 2nd/Hatsune Miku - Project Diva 2nd (Japan) (60FPS)">
+	<machine name="Retail/Hatsune Miku - Project Diva 2nd/Hatsune Miku - Project Diva 2nd (Japan) (60FPS)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Hatsune Miku - Project Diva 2nd (Japan) (60FPS)</description>
@@ -1599,7 +1617,7 @@
 		<ra_hash>e03f3b45243c933ad586c12454c81e9a</ra_hash>
 		<url>https://retroachievements.org/game/3923/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Es) (v1.01) (Wyrdgirn) (60FPS)">
+	<machine name="Retail/Hatsune Miku - Project Diva 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Es) (v1.01) (Wyrdgirn) (60FPS)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva 2nd (Japan) (Es) (v1.01) (Wyrdgirn) (60FPS)</description>
@@ -1607,7 +1625,7 @@
 		<ra_hash>1544af4091ab5fe86e2f2c272c702d95</ra_hash>
 		<url>https://retroachievements.org/game/3923/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Es) (v1.01) (Wyrdgirn)">
+	<machine name="Retail/Hatsune Miku - Project Diva 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Es) (v1.01) (Wyrdgirn)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva 2nd (Japan) (Es) (v1.01) (Wyrdgirn)</description>
@@ -1615,7 +1633,7 @@
 		<ra_hash>09e70a9df9df6419cddd6e3eb18333a5</ra_hash>
 		<url>https://retroachievements.org/game/3923/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Okaidoku-ban) (En) (v0.82) (Wyrdgirn,R1K4RD) (60FPS)">
+	<machine name="Retail/Hatsune Miku - Project Diva 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Okaidoku-ban) (En) (v0.82) (Wyrdgirn,R1K4RD) (60FPS)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva 2nd (Japan) (Okaidoku-ban) (En) (v0.82) (Wyrdgirn,R1K4RD) (60FPS)</description>
@@ -1623,7 +1641,7 @@
 		<ra_hash>6b6474a141609d0bcfd2d027b5fd1da1</ra_hash>
 		<url>https://retroachievements.org/game/3923/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Okaidoku-ban) (En) (v0.82) (Wyrdgirn,R1K4RD)">
+	<machine name="Retail/Hatsune Miku - Project Diva 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Okaidoku-ban) (En) (v0.82) (Wyrdgirn,R1K4RD)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva 2nd (Japan) (Okaidoku-ban) (En) (v0.82) (Wyrdgirn,R1K4RD)</description>
@@ -1631,7 +1649,7 @@
 		<ra_hash>94e56b7e915f11b1f7d23707642a611d</ra_hash>
 		<url>https://retroachievements.org/game/3923/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Okaidokuban)">
+	<machine name="Retail/Hatsune Miku - Project Diva 2nd/Hatsune Miku - Project Diva 2nd (Japan) (Okaidokuban)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Hatsune Miku - Project Diva 2nd (Japan) (Okaidokuban)</description>
@@ -1640,7 +1658,7 @@
 		<url>https://retroachievements.org/game/3923/hashes</url>
 	</machine>
 
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Asia)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Asia)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Hatsune Miku - Project Diva Extend (Asia)</description>
@@ -1648,7 +1666,7 @@
 		<ra_hash>80c9ada35a4606ee128cd780f6cb0e6a</ra_hash>
 		<url>https://retroachievements.org/game/3516/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Japan) (En) (v2.0) (Diva Fan Project) (Rev 2)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Japan) (En) (v2.0) (Diva Fan Project) (Rev 2)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Hatsune Miku - Project Diva Extend (Japan) (En) (v2.0) (Diva Fan Project) (Rev 2)</description>
@@ -1656,7 +1674,7 @@
 		<ra_hash>885e38ea4826c37d35d011849e796249</ra_hash>
 		<url>https://retroachievements.org/game/3516/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Japan) (Es) (v3.01) (Wyrdgirn) (60FPS)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Japan) (Es) (v3.01) (Wyrdgirn) (60FPS)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva Extend (Japan) (Es) (v3.01) (Wyrdgirn) (60FPS)</description>
@@ -1664,7 +1682,7 @@
 		<ra_hash>c094aefd76bceec2293f08fea6d4e6f3</ra_hash>
 		<url>https://retroachievements.org/game/3516/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Japan) (Es) (v3.01) (Wyrdgirn)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Japan) (Es) (v3.01) (Wyrdgirn)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva Extend (Japan) (Es) (v3.01) (Wyrdgirn)</description>
@@ -1672,7 +1690,7 @@
 		<ra_hash>65b30428327158e065e2f1cab6cc457b</ra_hash>
 		<url>https://retroachievements.org/game/3516/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Japan, Asia) (60FPS)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Japan, Asia) (60FPS)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Hatsune Miku - Project Diva Extend (Japan, Asia) (60FPS)</description>
@@ -1680,7 +1698,7 @@
 		<ra_hash>dfcebda480e07f339e073c7d6e495574</ra_hash>
 		<url>https://retroachievements.org/game/3516/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Japan, Asia) (En) (v2.0) (Rev 3) (Wyrdgirn) (60FPS)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Japan, Asia) (En) (v2.0) (Rev 3) (Wyrdgirn) (60FPS)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva Extend (Japan, Asia) (En) (v2.0) (Rev 3) (Wyrdgirn) (60FPS)</description>
@@ -1688,7 +1706,7 @@
 		<ra_hash>1ca4a6957d0c9be21b866ec6ea269e77</ra_hash>
 		<url>https://retroachievements.org/game/3516/hashes</url>
 	</machine>
-	<machine name="Retail/Hatsune Miku - Project DIVA Extend/Hatsune Miku - Project Diva Extend (Japan, Asia) (En) (v2.0) (Rev 3) (Wyrdgirn)">
+	<machine name="Retail/Hatsune Miku - Project Diva Extend/Hatsune Miku - Project Diva Extend (Japan, Asia) (En) (v2.0) (Rev 3) (Wyrdgirn)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Hatsune Miku - Project Diva Extend (Japan, Asia) (En) (v2.0) (Rev 3) (Wyrdgirn)</description>
@@ -1715,7 +1733,7 @@
 		<url>https://retroachievements.org/game/17995/hashes</url>
 	</machine>
 
-	<machine name="Retail/The Lord of the Rings - Tactics/Herr der Ringe, Der - Taktiken (Germany)">
+	<machine name="Retail/Lord of the Rings, The - Tactics/Herr der Ringe, Der - Taktiken (Germany)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Herr der Ringe, Der - Taktiken (Germany)</description>
@@ -1723,7 +1741,7 @@
 		<ra_hash>9567dc3ca7c4f80b60805cc4393c2da9</ra_hash>
 		<url>https://retroachievements.org/game/25057/hashes</url>
 	</machine>
-	<machine name="Retail/The Lord of the Rings - Tactics/Lord of the Rings, The - Tactics (Europe)">
+	<machine name="Retail/Herr der Ringe, Der - Taktiken/Lord of the Rings, The - Tactics (Europe)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Lord of the Rings, The - Tactics (Europe)</description>
@@ -1731,7 +1749,7 @@
 		<ra_hash>7e3422a2569868efacfbd86d0287abb0</ra_hash>
 		<url>https://retroachievements.org/game/25057/hashes</url>
 	</machine>
-	<machine name="Retail/The Lord of the Rings - Tactics/Lord of the Rings, The - Tactics (USA)">
+	<machine name="Retail/Herr der Ringe, Der - Taktiken/Lord of the Rings, The - Tactics (USA)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Lord of the Rings, The - Tactics (USA)</description>
@@ -1739,7 +1757,7 @@
 		<ra_hash>97eafc37a9efb8377830b4540fa21f65</ra_hash>
 		<url>https://retroachievements.org/game/25057/hashes</url>
 	</machine>
-	<machine name="Retail/The Lord of the Rings - Tactics/Seigneur des Anneaux, Le - Tactics (France)">
+	<machine name="Retail/Herr der Ringe, Der - Taktiken/Seigneur des Anneaux, Le - Tactics (France)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Seigneur des Anneaux, Le - Tactics (France)</description>
@@ -1747,7 +1765,7 @@
 		<ra_hash>df46a01713d8b8ebc0678d8ac72f9054</ra_hash>
 		<url>https://retroachievements.org/game/25057/hashes</url>
 	</machine>
-	<machine name="Retail/The Lord of the Rings - Tactics/Senor de los Anillos, El - Tacticas (Spain)">
+	<machine name="Retail/Herr der Ringe, Der - Taktiken/Senor de los Anillos, El - Tacticas (Spain)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Senor de los Anillos, El - Tacticas (Spain)</description>
@@ -1755,7 +1773,7 @@
 		<ra_hash>094c3a6fd07da2ff58c821f473dbf1e4</ra_hash>
 		<url>https://retroachievements.org/game/25057/hashes</url>
 	</machine>
-	<machine name="Retail/The Lord of the Rings - Tactics/Signore degli Anelli, Il - Tactics (Italy)">
+	<machine name="Retail/Herr der Ringe, Der - Taktiken/Signore degli Anelli, Il - Tactics (Italy)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Signore degli Anelli, Il - Tactics (Italy)</description>
@@ -1791,7 +1809,7 @@
 		<url>https://retroachievements.org/game/15627/hashes</url>
 	</machine>
 
-	<machine name="Retail/Everybody's Golf/Hot Shots Golf - Open Tee (Asia)">
+	<machine name="Retail/Hot Shots Golf - Open Tee/Hot Shots Golf - Open Tee (Asia)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Hot Shots Golf - Open Tee (Asia)</description>
@@ -1799,7 +1817,7 @@
 		<ra_hash>75dae6957b4906668bbca1a2196929ac</ra_hash>
 		<url>https://retroachievements.org/game/3969/hashes</url>
 	</machine>
-	<machine name="Retail/Everybody's Golf/Hot Shots Golf - Open Tee (USA) (v2.00)">
+	<machine name="Retail/Hot Shots Golf - Open Tee/Hot Shots Golf - Open Tee (USA) (v2.00)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Hot Shots Golf - Open Tee (USA) (v2.00)</description>
@@ -1862,6 +1880,15 @@
 		<url>https://retroachievements.org/game/31822/hashes</url>
 	</machine>
 
+	<machine name="Retail/Ikki Tousen - Eloquent Fist (Japan) (v1.01)">
+		<category>PSP</category>
+		<source>No-Intro</source>
+		<description>Ikki Tousen - Eloquent Fist (Japan) (v1.01)</description>
+		<disk name="Ikki Tousen - Eloquent Fist (Japan) (v1.01).chd" sha1="550e0abd3f7ef41e2ac3478038c89a5d642c428c"/>
+		<ra_hash>d17dc4f209312e5f672cd9e19b4f2fea</ra_hash>
+		<url>https://retroachievements.org/game/18618/hashes</url>
+	</machine>
+
 	<machine name="Retail/Impossible Game, The (Europe) (minis) (PSN)">
 		<category>Minis</category>
 		<source>No-Intro</source>
@@ -1907,7 +1934,7 @@
 		<url>https://retroachievements.org/game/28083/hashes</url>
 	</machine>
 
-	<machine name="Retail/Jeanne D'Arc/Jeanne d'arc (USA) (Es) (v1.0) (Artema Translations)">
+	<machine name="Retail/Jeanne d'Arc/Jeanne d'arc (USA) (Es) (v1.0) (Artema Translations)">
 		<category>PSP</category>
 		<source>Lost Level Archive</source>
 		<description>Jeanne d'arc (USA) (Es) (v1.0) (Artema Translations)</description>
@@ -1915,7 +1942,7 @@
 		<ra_hash>64bddf08b10adf5daf296d973cd21b50</ra_hash>
 		<url>https://retroachievements.org/game/3509/hashes</url>
 	</machine>
-	<machine name="Retail/Jeanne D'Arc/Jeanne D'Arc (USA) (Ru) (v0.3)">
+	<machine name="Retail/Jeanne d'arc/Jeanne D'Arc (USA) (Ru) (v0.3)">
 		<category>PSP</category>
 		<source>Lost Level Archive</source>
 		<description>Jeanne D'Arc (USA) (Ru) (v0.3)</description>
@@ -1923,7 +1950,7 @@
 		<ra_hash>20f00bd84ec205077328245b2d21e7bb</ra_hash>
 		<url>https://retroachievements.org/game/3509/hashes</url>
 	</machine>
-	<machine name="Retail/Jeanne D'Arc/Jeanne d'Arc (USA)">
+	<machine name="Retail/Jeanne d'arc/Jeanne d'Arc (USA)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Jeanne d'Arc (USA)</description>
@@ -1933,7 +1960,7 @@
 	</machine>
 
 	<machine name="Retail/Jetpack Joyride + 150K Coins (USA) (v2.00) (PSN)">
-		<category>Minis</category>
+		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Jetpack Joyride + 150K Coins (USA) (v2.00) (PSN)</description>
 		<disk name="Jetpack Joyride + 150K Coins (USA) (v2.00) (PSN).chd" sha1="c31ecda1f388c317b8e55db4797f0c611a1bf3f5"/>
@@ -1994,15 +2021,6 @@
 		<url>https://retroachievements.org/game/3556/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/Kingdom Hearts - Birth by Sleep - Final Mix (Exclusive Subset - Level 1 Critical Mode)">
-		<category>PSP</category>
-		<source>Redump, RAPatches</source>
-		<description>Kingdom Hearts - Birth by Sleep - Final Mix (Exclusive Subset - Level 1 Critical Mode)</description>
-		<disk name="Kingdom Hearts - Birth by Sleep - Final Mix (Exclusive Subset - Level 1 Critical Mode).chd" sha1="19b5cc2491cdd7b8e0adce8b5a351ec894a8c7b5"/>
-		<ra_hash>83bf2fbc26d0f921a4b535d27889018b</ra_hash>
-		<url>https://retroachievements.org/game/32426/hashes</url>
-	</machine>
-
 	<machine name="Retail/Kinnikuman - Muscle Generations (Japan) (v1.02)">
 		<category>PSP</category>
 		<source>No-Intro</source>
@@ -2012,7 +2030,7 @@
 		<url>https://retroachievements.org/game/30704/hashes</url>
 	</machine>
 
-	<machine name="Retail/Kurohyou - Ryu ga Gotoku Shinshou/Kurohyou - Ryu ga Gotoku Shinshou (Japan, Asia)">
+	<machine name="Retail/Kurohyou - Ryuu ga Gotoku Shinshou/Kurohyou - Ryu ga Gotoku Shinshou (Japan, Asia)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Kurohyou - Ryu ga Gotoku Shinshou (Japan, Asia)</description>
@@ -2065,7 +2083,7 @@
 		<url>https://retroachievements.org/game/3562/hashes</url>
 	</machine>
 
-	<machine name="Retail/The Legend of Heroes - Trails in the Sky FC/Legend of Heroes, The - Trails in the Sky (USA) (PSP) (PSN)">
+	<machine name="Retail/Legend of Heroes, The - Trails in the Sky/Legend of Heroes, The - Trails in the Sky (USA) (PSP) (PSN)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Legend of Heroes, The - Trails in the Sky (USA) (PSP) (PSN)</description>
@@ -2073,7 +2091,7 @@
 		<ra_hash>cac7b4421efbe182ea1e8f70c7c70b60</ra_hash>
 		<url>https://retroachievements.org/game/10479/hashes</url>
 	</machine>
-	<machine name="Retail/The Legend of Heroes - Trails in the Sky FC/Legend of Heroes, The - Trails in the Sky (USA)">
+	<machine name="Retail/Legend of Heroes, The - Trails in the Sky/Legend of Heroes, The - Trails in the Sky (USA)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Legend of Heroes, The - Trails in the Sky (USA)</description>
@@ -2094,7 +2112,7 @@
 		<url>https://retroachievements.org/game/10481/hashes</url>
 	</machine>
 
-	<machine name="Subset/Legend of Heroes, The - Trails in the Sky (Specialty Subset - NG Nightmare)">
+	<machine name="Specialty Subset/Legend of Heroes, The - Trails in the Sky (Specialty Subset - NG Nightmare)">
 		<category>PSP</category>
 		<source>Redump, No-Intro, RAPatches</source>
 		<description>Legend of Heroes, The - Trails in the Sky (Specialty Subset - NG Nightmare)</description>
@@ -2383,7 +2401,7 @@
 		<url>https://retroachievements.org/game/3585/hashes</url>
 	</machine>
 
-	<machine name="Retail/Metal Gear Acid 2/Metal Gear Ac!d 2 (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Metal Gear Ac!d 2/Metal Gear Ac!d 2 (Europe) (En,Fr,De,Es,It)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Metal Gear Ac!d 2 (Europe) (En,Fr,De,Es,It)</description>
@@ -2391,7 +2409,7 @@
 		<ra_hash>19487d36a2540a909cb5d70721117b98</ra_hash>
 		<url>https://retroachievements.org/game/3940/hashes</url>
 	</machine>
-	<machine name="Retail/Metal Gear Acid 2/Metal Gear Ac!d 2 (USA)">
+	<machine name="Retail/Metal Gear Ac!d 2/Metal Gear Ac!d 2 (USA)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Metal Gear Ac!d 2 (USA)</description>
@@ -2515,7 +2533,7 @@
 		<url>https://retroachievements.org/game/3732/hashes</url>
 	</machine>
 
-	<machine name="Retail/Monster Hunter Portable 3rd/Monster Hunter Portable 3rd (TMO v5)">
+	<machine name="Retail/Monster Hunter Portable 3rd HD ver/Monster Hunter Portable 3rd (TMO v5)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter Portable 3rd (TMO v5)</description>
@@ -2603,7 +2621,7 @@
 		<url>https://retroachievements.org/game/22484/hashes</url>
 	</machine>
 
-	<machine name="Retail/The Legend of Nayuta - Boundless Trails/Nayuta no Kiseki (Japan) (En) (dackst) (1.08)">
+	<machine name="Retail/Nayuta no Kiseki/Nayuta no Kiseki (Japan) (En) (dackst) (1.08)">
 		<category>PSP</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Nayuta no Kiseki (Japan) (En) (dackst) (1.08)</description>
@@ -2611,7 +2629,7 @@
 		<ra_hash>91f439c3b24b6d6ef98c037c6cd74119</ra_hash>
 		<url>https://retroachievements.org/game/3999/hashes</url>
 	</machine>
-	<machine name="Retail/The Legend of Nayuta - Boundless Trails/Nayuta no Kiseki (Japan) (En) (Flame) (4.15)">
+	<machine name="Retail/Nayuta no Kiseki/Nayuta no Kiseki (Japan) (En) (Flame) (4.15)">
 		<category>PSP</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Nayuta no Kiseki (Japan) (En) (Flame) (4.15)</description>
@@ -2620,7 +2638,7 @@
 		<url>https://retroachievements.org/game/3999/hashes</url>
 	</machine>
 
-	<machine name="Subset/The Legend of Nayuta - Boundless Trails [Subset - Boss Challenges]/Nayuta no Kiseki (Japan) (En) (dackst) (1.08) (Exclusive Subset - Boss Challenges)">
+	<machine name="Exclusive Subset/Nayuta no Kiseki/Nayuta no Kiseki (Japan) (En) (dackst) (1.08) (Exclusive Subset - Boss Challenges)">
 		<category>PSP</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Nayuta no Kiseki (Japan) (En) (dackst) (1.08) (Exclusive Subset - Boss Challenges)</description>
@@ -2628,7 +2646,7 @@
 		<ra_hash>f6e123671e85305561e771a996f72262</ra_hash>
 		<url>https://retroachievements.org/game/19563/hashes</url>
 	</machine>
-	<machine name="Subset/The Legend of Nayuta - Boundless Trails [Subset - Boss Challenges]/Nayuta no Kiseki (Japan) (En) (Flame) (4.15) (Exclusive Subset - Boss Challenges)">
+	<machine name="Exclusive Subset/Nayuta no Kiseki/Nayuta no Kiseki (Japan) (En) (Flame) (4.15) (Exclusive Subset - Boss Challenges)">
 		<category>PSP</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Nayuta no Kiseki (Japan) (En) (Flame) (4.15) (Exclusive Subset - Boss Challenges)</description>
@@ -2670,7 +2688,7 @@
 		<url>https://retroachievements.org/game/18149/hashes</url>
 	</machine>
 
-	<machine name="Retail/Never7 - The End of Infinity/Never 7 - The End of Infinity (Japan) (En) (v0.3)">
+	<machine name="Retail/Never 7 - The End of Infinity/Never 7 - The End of Infinity (Japan) (En) (v0.3)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Never 7 - The End of Infinity (Japan) (En) (v0.3)</description>
@@ -2678,7 +2696,7 @@
 		<ra_hash>d670f15dfc42bcd05b73c782e5935e11</ra_hash>
 		<url>https://retroachievements.org/game/18129/hashes</url>
 	</machine>
-	<machine name="Retail/Never7 - The End of Infinity/Never7 - The End of Infinity (Japan) (v1.01)">
+	<machine name="Retail/Never 7 - The End of Infinity/Never7 - The End of Infinity (Japan) (v1.01)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Never7 - The End of Infinity (Japan) (v1.01)</description>
@@ -2830,7 +2848,7 @@
 		<url>https://retroachievements.org/game/2971/hashes</url>
 	</machine>
 
-	<machine name="Retail/Persona 2 - Eternal Punishment/Persona 2 - Batsu - Eternal Punishment (Japan) (En) (v1.0) (eiowlta,Sayucchi,DarTisD)">
+	<machine name="Retail/Persona 2 - Batsu - Eternal Punishment/Persona 2 - Batsu - Eternal Punishment (Japan) (En) (v1.0) (eiowlta,Sayucchi,DarTisD)">
 		<category>PSP</category>
 		<source>Redump, RAPatches, github</source>
 		<description>Persona 2 - Batsu - Eternal Punishment (Japan) (En) (v1.0) (eiowlta,Sayucchi,DarTisD)</description>
@@ -2838,7 +2856,7 @@
 		<ra_hash>dc90a54b3bb17c62af829ac68114e7e3</ra_hash>
 		<url>https://retroachievements.org/game/3736/hashes</url>
 	</machine>
-	<machine name="Retail/Persona 2 - Eternal Punishment/Persona 2 - Batsu - Eternal Punishment (Japan)">
+	<machine name="Retail/Persona 2 - Batsu - Eternal Punishment/Persona 2 - Batsu - Eternal Punishment (Japan)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Persona 2 - Batsu - Eternal Punishment (Japan)</description>
@@ -2899,7 +2917,7 @@
 		<url>https://retroachievements.org/game/5986/hashes</url>
 	</machine>
 
-	<machine name="Retail/Williams Pinball Classics - Pinball Hall of Fame - The Williams Collection/Pinball Hall of Fame - The Williams Collection (USA)">
+	<machine name="Retail/Pinball Hall of Fame - The Williams Collection/Pinball Hall of Fame - The Williams Collection (USA)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Pinball Hall of Fame - The Williams Collection (USA)</description>
@@ -2907,7 +2925,7 @@
 		<ra_hash>12b25012a490e9118a9c7bfc7333857d</ra_hash>
 		<url>https://retroachievements.org/game/18185/hashes</url>
 	</machine>
-	<machine name="Retail/Williams Pinball Classics - Pinball Hall of Fame - The Williams Collection/Williams Pinball Classics (Europe) (En,Fr,De,Es)">
+	<machine name="Retail/Pinball Hall of Fame - The Williams Collection/Williams Pinball Classics (Europe) (En,Fr,De,Es)">
 		<category>PSP</category>
 		<source>Redump, No-Intro</source>
 		<description>Williams Pinball Classics (Europe) (En,Fr,De,Es)</description>
@@ -2924,19 +2942,19 @@
 		<ra_hash>951ca50d673abd38ba7b61e0284aa7dc</ra_hash>
 		<url>https://retroachievements.org/game/24908/hashes</url>
 	</machine>
-	<machine name="Retail/Planetarian - Chiisa na Hoshi no Yume/Planetarian - Chiisana Hoshi no Yume (Japan) (v1.02)">
+	<machine name="Retail/Planetarian - Chiisa na Hoshi no Yume/Planetarian - Chiisa na Hoshi no Yume (Japan) (v1.02)">
 		<category>PSP</category>
-		<source>No-Intro</source>
-		<description>Planetarian - Chiisana Hoshi no Yume (Japan) (v1.02)</description>
-		<disk name="Planetarian - Chiisana Hoshi no Yume (Japan) (v1.02).chd" sha1="129813c0c5618c0ea08f7d154e4d1f916177d9e6"/>
+		<source>Redump</source>
+		<description>Planetarian - Chiisa na Hoshi no Yume (Japan) (v1.02)</description>
+		<disk name="Planetarian - Chiisa na Hoshi no Yume (Japan) (v1.02).chd" sha1="129813c0c5618c0ea08f7d154e4d1f916177d9e6"/>
 		<ra_hash>a962a5b8552fcf15ce8912c2b96c2992</ra_hash>
 		<url>https://retroachievements.org/game/24908/hashes</url>
 	</machine>
-	<machine name="Retail/Planetarian - Chiisa na Hoshi no Yume/Planetarian - Chiisana Hoshi no Yume (Japan) (v2.00) (Touhoku-Chihou Taiheiyou-Oki Jishin Hisaichi Charity Ban)">
+	<machine name="Retail/Planetarian - Chiisa na Hoshi no Yume/Planetarian - Chiisa na Hoshi no Yume (Japan) (v2.00)">
 		<category>PSP</category>
-		<source>No-Intro</source>
-		<description>Planetarian - Chiisana Hoshi no Yume (Japan) (v2.00) (Touhoku-Chihou Taiheiyou-Oki Jishin Hisaichi Charity Ban)</description>
-		<disk name="Planetarian - Chiisana Hoshi no Yume (Japan) (v2.00) (Touhoku-Chihou Taiheiyou-Oki Jishin Hisaichi Charity Ban).chd" sha1="d0c80ca8601644740d33b597e51e97f2401ee4fb"/>
+		<source>Redump</source>
+		<description>Planetarian - Chiisa na Hoshi no Yume (Japan) (v2.00)</description>
+		<disk name="Planetarian - Chiisa na Hoshi no Yume (Japan) (v2.00).chd" sha1="d0c80ca8601644740d33b597e51e97f2401ee4fb"/>
 		<ra_hash>501e884a2accaf29b471cbc042e713b3</ra_hash>
 		<url>https://retroachievements.org/game/24908/hashes</url>
 	</machine>
@@ -3097,7 +3115,7 @@
 		<url>https://retroachievements.org/game/3737/hashes</url>
 	</machine>
 
-	<machine name="Subset/Shin Megami Tensei - Persona 2 - Innocent Sin (USA) (Exclusive Subset - Theater DLC)">
+	<machine name="Exclusive Subset/Shin Megami Tensei - Persona 2 - Innocent Sin (USA) (Exclusive Subset - Theater DLC)">
 		<category>PSP</category>
 		<source>Redump, RAPatches, gamebanana</source>
 		<description>Shin Megami Tensei - Persona 2 - Innocent Sin (USA) (Exclusive Subset - Theater DLC)</description>
@@ -3131,7 +3149,7 @@
 		<url>https://retroachievements.org/game/3164/hashes</url>
 	</machine>
 
-	<machine name="Retail/Shin Seiki Evangelion - Girlfriend of Steel 2nd Portable/Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable- (Japan) (En) (v1.01) (Mugi)">
+	<machine name="Retail/Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable/Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable- (Japan) (En) (v1.01) (Mugi)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable- (Japan) (En) (v1.01) (Mugi)</description>
@@ -3139,7 +3157,7 @@
 		<ra_hash>32ed8cc0274f1bff3960a67cfce4841f</ra_hash>
 		<url>https://retroachievements.org/game/6415/hashes</url>
 	</machine>
-	<machine name="Retail/Shin Seiki Evangelion - Girlfriend of Steel 2nd Portable/Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable- (Japan) (En) (v1.02) (Mugi)">
+	<machine name="Retail/Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable/Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable- (Japan) (En) (v1.02) (Mugi)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Shinseiki Evangelion - Koutetsu no Girlfriend 2nd -portable- (Japan) (En) (v1.02) (Mugi)</description>
@@ -3416,7 +3434,7 @@
 		<url>https://retroachievements.org/game/31694/hashes</url>
 	</machine>
 
-	<machine name="Retail/Super Dangan-Ronpa 2 - Sayonara Zetsubou Gakuen/Super Danganronpa 2 - Sayonara Zetsubou Gakuen (Japan) (En) (v0.5a) (The Porting Dude)">
+	<machine name="Retail/Super Danganronpa 2 - Sayonara Zetsubou Gakuen/Super Danganronpa 2 - Sayonara Zetsubou Gakuen (Japan) (En) (v0.5a) (The Porting Dude)">
 		<category>PSP</category>
 		<source>Lost Level Archive</source>
 		<description>Super Danganronpa 2 - Sayonara Zetsubou Gakuen (Japan) (En) (v0.5a) (The Porting Dude)</description>
@@ -3424,7 +3442,7 @@
 		<ra_hash>e6032bad99947ccf3eca97daf42984ca</ra_hash>
 		<url>https://retroachievements.org/game/18072/hashes</url>
 	</machine>
-	<machine name="Retail/Super Dangan-Ronpa 2 - Sayonara Zetsubou Gakuen/Super Danganronpa 2 - Sayonara Zetsubou Gakuen (Japan) (Ru) (v4f2) (Horagema.exe)">
+	<machine name="Retail/Super Danganronpa 2 - Sayonara Zetsubou Gakuen/Super Danganronpa 2 - Sayonara Zetsubou Gakuen (Japan) (Ru) (v4f2) (Horagema.exe)">
 		<category>PSP</category>
 		<source>Redump, Lost Level Archive</source>
 		<description>Super Danganronpa 2 - Sayonara Zetsubou Gakuen (Japan) (Ru) (v4f2) (Horagema.exe)</description>
@@ -3491,6 +3509,15 @@
 		<disk name="Tactics Ogre - Let Us Cling Together (USA).chd" sha1="e39d18aeb3ac91b32da495dcd3f3b06e6b7fb1cd"/>
 		<ra_hash>6dfae7ac8b3b0adefbecdb84a30b28ac</ra_hash>
 		<url>https://retroachievements.org/game/3726/hashes</url>
+	</machine>
+
+	<machine name="Retail/Taiko no Tatsujin Portable DX (Japan, Korea)">
+		<category>PSP</category>
+		<source>Redump</source>
+		<description>Taiko no Tatsujin Portable DX (Japan, Korea)</description>
+		<disk name="Taiko no Tatsujin Portable DX (Japan, Korea).chd" sha1="4ee4697adf6c6932ffa9332630d65c235bef7963"/>
+		<ra_hash>b626992a355972cc783bb9fc24998daf</ra_hash>
+		<url>https://retroachievements.org/game/19377/hashes</url>
 	</machine>
 
 	<machine name="Retail/Tekken - Dark Resurrection (USA) (En,Fr,De,Es,It)">
@@ -3591,7 +3618,7 @@
 		<url>https://retroachievements.org/game/3199/hashes</url>
 	</machine>
 
-	<machine name="Retail/Toradora P!/Tora Dora Portable! (Japan)">
+	<machine name="Retail/ToraDora Portable!/Tora Dora Portable! (Japan)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Tora Dora Portable! (Japan)</description>
@@ -3599,7 +3626,7 @@
 		<ra_hash>c684c8450fc81d88a45becf892afd55a</ra_hash>
 		<url>https://retroachievements.org/game/18433/hashes</url>
 	</machine>
-	<machine name="Retail/Toradora P!/ToraDora Portable! (Japan) (En) (v1.10) (verdelish, Chronoes, xyz)">
+	<machine name="Retail/Tora Dora Portable!/ToraDora Portable! (Japan) (En) (v1.10) (verdelish, Chronoes, xyz)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>ToraDora Portable! (Japan) (En) (v1.10) (verdelish, Chronoes, xyz)</description>
@@ -3607,7 +3634,7 @@
 		<ra_hash>c7afd56e33e2eb24024f36915e5ffdd6</ra_hash>
 		<url>https://retroachievements.org/game/18433/hashes</url>
 	</machine>
-	<machine name="Retail/Toradora P!/ToraDora Portable! (Japan) (Pt) (v1.1) (Unknown)">
+	<machine name="Retail/Tora Dora Portable!/ToraDora Portable! (Japan) (Pt) (v1.1) (Unknown)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>ToraDora Portable! (Japan) (Pt) (v1.1) (Unknown)</description>
@@ -3641,6 +3668,57 @@
 		<disk name="Ultimate Ghosts'n Goblins (Europe) (En,Fr,De,Es,It).chd" sha1="daedeb7e5de38e66007e08ce93763283f672bf00"/>
 		<ra_hash>9f38b15a3ea4e8a2b97be6df908ca33d</ra_hash>
 		<url>https://retroachievements.org/game/3587/hashes</url>
+	</machine>
+
+	<machine name="Retail/Umineko no Naku Koro ni Portable 1/Umineko no Naku Koro ni Portable 1 (Japan) (En) (v1.0) (Kotcrab,SnowyAria)">
+		<category>PSP</category>
+		<source>Redump, RAPatches</source>
+		<description>Umineko no Naku Koro ni Portable 1 (Japan) (En) (v1.0) (Kotcrab,SnowyAria)</description>
+		<disk name="Umineko no Naku Koro ni Portable 1 (Japan) (En) (v1.0) (Kotcrab,SnowyAria).chd" sha1="b13ad22ea9b660f39687723313ced5cda07d6576"/>
+		<ra_hash>f4348c163a85d3ec4153ed2c6247e5c3</ra_hash>
+		<url>https://retroachievements.org/game/41219/hashes</url>
+	</machine>
+	<machine name="Retail/Umineko no Naku Koro ni Portable 1/Umineko no Naku Koro ni Portable 1 (Japan) (En) (v2.0) (Kotcrab,SnowyAria)">
+		<category>PSP</category>
+		<source>Redump, RAPatches</source>
+		<description>Umineko no Naku Koro ni Portable 1 (Japan) (En) (v2.0) (Kotcrab,SnowyAria)</description>
+		<disk name="Umineko no Naku Koro ni Portable 1 (Japan) (En) (v2.0) (Kotcrab,SnowyAria).chd" sha1="3339d2c9d45f6bbc24a3e6e8969219792259dbb6"/>
+		<ra_hash>87131883413cc64dfa5ffcda64d2e966</ra_hash>
+		<url>https://retroachievements.org/game/41219/hashes</url>
+	</machine>
+	<machine name="Retail/Umineko no Naku Koro ni Portable 1/Umineko no Naku Koro ni Portable 1 (Japan)">
+		<category>PSP</category>
+		<source>No-Intro</source>
+		<description>Umineko no Naku Koro ni Portable 1 (Japan)</description>
+		<disk name="Umineko no Naku Koro ni Portable 1 (Japan).chd" sha1="41bafcd2acb99a3f04a4a20e0f8cc3a095516037"/>
+		<ra_hash>f0f0e207bff457f81fa950f443e32e9b</ra_hash>
+		<url>https://retroachievements.org/game/41219/hashes</url>
+	</machine>
+
+	<machine name="Retail/Umineko no Nakukoro ni Portable 2/Umineko no Naku Koro ni Portable 2 (Japan) (v1.01)">
+		<category>PSP</category>
+		<source>No-Intro</source>
+		<description>Umineko no Naku Koro ni Portable 2 (Japan) (v1.01)</description>
+		<disk name="Umineko no Naku Koro ni Portable 2 (Japan) (v1.01).chd" sha1="6709fd8bf1befbefd1e2e2e03dabb2c68b5499fb"/>
+		<ra_hash>ad8c2b183a75b442b617ae40761dad55</ra_hash>
+		<url>https://retroachievements.org/game/41220/hashes</url>
+	</machine>
+	<machine name="Retail/Umineko no Naku Koro ni Portable 2/Umineko no Nakukoro ni Portable 2 (Japan) (En) (v2.0) (Kotcrab,SnowyAria)">
+		<category>PSP</category>
+		<source>Redump, RAPatches</source>
+		<description>Umineko no Nakukoro ni Portable 2 (Japan) (En) (v2.0) (Kotcrab,SnowyAria)</description>
+		<disk name="Umineko no Nakukoro ni Portable 2 (Japan) (En) (v2.0) (Kotcrab,SnowyAria).chd" sha1="1a35212769be97609a1aa73a3fd00f86b53a3116"/>
+		<ra_hash>b943db642a22e505759faa29edda6e2e</ra_hash>
+		<url>https://retroachievements.org/game/41220/hashes</url>
+	</machine>
+
+	<machine name="Retail/UNO (Europe) (minis) (PSN)">
+		<category>Minis</category>
+		<source>No-Intro</source>
+		<description>UNO (Europe) (minis) (PSN)</description>
+		<disk name="UNO (Europe) (minis) (PSN).chd" sha1="b87d120cedc7d2fa270c0d9efc8922970eae210e"/>
+		<ra_hash>3f3fafaed89acc20e34adcf53abc6664</ra_hash>
+		<url>https://retroachievements.org/game/17998/hashes</url>
 	</machine>
 
 	<machine name="Retail/Valkyria Chronicles 2/Valkyria Chronicles 2 (USA) (Undub)">
@@ -3782,7 +3860,7 @@
 		<url>https://retroachievements.org/game/3944/hashes</url>
 	</machine>
 
-	<machine name="Retail/Wipeout Pure/WipEout Pure (USA) (En,Fr,Es) (v2.00) (60fps)">
+	<machine name="Retail/WipEout Pure/WipEout Pure (USA) (En,Fr,Es) (v2.00) (60fps)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>WipEout Pure (USA) (En,Fr,Es) (v2.00) (60fps)</description>
@@ -3790,7 +3868,7 @@
 		<ra_hash>5a9e1505d514a43b8480aecbae810806</ra_hash>
 		<url>https://retroachievements.org/game/3224/hashes</url>
 	</machine>
-	<machine name="Retail/Wipeout Pure/WipEout Pure (USA) (En,Fr,Es) (v2.00)">
+	<machine name="Retail/WipEout Pure/WipEout Pure (USA) (En,Fr,Es) (v2.00)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>WipEout Pure (USA) (En,Fr,Es) (v2.00)</description>
@@ -3888,7 +3966,7 @@
 		<url>https://retroachievements.org/game/6710/hashes</url>
 	</machine>
 
-	<machine name="Retail/Yu-Gi-Oh! ARC-V Tag Force Special/Yu-Gi-Oh! ARC-V - Tag Force Special (Japan) (PSN) (En) (v2.1) (FLS Gaming Projects)">
+	<machine name="Retail/Yu-Gi-Oh! ARC-V - Tag Force Special/Yu-Gi-Oh! ARC-V - Tag Force Special (Japan) (PSN) (En) (v2.1) (FLS Gaming Projects)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Yu-Gi-Oh! ARC-V - Tag Force Special (Japan) (PSN) (En) (v2.1) (FLS Gaming Projects)</description>
@@ -3896,7 +3974,7 @@
 		<ra_hash>08d52097ea17186ff1a13b962ecbb72e</ra_hash>
 		<url>https://retroachievements.org/game/6427/hashes</url>
 	</machine>
-	<machine name="Retail/Yu-Gi-Oh! ARC-V Tag Force Special/Yu-Gi-Oh! ARC-V - Tag Force Special (Japan) (PSN)">
+	<machine name="Retail/Yu-Gi-Oh! ARC-V - Tag Force Special/Yu-Gi-Oh! ARC-V - Tag Force Special (Japan) (PSN)">
 		<category>PSP</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! ARC-V - Tag Force Special (Japan) (PSN)</description>
@@ -3905,7 +3983,7 @@
 		<url>https://retroachievements.org/game/6427/hashes</url>
 	</machine>
 
-	<machine name="Retail/Yu-Gi-Oh! GX Tag Force/Yu-Gi-Oh! GX - Tag Force (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Yu-Gi-Oh! GX - Tag Force/Yu-Gi-Oh! GX - Tag Force (Europe) (En,Fr,De,Es,It)">
 		<category>PSP</category>
 		<source>Redump</source>
 		<description>Yu-Gi-Oh! GX - Tag Force (Europe) (En,Fr,De,Es,It)</description>
@@ -3913,13 +3991,30 @@
 		<ra_hash>e9c6248ba6ca2a062f88e627c03acd86</ra_hash>
 		<url>https://retroachievements.org/game/7532/hashes</url>
 	</machine>
-	<machine name="Retail/Yu-Gi-Oh! GX Tag Force/Yu-Gi-Oh! GX - Tag Force (Europe) (Japanese Voices)">
+	<machine name="Retail/Yu-Gi-Oh! GX - Tag Force/Yu-Gi-Oh! GX - Tag Force (Europe) (Japanese Voices)">
 		<category>PSP</category>
 		<source>Redump, RAPatches</source>
 		<description>Yu-Gi-Oh! GX - Tag Force (Europe) (Japanese Voices)</description>
 		<disk name="Yu-Gi-Oh! GX - Tag Force (Europe) (Japanese Voices).chd" sha1="16938194e64db153bd25b5da9495b4c3eabfd75f"/>
 		<ra_hash>ec5072268036906c60a9accc7d5ad626</ra_hash>
 		<url>https://retroachievements.org/game/7532/hashes</url>
+	</machine>
+
+	<machine name="Retail/Yu-Gi-Oh! GX - Tag Force 3/Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It) (Japanese Voice Restoration) (matheus abreu)">
+		<category>PSP</category>
+		<source>Redump, RAPatches</source>
+		<description>Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It) (Japanese Voice Restoration) (matheus abreu)</description>
+		<disk name="Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It) (Japanese Voice Restoration) (matheus abreu).chd" sha1="7676f1e1119aab6d9c8b7e3ffe9ccd205ee150eb"/>
+		<ra_hash>e8d25ff18656b8152cab32a071d40ce6</ra_hash>
+		<url>https://retroachievements.org/game/6748/hashes</url>
+	</machine>
+	<machine name="Retail/Yu-Gi-Oh! GX - Tag Force 3/Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It)">
+		<category>PSP</category>
+		<source>Redump</source>
+		<description>Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It)</description>
+		<disk name="Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It).chd" sha1="b27d70684ac2852dc0eb876676464b07bbb9e4d7"/>
+		<ra_hash>be17c311c125c722134a83e5458c1773</ra_hash>
+		<url>https://retroachievements.org/game/6748/hashes</url>
 	</machine>
 
 	<machine name="Retail/Zendoku (Europe) (En,Fr,De,Es,It)">

@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Amstrad CPC</name>
 		<description>Amstrad CPC</description>
-		<version>20261017</version>
-		<date>17 October 2026</date>
+		<version>20261213</version>
+		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/37-amstrad-cpc/games</url>
-		<titlecount>128</titlecount>
-		<hashcount>138</hashcount>
+		<titlecount>131</titlecount>
+		<hashcount>141</hashcount>
 	</header>
 
 	<game name="3D Grand Prix (1985) (Amsoft)">
@@ -267,6 +267,25 @@
 		<rom name="Bubble Bobble 2 (1988) (Saturn-Soft) (Hack) (cr).dsk" size="194816" crc="DC214555" md5="f6c4f54d9dbdc957ca7f24b69d8cf7c4" sha1="d390ab65c7d50dbf74fe4f9111662174627d5292"/>
 		<ra_hash>f6c4f54d9dbdc957ca7f24b69d8cf7c4</ra_hash>
 		<url>https://retroachievements.org/game/18818/hashes</url>
+	</game>
+
+	<game name="Camelot Warriors (1986) (Dinamic Software) (es) (cr)" cloneof="Camelot Warriors (1987) (Dinamic Software)">
+		<category>Retail</category>
+		<source>CleanCPC</source>
+		<description>Camelot Warriors (1986) (Dinamic Software) (es) (cr)</description>
+		<release name="Camelot Warriors (1986) (Dinamic Software) (es) (cr)" region="Spain"/>
+		<rom name="Camelot Warriors (1986) (Dinamic Software) (es) (cr).dsk" size="204544" crc="2669032B" md5="c74b904abf42e1359815633f090e5237" sha1="d2b5135e922375c504616d0a4d7dd03ac9e5f9c7"/>
+		<ra_hash>c74b904abf42e1359815633f090e5237</ra_hash>
+		<url>https://retroachievements.org/game/35045/hashes</url>
+	</game>
+	<game name="Camelot Warriors (1987) (Dinamic Software)">
+		<category>Retail</category>
+		<source>CleanCPC</source>
+		<description>Camelot Warriors (1987) (Dinamic Software)</description>
+		<release name="Camelot Warriors (1987) (Dinamic Software)" region="World"/>
+		<rom name="Camelot Warriors (1987) (Dinamic Software).dsk" size="218368" crc="4F3022BC" md5="36471213bff0b3411267d62bfb2e3ded" sha1="172f5d4ec39a945ab22f48ec92fc8a94b76d8d50"/>
+		<ra_hash>36471213bff0b3411267d62bfb2e3ded</ra_hash>
+		<url>https://retroachievements.org/game/35045/hashes</url>
 	</game>
 
 	<game name="Cauldron (1985) (Palace Software)">
@@ -1085,20 +1104,21 @@
 		<url>https://retroachievements.org/game/7296/hashes</url>
 	</game>
 
+	<game name="Subtera Puzlo (2013) (Egotrip) (En)" cloneof="Subtera Puzlo (2013) (Egotrip, Redbox)">
+		<category>Homebrew</category>
+		<source>Lost Level Archive</source>
+		<description>Subtera Puzlo (2013) (Egotrip) (En)</description>
+		<release name="Subtera Puzlo (2013) (Egotrip) (En)" region="English"/>
+		<rom name="Subtera Puzlo (2013) (Egotrip) (En).dsk" size="194816" crc="0FDB63D8" md5="a1023b21440ef142d359ba5e42e221db" sha1="8737ce1bf6e0dd57551a788d61e79a4379a21ea2"/>
+		<ra_hash>a1023b21440ef142d359ba5e42e221db</ra_hash>
+		<url>https://retroachievements.org/game/10809/hashes</url>
+	</game>
 	<game name="Subtera Puzlo (2013) (Egotrip, Redbox)">
 		<category>Homebrew</category>
 		<source>CleanCPC</source>
 		<description>Subtera Puzlo (2013) (Egotrip, Redbox)</description>
 		<release name="Subtera Puzlo (2013) (Egotrip, Redbox)" region="World"/>
-		<rom name="Subtera Puzlo (2013) (Egotrip, Redbox).dsk" size="194816" crc="0FDB63D8" md5="a1023b21440ef142d359ba5e42e221db" sha1="8737ce1bf6e0dd57551a788d61e79a4379a21ea2"/>
-		<ra_hash>a1023b21440ef142d359ba5e42e221db</ra_hash>
-		<url>https://retroachievements.org/game/10809/hashes</url>
-	</game>
-	<game name="Subtera Puzlo (2013) (Egotrip, Redbox) (Alt)" cloneof="Subtera Puzlo (2013) (Egotrip, Redbox)">
-		<category>Homebrew</category>
-		<source>CleanCPC</source>
-		<description>Subtera Puzlo (2013) (Egotrip, Redbox) (Alt)</description>
-		<rom name="Subtera Puzlo (2013) (Egotrip, Redbox) (Alt).dsk" size="194816" crc="C1754E9E" md5="e7f6fe00394ceeb3e72b9f6df1a39195" sha1="b34d8bda57e4d0cb559b79c1d0569aa746838f19"/>
+		<rom name="Subtera Puzlo (2013) (Egotrip, Redbox).dsk" size="194816" crc="C1754E9E" md5="e7f6fe00394ceeb3e72b9f6df1a39195" sha1="b34d8bda57e4d0cb559b79c1d0569aa746838f19"/>
 		<ra_hash>e7f6fe00394ceeb3e72b9f6df1a39195</ra_hash>
 		<url>https://retroachievements.org/game/10809/hashes</url>
 	</game>
@@ -1174,11 +1194,19 @@
 		<url>https://retroachievements.org/game/19857/hashes</url>
 	</game>
 
-	<game name="Thrust (1986) (Firebird) (v7-86) (cr)">
+	<game name="Thrust (1986) (Firebird Software)">
+		<category>Retail</category>
+		<source>TOSEC</source>
+		<description>Thrust (1986) (Firebird Software)</description>
+		<release name="Thrust (1986) (Firebird Software)" region="World"/>
+		<rom name="Thrust (1986) (Firebird Software).dsk" size="194816" crc="D344A86D" md5="8e77a401d7e7c85b344f270463841039" sha1="c6d113bd78b6180833f248a3220e4b94f76d7c9b"/>
+		<ra_hash>8e77a401d7e7c85b344f270463841039</ra_hash>
+		<url>https://retroachievements.org/game/37380/hashes</url>
+	</game>
+	<game name="Thrust (1986) (Firebird) (v7-86) (cr)" cloneof="Thrust (1986) (Firebird Software)">
 		<category>Retail</category>
 		<source>CleanCPC</source>
 		<description>Thrust (1986) (Firebird) (v7-86) (cr)</description>
-		<release name="Thrust (1986) (Firebird) (v7-86) (cr)" region="World"/>
 		<rom name="Thrust (1986) (Firebird) (v7-86) (cr).dsk" size="204544" crc="B77647E6" md5="ab532c894cc3f1c8d4f53ecbdc0b0dbb" sha1="6dc66381bb95a7397343a88edaf27aaba84995cf"/>
 		<ra_hash>ab532c894cc3f1c8d4f53ecbdc0b0dbb</ra_hash>
 		<url>https://retroachievements.org/game/37380/hashes</url>
