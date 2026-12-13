@@ -137,7 +137,7 @@
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil)</description>
-		<disk name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil).iso" sha1="3dcff9490cb9742a85c19bdb0a91e31e23bc0e89"/>
+		<disk name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil).chd" sha1="3dcff9490cb9742a85c19bdb0a91e31e23bc0e89"/>
 		<ra_hash>ba6fde711330ec4be8f2e071c16b4b79</ra_hash>
 		<url>https://retroachievements.org/game/38130/hashes</url>
 	</machine>
@@ -1599,7 +1599,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech)</description>
-		<disk name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech).iso" sha1="650f79c444217ce02d6df69ac9338cabafc98dea"/>
+		<disk name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech).chd" sha1="650f79c444217ce02d6df69ac9338cabafc98dea"/>
 		<ra_hash>b175aaa69685050775f09c510a83c05d</ra_hash>
 		<url>https://retroachievements.org/game/1304/hashes</url>
 	</machine>
@@ -1849,7 +1849,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus)</description>
-		<disk name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus).iso" sha1="8154ec234bd24b8ee31ff0a972ad5d7203d15a2e"/>
+		<disk name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus).chd" sha1="8154ec234bd24b8ee31ff0a972ad5d7203d15a2e"/>
 		<ra_hash>899559e002b683988ed412bfac4488e7</ra_hash>
 		<url>https://retroachievements.org/game/20503/hashes</url>
 	</machine>
@@ -5412,7 +5412,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)</description>
-		<disk name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki).iso" sha1="7556ff2e972d14dc67097e16ec72db4fe50c34e4"/>
+		<disk name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki).chd" sha1="7556ff2e972d14dc67097e16ec72db4fe50c34e4"/>
 		<ra_hash>302be53406eb148556f392033f8b5ea0</ra_hash>
 		<url>https://retroachievements.org/game/19341/hashes</url>
 	</machine>
@@ -7042,7 +7042,7 @@
 		<category></category>
 		<source>Redump</source>
 		<description>Pac-Man World 2 (USA) (v1.00)</description>
-		<disk name="Pac-Man World 2 (USA) (v1.00).iso" sha1="70f66810a3b32e1aeb6f567db6f5aa6b8a9e4911"/>
+		<disk name="Pac-Man World 2 (USA) (v1.00).chd" sha1="70f66810a3b32e1aeb6f567db6f5aa6b8a9e4911"/>
 		<ra_hash>8ffd544a22cc814fd340cae387d18eb1</ra_hash>
 		<url>https://retroachievements.org/game/19097/hashes</url>
 	</machine>
@@ -7051,7 +7051,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus)</description>
-		<disk name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus).iso" sha1="ce707e9389ee07c5797016f9d6761df3489ffe31"/>
+		<disk name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus).chd" sha1="ce707e9389ee07c5797016f9d6761df3489ffe31"/>
 		<ra_hash>9b5097430c36b2a2da8d51bdf4d72ca7</ra_hash>
 		<url>https://retroachievements.org/game/19890/hashes</url>
 	</machine>
@@ -10092,7 +10092,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats)</description>
-		<disk name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats).iso" sha1="3caa5a64104a5d6f09598343e76fbfcb2a38949b"/>
+		<disk name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats).chd" sha1="3caa5a64104a5d6f09598343e76fbfcb2a38949b"/>
 		<ra_hash>feb843b86e4c80e7527c9fbe45e9c803</ra_hash>
 		<url>https://retroachievements.org/game/25644/hashes</url>
 	</machine>
@@ -10119,7 +10119,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats)</description>
-		<disk name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats).iso" sha1="0e884503607bc9e95448d65d1e4a02deabaaeff7"/>
+		<disk name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats).chd" sha1="0e884503607bc9e95448d65d1e4a02deabaaeff7"/>
 		<ra_hash>155709c03073b3c65419a5c2be28f0bb</ra_hash>
 		<url>https://retroachievements.org/game/21437/hashes</url>
 	</machine>

@@ -9,8 +9,8 @@
 		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/5-game-boy-advance/games</url>
-		<titlecount>1260</titlecount>
-		<hashcount>1260</hashcount>
+		<titlecount>1262</titlecount>
+		<hashcount>1262</hashcount>
 	</header>
 
 	<game name="Retail/007 - NightFire (USA, Europe) (En,Fr,De)">
@@ -411,6 +411,23 @@
 		<rom name="Azumanga Daiou Advance (Japan).gba" size="8388608" crc="216704F6" md5="34a82a7281e62fdf2051b95dc0df0488" sha1="95b266e8ecdae1938cd180f597e5f21cb86d8b96"/>
 		<ra_hash>34a82a7281e62fdf2051b95dc0df0488</ra_hash>
 		<url>https://retroachievements.org/game/6653/hashes</url>
+	</game>
+
+	<game name="Retail/Babar to the Rescue/Babar to the Rescue (Europe) (En,Fr,De,Da)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Babar to the Rescue (Europe) (En,Fr,De,Da)</description>
+		<rom name="Babar to the Rescue (Europe) (En,Fr,De,Da).gba" size="4194304" crc="AB7D6C17" md5="7f92ca61a904f2902fa44b622ce2601a" sha1="06d6265df757731b5ad59b8e6e5b9701e703e54b"/>
+		<ra_hash>7f92ca61a904f2902fa44b622ce2601a</ra_hash>
+		<url>https://retroachievements.org/game/9509/hashes</url>
+	</game>
+	<game name="Retail/Babar to the Rescue/Babar to the Rescue (USA) (En,Fr,Es)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Babar to the Rescue (USA) (En,Fr,Es)</description>
+		<rom name="Babar to the Rescue (USA) (En,Fr,Es).gba" size="4194304" crc="D4073E33" md5="91ba6a4571e20dd9c7604d685d134607" sha1="80be43f995dc6e3c1b0003872ce4cb681fe35a4a"/>
+		<ra_hash>91ba6a4571e20dd9c7604d685d134607</ra_hash>
+		<url>https://retroachievements.org/game/9509/hashes</url>
 	</game>
 
 	<game name="Retail/Backyard Hockey (USA)">

@@ -7,8 +7,8 @@
 		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/18-nintendo-ds/games</url>
-		<titlecount>882</titlecount>
-		<hashcount>882</hashcount>
+		<titlecount>886</titlecount>
+		<hashcount>886</hashcount>
 	</header>
 
 	<game name="10 (World) (v1.1 - Bugfix) (Aftermarket) (Unl)">
@@ -3166,6 +3166,18 @@
 		<url>https://retroachievements.org/game/18565/hashes</url>
 	</game>
 
+	<game name="Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)" cloneof="Golden Sun - Dark Dawn (USA, Australia) (En,Es)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<rom name="Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It).nds" size="268435456" crc="C92C3E10" md5="376a27f7080542a99fa7ae314c6c67b0" sha1="0b60543279fcd04c437ee22906e10887475a48ea"/>
+		<ra_hash>11621d40b030368743325b0cf6e56096</ra_hash>
+		<url>https://retroachievements.org/game/11788/hashes</url>
+	</game>
 	<game name="Golden Sun - Dark Dawn (USA, Australia) (En,Es)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -8788,6 +8800,38 @@
 		<rom name="Spider-Man - Shattered Dimensions (Europe) (Touch Mini-Game Removal QoL) (v1.0.2) (MarkDarkness).nds" size="67108864" crc="5394E1B2" md5="67175050496f85afce80a7d849e61deb" sha1="1fd41e90cbd2379016f6a32a01809f9e4cbf4899"/>
 		<ra_hash>c2ecf344fb55bfe939babf0339825ff5</ra_hash>
 		<url>https://retroachievements.org/game/1409/hashes</url>
+	</game>
+
+	<game name="Spider-Man - Web of Shadows (Europe) (En,Fr,De)" cloneof="Spider-Man - Web of Shadows (USA) (En,Fr)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Spider-Man - Web of Shadows (Europe) (En,Fr,De)</description>
+		<release name="Spider-Man - Web of Shadows (Europe) (En,Fr,De)" region="Europe"/>
+		<release name="Spider-Man - Web of Shadows (Europe) (En,Fr,De)" region="Germany"/>
+		<rom name="Spider-Man - Web of Shadows (Europe) (En,Fr,De).nds" size="67108864" crc="168F7A5F" md5="1a59168aa046dd6061fb3c891f22bbcc" sha1="d3607a75d5b49ffb731e060a6fe14a2d84cd30a3"/>
+		<ra_hash>04d42edb4ee6bf6353c46e603aef2118</ra_hash>
+		<url>https://retroachievements.org/game/1334/hashes</url>
+	</game>
+	<game name="Spider-Man - Web of Shadows (Europe) (Es,It)" cloneof="Spider-Man - Web of Shadows (USA) (En,Fr)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Spider-Man - Web of Shadows (Europe) (Es,It)</description>
+		<release name="Spider-Man - Web of Shadows (Europe) (Es,It)" region="Italy"/>
+		<release name="Spider-Man - Web of Shadows (Europe) (Es,It)" region="Spain"/>
+		<rom name="Spider-Man - Web of Shadows (Europe) (Es,It).nds" size="67108864" crc="F0C7C3E3" md5="4335d5133270b8d949ba0a0fd0d726c7" sha1="c024ce8adc276dfdaed48bf3396c152853fa6b34"/>
+		<ra_hash>201632255b763351846aa0a277e1b467</ra_hash>
+		<url>https://retroachievements.org/game/1334/hashes</url>
+	</game>
+	<game name="Spider-Man - Web of Shadows (USA) (En,Fr)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Spider-Man - Web of Shadows (USA) (En,Fr)</description>
+		<release name="Spider-Man - Web of Shadows (USA) (En,Fr)" region="USA"/>
+		<release name="Spider-Man - Web of Shadows (USA) (En,Fr)" region="France"/>
+		<release name="Spider-Man - Web of Shadows (USA) (En,Fr)" region="English"/>
+		<rom name="Spider-Man - Web of Shadows (USA) (En,Fr).nds" size="67108864" crc="10DF2F17" md5="fc992453974e595561f28fe8035cbfa7" sha1="9de6a88e95d7be4aae7e7953a9980a92d17c36c3"/>
+		<ra_hash>6e2cd89c5a40e4eb6e981ed2cda847e0</ra_hash>
+		<url>https://retroachievements.org/game/1334/hashes</url>
 	</game>
 
 	<game name="SpongeBob and Friends - Battle for Volcano Island (Europe) (En,Fr,De,Es,It,Nl)">

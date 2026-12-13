@@ -183,7 +183,7 @@
 		<source>Lost Level Archive</source>
 		<description>Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho)</description>
 		<release name="Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho)" region="USA"/>
-		<rom name="Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho).iso" size="4800937984" crc="64868021" md5="19cf9a56eac0cac78887e46595981bc7" sha1="e16ebb467411e14a72e1042e39cfe9cd72115a68"/>
+		<rom name="Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho).rvz" size="3469686096" crc="2DD96AD5" md5="7a26971d7a5a5583bc3f064e4d20a089" sha1="0fa5ca805c5518736cdcfe1d2fc91443e270995b"/>
 		<ra_hash>ae6be1d14a7c3852ea736906ca89d7ce</ra_hash>
 		<url>https://retroachievements.org/game/34569/hashes</url>
 	</game>

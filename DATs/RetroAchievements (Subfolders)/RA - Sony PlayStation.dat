@@ -9,8 +9,8 @@
 		<date>13 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/12-playstation/games</url>
-		<titlecount>929</titlecount>
-		<hashcount>1469</hashcount>
+		<titlecount>931</titlecount>
+		<hashcount>1472</hashcount>
 	</header>
 
 	<machine name="Retail/Iru! (Japan) (En) (v1.0) (SnowyAria)">
@@ -819,6 +819,23 @@
 		<disk name="Big Ol' Bass 2 (USA).chd" sha1="1d5fc9547f34ad65ccc84ad2422d810d8c96bae2"/>
 		<ra_hash>8cffdb6d2f7612355e9a0dd01234eaaa</ra_hash>
 		<url>https://retroachievements.org/game/17170/hashes</url>
+	</machine>
+
+	<machine name="Retail/Big Strike Bowling/Big Strike Bowling (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Big Strike Bowling (USA)</description>
+		<disk name="Big Strike Bowling (USA).chd" sha1="1790ad2b8dd55a1c63f7aa19b58baa109aeff5b0"/>
+		<ra_hash>c51e30a3167821b89b00113a5cf1327a</ra_hash>
+		<url>https://retroachievements.org/game/29667/hashes</url>
+	</machine>
+	<machine name="Retail/Big Strike Bowling/Big Strike Bowling (Europe) (En,De,It)">
+		<category></category>
+		<source>Redump</source>
+		<description>Big Strike Bowling (Europe) (En,De,It)</description>
+		<disk name="Big Strike Bowling (Europe) (En,De,It).chd" sha1="40d01cacdaf28e4a33e2841cbf46e0acc8c92427"/>
+		<ra_hash>0fa59d70c6abe0a35e8367d17705721b</ra_hash>
+		<url>https://retroachievements.org/game/29667/hashes</url>
 	</machine>
 
 	<machine name="Retail/Bishi Bashi Special (Europe)">
@@ -10422,6 +10439,15 @@
 		<disk name="WipEout 3 - Special Edition (Europe) (En,Fr,De,Es,It).chd" sha1="49372aab3ff076c6b50b25f3527c20240a1d664c"/>
 		<ra_hash>d4142fdde2ad46ddf74029bad9f818be</ra_hash>
 		<url>https://retroachievements.org/game/13912/hashes</url>
+	</machine>
+
+	<machine name="Retail/Wizardry - New Age of Llylgamyn (Japan) (En,Ja)">
+		<category></category>
+		<source>Redump</source>
+		<description>Wizardry - New Age of Llylgamyn (Japan) (En,Ja)</description>
+		<disk name="Wizardry - New Age of Llylgamyn (Japan) (En,Ja).chd" sha1="fba8c91257370a70b4f1360235f6ee6d414e3579"/>
+		<ra_hash>e0c3e3f516b588ec1836af7c3c03cdcf</ra_hash>
+		<url>https://retroachievements.org/game/25707/hashes</url>
 	</machine>
 
 	<machine name="Retail/Wonder Trek (Japan)">
