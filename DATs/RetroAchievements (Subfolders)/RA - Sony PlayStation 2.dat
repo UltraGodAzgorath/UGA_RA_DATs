@@ -5,12 +5,12 @@
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
-		<titlecount>973</titlecount>
-		<hashcount>1266</hashcount>
+		<titlecount>976</titlecount>
+		<hashcount>1269</hashcount>
 	</header>
 
 	<machine name="Retail/007 - Agent Under Fire/007 - Agent Under Fire (USA)">
@@ -72,7 +72,7 @@
 		<url>https://retroachievements.org/game/20847/hashes</url>
 	</machine>
 
-	<machine name="Retail/007 - Nightfire/007 - Nightfire (USA)">
+	<machine name="Retail/007 - NightFire/007 - Nightfire (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>007 - Nightfire (USA)</description>
@@ -80,7 +80,7 @@
 		<ra_hash>0133bcb97770f8b15b76b80ada7f279a</ra_hash>
 		<url>https://retroachievements.org/game/19208/hashes</url>
 	</machine>
-	<machine name="Retail/007 - Nightfire/007 - Nightfire (USA) (60fps Driving) (v1.0) (Souzooka)">
+	<machine name="Retail/007 - NightFire/007 - Nightfire (USA) (60fps Driving) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>007 - Nightfire (USA) (60fps Driving) (v1.0) (Souzooka)</description>
@@ -177,7 +177,7 @@
 		<ra_hash>09232e8bfe8f628237deb8f377bd33f3</ra_hash>
 		<url>https://retroachievements.org/game/3129/hashes</url>
 	</machine>
-	<machine name="Retail/Ace Combat - Squadron Leader/Ace Combat 5 - The Unsung War (Japan)">
+	<machine name="Retail/Ace Combat 5 - The Unsung War/Ace Combat 5 - The Unsung War (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Ace Combat 5 - The Unsung War (Japan)</description>
@@ -185,7 +185,7 @@
 		<ra_hash>0764a8a77c0e61b53bca42b946cbde24</ra_hash>
 		<url>https://retroachievements.org/game/3129/hashes</url>
 	</machine>
-	<machine name="Retail/Ace Combat - Squadron Leader/Ace Combat 5 - The Unsung War (USA) (En,Ja)">
+	<machine name="Retail/Ace Combat 5 - The Unsung War/Ace Combat 5 - The Unsung War (USA) (En,Ja)">
 		<category></category>
 		<source>Redump</source>
 		<description>Ace Combat 5 - The Unsung War (USA) (En,Ja)</description>
@@ -202,7 +202,7 @@
 		<ra_hash>1eb9bc56870ede1c33cee731a5d22e23</ra_hash>
 		<url>https://retroachievements.org/game/20921/hashes</url>
 	</machine>
-	<machine name="Retail/Ace Combat - The Belkan War/Ace Combat Zero - The Belkan War (USA)">
+	<machine name="Retail/Ace Combat Zero - The Belkan War/Ace Combat Zero - The Belkan War (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Ace Combat Zero - The Belkan War (USA)</description>
@@ -542,7 +542,7 @@
 		<url>https://retroachievements.org/game/22599/hashes</url>
 	</machine>
 
-	<machine name="Retail/Asterix aux Jeux Olympiques/Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl)">
+	<machine name="Retail/Astérix at the Olympic Games/Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl)">
 		<category></category>
 		<source>Redump</source>
 		<description>Asterix at the Olympic Games (Europe) (En,De,Es,It,Nl)</description>
@@ -550,7 +550,7 @@
 		<ra_hash>635a2a6d3ae4e926ec7f3980497d9442</ra_hash>
 		<url>https://retroachievements.org/game/22598/hashes</url>
 	</machine>
-	<machine name="Retail/Asterix at the Olympic Games/Asterix aux Jeux Olympiques (France) (En,Fr,De,Es,It,Nl)">
+	<machine name="Retail/Astérix at the Olympic Games/Asterix aux Jeux Olympiques (France) (En,Fr,De,Es,It,Nl)">
 		<category></category>
 		<source>Redump</source>
 		<description>Asterix aux Jeux Olympiques (France) (En,Fr,De,Es,It,Nl)</description>
@@ -566,6 +566,15 @@
 		<disk name="Atelier Iris - Eternal Mana (USA).chd" sha1="11a01f38e843157fab03a47d4f9ff10f7e205491"/>
 		<ra_hash>59d098c343ad54735d33779bd49e13e8</ra_hash>
 		<url>https://retroachievements.org/game/19227/hashes</url>
+	</machine>
+
+	<machine name="Retail/Atelier Iris 2 - The Azoth of Destiny (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Atelier Iris 2 - The Azoth of Destiny (USA)</description>
+		<disk name="Atelier Iris 2 - The Azoth of Destiny (USA).chd" sha1="000"/>
+		<ra_hash>5e53ff21f390693b02b85f6248bfaa78</ra_hash>
+		<url>https://retroachievements.org/game/19228/hashes</url>
 	</machine>
 
 	<machine name="Retail/ATV Offroad Fury (USA) (v3.01)">
@@ -613,7 +622,7 @@
 		<url>https://retroachievements.org/game/25226/hashes</url>
 	</machine>
 
-	<machine name="Retail/Bard's Tale, The/Bard's Tale, The (Europe) (En,Fr,De,Es)">
+	<machine name="Retail/The Bard's Tale/Bard's Tale, The (Europe) (En,Fr,De,Es)">
 		<category></category>
 		<source>Redump</source>
 		<description>Bard's Tale, The (Europe) (En,Fr,De,Es)</description>
@@ -621,7 +630,7 @@
 		<ra_hash>9109aab5ed9f840e614a0d31bda2600d</ra_hash>
 		<url>https://retroachievements.org/game/25842/hashes</url>
 	</machine>
-	<machine name="Retail/Bard's Tale, The/Bard's Tale, The (USA)">
+	<machine name="Retail/The Bard's Tale/Bard's Tale, The (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Bard's Tale, The (USA)</description>
@@ -752,7 +761,7 @@
 		<url>https://retroachievements.org/game/23940/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/BioHazard Outbreak/BioHazard Outbreak (Exclusive Subset - Online Multiplayer)">
+	<machine name="Exclusive Subset/Resident Evil Outbreak [Subset - Online Multiplayer]/BioHazard Outbreak (Exclusive Subset - Online Multiplayer)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>BioHazard Outbreak (Exclusive Subset - Online Multiplayer)</description>
@@ -760,7 +769,7 @@
 		<ra_hash>db2bda4ac4fb139ce2b46c9fbbdaab3a</ra_hash>
 		<url>https://retroachievements.org/game/29739/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/BioHazard Outbreak/BioHazard Outbreak (SLPM-65428) (En) (v2.1) (REfan988 &amp; Silent Hell) (32088394) (Exclusive Subset - Online Multiplayer)">
+	<machine name="Exclusive Subset/Resident Evil Outbreak [Subset - Online Multiplayer]/BioHazard Outbreak (SLPM-65428) (En) (v2.1) (REfan988 &amp; Silent Hell) (32088394) (Exclusive Subset - Online Multiplayer)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>BioHazard Outbreak (SLPM-65428) (En) (v2.1) (REfan988 &amp; Silent Hell) (32088394) (Exclusive Subset - Online Multiplayer)</description>
@@ -769,7 +778,7 @@
 		<url>https://retroachievements.org/game/29739/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/BioHazard Outbreak - File #2/BioHazard Outbreak - File #2 (Exclusive Subset - Online Multiplayer)">
+	<machine name="Exclusive Subset/Resident Evil Outbreak - File #2 [Subset - Online Multiplayer]/BioHazard Outbreak - File #2 (Exclusive Subset - Online Multiplayer)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>BioHazard Outbreak - File #2 (Exclusive Subset - Online Multiplayer)</description>
@@ -777,7 +786,7 @@
 		<ra_hash>5faa8c7b62bff020d5c7ca752d0a8f37</ra_hash>
 		<url>https://retroachievements.org/game/29740/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/BioHazard Outbreak - File #2/BioHazard Outbreak - File #2 (SLPM-65692) (En) (v2.1) (REfan988 &amp; Silent Hell) (70C1FE97) (Exclusive Subset - Online Multiplayer)">
+	<machine name="Exclusive Subset/Resident Evil Outbreak - File #2 [Subset - Online Multiplayer]/BioHazard Outbreak - File #2 (SLPM-65692) (En) (v2.1) (REfan988 &amp; Silent Hell) (70C1FE97) (Exclusive Subset - Online Multiplayer)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>BioHazard Outbreak - File #2 (SLPM-65692) (En) (v2.1) (REfan988 &amp; Silent Hell) (70C1FE97) (Exclusive Subset - Online Multiplayer)</description>
@@ -1239,7 +1248,7 @@
 		<url>https://retroachievements.org/game/21859/hashes</url>
 	</machine>
 
-	<machine name="Retail/Gadget Racers/Choro Q HG (Japan)">
+	<machine name="Retail/Choro Q HG/Choro Q HG (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Choro Q HG (Japan)</description>
@@ -1272,7 +1281,7 @@
 		<url>https://retroachievements.org/game/21361/hashes</url>
 	</machine>
 
-	<machine name="Retail/Gadget Racers/Choro Q HG 3 (Japan)">
+	<machine name="Retail/Choro Q HG3/Choro Q HG 3 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Choro Q HG 3 (Japan)</description>
@@ -1280,7 +1289,7 @@
 		<ra_hash>11f060b977efe0e22711e7931b8ad2e0</ra_hash>
 		<url>https://retroachievements.org/game/21538/hashes</url>
 	</machine>
-	<machine name="Retail/Choro Q HG 3/Gadget Racers (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Choro Q HG3/Gadget Racers (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Gadget Racers (Europe) (En,Fr,De,Es,It)</description>
@@ -1288,7 +1297,7 @@
 		<ra_hash>edad5ad7f038139c7cef7d19806d133c</ra_hash>
 		<url>https://retroachievements.org/game/21538/hashes</url>
 	</machine>
-	<machine name="Retail/Choro Q HG 3/Gadget Racers (Europe) (En,Fr,De,Es,It) (NTSC Mode + Progressive) (v0.1) (Souzooka)">
+	<machine name="Retail/Choro Q HG3/Gadget Racers (Europe) (En,Fr,De,Es,It) (NTSC Mode + Progressive) (v0.1) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Gadget Racers (Europe) (En,Fr,De,Es,It) (NTSC Mode + Progressive) (v0.1) (Souzooka)</description>
@@ -1402,7 +1411,7 @@
 		<ra_hash>f35ca8e49334cff6f25e49fd9f0a74ce</ra_hash>
 		<url>https://retroachievements.org/game/19043/hashes</url>
 	</machine>
-	<machine name="Retail/Crash Bandicoot - Mawangui Buhwal/Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (v2.01)">
+	<machine name="Retail/Crash Bandicoot - The Wrath of Cortex/Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (v2.01)">
 		<category></category>
 		<source>Redump</source>
 		<description>Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (v2.01)</description>
@@ -1410,7 +1419,7 @@
 		<ra_hash>fda4c92d6f04ad4edbca6cb64dff0616</ra_hash>
 		<url>https://retroachievements.org/game/19043/hashes</url>
 	</machine>
-	<machine name="Retail/Crash Bandicoot - Mawangui Buhwal/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)">
+	<machine name="Retail/Crash Bandicoot - The Wrath of Cortex/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)">
 		<category></category>
 		<source>Redump</source>
 		<description>Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)</description>
@@ -1418,7 +1427,7 @@
 		<ra_hash>ff2d62ec4ab483861eebfa52ccce3b39</ra_hash>
 		<url>https://retroachievements.org/game/19043/hashes</url>
 	</machine>
-	<machine name="Retail/Crash Bandicoot - Mawangui Buhwal/Crash Bandicoot 4 - Sakuretsu! Majin Power (Japan)">
+	<machine name="Retail/Crash Bandicoot - The Wrath of Cortex/Crash Bandicoot 4 - Sakuretsu! Majin Power (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Crash Bandicoot 4 - Sakuretsu! Majin Power (Japan)</description>
@@ -1880,7 +1889,7 @@
 		<ra_hash>c25aeaa6ab6c9dee32a2549d49619bfa</ra_hash>
 		<url>https://retroachievements.org/game/21436/hashes</url>
 	</machine>
-	<machine name="Retail/Digimon Battle Chronicle/Digimon Battle Chronicle (Korea)">
+	<machine name="Retail/Digimon Rumble Arena 2/Digimon Battle Chronicle (Korea)">
 		<category></category>
 		<source>Redump</source>
 		<description>Digimon Battle Chronicle (Korea)</description>
@@ -1888,7 +1897,7 @@
 		<ra_hash>7bd46fb71cf33539e020f607c870f2a2</ra_hash>
 		<url>https://retroachievements.org/game/21436/hashes</url>
 	</machine>
-	<machine name="Retail/Digimon Battle Chronicle/Digimon Rumble Arena 2 (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Digimon Rumble Arena 2/Digimon Rumble Arena 2 (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Digimon Rumble Arena 2 (Europe) (En,Fr,De,Es,It)</description>
@@ -1896,7 +1905,7 @@
 		<ra_hash>d80b03fcf2ab80f82023a6627d1df773</ra_hash>
 		<url>https://retroachievements.org/game/21436/hashes</url>
 	</machine>
-	<machine name="Retail/Digimon Battle Chronicle/Digimon Rumble Arena 2 (USA)">
+	<machine name="Retail/Digimon Rumble Arena 2/Digimon Rumble Arena 2 (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Digimon Rumble Arena 2 (USA)</description>
@@ -2035,7 +2044,7 @@
 		<url>https://retroachievements.org/game/27375/hashes</url>
 	</machine>
 
-	<machine name="Retail/Disney's Chicken Little/Disney's Chicken Little (USA)">
+	<machine name="Retail/Chicken Little/Disney's Chicken Little (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Chicken Little (USA)</description>
@@ -2043,7 +2052,7 @@
 		<ra_hash>427823675d0bcb65bd2f3d1e9e55cd25</ra_hash>
 		<url>https://retroachievements.org/game/20527/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Chicken Little/Disney's Chicken Little (USA) (60fps) (v1.0) (Souzooka)">
+	<machine name="Retail/Chicken Little/Disney's Chicken Little (USA) (60fps) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Disney's Chicken Little (USA) (60fps) (v1.0) (Souzooka)</description>
@@ -2061,7 +2070,7 @@
 		<url>https://retroachievements.org/game/20063/hashes</url>
 	</machine>
 
-	<machine name="Retail/Disney's PK - Out of the Shadows/Disney's Donald Duck PK (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/PK - Out of the Shadows/Disney's Donald Duck PK (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Donald Duck PK (Europe) (En,Fr,De,Es,It)</description>
@@ -2069,7 +2078,7 @@
 		<ra_hash>186415f7721aff0ebef19421b8038665</ra_hash>
 		<url>https://retroachievements.org/game/20750/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Donald Duck PK/Disney's PK - Out of the Shadows (USA) (En,Fr,De,It)">
+	<machine name="Retail/PK - Out of the Shadows/Disney's PK - Out of the Shadows (USA) (En,Fr,De,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's PK - Out of the Shadows (USA) (En,Fr,De,It)</description>
@@ -2096,7 +2105,7 @@
 		<url>https://retroachievements.org/game/21884/hashes</url>
 	</machine>
 
-	<machine name="Retail/Disney's Stitch - Experiment 626/Disney's Lilo and Stitch - Stitch no Daibouken (Japan)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Lilo and Stitch - Stitch no Daibouken (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Lilo and Stitch - Stitch no Daibouken (Japan)</description>
@@ -2104,7 +2113,7 @@
 		<ra_hash>1edbe6aeaf1ee209eb1691e77cc819de</ra_hash>
 		<url>https://retroachievements.org/game/25042/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Lilo and Stitch - Stitch no Daibouken/Disney's Stitch - Experiment 626 (Europe) (En,Sv)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Stitch - Experiment 626 (Europe) (En,Sv)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Stitch - Experiment 626 (Europe) (En,Sv)</description>
@@ -2112,7 +2121,7 @@
 		<ra_hash>1b58e1988ae37edad4bf360eb6d89b65</ra_hash>
 		<url>https://retroachievements.org/game/25042/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Lilo and Stitch - Stitch no Daibouken/Disney's Stitch - Experiment 626 (Europe) (Es,Pt)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Stitch - Experiment 626 (Europe) (Es,Pt)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Stitch - Experiment 626 (Europe) (Es,Pt)</description>
@@ -2120,7 +2129,7 @@
 		<ra_hash>86cf46fb474cb200eb79d018cede99e4</ra_hash>
 		<url>https://retroachievements.org/game/25042/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Lilo and Stitch - Stitch no Daibouken/Disney's Stitch - Experiment 626 (Europe) (Fr,De)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Stitch - Experiment 626 (Europe) (Fr,De)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Stitch - Experiment 626 (Europe) (Fr,De)</description>
@@ -2128,7 +2137,7 @@
 		<ra_hash>43ead76d710c9ec352c81db12a6c650f</ra_hash>
 		<url>https://retroachievements.org/game/25042/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Lilo and Stitch - Stitch no Daibouken/Disney's Stitch - Experiment 626 (Europe) (It,Nl)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Stitch - Experiment 626 (Europe) (It,Nl)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Stitch - Experiment 626 (Europe) (It,Nl)</description>
@@ -2136,7 +2145,7 @@
 		<ra_hash>3902a6a828c306e8004287a26af1f1b8</ra_hash>
 		<url>https://retroachievements.org/game/25042/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Lilo and Stitch - Stitch no Daibouken/Disney's Stitch - Experiment 626 (Korea)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Stitch - Experiment 626 (Korea)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Stitch - Experiment 626 (Korea)</description>
@@ -2144,7 +2153,7 @@
 		<ra_hash>be32e99addd023aeb6c65be71b1b6ee3</ra_hash>
 		<url>https://retroachievements.org/game/25042/hashes</url>
 	</machine>
-	<machine name="Retail/Disney's Lilo and Stitch - Stitch no Daibouken/Disney's Stitch - Experiment 626 (USA)">
+	<machine name="Retail/Stitch - Experiment 626/Disney's Stitch - Experiment 626 (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney's Stitch - Experiment 626 (USA)</description>
@@ -2225,7 +2234,7 @@
 		<url>https://retroachievements.org/game/21521/hashes</url>
 	</machine>
 
-	<machine name="Retail/Pixar Monsters, Inc. - Scare Island/Disney-Pixar Monsters, Inc. - Scare Island (Europe)">
+	<machine name="Retail/Monsters, Inc. Scare Island/Disney-Pixar Monsters, Inc. - Scare Island (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar Monsters, Inc. - Scare Island (Europe)</description>
@@ -2233,7 +2242,7 @@
 		<ra_hash>f5836e9aa72bd731894b9fd9e8dd513f</ra_hash>
 		<url>https://retroachievements.org/game/21688/hashes</url>
 	</machine>
-	<machine name="Retail/Disney-Pixar Monsters, Inc. - Scare Island/Pixar Monsters, Inc. - Scare Island (Europe) (Widescreen) (v1.0) (Souzooka)">
+	<machine name="Retail/Monsters, Inc. Scare Island/Pixar Monsters, Inc. - Scare Island (Europe) (Widescreen) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Pixar Monsters, Inc. - Scare Island (Europe) (Widescreen) (v1.0) (Souzooka)</description>
@@ -2251,7 +2260,7 @@
 		<url>https://retroachievements.org/game/19033/hashes</url>
 	</machine>
 
-	<machine name="Retail/Disney-Pixar The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (Europe) (En,Es,It)">
+	<machine name="Retail/The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (Europe) (En,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar The Incredibles - Rise of the Underminer (Europe) (En,Es,It)</description>
@@ -2259,7 +2268,7 @@
 		<ra_hash>09121ba889fb680fae2d63bd1d5495af</ra_hash>
 		<url>https://retroachievements.org/game/21706/hashes</url>
 	</machine>
-	<machine name="Retail/Disney-Pixar The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (Europe) (En,Fr,De)">
+	<machine name="Retail/The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (Europe) (En,Fr,De)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar The Incredibles - Rise of the Underminer (Europe) (En,Fr,De)</description>
@@ -2267,7 +2276,7 @@
 		<ra_hash>d98d90e68fe7d1a5b69a565f04c0a938</ra_hash>
 		<url>https://retroachievements.org/game/21706/hashes</url>
 	</machine>
-	<machine name="Retail/Disney-Pixar The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (Russia)">
+	<machine name="Retail/The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (Russia)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar The Incredibles - Rise of the Underminer (Russia)</description>
@@ -2275,7 +2284,7 @@
 		<ra_hash>97cd92ae3f03ef7d479b46c6eb5c1749</ra_hash>
 		<url>https://retroachievements.org/game/21706/hashes</url>
 	</machine>
-	<machine name="Retail/Disney-Pixar The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (USA)">
+	<machine name="Retail/The Incredibles - Rise of the Underminer/Disney-Pixar The Incredibles - Rise of the Underminer (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar The Incredibles - Rise of the Underminer (USA)</description>
@@ -2283,7 +2292,7 @@
 		<ra_hash>d8399f5c80b0e1f6754391073c4777cf</ra_hash>
 		<url>https://retroachievements.org/game/21706/hashes</url>
 	</machine>
-	<machine name="Retail/Disney-Pixar The Incredibles - Rise of the Underminer/Mr. Incredible - Kyouteki Underminer Toujou (Japan)">
+	<machine name="Retail/The Incredibles - Rise of the Underminer/Mr. Incredible - Kyouteki Underminer Toujou (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Mr. Incredible - Kyouteki Underminer Toujou (Japan)</description>
@@ -2292,7 +2301,7 @@
 		<url>https://retroachievements.org/game/21706/hashes</url>
 	</machine>
 
-	<machine name="Retail/Disney-Pixar Toy Story 3/Disney-Pixar Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl)">
+	<machine name="Retail/Toy Story 3/Disney-Pixar Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -2300,7 +2309,7 @@
 		<ra_hash>7de39db7e7e498b7361ca7926fa2b37a</ra_hash>
 		<url>https://retroachievements.org/game/20855/hashes</url>
 	</machine>
-	<machine name="Retail/Disney-Pixar Toy Story 3/Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)">
+	<machine name="Retail/Toy Story 3/Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)">
 		<category></category>
 		<source>Redump</source>
 		<description>Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)</description>
@@ -2657,7 +2666,7 @@
 		<url>https://retroachievements.org/game/19288/hashes</url>
 	</machine>
 
-	<machine name="Retail/DreamWorks Madagascar - Escape 2 Africa/DreamWorks Madagascar - Escape 2 Africa (Europe) (En,Fr,De,Es,It,Nl)">
+	<machine name="Retail/Madagascar - Escape 2 Africa/DreamWorks Madagascar - Escape 2 Africa (Europe) (En,Fr,De,Es,It,Nl)">
 		<category></category>
 		<source>Redump</source>
 		<description>DreamWorks Madagascar - Escape 2 Africa (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -2665,7 +2674,7 @@
 		<ra_hash>95e5a55292437d38e348679e9f4438a7</ra_hash>
 		<url>https://retroachievements.org/game/19289/hashes</url>
 	</machine>
-	<machine name="Retail/DreamWorks Madagascar - Escape 2 Africa/DreamWorks Madagascar - Escape 2 Africa (Russia)">
+	<machine name="Retail/Madagascar - Escape 2 Africa/DreamWorks Madagascar - Escape 2 Africa (Russia)">
 		<category></category>
 		<source>Redump</source>
 		<description>DreamWorks Madagascar - Escape 2 Africa (Russia)</description>
@@ -2673,7 +2682,7 @@
 		<ra_hash>5278ae6827030bdbe30e4e8ef062e66c</ra_hash>
 		<url>https://retroachievements.org/game/19289/hashes</url>
 	</machine>
-	<machine name="Retail/DreamWorks Madagascar - Escape 2 Africa/DreamWorks Madagascar - Escape 2 Africa (USA)">
+	<machine name="Retail/Madagascar - Escape 2 Africa/DreamWorks Madagascar - Escape 2 Africa (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>DreamWorks Madagascar - Escape 2 Africa (USA)</description>
@@ -2718,7 +2727,7 @@
 		<url>https://retroachievements.org/game/21561/hashes</url>
 	</machine>
 
-	<machine name="Retail/Drive to Survive/Drive to Survive (USA)">
+	<machine name="Retail/Mashed - Fully Loaded/Drive to Survive (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Drive to Survive (USA)</description>
@@ -2726,7 +2735,7 @@
 		<ra_hash>d7eed39f8c9e9f8241d3d0b538ab3dab</ra_hash>
 		<url>https://retroachievements.org/game/20090/hashes</url>
 	</machine>
-	<machine name="Retail/Drive to Survive/Mashed - Fully Loaded (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Mashed - Fully Loaded/Mashed - Fully Loaded (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Mashed - Fully Loaded (Europe) (En,Fr,De,Es,It)</description>
@@ -2804,7 +2813,7 @@
 		<url>https://retroachievements.org/game/20783/hashes</url>
 	</machine>
 
-	<machine name="Retail/Dynasty Warriors 4/Dynasty Warriors 4 (USA)">
+	<machine name="Retail/Dynasty Warriors 4 - Xtreme Legends/Dynasty Warriors 4 (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Dynasty Warriors 4 (USA)</description>
@@ -2812,7 +2821,7 @@
 		<ra_hash>e5e4c7c019fc906052e158f96f8d18cc</ra_hash>
 		<url>https://retroachievements.org/game/20784/hashes</url>
 	</machine>
-	<machine name="Retail/Dynasty Warriors 4/Dynasty Warriors 4 (USA) (Undub) (v1.0) (General Plastro, swosho)">
+	<machine name="Retail/Dynasty Warriors 4 - Xtreme Legends/Dynasty Warriors 4 (USA) (Undub) (v1.0) (General Plastro, swosho)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Dynasty Warriors 4 (USA) (Undub) (v1.0) (General Plastro, swosho)</description>
@@ -2820,7 +2829,7 @@
 		<ra_hash>51fed0488e9dddaf611feedaaf997c3d</ra_hash>
 		<url>https://retroachievements.org/game/20784/hashes</url>
 	</machine>
-	<machine name="Retail/Dynasty Warriors 4/Dynasty Warriors 4 - Xtreme Legends (USA)">
+	<machine name="Retail/Dynasty Warriors 4 - Xtreme Legends/Dynasty Warriors 4 - Xtreme Legends (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Dynasty Warriors 4 - Xtreme Legends (USA)</description>
@@ -2828,7 +2837,7 @@
 		<ra_hash>6b96a839508a9149da85c3aacd729d73</ra_hash>
 		<url>https://retroachievements.org/game/20784/hashes</url>
 	</machine>
-	<machine name="Retail/Dynasty Warriors 4/Dynasty Warriors 4 - Xtreme Legends (USA) (Load Original Skip) (Raichi)">
+	<machine name="Retail/Dynasty Warriors 4 - Xtreme Legends/Dynasty Warriors 4 - Xtreme Legends (USA) (Load Original Skip) (Raichi)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Dynasty Warriors 4 - Xtreme Legends (USA) (Load Original Skip) (Raichi)</description>
@@ -2836,7 +2845,7 @@
 		<ra_hash>e409af0fc3869c23bd34c6bc9b8603c3</ra_hash>
 		<url>https://retroachievements.org/game/20784/hashes</url>
 	</machine>
-	<machine name="Retail/Dynasty Warriors 4/Dynasty Warriors 4 - Xtreme Legends (USA) (Undub) (v1.0) (General Plastro, swosho)">
+	<machine name="Retail/Dynasty Warriors 4 - Xtreme Legends/Dynasty Warriors 4 - Xtreme Legends (USA) (Undub) (v1.0) (General Plastro, swosho)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Dynasty Warriors 4 - Xtreme Legends (USA) (Undub) (v1.0) (General Plastro, swosho)</description>
@@ -2844,7 +2853,7 @@
 		<ra_hash>698ce6c466bdee71ffe6c2c040e24427</ra_hash>
 		<url>https://retroachievements.org/game/20784/hashes</url>
 	</machine>
-	<machine name="Retail/Dynasty Warriors 4/Dynasty Warriors 4 - Xtreme Legends (USA) (Undub) (v1.0) (General Plastro, swosho) (Load Original Skip) (Raichi)">
+	<machine name="Retail/Dynasty Warriors 4 - Xtreme Legends/Dynasty Warriors 4 - Xtreme Legends (USA) (Undub) (v1.0) (General Plastro, swosho) (Load Original Skip) (Raichi)">
 		<category></category>
 		<source>Lost Level Archive, RAPatches</source>
 		<description>Dynasty Warriors 4 - Xtreme Legends (USA) (Undub) (v1.0) (General Plastro, swosho) (Load Original Skip) (Raichi)</description>
@@ -2853,7 +2862,7 @@
 		<url>https://retroachievements.org/game/20784/hashes</url>
 	</machine>
 
-	<machine name="Retail/Dynasty Warriors 5/Dynasty Warriors 5 (USA)">
+	<machine name="Retail/Dynasty Warriors 5 - Xtreme Legends/Dynasty Warriors 5 (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Dynasty Warriors 5 (USA)</description>
@@ -2861,7 +2870,7 @@
 		<ra_hash>217f15a71c15318b15f22368d9c1a251</ra_hash>
 		<url>https://retroachievements.org/game/20787/hashes</url>
 	</machine>
-	<machine name="Retail/Dynasty Warriors 5/Dynasty Warriors 5 - Xtreme Legends (USA)">
+	<machine name="Retail/Dynasty Warriors 5 - Xtreme Legends/Dynasty Warriors 5 - Xtreme Legends (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Dynasty Warriors 5 - Xtreme Legends (USA)</description>
@@ -2897,7 +2906,7 @@
 		<url>https://retroachievements.org/game/21695/hashes</url>
 	</machine>
 
-	<machine name="Retail/Echo Night - Beyond/Echo Night - Beyond (USA)">
+	<machine name="Retail/Echo Night Beyond/Echo Night - Beyond (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Echo Night - Beyond (USA)</description>
@@ -2905,7 +2914,7 @@
 		<ra_hash>bf17ca0722cae016ae2f37490e6c1443</ra_hash>
 		<url>https://retroachievements.org/game/19194/hashes</url>
 	</machine>
-	<machine name="Retail/Echo Night - Beyond/Echo Night - Beyond (USA) (Es) (v1.0.1) (Tio Victor)">
+	<machine name="Retail/Echo Night Beyond/Echo Night - Beyond (USA) (Es) (v1.0.1) (Tio Victor)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Echo Night - Beyond (USA) (Es) (v1.0.1) (Tio Victor)</description>
@@ -3209,7 +3218,7 @@
 		<url>https://retroachievements.org/game/2726/hashes</url>
 	</machine>
 
-	<machine name="Retail/Fate-stay night - Realta Nua/Fate-stay night - Realta Nua (Japan)">
+	<machine name="Retail/Fate - stay night - Réalta Nua/Fate-stay night - Realta Nua (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Fate-stay night - Realta Nua (Japan)</description>
@@ -3217,7 +3226,7 @@
 		<ra_hash>b90ff5672b86acb7ce8f281c29c82aac</ra_hash>
 		<url>https://retroachievements.org/game/25384/hashes</url>
 	</machine>
-	<machine name="Retail/Fate-stay night - Realta Nua/Fate-stay night - Realta Nua (Japan) (En) (v1.0) (Beast's Lair)">
+	<machine name="Retail/Fate - stay night - Réalta Nua/Fate-stay night - Realta Nua (Japan) (En) (v1.0) (Beast's Lair)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Fate-stay night - Realta Nua (Japan) (En) (v1.0) (Beast's Lair)</description>
@@ -3881,7 +3890,7 @@
 		<ra_hash>afde813b3c828acb49dccaaf46ef8358</ra_hash>
 		<url>https://retroachievements.org/game/26058/hashes</url>
 	</machine>
-	<machine name="Retail/Gran Turismo - Concept 2002 Tokyo-Geneva/Gran Turismo Concept - 2002 Tokyo-Geneva (Europe) (En,Fr,De,Es,It,Pt)">
+	<machine name="Retail/Gran Turismo Concept - 2002 Tokyo-Geneva/Gran Turismo Concept - 2002 Tokyo-Geneva (Europe) (En,Fr,De,Es,It,Pt)">
 		<category></category>
 		<source>Redump</source>
 		<description>Gran Turismo Concept - 2002 Tokyo-Geneva (Europe) (En,Fr,De,Es,It,Pt)</description>
@@ -3907,7 +3916,7 @@
 		<ra_hash>9158cb82999d6045b59f23f83cfe63e1</ra_hash>
 		<url>https://retroachievements.org/game/2830/hashes</url>
 	</machine>
-	<machine name="Retail/Gran Turismo 3 - A-spec/Gran Turismo 3 - A-Spec (Japan, Asia)">
+	<machine name="Retail/Gran Turismo 3 - A-Spec/Gran Turismo 3 - A-Spec (Japan, Asia)">
 		<category></category>
 		<source>Redump</source>
 		<description>Gran Turismo 3 - A-Spec (Japan, Asia)</description>
@@ -3915,7 +3924,7 @@
 		<ra_hash>e6cc513c75a85af58802bd2eb40833aa</ra_hash>
 		<url>https://retroachievements.org/game/2830/hashes</url>
 	</machine>
-	<machine name="Retail/Gran Turismo 3 - A-spec/Gran Turismo 3 - A-Spec (USA) (v1.00)">
+	<machine name="Retail/Gran Turismo 3 - A-Spec/Gran Turismo 3 - A-Spec (USA) (v1.00)">
 		<category></category>
 		<source>Redump</source>
 		<description>Gran Turismo 3 - A-Spec (USA) (v1.00)</description>
@@ -3923,7 +3932,7 @@
 		<ra_hash>13da89de8380b93a7f92ff27a7f37e4e</ra_hash>
 		<url>https://retroachievements.org/game/2830/hashes</url>
 	</machine>
-	<machine name="Retail/Gran Turismo 3 - A-spec/Gran Turismo 3 - A-Spec (USA) (v1.10)">
+	<machine name="Retail/Gran Turismo 3 - A-Spec/Gran Turismo 3 - A-Spec (USA) (v1.10)">
 		<category></category>
 		<source>Redump</source>
 		<description>Gran Turismo 3 - A-Spec (USA) (v1.10)</description>
@@ -4160,7 +4169,7 @@
 		<url>https://retroachievements.org/game/20619/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/Guitar Hero II/Guitar Hero II (Alt) (Exclusive Subset - Expert Full Combos)">
+	<machine name="Exclusive Subset/Guitar Hero II [Subset - Expert Full Combos]/Guitar Hero II (Alt) (Exclusive Subset - Expert Full Combos)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Guitar Hero II (Alt) (Exclusive Subset - Expert Full Combos)</description>
@@ -4168,7 +4177,7 @@
 		<ra_hash>38fc17670c3b4ac98f41b17e60f5f102</ra_hash>
 		<url>https://retroachievements.org/game/25607/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/Guitar Hero II/Guitar Hero II (Exclusive Subset - Expert Full Combos)">
+	<machine name="Exclusive Subset/Guitar Hero II [Subset - Expert Full Combos]/Guitar Hero II (Exclusive Subset - Expert Full Combos)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Guitar Hero II (Exclusive Subset - Expert Full Combos)</description>
@@ -4239,7 +4248,7 @@
 		<ra_hash>bdfb3b1773216c76329c11595f633c38</ra_hash>
 		<url>https://retroachievements.org/game/19022/hashes</url>
 	</machine>
-	<machine name="Retail/Gun Survivor 4 - Biohazard - Heroes Never Die/Resident Evil - Dead Aim (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Resident Evil - Dead Aim/Resident Evil - Dead Aim (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Resident Evil - Dead Aim (Europe) (En,Fr,De,Es,It)</description>
@@ -4247,7 +4256,7 @@
 		<ra_hash>9f77acca76564e8703172fddadaea7d9</ra_hash>
 		<url>https://retroachievements.org/game/19022/hashes</url>
 	</machine>
-	<machine name="Retail/Gun Survivor 4 - Biohazard - Heroes Never Die/Resident Evil - Dead Aim (USA)">
+	<machine name="Retail/Resident Evil - Dead Aim/Resident Evil - Dead Aim (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Resident Evil - Dead Aim (USA)</description>
@@ -4433,7 +4442,7 @@
 		<ra_hash>6ba06f8ba5210a49b4a86fc7721ca87b</ra_hash>
 		<url>https://retroachievements.org/game/21736/hashes</url>
 	</machine>
-	<machine name="Retail/Harry Potter and the Philosopher's Stone/Harry Potter and the Philosopher's Stone (Europe) (En,Pl,Cs)">
+	<machine name="Retail/Harry Potter and the Sorcerer's Stone/Harry Potter and the Philosopher's Stone (Europe) (En,Pl,Cs)">
 		<category></category>
 		<source>Redump</source>
 		<description>Harry Potter and the Philosopher's Stone (Europe) (En,Pl,Cs)</description>
@@ -4441,7 +4450,7 @@
 		<ra_hash>3a357458e67c13d419d3d1d47b54fde5</ra_hash>
 		<url>https://retroachievements.org/game/21736/hashes</url>
 	</machine>
-	<machine name="Retail/Harry Potter and the Philosopher's Stone/Harry Potter and the Sorcerer's Stone (USA) (En,Es)">
+	<machine name="Retail/Harry Potter and the Sorcerer's Stone/Harry Potter and the Sorcerer's Stone (USA) (En,Es)">
 		<category></category>
 		<source>Redump</source>
 		<description>Harry Potter and the Sorcerer's Stone (USA) (En,Es)</description>
@@ -4449,7 +4458,7 @@
 		<ra_hash>93a97d12f6399a3297a26d907dedb76b</ra_hash>
 		<url>https://retroachievements.org/game/21736/hashes</url>
 	</machine>
-	<machine name="Retail/Harry Potter and the Philosopher's Stone/Harry Potter and the Sorcerer's Stone (USA) (En,Es) (60FPS)">
+	<machine name="Retail/Harry Potter and the Sorcerer's Stone/Harry Potter and the Sorcerer's Stone (USA) (En,Es) (60FPS)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Harry Potter and the Sorcerer's Stone (USA) (En,Es) (60FPS)</description>
@@ -4523,7 +4532,7 @@
 		<ra_hash>6114f4fe587848151aea8269b3f10e83</ra_hash>
 		<url>https://retroachievements.org/game/24500/hashes</url>
 	</machine>
-	<machine name="Retail/Harvest Fishing/Kawa no Nushi Tsuri - Wonderful Journey (Japan)">
+	<machine name="Retail/River King - A Wonderful Journey/Kawa no Nushi Tsuri - Wonderful Journey (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Kawa no Nushi Tsuri - Wonderful Journey (Japan)</description>
@@ -4531,7 +4540,7 @@
 		<ra_hash>ce8ce8bf51cffdf606e0851b26879a19</ra_hash>
 		<url>https://retroachievements.org/game/24500/hashes</url>
 	</machine>
-	<machine name="Retail/Harvest Fishing/River King - A Wonderful Journey (USA)">
+	<machine name="Retail/River King - A Wonderful Journey/River King - A Wonderful Journey (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>River King - A Wonderful Journey (USA)</description>
@@ -4576,7 +4585,7 @@
 		<url>https://retroachievements.org/game/1314/hashes</url>
 	</machine>
 
-	<machine name="Retail/Lord of the Rings, The - The Third Age/Herr der Ringe, Der - Das dritte Zeitalter (German)">
+	<machine name="Retail/The Lord of the Rings - The Third Age/Herr der Ringe, Der - Das dritte Zeitalter (German)">
 		<category></category>
 		<source>Redump</source>
 		<description>Herr der Ringe, Der - Das dritte Zeitalter (German)</description>
@@ -4584,7 +4593,7 @@
 		<ra_hash>a223488408a284472aedbf7ab6a0d67b</ra_hash>
 		<url>https://retroachievements.org/game/19264/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Das dritte Zeitalter/Lord of the Rings, The - The Third Age (Europe) (En,Nl,Pt,Sv,Pl)">
+	<machine name="Retail/The Lord of the Rings - The Third Age/Lord of the Rings, The - The Third Age (Europe) (En,Nl,Pt,Sv,Pl)">
 		<category></category>
 		<source>Redump</source>
 		<description>Lord of the Rings, The - The Third Age (Europe) (En,Nl,Pt,Sv,Pl)</description>
@@ -4592,7 +4601,7 @@
 		<ra_hash>8acf34c359a4ae7eda1cd2151118296a</ra_hash>
 		<url>https://retroachievements.org/game/19264/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Das dritte Zeitalter/Lord of the Rings, The - The Third Age (USA)">
+	<machine name="Retail/The Lord of the Rings - The Third Age/Lord of the Rings, The - The Third Age (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Lord of the Rings, The - The Third Age (USA)</description>
@@ -4600,7 +4609,7 @@
 		<ra_hash>167bb08d3763bbeca666461b38b7d3ff</ra_hash>
 		<url>https://retroachievements.org/game/19264/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Das dritte Zeitalter/Seigneur des anneaux, Le - Le Tiers Age (France)">
+	<machine name="Retail/The Lord of the Rings - The Third Age/Seigneur des anneaux, Le - Le Tiers Age (France)">
 		<category></category>
 		<source>Redump</source>
 		<description>Seigneur des anneaux, Le - Le Tiers Age (France)</description>
@@ -4608,7 +4617,7 @@
 		<ra_hash>b8bed59ce5c9e45074adc150851d5258</ra_hash>
 		<url>https://retroachievements.org/game/19264/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Das dritte Zeitalter/Senor de Los Anillos, El - La Tercera Edad (Spain)">
+	<machine name="Retail/The Lord of the Rings - The Third Age/Senor de Los Anillos, El - La Tercera Edad (Spain)">
 		<category></category>
 		<source>Redump</source>
 		<description>Senor de Los Anillos, El - La Tercera Edad (Spain)</description>
@@ -4616,7 +4625,7 @@
 		<ra_hash>10787c720ac3d4b733f2c1509826b7c3</ra_hash>
 		<url>https://retroachievements.org/game/19264/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Das dritte Zeitalter/Signore degli Anelli, Il - La Terza Era (Italty)">
+	<machine name="Retail/The Lord of the Rings - The Third Age/Signore degli Anelli, Il - La Terza Era (Italty)">
 		<category></category>
 		<source>Redump</source>
 		<description>Signore degli Anelli, Il - La Terza Era (Italty)</description>
@@ -4625,7 +4634,7 @@
 		<url>https://retroachievements.org/game/19264/hashes</url>
 	</machine>
 
-	<machine name="Retail/Lord of the Rings, The - The Two Towers/Herr der Ringe, Der - Die zwei Tuerme (Germany)">
+	<machine name="Retail/The Lord of the Rings - The Two Towers/Herr der Ringe, Der - Die zwei Tuerme (Germany)">
 		<category></category>
 		<source>Redump</source>
 		<description>Herr der Ringe, Der - Die zwei Tuerme (Germany)</description>
@@ -4633,7 +4642,7 @@
 		<ra_hash>c78b53f0e84c28f60a6ae9bfe34dc750</ra_hash>
 		<url>https://retroachievements.org/game/19265/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Die zwei Tuerme/Il Signore degli Anelli - Le Due Torri (Italy)">
+	<machine name="Retail/The Lord of the Rings - The Two Towers/Il Signore degli Anelli - Le Due Torri (Italy)">
 		<category></category>
 		<source>Redump</source>
 		<description>Il Signore degli Anelli - Le Due Torri (Italy)</description>
@@ -4641,7 +4650,7 @@
 		<ra_hash>20b1d22637360de759dc248c93e6bd1f</ra_hash>
 		<url>https://retroachievements.org/game/19265/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Die zwei Tuerme/Lord of the Rings, The - The Two Towers (Europe, Australia) (En,Nl,Sv)">
+	<machine name="Retail/The Lord of the Rings - The Two Towers/Lord of the Rings, The - The Two Towers (Europe, Australia) (En,Nl,Sv)">
 		<category></category>
 		<source>Redump</source>
 		<description>Lord of the Rings, The - The Two Towers (Europe, Australia) (En,Nl,Sv)</description>
@@ -4649,7 +4658,7 @@
 		<ra_hash>86c913125f924d844b4e4eee4f56489e</ra_hash>
 		<url>https://retroachievements.org/game/19265/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Die zwei Tuerme/Lord of the Rings, The - The Two Towers (USA)">
+	<machine name="Retail/The Lord of the Rings - The Two Towers/Lord of the Rings, The - The Two Towers (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Lord of the Rings, The - The Two Towers (USA)</description>
@@ -4657,7 +4666,7 @@
 		<ra_hash>a6c30262b7241edf9c3403b9f6f0d79d</ra_hash>
 		<url>https://retroachievements.org/game/19265/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Die zwei Tuerme/Seigneur des Anneaux, Le - Les Deux Tours (France)">
+	<machine name="Retail/The Lord of the Rings - The Two Towers/Seigneur des Anneaux, Le - Les Deux Tours (France)">
 		<category></category>
 		<source>Redump</source>
 		<description>Seigneur des Anneaux, Le - Les Deux Tours (France)</description>
@@ -4665,7 +4674,7 @@
 		<ra_hash>09cb061c2706c06ec6651a8d70d7ed91</ra_hash>
 		<url>https://retroachievements.org/game/19265/hashes</url>
 	</machine>
-	<machine name="Retail/Herr der Ringe, Der - Die zwei Tuerme/Senor de los Anillos, El - Las Dos Torres (Spain)">
+	<machine name="Retail/The Lord of the Rings - The Two Towers/Senor de los Anillos, El - Las Dos Torres (Spain)">
 		<category></category>
 		<source>Redump</source>
 		<description>Senor de los Anillos, El - Las Dos Torres (Spain)</description>
@@ -4772,7 +4781,7 @@
 		<url>https://retroachievements.org/game/20581/hashes</url>
 	</machine>
 
-	<machine name="Retail/Hot Wheels - Velocity X - Maximum Justice/Hot Wheels - Velocity X - Maximum Justice (USA)">
+	<machine name="Retail/Hot Wheels - Velocity X/Hot Wheels - Velocity X - Maximum Justice (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Hot Wheels - Velocity X - Maximum Justice (USA)</description>
@@ -4780,7 +4789,7 @@
 		<ra_hash>26dc6766a47c38ccb8aaf19ab452b404</ra_hash>
 		<url>https://retroachievements.org/game/20583/hashes</url>
 	</machine>
-	<machine name="Retail/Hot Wheels - Velocity X - Maximum Justice/Hot Wheels - Velocity X - Maximum Justice (USA) (Widescreen) (v1.0) (Souzooka)">
+	<machine name="Retail/Hot Wheels - Velocity X/Hot Wheels - Velocity X - Maximum Justice (USA) (Widescreen) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Hot Wheels - Velocity X - Maximum Justice (USA) (Widescreen) (v1.0) (Souzooka)</description>
@@ -4968,7 +4977,7 @@
 		<url>https://retroachievements.org/game/19239/hashes</url>
 	</machine>
 
-	<machine name="Retail/Jaws Unleashed/Jaws Unleashed (USA)">
+	<machine name="Retail/Jaws - Unleashed/Jaws Unleashed (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Jaws Unleashed (USA)</description>
@@ -4976,7 +4985,7 @@
 		<ra_hash>1ecabf3e1849c907e9ac42047375a921</ra_hash>
 		<url>https://retroachievements.org/game/21009/hashes</url>
 	</machine>
-	<machine name="Retail/Jaws Unleashed/Jaws Unleashed (USA) (SLUS-21062) (EF14724A) (God Mode Disabled)">
+	<machine name="Retail/Jaws - Unleashed/Jaws Unleashed (USA) (SLUS-21062) (EF14724A) (God Mode Disabled)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Jaws Unleashed (USA) (SLUS-21062) (EF14724A) (God Mode Disabled)</description>
@@ -5073,7 +5082,7 @@
 		<ra_hash>ae42bae747a64c403d864cc2df731c00</ra_hash>
 		<url>https://retroachievements.org/game/19023/hashes</url>
 	</machine>
-	<machine name="Retail/Ka/Mister Mosquito (USA)">
+	<machine name="Retail/Mister Mosquito/Mister Mosquito (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Mister Mosquito (USA)</description>
@@ -5321,7 +5330,7 @@
 		<url>https://retroachievements.org/game/32564/hashes</url>
 	</machine>
 
-	<machine name="Retail/Kingdom Hearts II - Final Mix+/Kingdom Hearts II - Final Mix (Japan)">
+	<machine name="Retail/Kingdom Hearts II - Final Mix/Kingdom Hearts II - Final Mix (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Kingdom Hearts II - Final Mix (Japan)</description>
@@ -5400,7 +5409,7 @@
 		<url>https://retroachievements.org/game/20732/hashes</url>
 	</machine>
 
-	<machine name="Retail/Tomb Raider Anniversary/Lara Croft Tomb Raider - Anniversary (USA)">
+	<machine name="Retail/Tomb Raider - Anniversary/Lara Croft Tomb Raider - Anniversary (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Lara Croft Tomb Raider - Anniversary (USA)</description>
@@ -5408,7 +5417,7 @@
 		<ra_hash>f8db58af578e0af8f3c1483088fd574e</ra_hash>
 		<url>https://retroachievements.org/game/19341/hashes</url>
 	</machine>
-	<machine name="Retail/Lara Croft Tomb Raider - Anniversary/Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)">
+	<machine name="Retail/Tomb Raider - Anniversary/Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)</description>
@@ -5531,7 +5540,7 @@
 		<ra_hash>333076712911b5f80c4c9dd1773026f6</ra_hash>
 		<url>https://retroachievements.org/game/20675/hashes</url>
 	</machine>
-	<machine name="Retail/LEGO Indiana Jones - The Original Adventure/LEGO Indiana Jones - The Original Adventures (USA)">
+	<machine name="Retail/LEGO Indiana Jones - The Original Adventures/LEGO Indiana Jones - The Original Adventures (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>LEGO Indiana Jones - The Original Adventures (USA)</description>
@@ -5631,7 +5640,7 @@
 		<url>https://retroachievements.org/game/19220/hashes</url>
 	</machine>
 
-	<machine name="Retail/Life Line/Life Line (USA)">
+	<machine name="Retail/Lifeline/Life Line (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Life Line (USA)</description>
@@ -5639,7 +5648,7 @@
 		<ra_hash>1430b448db28abec42d640d73fdb9093</ra_hash>
 		<url>https://retroachievements.org/game/19057/hashes</url>
 	</machine>
-	<machine name="Retail/Life Line/Life Line (USA) (Widescreen) (v1.0) (Souzooka)">
+	<machine name="Retail/Lifeline/Life Line (USA) (Widescreen) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Life Line (USA) (Widescreen) (v1.0) (Souzooka)</description>
@@ -5727,7 +5736,7 @@
 		<ra_hash>a666d0ec327329ae4ed2b412dfce8afc</ra_hash>
 		<url>https://retroachievements.org/game/25958/hashes</url>
 	</machine>
-	<machine name="Retail/Made Man/Made Man (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Made Man - Confessions of the Family Blood/Made Man (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Made Man (Europe) (En,Fr,De,Es,It)</description>
@@ -5735,7 +5744,7 @@
 		<ra_hash>038e13b94de399a186a82ca3ad34a3b2</ra_hash>
 		<url>https://retroachievements.org/game/25958/hashes</url>
 	</machine>
-	<machine name="Retail/Made Man/Made Man - Confessions of the Family Blood (USA)">
+	<machine name="Retail/Made Man - Confessions of the Family Blood/Made Man - Confessions of the Family Blood (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Made Man - Confessions of the Family Blood (USA)</description>
@@ -6046,7 +6055,7 @@
 		<url>https://retroachievements.org/game/2831/hashes</url>
 	</machine>
 
-	<machine name="Retail/Metal Slug/Metal Slug (Japan)">
+	<machine name="Retail/Metal Slug 3D/Metal Slug (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Metal Slug (Japan)</description>
@@ -6054,7 +6063,7 @@
 		<ra_hash>7509fcae0589c129a23db897c75569af</ra_hash>
 		<url>https://retroachievements.org/game/20607/hashes</url>
 	</machine>
-	<machine name="Retail/Metal Slug/Metal Slug (Japan) (60FPS)">
+	<machine name="Retail/Metal Slug 3D/Metal Slug (Japan) (60FPS)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Metal Slug (Japan) (60FPS)</description>
@@ -6177,7 +6186,7 @@
 		<url>https://retroachievements.org/game/19095/hashes</url>
 	</machine>
 
-	<machine name="Retail/Monster Hunter/Monster Hunter (Japan)">
+	<machine name="Retail/Monster Hunter (Japan)/Monster Hunter (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Monster Hunter (Japan)</description>
@@ -6185,7 +6194,7 @@
 		<ra_hash>4ba57ac625f59f82b487f62453bb2235</ra_hash>
 		<url>https://retroachievements.org/game/39928/hashes</url>
 	</machine>
-	<machine name="Retail/Monster Hunter/Monster Hunter (Japan) (En) (v9) (MH Oldschool)">
+	<machine name="Retail/Monster Hunter (Japan)/Monster Hunter (Japan) (En) (v9) (MH Oldschool)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter (Japan) (En) (v9) (MH Oldschool)</description>
@@ -6193,7 +6202,7 @@
 		<ra_hash>fcf67cf4ace623f5ea2c9fb23ec06c2a</ra_hash>
 		<url>https://retroachievements.org/game/39928/hashes</url>
 	</machine>
-	<machine name="Retail/Monster Hunter/Monster Hunter (Japan) (En) (v9) (MH Oldschool) (MH1JPlus) (v4.2) (Nikki)">
+	<machine name="Retail/Monster Hunter (Japan)/Monster Hunter (Japan) (En) (v9) (MH Oldschool) (MH1JPlus) (v4.2) (Nikki)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter (Japan) (En) (v9) (MH Oldschool) (MH1JPlus) (v4.2) (Nikki)</description>
@@ -6201,7 +6210,7 @@
 		<ra_hash>de7420a9f1d05ee4354212ed43db2b4d</ra_hash>
 		<url>https://retroachievements.org/game/39928/hashes</url>
 	</machine>
-	<machine name="Retail/Monster Hunter/Monster Hunter (Japan) (MH1JPlus) (v4.2) (Nikki)">
+	<machine name="Retail/Monster Hunter (Japan)/Monster Hunter (Japan) (MH1JPlus) (v4.2) (Nikki)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter (Japan) (MH1JPlus) (v4.2) (Nikki)</description>
@@ -6227,7 +6236,7 @@
 		<url>https://retroachievements.org/game/19113/hashes</url>
 	</machine>
 
-	<machine name="Retail/Monster Hunter 2/Monster Hunter 2 (Japan)">
+	<machine name="Retail/Monster Hunter Dos/Monster Hunter 2 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Monster Hunter 2 (Japan)</description>
@@ -6235,7 +6244,7 @@
 		<ra_hash>cea072414a5165b041cddf2f3e7f8c15</ra_hash>
 		<url>https://retroachievements.org/game/19249/hashes</url>
 	</machine>
-	<machine name="Retail/Monster Hunter 2/Monster Hunter 2 (Japan) (En) (v1.03) (Break Arts) (MH2 Plus) (v1.3) (GReinoso96)">
+	<machine name="Retail/Monster Hunter Dos/Monster Hunter 2 (Japan) (En) (v1.03) (Break Arts) (MH2 Plus) (v1.3) (GReinoso96)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Monster Hunter 2 (Japan) (En) (v1.03) (Break Arts) (MH2 Plus) (v1.3) (GReinoso96)</description>
@@ -6402,7 +6411,7 @@
 		<ra_hash>9426201a7453bb0530ca46f7868b14f1</ra_hash>
 		<url>https://retroachievements.org/game/20537/hashes</url>
 	</machine>
-	<machine name="Retail/Namco x Capcom/Namco X Capcom (Japan) (En) (Final) (TransGen)">
+	<machine name="Retail/Namco X Capcom/Namco X Capcom (Japan) (En) (Final) (TransGen)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Namco X Capcom (Japan) (En) (Final) (TransGen)</description>
@@ -6683,6 +6692,15 @@
 		<disk name="Nickelodeon Jimmy Neutron - Boy Genius - Attack of the Twonkies (USA).chd" sha1="dd9fd5d9face7c4da786312b407ece0e1eca67e3"/>
 		<ra_hash>150eefa1ae64015c22c2bee979a9ee76</ra_hash>
 		<url>https://retroachievements.org/game/20707/hashes</url>
+	</machine>
+
+	<machine name="Retail/Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA)</description>
+		<disk name="Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA).chd" sha1="000"/>
+		<ra_hash>5f3bd8b84409960c32e79a82f883422e</ra_hash>
+		<url>https://retroachievements.org/game/20709/hashes</url>
 	</machine>
 
 	<machine name="Retail/Nickelodeon Rugrats - Royal Ransom (USA)">
@@ -6987,7 +7005,7 @@
 		<ra_hash>da73c26830af62156db9a9fd17f48d92</ra_hash>
 		<url>https://retroachievements.org/game/21180/hashes</url>
 	</machine>
-	<machine name="Retail/Operation WinBack/WinBack - Covert Operations (USA) (En,Ja)">
+	<machine name="Retail/WinBack - Covert Operations/WinBack - Covert Operations (USA) (En,Ja)">
 		<category></category>
 		<source>Redump</source>
 		<description>WinBack - Covert Operations (USA) (En,Ja)</description>
@@ -7005,7 +7023,7 @@
 		<url>https://retroachievements.org/game/27656/hashes</url>
 	</machine>
 
-	<machine name="Retail/OutRun 2 SP/OutRun 2 SP (Japan)">
+	<machine name="Retail/OutRun 2006 - Coast 2 Coast/OutRun 2 SP (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>OutRun 2 SP (Japan)</description>
@@ -7013,7 +7031,7 @@
 		<ra_hash>4fb5e3c880c1fb5ad23e6a035d4c4947</ra_hash>
 		<url>https://retroachievements.org/game/20859/hashes</url>
 	</machine>
-	<machine name="Retail/OutRun 2 SP/OutRun 2 SP (Japan) (En) (v1.0) (TheMrIron2)">
+	<machine name="Retail/OutRun 2006 - Coast 2 Coast/OutRun 2 SP (Japan) (En) (v1.0) (TheMrIron2)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>OutRun 2 SP (Japan) (En) (v1.0) (TheMrIron2)</description>
@@ -7021,7 +7039,7 @@
 		<ra_hash>f03b063720f04389536849f80b64e77a</ra_hash>
 		<url>https://retroachievements.org/game/20859/hashes</url>
 	</machine>
-	<machine name="Retail/OutRun 2 SP/OutRun 2006 - Coast 2 Coast (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/OutRun 2006 - Coast 2 Coast/OutRun 2006 - Coast 2 Coast (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>OutRun 2006 - Coast 2 Coast (Europe) (En,Fr,De,Es,It)</description>
@@ -7029,7 +7047,7 @@
 		<ra_hash>c07fb50f6a805f6f875777d0ed3d25d5</ra_hash>
 		<url>https://retroachievements.org/game/20859/hashes</url>
 	</machine>
-	<machine name="Retail/OutRun 2 SP/OutRun 2006 - Coast 2 Coast (USA) (En,Fr,Es)">
+	<machine name="Retail/OutRun 2006 - Coast 2 Coast/OutRun 2006 - Coast 2 Coast (USA) (En,Fr,Es)">
 		<category></category>
 		<source>Redump</source>
 		<description>OutRun 2006 - Coast 2 Coast (USA) (En,Fr,Es)</description>
@@ -7082,7 +7100,7 @@
 		<ra_hash>f960933d6657657d027d707c2ee38601</ra_hash>
 		<url>https://retroachievements.org/game/3008/hashes</url>
 	</machine>
-	<machine name="Retail/Persona 3/Shin Megami Tensei - Persona 3 (USA)">
+	<machine name="Retail/Shin Megami Tensei - Persona 3/Shin Megami Tensei - Persona 3 (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Shin Megami Tensei - Persona 3 (USA)</description>
@@ -7090,7 +7108,7 @@
 		<ra_hash>7ab16d20e12098bb180b4a802eefc624</ra_hash>
 		<url>https://retroachievements.org/game/3008/hashes</url>
 	</machine>
-	<machine name="Retail/Persona 3/Shin Megami Tensei - Persona 3 (USA) (Undub - Original Music) (SlayerOfGod)">
+	<machine name="Retail/Shin Megami Tensei - Persona 3/Shin Megami Tensei - Persona 3 (USA) (Undub - Original Music) (SlayerOfGod)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Shin Megami Tensei - Persona 3 (USA) (Undub - Original Music) (SlayerOfGod)</description>
@@ -7098,7 +7116,7 @@
 		<ra_hash>1c10db335cb4165d5396f2ae648497b9</ra_hash>
 		<url>https://retroachievements.org/game/3008/hashes</url>
 	</machine>
-	<machine name="Retail/Persona 3/Shin Megami Tensei - Persona 3 (USA) (Undub - Remixed Music) (SlayerOfGod)">
+	<machine name="Retail/Shin Megami Tensei - Persona 3/Shin Megami Tensei - Persona 3 (USA) (Undub - Remixed Music) (SlayerOfGod)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Shin Megami Tensei - Persona 3 (USA) (Undub - Remixed Music) (SlayerOfGod)</description>
@@ -7175,7 +7193,7 @@
 		<url>https://retroachievements.org/game/21954/hashes</url>
 	</machine>
 
-	<machine name="Retail/Phantasy Star Generation-1/Phantasy Star Generation-1 (Japan) (En) (v2.1) (Kyence)">
+	<machine name="Retail/Phantasy Star Generation - 1/Phantasy Star Generation-1 (Japan) (En) (v2.1) (Kyence)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Phantasy Star Generation-1 (Japan) (En) (v2.1) (Kyence)</description>
@@ -7183,7 +7201,7 @@
 		<ra_hash>cfc5dea7bf49314ba8d0228d14ab807d</ra_hash>
 		<url>https://retroachievements.org/game/19337/hashes</url>
 	</machine>
-	<machine name="Retail/Phantasy Star Generation-1/Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)">
+	<machine name="Retail/Phantasy Star Generation - 1/Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Phantasy Star Generation-1 (Japan) (En) (v3.02) (Kyence)</description>
@@ -7191,7 +7209,7 @@
 		<ra_hash>66f2bc095cdb1c56c5e8930a254295df</ra_hash>
 		<url>https://retroachievements.org/game/19337/hashes</url>
 	</machine>
-	<machine name="Retail/Phantasy Star Generation-1/Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan)">
+	<machine name="Retail/Phantasy Star Generation - 1/Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Sega Ages 2500 Series Vol. 1 - Phantasy Star Generation-1 (Japan)</description>
@@ -7254,7 +7272,7 @@
 		<url>https://retroachievements.org/game/21972/hashes</url>
 	</machine>
 
-	<machine name="Retail/Polaroid Pete/Polaroid Pete (Europe) (Beta) (2002-01-09)">
+	<machine name="Retail/Gekisha Boy 2 - Tokudane Taikoku Nippon/Polaroid Pete (Europe) (Beta) (2002-01-09)">
 		<category></category>
 		<source>Redump</source>
 		<description>Polaroid Pete (Europe) (Beta) (2002-01-09)</description>
@@ -7262,7 +7280,7 @@
 		<ra_hash>2eec8f088011cb680b3b1d29aef38602</ra_hash>
 		<url>https://retroachievements.org/game/20645/hashes</url>
 	</machine>
-	<machine name="Retail/Polaroid Pete/Polaroid Pete (Europe) (NTSC Mode) (v1.0) (Souzooka)">
+	<machine name="Retail/Gekisha Boy 2 - Tokudane Taikoku Nippon/Polaroid Pete (Europe) (NTSC Mode) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Polaroid Pete (Europe) (NTSC Mode) (v1.0) (Souzooka)</description>
@@ -7438,7 +7456,7 @@
 		<url>https://retroachievements.org/game/19360/hashes</url>
 	</machine>
 
-	<machine name="Retail/Punisher, The/Punisher, The (USA)">
+	<machine name="Retail/The Punisher/Punisher, The (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Punisher, The (USA)</description>
@@ -7446,7 +7464,7 @@
 		<ra_hash>604cf8c20fa4a17fd6554b77c8927581</ra_hash>
 		<url>https://retroachievements.org/game/19203/hashes</url>
 	</machine>
-	<machine name="Retail/Punisher, The/Punisher, The (USA) (Uncensored) (v1.0) (WilHiteWarrior)">
+	<machine name="Retail/The Punisher/Punisher, The (USA) (Uncensored) (v1.0) (WilHiteWarrior)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Punisher, The (USA) (Uncensored) (v1.0) (WilHiteWarrior)</description>
@@ -7525,7 +7543,7 @@
 		<url>https://retroachievements.org/game/19108/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/Ratchet &amp; Clank - Up Your Arsenal/Ratchet &amp; Clank - Up Your Arsenal (Exclusive Subset - Bonus)">
+	<machine name="Exclusive Subset/Ratchet &amp; Clank - Up Your Arsenal [Subset - Bonus]/Ratchet &amp; Clank - Up Your Arsenal (Exclusive Subset - Bonus)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Ratchet &amp; Clank - Up Your Arsenal (Exclusive Subset - Bonus)</description>
@@ -7533,7 +7551,7 @@
 		<ra_hash>731b59e401d57de18a2da964dceba3a5</ra_hash>
 		<url>https://retroachievements.org/game/22906/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/Ratchet &amp; Clank - Up Your Arsenal/Ratchet &amp; Clank 3 - Totsugeki! Galactic Rangers (Japan) (Exclusive Subset - Bonus)">
+	<machine name="Exclusive Subset/Ratchet &amp; Clank - Up Your Arsenal [Subset - Bonus]/Ratchet &amp; Clank 3 - Totsugeki! Galactic Rangers (Japan) (Exclusive Subset - Bonus)">
 		<category></category>
 		<source>Redump</source>
 		<description>Ratchet &amp; Clank 3 - Totsugeki! Galactic Rangers (Japan) (Exclusive Subset - Bonus)</description>
@@ -7560,7 +7578,7 @@
 		<url>https://retroachievements.org/game/10873/hashes</url>
 	</machine>
 
-	<machine name="Retail/Raw Danger/Raw Danger (Europe)">
+	<machine name="Retail/Raw Danger!/Raw Danger (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Raw Danger (Europe)</description>
@@ -7568,7 +7586,7 @@
 		<ra_hash>3539a17fbf8ae4da980542e91707118a</ra_hash>
 		<url>https://retroachievements.org/game/5616/hashes</url>
 	</machine>
-	<machine name="Retail/Raw Danger/Raw Danger (Europe) (NTSC Mode + Performance) (v1.0) (Souzooka)">
+	<machine name="Retail/Raw Danger!/Raw Danger (Europe) (NTSC Mode + Performance) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Raw Danger (Europe) (NTSC Mode + Performance) (v1.0) (Souzooka)</description>
@@ -7576,7 +7594,7 @@
 		<ra_hash>79a6c918d2300d6683705fcc7b50955a</ra_hash>
 		<url>https://retroachievements.org/game/5616/hashes</url>
 	</machine>
-	<machine name="Retail/Raw Danger/Raw Danger (Europe) (NTSC Mode) (v1.0) (Souzooka)">
+	<machine name="Retail/Raw Danger!/Raw Danger (Europe) (NTSC Mode) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Raw Danger (Europe) (NTSC Mode) (v1.0) (Souzooka)</description>
@@ -7584,7 +7602,7 @@
 		<ra_hash>7b31d93ddcc8a2907c0029a9ca2a726d</ra_hash>
 		<url>https://retroachievements.org/game/5616/hashes</url>
 	</machine>
-	<machine name="Retail/Raw Danger/Zettai Zetsumei Toshi 2 - Itetsuita Kioku-tachi (Japan)">
+	<machine name="Retail/Raw Danger!/Zettai Zetsumei Toshi 2 - Itetsuita Kioku-tachi (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Zettai Zetsumei Toshi 2 - Itetsuita Kioku-tachi (Japan)</description>
@@ -7707,7 +7725,7 @@
 		<url>https://retroachievements.org/game/25821/hashes</url>
 	</machine>
 
-	<machine name="Retail/Resident Evil - Code - Veronica X/Resident Evil - Code - Veronica X (USA)">
+	<machine name="Retail/Resident Evil CODE - Veronica X/Resident Evil - Code - Veronica X (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Resident Evil - Code - Veronica X (USA)</description>
@@ -7715,7 +7733,7 @@
 		<ra_hash>ec3f6f87e668ded23eafaabda8576f48</ra_hash>
 		<url>https://retroachievements.org/game/1303/hashes</url>
 	</machine>
-	<machine name="Retail/Resident Evil - Code - Veronica X/Resident Evil - CODE Veronica X (USA) (Pt) (v1.5) (Gledson999)">
+	<machine name="Retail/Resident Evil CODE - Veronica X/Resident Evil - CODE Veronica X (USA) (Pt) (v1.5) (Gledson999)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Resident Evil - CODE Veronica X (USA) (Pt) (v1.5) (Gledson999)</description>
@@ -7742,7 +7760,7 @@
 		<url>https://retroachievements.org/game/5762/hashes</url>
 	</machine>
 
-	<machine name="Retail/Resident Evil - Survivor 2 - Code - Veronica/Resident Evil - Survivor 2 - Code - Veronica (Europe)">
+	<machine name="Retail/Resident Evil Survivor 2 - CODE - Veronica/Resident Evil - Survivor 2 - Code - Veronica (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Resident Evil - Survivor 2 - Code - Veronica (Europe)</description>
@@ -7750,7 +7768,7 @@
 		<ra_hash>f812c1ee54348965910847bebbc846c9</ra_hash>
 		<url>https://retroachievements.org/game/19030/hashes</url>
 	</machine>
-	<machine name="Retail/Resident Evil - Survivor 2 - Code - Veronica/Resident Evil - Survivor 2 - Code - Veronica (Europe) (No Guncon Flash) (v1.0) (Souzooka)">
+	<machine name="Retail/Resident Evil Survivor 2 - CODE - Veronica/Resident Evil - Survivor 2 - Code - Veronica (Europe) (No Guncon Flash) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Resident Evil - Survivor 2 - Code - Veronica (Europe) (No Guncon Flash) (v1.0) (Souzooka)</description>
@@ -7997,7 +8015,7 @@
 		<ra_hash>3b361a99bf117771ff3f3c56903ea610</ra_hash>
 		<url>https://retroachievements.org/game/22610/hashes</url>
 	</machine>
-	<machine name="Retail/Saint Seiya - Sanctuary Juunikyuu-hen/Saint Seiya - Sanctuary Juunikyuu-hen (NTSC) (Es) (TeamBT4)">
+	<machine name="Retail/Saint Seiya - The Sanctuary/Saint Seiya - Sanctuary Juunikyuu-hen (NTSC) (Es) (TeamBT4)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Saint Seiya - Sanctuary Juunikyuu-hen (NTSC) (Es) (TeamBT4)</description>
@@ -8005,7 +8023,7 @@
 		<ra_hash>08e2c1fc59c16ea667e43d2540823d39</ra_hash>
 		<url>https://retroachievements.org/game/22610/hashes</url>
 	</machine>
-	<machine name="Retail/Saint Seiya - Sanctuary Juunikyuu-hen/Saint Seiya - The Sanctuary (Europe) (En,Ja,Fr,De,Es,It)">
+	<machine name="Retail/Saint Seiya - The Sanctuary/Saint Seiya - The Sanctuary (Europe) (En,Ja,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Saint Seiya - The Sanctuary (Europe) (En,Ja,Fr,De,Es,It)</description>
@@ -8013,7 +8031,7 @@
 		<ra_hash>6c8669454c69680d5c4c39d8f11c314f</ra_hash>
 		<url>https://retroachievements.org/game/22610/hashes</url>
 	</machine>
-	<machine name="Retail/Saint Seiya - Sanctuary Juunikyuu-hen/Saint Seiya - The Sanctuary (Europe) (NTSC) (60Hz) (v3.0) (Unknown)">
+	<machine name="Retail/Saint Seiya - The Sanctuary/Saint Seiya - The Sanctuary (Europe) (NTSC) (60Hz) (v3.0) (Unknown)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Saint Seiya - The Sanctuary (Europe) (NTSC) (60Hz) (v3.0) (Unknown)</description>
@@ -8056,7 +8074,7 @@
 		<url>https://retroachievements.org/game/20790/hashes</url>
 	</machine>
 
-	<machine name="Retail/Samurai Warriors 2/Samurai Warriors 2 (USA)">
+	<machine name="Retail/Samurai Warriors 2 - Xtreme Legends/Samurai Warriors 2 (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Samurai Warriors 2 (USA)</description>
@@ -8064,7 +8082,7 @@
 		<ra_hash>9c24fd84fd34f3c1b286be7f811e1a10</ra_hash>
 		<url>https://retroachievements.org/game/20791/hashes</url>
 	</machine>
-	<machine name="Retail/Samurai Warriors 2/Samurai Warriors 2 - Xtreme Legends (USA)">
+	<machine name="Retail/Samurai Warriors 2 - Xtreme Legends/Samurai Warriors 2 - Xtreme Legends (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Samurai Warriors 2 - Xtreme Legends (USA)</description>
@@ -8171,7 +8189,7 @@
 		<url>https://retroachievements.org/game/21071/hashes</url>
 	</machine>
 
-	<machine name="Retail/Seek and Destroy/Seek and Destroy (USA)">
+	<machine name="Retail/Shin Combat Choro Q/Seek and Destroy (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Seek and Destroy (USA)</description>
@@ -8179,7 +8197,7 @@
 		<ra_hash>3f7acb154e2ce3487878b49eea5e4678</ra_hash>
 		<url>https://retroachievements.org/game/20743/hashes</url>
 	</machine>
-	<machine name="Retail/Seek and Destroy/Seek and Destroy (USA) (Widescreen) (v1.0) (Souzooka)">
+	<machine name="Retail/Shin Combat Choro Q/Seek and Destroy (USA) (Widescreen) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Seek and Destroy (USA) (Widescreen) (v1.0) (Souzooka)</description>
@@ -8577,7 +8595,7 @@
 		<url>https://retroachievements.org/game/21109/hashes</url>
 	</machine>
 
-	<machine name="Retail/Zombie Hunters 2/Simple 2000 Series Vol. 101 - The OneeChampon - The Nee-chan 2 Tokubetsu-hen (Japan)">
+	<machine name="Retail/The OneeChanpon/Simple 2000 Series Vol. 101 - The OneeChampon - The Nee-chan 2 Tokubetsu-hen (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Simple 2000 Series Vol. 101 - The OneeChampon - The Nee-chan 2 Tokubetsu-hen (Japan)</description>
@@ -8585,7 +8603,7 @@
 		<ra_hash>58aec712b1b539f396ad81f2bb726169</ra_hash>
 		<url>https://retroachievements.org/game/28925/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 101 - The OneeChampon - The Nee-chan 2 Tokubetsu-hen/Zombie Hunters 2 (Europe)">
+	<machine name="Retail/The OneeChanpon/Zombie Hunters 2 (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Zombie Hunters 2 (Europe)</description>
@@ -8594,7 +8612,7 @@
 		<url>https://retroachievements.org/game/28925/hashes</url>
 	</machine>
 
-	<machine name="Retail/Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu/Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu (Japan)">
+	<machine name="Retail/The Maid-Fuku to Kikanjuu/Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu (Japan)</description>
@@ -8602,7 +8620,7 @@
 		<ra_hash>498f414410c15a50ee58b0e8d59196af</ra_hash>
 		<url>https://retroachievements.org/game/21508/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu/Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu (Japan) (En) (v1.0) (Hilltop)">
+	<machine name="Retail/The Maid-Fuku to Kikanjuu/Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu (Japan) (En) (v1.0) (Hilltop)">
 		<category></category>
 		<source>Redump, rhdn, RAPatches</source>
 		<description>Simple 2000 Series Vol. 105 - The Maid-fuku to Kikanjuu (Japan) (En) (v1.0) (Hilltop)</description>
@@ -8611,7 +8629,7 @@
 		<url>https://retroachievements.org/game/21508/hashes</url>
 	</machine>
 
-	<machine name="Retail/Simple 2000 Series Vol. 113 - The Tairyou Jigoku/Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan)">
+	<machine name="Retail/The Tairyou Jigoku/Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan)</description>
@@ -8619,7 +8637,7 @@
 		<ra_hash>15ec84744ea1bb9bf2c6e88a421383f6</ra_hash>
 		<url>https://retroachievements.org/game/22634/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 113 - The Tairyou Jigoku/Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r)">
+	<machine name="Retail/The Tairyou Jigoku/Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r)</description>
@@ -8627,7 +8645,7 @@
 		<ra_hash>9d29f34a46e52ec1ff397eae4463cd3f</ra_hash>
 		<url>https://retroachievements.org/game/22634/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 113 - The Tairyou Jigoku/Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (Es) (v1.0) (Mr. Nobody)">
+	<machine name="Retail/The Tairyou Jigoku/Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (Es) (v1.0) (Mr. Nobody)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (Es) (v1.0) (Mr. Nobody)</description>
@@ -8653,7 +8671,7 @@
 		<ra_hash>16fe5a80960560364a6c5851529d65dd</ra_hash>
 		<url>https://retroachievements.org/game/26667/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 64 - The Splatter Action/Splatter Master (Europe)">
+	<machine name="Retail/Splatter Master/Splatter Master (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Splatter Master (Europe)</description>
@@ -8662,7 +8680,7 @@
 		<url>https://retroachievements.org/game/26667/hashes</url>
 	</machine>
 
-	<machine name="Retail/Zombie Zone - Other Side/Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen (Japan)">
+	<machine name="Retail/The OneeChamploo/Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen (Japan)</description>
@@ -8670,7 +8688,7 @@
 		<ra_hash>b76c29d51b659e363c9422b59140a5eb</ra_hash>
 		<url>https://retroachievements.org/game/28922/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen/Zombie Zone - Other Side (Europe)">
+	<machine name="Retail/The OneeChamploo/Zombie Zone - Other Side (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Zombie Zone - Other Side (Europe)</description>
@@ -8687,7 +8705,7 @@
 		<ra_hash>fd7b14395c82e6331a355a6c1bbf9075</ra_hash>
 		<url>https://retroachievements.org/game/28924/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 95 - The Zombie vs. Kyuukyuusha/Simple 2000 Series Vol. 95 - The Zombie vs. Kyuukyuusha (Japan) (Widescreen) (v1.0) (Souzooka)">
+	<machine name="Retail/Zombie Virus/Simple 2000 Series Vol. 95 - The Zombie vs. Kyuukyuusha (Japan) (Widescreen) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Simple 2000 Series Vol. 95 - The Zombie vs. Kyuukyuusha (Japan) (Widescreen) (v1.0) (Souzooka)</description>
@@ -8695,7 +8713,7 @@
 		<ra_hash>06bb3cf8f75b152ad0091919cee7f5af</ra_hash>
 		<url>https://retroachievements.org/game/28924/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 95 - The Zombie vs. Kyuukyuusha/Zombie Virus (Europe)">
+	<machine name="Retail/Zombie Virus/Zombie Virus (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Zombie Virus (Europe)</description>
@@ -8703,7 +8721,7 @@
 		<ra_hash>22c4332468dc5bd65b57ebbeaeb51afd</ra_hash>
 		<url>https://retroachievements.org/game/28924/hashes</url>
 	</machine>
-	<machine name="Retail/Simple 2000 Series Vol. 95 - The Zombie vs. Kyuukyuusha/Zombie Virus (Europe) (Widescreen) (v1.0) (Souzooka)">
+	<machine name="Retail/Zombie Virus/Zombie Virus (Europe) (Widescreen) (v1.0) (Souzooka)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Zombie Virus (Europe) (Widescreen) (v1.0) (Souzooka)</description>
@@ -8784,7 +8802,7 @@
 		<url>https://retroachievements.org/game/19734/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/SingStar/SingStar (France) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar [Subset - Regional Exclusives]/SingStar (France) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar (France) (Exclusive Subset - Regional Exclusives)</description>
@@ -8792,7 +8810,7 @@
 		<ra_hash>a22a09a013e0a24e9543d3431d8bdcbd</ra_hash>
 		<url>https://retroachievements.org/game/29042/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/SingStar/SingStar (Germany) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar [Subset - Regional Exclusives]/SingStar (Germany) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar (Germany) (Exclusive Subset - Regional Exclusives)</description>
@@ -8800,7 +8818,7 @@
 		<ra_hash>d35d5cfbfa5388a8d4f2db6c318c8c81</ra_hash>
 		<url>https://retroachievements.org/game/29042/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/SingStar/SingStar (Italy) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar [Subset - Regional Exclusives]/SingStar (Italy) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar (Italy) (Exclusive Subset - Regional Exclusives)</description>
@@ -8808,7 +8826,7 @@
 		<ra_hash>006882a1de31d29e3c6f9c18c1f8d5d5</ra_hash>
 		<url>https://retroachievements.org/game/29042/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/SingStar/SingStar (Spain) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar [Subset - Regional Exclusives]/SingStar (Spain) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar (Spain) (Exclusive Subset - Regional Exclusives)</description>
@@ -8826,7 +8844,7 @@
 		<url>https://retroachievements.org/game/22438/hashes</url>
 	</machine>
 
-	<machine name="Exclusive Subset/SingStar NRJ Music Tour/SingStar NRJ Music Tour (France) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar Party [Subset - Regional Exclusives]/SingStar NRJ Music Tour (France) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar NRJ Music Tour (France) (Exclusive Subset - Regional Exclusives)</description>
@@ -8834,7 +8852,7 @@
 		<ra_hash>c855b4dfaf85069ac3299b2e3387ab8a</ra_hash>
 		<url>https://retroachievements.org/game/33393/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/SingStar NRJ Music Tour/SingStar Party (Germany) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar Party [Subset - Regional Exclusives]/SingStar Party (Germany) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar Party (Germany) (Exclusive Subset - Regional Exclusives)</description>
@@ -8842,7 +8860,7 @@
 		<ra_hash>e89286fa225fdddaa02d3c33ffecf176</ra_hash>
 		<url>https://retroachievements.org/game/33393/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/SingStar NRJ Music Tour/SingStar Party (Italy) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar Party [Subset - Regional Exclusives]/SingStar Party (Italy) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar Party (Italy) (Exclusive Subset - Regional Exclusives)</description>
@@ -8850,7 +8868,7 @@
 		<ra_hash>a0f3284aa058fddcf48122b5a39bcddc</ra_hash>
 		<url>https://retroachievements.org/game/33393/hashes</url>
 	</machine>
-	<machine name="Exclusive Subset/SingStar NRJ Music Tour/SingStar Party (Spain) (Exclusive Subset - Regional Exclusives)">
+	<machine name="Exclusive Subset/SingStar Party [Subset - Regional Exclusives]/SingStar Party (Spain) (Exclusive Subset - Regional Exclusives)">
 		<category></category>
 		<source>Redump</source>
 		<description>SingStar Party (Spain) (Exclusive Subset - Regional Exclusives)</description>
@@ -9317,7 +9335,7 @@
 		<ra_hash>5f9d72492608640de163de9b9055b6f9</ra_hash>
 		<url>https://retroachievements.org/game/20827/hashes</url>
 	</machine>
-	<machine name="Retail/Star Wars - Episode III - Die Rache der Sith/Star Wars - Episode III - La Revanche des Sith (France)">
+	<machine name="Retail/Star Wars - Episode III - Revenge of the Sith/Star Wars - Episode III - La Revanche des Sith (France)">
 		<category></category>
 		<source>Redump</source>
 		<description>Star Wars - Episode III - La Revanche des Sith (France)</description>
@@ -9325,7 +9343,7 @@
 		<ra_hash>fd9f563cd09b421792bf95d2b0137e07</ra_hash>
 		<url>https://retroachievements.org/game/20827/hashes</url>
 	</machine>
-	<machine name="Retail/Star Wars - Episode III - Die Rache der Sith/Star Wars - Episode III - Revenge of the Sith (Europe) (En,Es,It)">
+	<machine name="Retail/Star Wars - Episode III - Revenge of the Sith/Star Wars - Episode III - Revenge of the Sith (Europe) (En,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Star Wars - Episode III - Revenge of the Sith (Europe) (En,Es,It)</description>
@@ -9333,7 +9351,7 @@
 		<ra_hash>779c009ac9b35ecde046b55ba6d01114</ra_hash>
 		<url>https://retroachievements.org/game/20827/hashes</url>
 	</machine>
-	<machine name="Retail/Star Wars - Episode III - Die Rache der Sith/Star Wars - Episode III - Revenge of the Sith (USA)">
+	<machine name="Retail/Star Wars - Episode III - Revenge of the Sith/Star Wars - Episode III - Revenge of the Sith (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Star Wars - Episode III - Revenge of the Sith (USA)</description>
@@ -9563,7 +9581,7 @@
 		<url>https://retroachievements.org/game/21526/hashes</url>
 	</machine>
 
-	<machine name="Retail/Syberia 2/Syberia 2 (Europe)">
+	<machine name="Retail/Syberia II/Syberia 2 (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Syberia 2 (Europe)</description>
@@ -9571,7 +9589,7 @@
 		<ra_hash>4576379012746ec0e1ff89eddc3602bc</ra_hash>
 		<url>https://retroachievements.org/game/22173/hashes</url>
 	</machine>
-	<machine name="Retail/Syberia 2/Syberia II (Russia)">
+	<machine name="Retail/Syberia II/Syberia II (Russia)">
 		<category></category>
 		<source>Redump</source>
 		<description>Syberia II (Russia)</description>
@@ -9700,7 +9718,7 @@
 		<url>https://retroachievements.org/game/19917/hashes</url>
 	</machine>
 
-	<machine name="Retail/TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174/TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174 (Japan)">
+	<machine name="Retail/TearRing Saga - Berwick Saga/TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174 (Japan)</description>
@@ -9708,7 +9726,7 @@
 		<ra_hash>22bdd475640dc07845eeb138ad1fdeaa</ra_hash>
 		<url>https://retroachievements.org/game/21146/hashes</url>
 	</machine>
-	<machine name="Retail/TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174/TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174 (Japan) (En) (v2.3)">
+	<machine name="Retail/TearRing Saga - Berwick Saga/TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174 (Japan) (En) (v2.3)">
 		<category></category>
 		<source>Redump, Lost Level Archive</source>
 		<description>TearRingSaga Series - Berwick Saga - Lazberia Chronicle Chapter 174 (Japan) (En) (v2.3)</description>
@@ -10320,12 +10338,20 @@
 		<url>https://retroachievements.org/game/19374/hashes</url>
 	</machine>
 
-	<machine name="Retail/Valkyrie Profile 2 - Silmeria (USA)">
+	<machine name="Retail/Valkyrie Profile 2 - Silmeria/Valkyrie Profile 2 - Silmeria (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Valkyrie Profile 2 - Silmeria (USA)</description>
 		<disk name="Valkyrie Profile 2 - Silmeria (USA).chd" sha1="e99f7421f6776c821e2e38474bb172f8403e8a62"/>
 		<ra_hash>d2d5be92e9009530db18ed11fadbaa11</ra_hash>
+		<url>https://retroachievements.org/game/3142/hashes</url>
+	</machine>
+	<machine name="Retail/Valkyrie Profile 2 - Silmeria/Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2)">
+		<category></category>
+		<source>Redump, RAPatches</source>
+		<description>Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2)</description>
+		<disk name="Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2).chd" sha1="000"/>
+		<ra_hash>883fffb88048cc94cedd6a24f1cfcefd</ra_hash>
 		<url>https://retroachievements.org/game/3142/hashes</url>
 	</machine>
 
@@ -10550,7 +10576,7 @@
 		<url>https://retroachievements.org/game/3294/hashes</url>
 	</machine>
 
-	<machine name="Retail/Woody Woodpecker/Woody Woodpecker (Europe) (En,Fr,De,Es,It)">
+	<machine name="Retail/Woody Woodpecker - Escape from Buzz Buzzard Park/Woody Woodpecker (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>Redump</source>
 		<description>Woody Woodpecker (Europe) (En,Fr,De,Es,It)</description>
@@ -10558,7 +10584,7 @@
 		<ra_hash>d7dd45478e88a823aaa01b66d86ff67d</ra_hash>
 		<url>https://retroachievements.org/game/25368/hashes</url>
 	</machine>
-	<machine name="Retail/Woody Woodpecker/Woody Woodpecker (Korea)">
+	<machine name="Retail/Woody Woodpecker - Escape from Buzz Buzzard Park/Woody Woodpecker (Korea)">
 		<category></category>
 		<source>Redump</source>
 		<description>Woody Woodpecker (Korea)</description>
@@ -10566,7 +10592,7 @@
 		<ra_hash>c8d9f6507a16c1b666fb8cb75c1bc7fa</ra_hash>
 		<url>https://retroachievements.org/game/25368/hashes</url>
 	</machine>
-	<machine name="Retail/Woody Woodpecker/Woody Woodpecker (USA)">
+	<machine name="Retail/Woody Woodpecker - Escape from Buzz Buzzard Park/Woody Woodpecker (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Woody Woodpecker (USA)</description>
@@ -10619,7 +10645,7 @@
 		<url>https://retroachievements.org/game/19283/hashes</url>
 	</machine>
 
-	<machine name="Retail/WRC - World Rally Championship/WRC - World Rally Championship (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)">
+	<machine name="Retail/World Rally Championship/WRC - World Rally Championship (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)">
 		<category></category>
 		<source>Redump</source>
 		<description>WRC - World Rally Championship (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)</description>
@@ -10627,7 +10653,7 @@
 		<ra_hash>6db620474014bc80d8c6a6f6d0b95cb7</ra_hash>
 		<url>https://retroachievements.org/game/19275/hashes</url>
 	</machine>
-	<machine name="Retail/WRC - World Rally Championship/WRC - World Rally Championship (USA)">
+	<machine name="Retail/World Rally Championship/WRC - World Rally Championship (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>WRC - World Rally Championship (USA)</description>

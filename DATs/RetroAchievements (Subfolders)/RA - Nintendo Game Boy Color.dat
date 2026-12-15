@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Game Boy Color</name>
 		<description>Nintendo Game Boy Color</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/6-game-boy-color/games</url>
-		<titlecount>623</titlecount>
-		<hashcount>623</hashcount>
+		<titlecount>624</titlecount>
+		<hashcount>624</hashcount>
 	</header>
 
 	<game name="Retail/007 - The World Is Not Enough (USA, Europe)">
@@ -322,7 +322,7 @@
 		<url>https://retroachievements.org/game/9684/hashes</url>
 	</game>
 
-	<game name="Retail/Batman of the Future - Return of the Joker/Batman Beyond - Return of the Joker (Japan) (NP)">
+	<game name="Retail/Batman Beyond - Return of the Joker/Batman Beyond - Return of the Joker (Japan) (NP)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Batman Beyond - Return of the Joker (Japan) (NP)</description>
@@ -463,7 +463,7 @@
 		<url>https://retroachievements.org/game/12827/hashes</url>
 	</game>
 
-	<game name="Retail/Bob the Builder - Fix it Fun!/Bob the Builder - Fix it Fun! (Europe) (En,Fr,De,Es,Nl)">
+	<game name="Retail/Bob the Builder - Fix It Fun!/Bob the Builder - Fix it Fun! (Europe) (En,Fr,De,Es,Nl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bob the Builder - Fix it Fun! (Europe) (En,Fr,De,Es,Nl)</description>
@@ -471,7 +471,7 @@
 		<ra_hash>19b640026da40602272559d1ed35bbba</ra_hash>
 		<url>https://retroachievements.org/game/8848/hashes</url>
 	</game>
-	<game name="Retail/Bob the Builder - Fix it Fun!/Bob the Builder - Fix it Fun! (Europe) (En,Sv,No,Da,Fi)">
+	<game name="Retail/Bob the Builder - Fix It Fun!/Bob the Builder - Fix it Fun! (Europe) (En,Sv,No,Da,Fi)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bob the Builder - Fix it Fun! (Europe) (En,Sv,No,Da,Fi)</description>
@@ -578,7 +578,7 @@
 		<url>https://retroachievements.org/game/686/hashes</url>
 	</game>
 
-	<game name="Retail/Bugs Bunny in - Crazy Castle 4/Bugs Bunny - Crazy Castle 4 (Japan)">
+	<game name="Retail/Bugs Bunny in Crazy Castle 4/Bugs Bunny - Crazy Castle 4 (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bugs Bunny - Crazy Castle 4 (Japan)</description>
@@ -586,7 +586,7 @@
 		<ra_hash>30567b9d1cf0881fee0e15cdfdc250da</ra_hash>
 		<url>https://retroachievements.org/game/6274/hashes</url>
 	</game>
-	<game name="Retail/Bugs Bunny - Crazy Castle 4/Bugs Bunny in - Crazy Castle 4 (Europe)">
+	<game name="Retail/Bugs Bunny in Crazy Castle 4/Bugs Bunny in - Crazy Castle 4 (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bugs Bunny in - Crazy Castle 4 (Europe)</description>
@@ -594,7 +594,7 @@
 		<ra_hash>c8fafcbb7a673765ade44b404b734a92</ra_hash>
 		<url>https://retroachievements.org/game/6274/hashes</url>
 	</game>
-	<game name="Retail/Bugs Bunny - Crazy Castle 4/Bugs Bunny in - Crazy Castle 4 (USA)">
+	<game name="Retail/Bugs Bunny in Crazy Castle 4/Bugs Bunny in - Crazy Castle 4 (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Bugs Bunny in - Crazy Castle 4 (USA)</description>
@@ -665,7 +665,7 @@
 		<url>https://retroachievements.org/game/6732/hashes</url>
 	</game>
 
-	<game name="Retail/Catz/Catz (Europe)">
+	<game name="Retail/Catz - Your Virtual Petz Palz/Catz (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Catz (Europe)</description>
@@ -673,7 +673,7 @@
 		<ra_hash>349aebf94c9ae3e1dce9d2a01894bae8</ra_hash>
 		<url>https://retroachievements.org/game/18593/hashes</url>
 	</game>
-	<game name="Retail/Catz/Catz (USA)">
+	<game name="Retail/Catz - Your Virtual Petz Palz/Catz (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Catz (USA)</description>
@@ -861,7 +861,7 @@
 		<url>https://retroachievements.org/game/32799/hashes</url>
 	</game>
 
-	<game name="Retail/Detective Conan - Legend of the Treasure of Strange Rock Island/Detective Conan - Legend of the Treasure of Strange Rock Island (Japan) (En) (v0.04) (mz)">
+	<game name="Retail/Meitantei Conan - Kigantou Hihou Densetsu/Detective Conan - Legend of the Treasure of Strange Rock Island (Japan) (En) (v0.04) (mz)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Detective Conan - Legend of the Treasure of Strange Rock Island (Japan) (En) (v0.04) (mz)</description>
@@ -869,7 +869,7 @@
 		<ra_hash>09f6430f0847ec793ff95057fdacac1d</ra_hash>
 		<url>https://retroachievements.org/game/12864/hashes</url>
 	</game>
-	<game name="Retail/Detective Conan - Legend of the Treasure of Strange Rock Island/Meitantei Conan - Kigantou Hihou Densetsu (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Meitantei Conan - Kigantou Hihou Densetsu/Meitantei Conan - Kigantou Hihou Densetsu (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Meitantei Conan - Kigantou Hihou Densetsu (Japan) (SGB Enhanced) (GB Compatible)</description>
@@ -878,7 +878,7 @@
 		<url>https://retroachievements.org/game/12864/hashes</url>
 	</game>
 
-	<game name="Retail/Detective Conan - The Mechanical Temple Murder Case/Detective Conan - The Mechanical Temple Murder Case (Japan) (En) (v1.0) (Psyklax)">
+	<game name="Retail/Meitantei Conan - Karakuri Jiin Satsujin Jiken/Detective Conan - The Mechanical Temple Murder Case (Japan) (En) (v1.0) (Psyklax)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Detective Conan - The Mechanical Temple Murder Case (Japan) (En) (v1.0) (Psyklax)</description>
@@ -886,7 +886,7 @@
 		<ra_hash>1689c2205cc7b3bd020e85d2ea73fdf7</ra_hash>
 		<url>https://retroachievements.org/game/12804/hashes</url>
 	</game>
-	<game name="Retail/Detective Conan - The Mechanical Temple Murder Case/Meitantei Conan - Karakuri Jiin Satsujin Jiken (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Meitantei Conan - Karakuri Jiin Satsujin Jiken/Meitantei Conan - Karakuri Jiin Satsujin Jiken (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Meitantei Conan - Karakuri Jiin Satsujin Jiken (Japan) (SGB Enhanced) (GB Compatible)</description>
@@ -904,7 +904,7 @@
 		<url>https://retroachievements.org/game/3632/hashes</url>
 	</game>
 
-	<game name="Retail/Dogz/Dogz (Europe)">
+	<game name="Retail/Dogz - Your Virtual Petz Palz/Dogz (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dogz (Europe)</description>
@@ -912,7 +912,7 @@
 		<ra_hash>227444a8cc81dc579ba4fb76c9cb8b46</ra_hash>
 		<url>https://retroachievements.org/game/4982/hashes</url>
 	</game>
-	<game name="Retail/Dogz/Dogz (USA)">
+	<game name="Retail/Dogz - Your Virtual Petz Palz/Dogz (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dogz (USA)</description>
@@ -1238,7 +1238,7 @@
 		<url>https://retroachievements.org/game/28271/hashes</url>
 	</game>
 
-	<game name="Retail/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (En) (v11) (Parmentation)">
+	<game name="Retail/One Piece - Yume no Luffy Kaizokudan Tanjou!/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (En) (v11) (Parmentation)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (En) (v11) (Parmentation)</description>
@@ -1246,7 +1246,7 @@
 		<ra_hash>66762a46b77660aca6b9c61016a00b60</ra_hash>
 		<url>https://retroachievements.org/game/15449/hashes</url>
 	</game>
-	<game name="Retail/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/One Piece - Yume no Luffy Kaizokudan Tanjou!/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)</description>
@@ -1254,7 +1254,7 @@
 		<ra_hash>5f43dc79250321f235a1ddc422a2d58d</ra_hash>
 		<url>https://retroachievements.org/game/15449/hashes</url>
 	</game>
-	<game name="Retail/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/One Piece - Yume no Luffy Kaizokudan Tanjou!/From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! (Japan) (SGB Enhanced) (GB Compatible)</description>
@@ -1290,7 +1290,7 @@
 		<url>https://retroachievements.org/game/6533/hashes</url>
 	</game>
 
-	<game name="Retail/Geheimnis der Happy Hippo-Insel, Das/Geheimnis der Happy Hippo-Insel, Das (Germany)">
+	<game name="Retail/Das Geheimnis der Happy Hippo-Insel/Geheimnis der Happy Hippo-Insel, Das (Germany)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Geheimnis der Happy Hippo-Insel, Das (Germany)</description>
@@ -1298,7 +1298,7 @@
 		<ra_hash>3bc2db27baff012307501c31d49922ac</ra_hash>
 		<url>https://retroachievements.org/game/17975/hashes</url>
 	</game>
-	<game name="Retail/Geheimnis der Happy Hippo-Insel, Das/Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)">
+	<game name="Retail/Das Geheimnis der Happy Hippo-Insel/Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Geheimnis der Happy Hippo-Insel, Das (Germany) (En) (v1.0) (Unknown)</description>
@@ -1426,7 +1426,7 @@
 		<url>https://retroachievements.org/game/14606/hashes</url>
 	</game>
 
-	<game name="Retail/Grinch, The/Grinch, The (Europe) (En,Fr,De)">
+	<game name="Retail/The Grinch/Grinch, The (Europe) (En,Fr,De)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Grinch, The (Europe) (En,Fr,De)</description>
@@ -1434,7 +1434,7 @@
 		<ra_hash>b50ef76b1e81615cf079c373b50c0ab9</ra_hash>
 		<url>https://retroachievements.org/game/3646/hashes</url>
 	</game>
-	<game name="Retail/Grinch, The/Grinch, The (USA)">
+	<game name="Retail/The Grinch/Grinch, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Grinch, The (USA)</description>
@@ -1538,7 +1538,7 @@
 		<url>https://retroachievements.org/game/5143/hashes</url>
 	</game>
 
-	<game name="Retail/Harvest Moon GB/Harvest Moon GB (USA) (Pl) (v0.97) (Unknown)">
+	<game name="Retail/Harvest Moon GBC/Harvest Moon GB (USA) (Pl) (v0.97) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Harvest Moon GB (USA) (Pl) (v0.97) (Unknown)</description>
@@ -1546,7 +1546,7 @@
 		<ra_hash>cef633780478127fd5cd3b040e2504fc</ra_hash>
 		<url>https://retroachievements.org/game/5151/hashes</url>
 	</game>
-	<game name="Retail/Harvest Moon GB/Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)">
+	<game name="Retail/Harvest Moon GBC/Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Harvest Moon GB (USA) (Zh) (v1.0) (Unknown)</description>
@@ -1554,7 +1554,7 @@
 		<ra_hash>c1fe25c0a347903e391fd3d0d584316d</ra_hash>
 		<url>https://retroachievements.org/game/5151/hashes</url>
 	</game>
-	<game name="Retail/Harvest Moon GB/Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Harvest Moon GBC/Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)</description>
@@ -1580,7 +1580,7 @@
 		<ra_hash>f4722b46c20a872a5060d23681ff9024</ra_hash>
 		<url>https://retroachievements.org/game/17031/hashes</url>
 	</game>
-	<game name="Unlicensed/Hejin Zhuangbei II/Matel Gear II (Taiwan) (En) (Unl) (Fixed)">
+	<game name="Unlicensed/Matel Gear II/Matel Gear II (Taiwan) (En) (Unl) (Fixed)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Matel Gear II (Taiwan) (En) (Unl) (Fixed)</description>
@@ -1687,7 +1687,7 @@
 		<url>https://retroachievements.org/game/26515/hashes</url>
 	</game>
 
-	<game name="Retail/Jim Henson's Bear in the Big Blue House/Jim Henson's Bear in the Big Blue House (Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/Bear in the Big Blue House/Jim Henson's Bear in the Big Blue House (Europe) (En,Fr,De,Es,It,Nl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Jim Henson's Bear in the Big Blue House (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -1695,7 +1695,7 @@
 		<ra_hash>82880772ebd67b839c497dfe4308a0a0</ra_hash>
 		<url>https://retroachievements.org/game/9993/hashes</url>
 	</game>
-	<game name="Retail/Jim Henson's Bear in the Big Blue House/Jim Henson's Bear in the Big Blue House (USA) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/Bear in the Big Blue House/Jim Henson's Bear in the Big Blue House (USA) (En,Fr,De,Es,It,Nl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Jim Henson's Bear in the Big Blue House (USA) (En,Fr,De,Es,It,Nl)</description>
@@ -1800,7 +1800,7 @@
 		<url>https://retroachievements.org/game/30712/hashes</url>
 	</game>
 
-	<game name="Retail/Kirby Tilt n Tumble/Kirby - Tilt 'n' Tumble (USA)">
+	<game name="Retail/Kirby Tilt 'n' Tumble/Kirby - Tilt 'n' Tumble (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kirby - Tilt 'n' Tumble (USA)</description>
@@ -1808,7 +1808,7 @@
 		<ra_hash>f2e24776d93082362c9b435abc167d89</ra_hash>
 		<url>https://retroachievements.org/game/709/hashes</url>
 	</game>
-	<game name="Retail/Kirby - Tilt 'n' Tumble/Kirby Tilt n Tumble (USA) (Accelerometer Removal) (v1.2) (infinest)">
+	<game name="Retail/Kirby Tilt 'n' Tumble/Kirby Tilt n Tumble (USA) (Accelerometer Removal) (v1.2) (infinest)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Kirby Tilt n Tumble (USA) (Accelerometer Removal) (v1.2) (infinest)</description>
@@ -1886,7 +1886,7 @@
 		<url>https://retroachievements.org/game/22849/hashes</url>
 	</game>
 
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (France) (Rev 1) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (France) (Rev 1) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (France) (Rev 1) (SGB Enhanced) (GB Compatible)</description>
@@ -1894,7 +1894,7 @@
 		<ra_hash>68242187b65166b5f8225b20e2021659</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (France) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (France) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (France) (SGB Enhanced) (GB Compatible)</description>
@@ -1902,7 +1902,7 @@
 		<ra_hash>1043fd167d0ed9c4094e3c9d8e757f1e</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (Germany) (Rev 1) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (Germany) (Rev 1) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (Germany) (Rev 1) (SGB Enhanced) (GB Compatible)</description>
@@ -1910,7 +1910,7 @@
 		<ra_hash>b0080c2f1919a4bb0ea73b788f4a6786</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (Germany) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (Germany) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (Germany) (SGB Enhanced) (GB Compatible)</description>
@@ -1918,7 +1918,7 @@
 		<ra_hash>e91fd46e7092d32ca264f21853f09539</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Du) (v1.0) (Xslicer)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Du) (v1.0) (Xslicer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Du) (v1.0) (Xslicer)</description>
@@ -1926,7 +1926,7 @@
 		<ra_hash>04d3ffa81f6e8d555f9efef79d9347b6</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Es) (v1.1) (toruzz)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Es) (v1.1) (toruzz)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Es) (v1.1) (toruzz)</description>
@@ -1934,7 +1934,7 @@
 		<ra_hash>b61a34a10fc618f578c4dc2d5298c969</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (It) (v1.0) (Edward Pendley)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (It) (v1.0) (Edward Pendley)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (It) (v1.0) (Edward Pendley)</description>
@@ -1942,7 +1942,7 @@
 		<ra_hash>63919f3d130c0483e7197a75b944b2eb</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Restoration) (v1.1) (Artemis251)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Restoration) (v1.1) (Artemis251)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Restoration) (v1.1) (Artemis251)</description>
@@ -1950,7 +1950,7 @@
 		<ra_hash>28a0ba6afec465095ca7a4bc82801e05</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 1) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 1) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 1) (SGB Enhanced) (GB Compatible)</description>
@@ -1958,7 +1958,7 @@
 		<ra_hash>ccbb56212e3dbaa9007d389a17e9d075</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 2) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 2) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 2) (SGB Enhanced) (GB Compatible)</description>
@@ -1966,7 +1966,7 @@
 		<ra_hash>7351daa3c0a91d8f6fe2fbcca6182478</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) (SGB Enhanced) (GB Compatible)</description>
@@ -1974,7 +1974,7 @@
 		<ra_hash>07c211479386825042efb4ad31bb525f</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)</description>
@@ -1982,7 +1982,7 @@
 		<ra_hash>6d8f9cd72201caabdfd0455a819af9ce</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 2) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 2) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 2) (SGB Enhanced) (GB Compatible)</description>
@@ -1990,7 +1990,7 @@
 		<ra_hash>2e2596c008d47df901394d28f5bd66ec</ra_hash>
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Link's Awakening DX/Zelda no Densetsu - Yume o Miru Shima DX (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/The Legend of Zelda - Link's Awakening DX/Zelda no Densetsu - Yume o Miru Shima DX (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Zelda no Densetsu - Yume o Miru Shima DX (Japan) (SGB Enhanced) (GB Compatible)</description>
@@ -1999,7 +1999,7 @@
 		<url>https://retroachievements.org/game/5371/hashes</url>
 	</game>
 
-	<game name="Hack/Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening/Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening (v1.0) (Jeville)">
+	<game name="Hack/The Legend of Zelda - Hard Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening (v1.0) (Jeville)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening (v1.0) (Jeville)</description>
@@ -2007,7 +2007,7 @@
 		<ra_hash>64b5b80b005cc6e470c7aa9844ac3f8b</ra_hash>
 		<url>https://retroachievements.org/game/6251/hashes</url>
 	</game>
-	<game name="Hack/Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening/Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening (v1.1) (Jeville)">
+	<game name="Hack/The Legend of Zelda - Hard Awakening DX/Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening (v1.1) (Jeville)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Link's Awakening DX (USA, Europe) - Hard Awakening (v1.1) (Jeville)</description>
@@ -2025,7 +2025,7 @@
 		<url>https://retroachievements.org/game/9028/hashes</url>
 	</game>
 
-	<game name="Retail/Legend of Zelda, The - Oracle of Ages/Legend of Zelda, The - Oracle of Ages (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/The Legend of Zelda - Oracle of Ages/Legend of Zelda, The - Oracle of Ages (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Oracle of Ages (Europe) (En,Fr,De,Es,It)</description>
@@ -2033,7 +2033,7 @@
 		<ra_hash>825de040ea4dff66661693f8712b1bdb</ra_hash>
 		<url>https://retroachievements.org/game/710/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Oracle of Ages/Legend of Zelda, The - Oracle of Ages (USA) (Force GBA) (v0.2) (DuoDreamer)">
+	<game name="Retail/The Legend of Zelda - Oracle of Ages/Legend of Zelda, The - Oracle of Ages (USA) (Force GBA) (v0.2) (DuoDreamer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - Oracle of Ages (USA) (Force GBA) (v0.2) (DuoDreamer)</description>
@@ -2041,7 +2041,7 @@
 		<ra_hash>a0c1a41e2c3de54705036a1b3f71d79a</ra_hash>
 		<url>https://retroachievements.org/game/710/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Oracle of Ages/Legend of Zelda, The - Oracle of Ages (USA, Australia)">
+	<game name="Retail/The Legend of Zelda - Oracle of Ages/Legend of Zelda, The - Oracle of Ages (USA, Australia)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Oracle of Ages (USA, Australia)</description>
@@ -2050,7 +2050,7 @@
 		<url>https://retroachievements.org/game/710/hashes</url>
 	</game>
 
-	<game name="Retail/Legend of Zelda, The - Oracle of Seasons/Legend of Zelda, The - Oracle of Seasons (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/The Legend of Zelda - Oracle of Seasons/Legend of Zelda, The - Oracle of Seasons (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Oracle of Seasons (Europe) (En,Fr,De,Es,It)</description>
@@ -2058,7 +2058,7 @@
 		<ra_hash>4ca44cbdd4e05c9b3c22da96d3de6338</ra_hash>
 		<url>https://retroachievements.org/game/676/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - Oracle of Seasons/Legend of Zelda, The - Oracle of Seasons (USA, Australia)">
+	<game name="Retail/The Legend of Zelda - Oracle of Seasons/Legend of Zelda, The - Oracle of Seasons (USA, Australia)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - Oracle of Seasons (USA, Australia)</description>
@@ -2119,7 +2119,7 @@
 		<url>https://retroachievements.org/game/30882/hashes</url>
 	</game>
 
-	<game name="Retail/Little Mermaid II, The - Pinball Frenzy/Little Mermaid II, The - Pinball Frenzy (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/The Little Mermaid II - Pinball Frenzy/Little Mermaid II, The - Pinball Frenzy (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Little Mermaid II, The - Pinball Frenzy (Europe) (En,Fr,De,Es,It)</description>
@@ -2127,7 +2127,7 @@
 		<ra_hash>f19153c5bc422a2b1b13a4b9ff5d7bd9</ra_hash>
 		<url>https://retroachievements.org/game/6534/hashes</url>
 	</game>
-	<game name="Retail/Little Mermaid II, The - Pinball Frenzy/Little Mermaid II, The - Pinball Frenzy (USA) (En,Fr,De,Es,It) (Rumble Version)">
+	<game name="Retail/The Little Mermaid II - Pinball Frenzy/Little Mermaid II, The - Pinball Frenzy (USA) (En,Fr,De,Es,It) (Rumble Version)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Little Mermaid II, The - Pinball Frenzy (USA) (En,Fr,De,Es,It) (Rumble Version)</description>
@@ -2325,7 +2325,7 @@
 		<ra_hash>c194c03c9d31ec629fd126551f7364fe</ra_hash>
 		<url>https://retroachievements.org/game/8239/hashes</url>
 	</game>
-	<game name="Unlicensed/Luke Yingxiong 2 - Zook Hero 2/Zook Hero 2 (Luke Yingxiong 2) (Taiwan) (Unl) (Fix)">
+	<game name="Unlicensed/Zook Hero 2/Zook Hero 2 (Luke Yingxiong 2) (Taiwan) (Unl) (Fix)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Zook Hero 2 (Luke Yingxiong 2) (Taiwan) (Unl) (Fix)</description>
@@ -2394,7 +2394,7 @@
 		<url>https://retroachievements.org/game/24989/hashes</url>
 	</game>
 
-	<game name="Retail/Magical Chase GB/Magical Chase GB (Japan) (En) (v1.0) (Gaijin Productions)">
+	<game name="Retail/Magical Chase/Magical Chase GB (Japan) (En) (v1.0) (Gaijin Productions)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Magical Chase GB (Japan) (En) (v1.0) (Gaijin Productions)</description>
@@ -2402,7 +2402,7 @@
 		<ra_hash>d5eed827954ed163ddf65fa32892361d</ra_hash>
 		<url>https://retroachievements.org/game/12881/hashes</url>
 	</game>
-	<game name="Retail/Magical Chase GB/Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e (Japan)">
+	<game name="Retail/Magical Chase/Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e (Japan)</description>
@@ -2677,7 +2677,7 @@
 		<url>https://retroachievements.org/game/3647/hashes</url>
 	</game>
 
-	<game name="Retail/Metal Gear Solid/Metal Gear Solid (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Metal Gear Solid - Ghost Babel/Metal Gear Solid (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Metal Gear Solid (Europe) (En,Fr,De,Es,It)</description>
@@ -2685,7 +2685,7 @@
 		<ra_hash>7971c95ad9745fe20df52e03cd52f636</ra_hash>
 		<url>https://retroachievements.org/game/520/hashes</url>
 	</game>
-	<game name="Retail/Metal Gear Solid/Metal Gear Solid (USA)">
+	<game name="Retail/Metal Gear Solid - Ghost Babel/Metal Gear Solid (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Metal Gear Solid (USA)</description>
@@ -3032,12 +3032,20 @@
 		<url>https://retroachievements.org/game/2500/hashes</url>
 	</game>
 
-	<game name="Homebrew/Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+	<game name="Homebrew/Of The World/Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
 		<category></category>
-		<source>Unknown</source>
+		<source>itchio, Lost Level Archive</source>
 		<description>Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)</description>
 		<rom name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="431E32C0" md5="3ab1c7333497a3ebab4de48c3c4a33ad" sha1="d89d8fdbdeccaa960043ea871d26535d304f7c09"/>
 		<ra_hash>3ab1c7333497a3ebab4de48c3c4a33ad</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Homebrew/Of The World/Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl)">
+		<category></category>
+		<source>itchio</source>
+		<description>Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl).gbc" size="000" crc="000" md5="000" sha1="000"/>
+		<ra_hash>bd95c7aa1dcaefbb2e4823f60f95e406</ra_hash>
 		<url>https://retroachievements.org/game/49619/hashes</url>
 	</game>
 
@@ -3193,7 +3201,7 @@
 		<url>https://retroachievements.org/game/6859/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - Crystal Version/Pokemon - Crystal Version (USA)">
+	<game name="Retail/Pokémon Crystal Version/Pokemon - Crystal Version (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Crystal Version (USA)</description>
@@ -3201,7 +3209,7 @@
 		<ra_hash>9f2922b235a5eeb78d65594e82ef5dde</ra_hash>
 		<url>https://retroachievements.org/game/810/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Crystal Version/Pokemon - Crystal Version (USA, Europe) (Rev 1)">
+	<game name="Retail/Pokémon Crystal Version/Pokemon - Crystal Version (USA, Europe) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Crystal Version (USA, Europe) (Rev 1)</description>
@@ -3219,7 +3227,7 @@
 		<url>https://retroachievements.org/game/14431/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v3.CHU) (Camerupt)">
+	<game name="Hack/Pokémon Gold 97 - Reforged/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v3.CHU) (Camerupt)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v3.CHU) (Camerupt)</description>
@@ -3227,7 +3235,7 @@
 		<ra_hash>fc111493b98b37d4c115d09add3319e1</ra_hash>
 		<url>https://retroachievements.org/game/17429/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v6.0a) (Camerupt)">
+	<game name="Hack/Pokémon Gold 97 - Reforged/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v6.0a) (Camerupt)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v6.0a) (Camerupt)</description>
@@ -3235,7 +3243,7 @@
 		<ra_hash>ebb39e56cc46891de74e890395f34df9</ra_hash>
 		<url>https://retroachievements.org/game/17429/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v6.1c) (Camerupt)">
+	<game name="Hack/Pokémon Gold 97 - Reforged/Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v6.1c) (Camerupt)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Gold &amp; Silver 97 Reforged (v6.1c) (Camerupt)</description>
@@ -3244,7 +3252,7 @@
 		<url>https://retroachievements.org/game/17429/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon - Crystal Version - Pokemon Prism/Pokemon - Crystal Version - Pokemon Prism (De) (Final) (Koolboyman,RainbowDevs)">
+	<game name="Hack/Pokémon Prism Version/Pokemon - Crystal Version - Pokemon Prism (De) (Final) (Koolboyman,RainbowDevs)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Pokemon Prism (De) (Final) (Koolboyman,RainbowDevs)</description>
@@ -3252,7 +3260,7 @@
 		<ra_hash>489453e65d1b07a2f04a27135acdc5ba</ra_hash>
 		<url>https://retroachievements.org/game/9491/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Crystal Version - Pokemon Prism/Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 229) (Koolboyman,RainbowDevs)">
+	<game name="Hack/Pokémon Prism Version/Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 229) (Koolboyman,RainbowDevs)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 229) (Koolboyman,RainbowDevs)</description>
@@ -3260,7 +3268,7 @@
 		<ra_hash>e72a3532f47fe0c7cf3160cf6f80713d</ra_hash>
 		<url>https://retroachievements.org/game/9491/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Crystal Version - Pokemon Prism/Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 235) (Koolboyman,RainbowDevs)">
+	<game name="Hack/Pokémon Prism Version/Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 235) (Koolboyman,RainbowDevs)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 235) (Koolboyman,RainbowDevs)</description>
@@ -3268,7 +3276,7 @@
 		<ra_hash>5de4f04f745c1ab89f08f74f63760991</ra_hash>
 		<url>https://retroachievements.org/game/9491/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Crystal Version - Pokemon Prism/Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 237) (Koolboyman,RainbowDevs)">
+	<game name="Hack/Pokémon Prism Version/Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 237) (Koolboyman,RainbowDevs)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Crystal Version - Pokemon Prism (v0.94,Build 237) (Koolboyman,RainbowDevs)</description>
@@ -3286,7 +3294,7 @@
 		<url>https://retroachievements.org/game/16252/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - Gold Version/Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Pokémon Gold Version/Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible)</description>
@@ -3294,7 +3302,7 @@
 		<ra_hash>a6924ce1f9ad2228e1c6580779b23878</ra_hash>
 		<url>https://retroachievements.org/game/576/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Gold Version/Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Pokémon Gold Version/Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon - Goldene Edition (Germany) (SGB Enhanced) (GB Compatible)</description>
@@ -3339,7 +3347,7 @@
 		<url>https://retroachievements.org/game/24118/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (Color Filter) (SGB Mode) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (Color Filter) (SGB Mode) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.5.11) (Color Filter) (SGB Mode) (ShockSlayer)</description>
@@ -3347,7 +3355,7 @@
 		<ra_hash>3357b45c4a5756403f29b9a0f316455b</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (Color Filter) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (Color Filter) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.5.11) (Color Filter) (ShockSlayer)</description>
@@ -3355,7 +3363,7 @@
 		<ra_hash>3737dfc080c16b0ee36db9313186eb79</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (SGB Mode) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (SGB Mode) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.5.11) (SGB Mode) (ShockSlayer)</description>
@@ -3363,7 +3371,7 @@
 		<ra_hash>c0e8119c74ed66f63db381f424a9d16d</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.5.11) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.5.11) (ShockSlayer)</description>
@@ -3371,7 +3379,7 @@
 		<ra_hash>1123cb2949f5bb4d53a3eab8e4805687</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (Color Filter) (SGB Mode) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (Color Filter) (SGB Mode) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.6.0) (Color Filter) (SGB Mode) (ShockSlayer)</description>
@@ -3379,7 +3387,7 @@
 		<ra_hash>39f2060e75056f15966083cc047929e2</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (Color Filter) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (Color Filter) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.6.0) (Color Filter) (ShockSlayer)</description>
@@ -3387,7 +3395,7 @@
 		<ra_hash>7214da2692a71740aa60682eb40afe19</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (SGB Mode) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (SGB Mode) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.6.0) (SGB Mode) (ShockSlayer)</description>
@@ -3395,7 +3403,7 @@
 		<ra_hash>dfc63cc597da5f3a80563dfacf97695a</ra_hash>
 		<url>https://retroachievements.org/game/13389/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (ShockSlayer)">
+	<game name="Hack/Crystal Clear/Pokemon Crystal - Crystal Clear (v2.6.0) (ShockSlayer)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Crystal Clear (v2.6.0) (ShockSlayer)</description>
@@ -3413,7 +3421,7 @@
 		<url>https://retroachievements.org/game/8685/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon Crystal - Polished Crystal/Pokemon Crystal - Polished Crystal (v3.2.3) (Faithful) (Rangi)">
+	<game name="Hack/Pokémon Polished Crystal/Pokemon Crystal - Polished Crystal (v3.2.3) (Faithful) (Rangi)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Polished Crystal (v3.2.3) (Faithful) (Rangi)</description>
@@ -3421,7 +3429,7 @@
 		<ra_hash>54f6a58d3a865531925e688d78a33c8f</ra_hash>
 		<url>https://retroachievements.org/game/16191/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Crystal - Polished Crystal/Pokemon Crystal - Polished Crystal (v3.2.3) (Rangi)">
+	<game name="Hack/Pokémon Polished Crystal/Pokemon Crystal - Polished Crystal (v3.2.3) (Rangi)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Crystal - Polished Crystal (v3.2.3) (Rangi)</description>
@@ -3448,7 +3456,7 @@
 		<url>https://retroachievements.org/game/17358/hashes</url>
 	</game>
 
-	<game name="Prototype/Pokemon Picross/Pokemon Picross (Japan) (Proto)">
+	<game name="Prototype/Pokémon Picross/Pokemon Picross (Japan) (Proto)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Picross (Japan) (Proto)</description>
@@ -3456,7 +3464,7 @@
 		<ra_hash>35d2e7924408a3460e5c1a770acf3a8a</ra_hash>
 		<url>https://retroachievements.org/game/16597/hashes</url>
 	</game>
-	<game name="Prototype/Pokemon Picross/Pokemon Picross (Japan) (Proto) (En) (v1.1) (LeonarthCG)">
+	<game name="Prototype/Pokémon Picross/Pokemon Picross (Japan) (Proto) (En) (v1.1) (LeonarthCG)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Picross (Japan) (Proto) (En) (v1.1) (LeonarthCG)</description>
@@ -3464,7 +3472,7 @@
 		<ra_hash>c720f6f16ca28b942701855c73d75c3e</ra_hash>
 		<url>https://retroachievements.org/game/16597/hashes</url>
 	</game>
-	<game name="Prototype/Pokemon Picross/Pokemon Picross (Japan) (Proto) (En) (v1.2) (LeonarthCG)">
+	<game name="Prototype/Pokémon Picross/Pokemon Picross (Japan) (Proto) (En) (v1.2) (LeonarthCG)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Picross (Japan) (Proto) (En) (v1.2) (LeonarthCG)</description>
@@ -3473,7 +3481,7 @@
 		<url>https://retroachievements.org/game/16597/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Pinball/Pokemon Pinball (Japan) (Rumble Version) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Pokémon Pinball/Pokemon Pinball (Japan) (Rumble Version) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Pinball (Japan) (Rumble Version) (SGB Enhanced) (GB Compatible)</description>
@@ -3481,7 +3489,7 @@
 		<ra_hash>852d68f167a5957f5e73954763f36ada</ra_hash>
 		<url>https://retroachievements.org/game/725/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Pinball/Pokemon Pinball (USA, Australia) (Rumble Version) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Pokémon Pinball/Pokemon Pinball (USA, Australia) (Rumble Version) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Pinball (USA, Australia) (Rumble Version) (SGB Enhanced) (GB Compatible)</description>
@@ -3553,7 +3561,7 @@
 		<url>https://retroachievements.org/game/25072/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Trading Card Game 2 - The Invasion of Team GR!/Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (De) (v1.0) (Sephie)">
+	<game name="Retail/Pokémon Trading Card Game 2 - The Invasion of Team GR!/Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (De) (v1.0) (Sephie)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (De) (v1.0) (Sephie)</description>
@@ -3561,7 +3569,7 @@
 		<ra_hash>d61010c2d97018b8750e2a3e793cba57</ra_hash>
 		<url>https://retroachievements.org/game/3692/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Trading Card Game 2 - The Invasion of Team GR!/Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (En) (v1.0) (Artemis251)">
+	<game name="Retail/Pokémon Trading Card Game 2 - The Invasion of Team GR!/Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (En) (v1.0) (Artemis251)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (En) (v1.0) (Artemis251)</description>
@@ -3569,7 +3577,7 @@
 		<ra_hash>b881fe7a48a4d6deb2e41ffd930712fd</ra_hash>
 		<url>https://retroachievements.org/game/3692/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Trading Card Game 2 - The Invasion of Team GR!/Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (Es) (v3.0) (Shinichi999)">
+	<game name="Retail/Pokémon Trading Card Game 2 - The Invasion of Team GR!/Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (Es) (v3.0) (Shinichi999)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Trading Card Game 2 - The Invasion of Team GR! (Japan) (Es) (v3.0) (Shinichi999)</description>
@@ -3667,7 +3675,7 @@
 		<url>https://retroachievements.org/game/4671/hashes</url>
 	</game>
 
-	<game name="Retail/Powerpuff Girls, The - Battle Him/Powerpuff Girls, The - Battle Him (Europe)">
+	<game name="Retail/The Powerpuff Girls - Battle Him/Powerpuff Girls, The - Battle Him (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Powerpuff Girls, The - Battle Him (Europe)</description>
@@ -3675,7 +3683,7 @@
 		<ra_hash>86d769e211c85c1ac956c4556e77f8f3</ra_hash>
 		<url>https://retroachievements.org/game/4673/hashes</url>
 	</game>
-	<game name="Retail/Powerpuff Girls, The - Battle Him/Powerpuff Girls, The - Battle Him (USA)">
+	<game name="Retail/The Powerpuff Girls - Battle Him/Powerpuff Girls, The - Battle Him (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Powerpuff Girls, The - Battle Him (USA)</description>
@@ -3683,7 +3691,7 @@
 		<ra_hash>565b748f3ee16464bebde853770d39d2</ra_hash>
 		<url>https://retroachievements.org/game/4673/hashes</url>
 	</game>
-	<game name="Retail/Powerpuff Girls, The - Battle Him/Powerpuff Girls, The - Bulle Contre Lui (France)">
+	<game name="Retail/The Powerpuff Girls - Battle Him/Powerpuff Girls, The - Bulle Contre Lui (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Powerpuff Girls, The - Bulle Contre Lui (France)</description>
@@ -3815,7 +3823,7 @@
 		<url>https://retroachievements.org/game/2370/hashes</url>
 	</game>
 
-	<game name="Retail/Resident Evil Gaiden/Resident Evil Gaiden (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Resident Evil - Gaiden/Resident Evil Gaiden (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Resident Evil Gaiden (Europe) (En,Fr,De,Es,It)</description>
@@ -3823,7 +3831,7 @@
 		<ra_hash>8a7f483857e251d56a16594ca84d1a7e</ra_hash>
 		<url>https://retroachievements.org/game/5133/hashes</url>
 	</game>
-	<game name="Retail/Resident Evil Gaiden/Resident Evil Gaiden (Europe) (Pt) (v1.1) (ajkmetiuk)">
+	<game name="Retail/Resident Evil - Gaiden/Resident Evil Gaiden (Europe) (Pt) (v1.1) (ajkmetiuk)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Resident Evil Gaiden (Europe) (Pt) (v1.1) (ajkmetiuk)</description>
@@ -3831,7 +3839,7 @@
 		<ra_hash>0d0f492716005ec56d38a4fde204fe38</ra_hash>
 		<url>https://retroachievements.org/game/5133/hashes</url>
 	</game>
-	<game name="Retail/Resident Evil Gaiden/Resident Evil Gaiden (USA)">
+	<game name="Retail/Resident Evil - Gaiden/Resident Evil Gaiden (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Resident Evil Gaiden (USA)</description>
@@ -3839,7 +3847,7 @@
 		<ra_hash>3c0c5fceebff4d9730875a9362d26aa1</ra_hash>
 		<url>https://retroachievements.org/game/5133/hashes</url>
 	</game>
-	<game name="Retail/Resident Evil Gaiden/Resident Evil Gaiden (USA) (Ru) (v1.0) (TagTeam)">
+	<game name="Retail/Resident Evil - Gaiden/Resident Evil Gaiden (USA) (Ru) (v1.0) (TagTeam)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Resident Evil Gaiden (USA) (Ru) (v1.0) (TagTeam)</description>
@@ -4051,7 +4059,7 @@
 		<url>https://retroachievements.org/game/14165/hashes</url>
 	</game>
 
-	<game name="Retail/Sesame Street - The Adventures of Elmo in Grouchland/Sesame Street - The Adventures of Elmo in Grouchland (Europe) (GB Compatible)">
+	<game name="Retail/The Adventures of Elmo in Grouchland/Sesame Street - The Adventures of Elmo in Grouchland (Europe) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sesame Street - The Adventures of Elmo in Grouchland (Europe) (GB Compatible)</description>
@@ -4059,7 +4067,7 @@
 		<ra_hash>ada59e7dafe1a6b70add7020959c1b23</ra_hash>
 		<url>https://retroachievements.org/game/5939/hashes</url>
 	</game>
-	<game name="Retail/Sesame Street - The Adventures of Elmo in Grouchland/Sesame Street - The Adventures of Elmo in Grouchland (USA) (GB Compatible)">
+	<game name="Retail/The Adventures of Elmo in Grouchland/Sesame Street - The Adventures of Elmo in Grouchland (USA) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sesame Street - The Adventures of Elmo in Grouchland (USA) (GB Compatible)</description>
@@ -4094,7 +4102,7 @@
 		<url>https://retroachievements.org/game/3638/hashes</url>
 	</game>
 
-	<game name="Retail/Shadowgate Return/Shadowgate Classic (Europe) (En,Fr,De,Es,Sv) (Rev 1) (GB Compatible)">
+	<game name="Retail/Shadowgate Classic/Shadowgate Classic (Europe) (En,Fr,De,Es,Sv) (Rev 1) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Shadowgate Classic (Europe) (En,Fr,De,Es,Sv) (Rev 1) (GB Compatible)</description>
@@ -4319,7 +4327,7 @@
 		<url>https://retroachievements.org/game/5228/hashes</url>
 	</game>
 
-	<game name="Retail/Star Wars Episode I - Obi-Wan's Adventures/Star Wars Episode I - Obi-Wan's Adventures (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Star Wars - Episode I - Obi-Wan's Adventures/Star Wars Episode I - Obi-Wan's Adventures (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Star Wars Episode I - Obi-Wan's Adventures (Europe) (En,Fr,De,Es,It)</description>
@@ -4327,7 +4335,7 @@
 		<ra_hash>b9cf2cc6ff8cbe94cb58ffa958475ab8</ra_hash>
 		<url>https://retroachievements.org/game/5041/hashes</url>
 	</game>
-	<game name="Retail/Star Wars Episode I - Obi-Wan's Adventures/Star Wars Episode I - Obi-Wan's Adventures (USA)">
+	<game name="Retail/Star Wars - Episode I - Obi-Wan's Adventures/Star Wars Episode I - Obi-Wan's Adventures (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Star Wars Episode I - Obi-Wan's Adventures (USA)</description>
@@ -4353,7 +4361,7 @@
 		<ra_hash>326f861a8fb3e21f1e9379e62cfb6bea</ra_hash>
 		<url>https://retroachievements.org/game/4923/hashes</url>
 	</game>
-	<game name="Retail/Stranded Kids/Survival Kids (USA) (Pt) (v1.1) (LobisOne)">
+	<game name="Retail/Survival Kids/Survival Kids (USA) (Pt) (v1.1) (LobisOne)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Survival Kids (USA) (Pt) (v1.1) (LobisOne)</description>
@@ -4361,7 +4369,7 @@
 		<ra_hash>db2a1849c8d18c9885254f7d22a95428</ra_hash>
 		<url>https://retroachievements.org/game/4923/hashes</url>
 	</game>
-	<game name="Retail/Stranded Kids/Survival Kids (USA) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Survival Kids/Survival Kids (USA) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Survival Kids (USA) (SGB Enhanced) (GB Compatible)</description>
@@ -4405,7 +4413,7 @@
 		<url>https://retroachievements.org/game/41827/hashes</url>
 	</game>
 
-	<game name="Retail/Super Breakout!/Super Breakout! (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)">
+	<game name="Retail/Super Breakout/Super Breakout! (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Breakout! (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)</description>
@@ -4413,7 +4421,7 @@
 		<ra_hash>3383c2754015c4da7b5295a28ac09739</ra_hash>
 		<url>https://retroachievements.org/game/5217/hashes</url>
 	</game>
-	<game name="Retail/Super Breakout!/Super Breakout! (USA) (GB Compatible)">
+	<game name="Retail/Super Breakout/Super Breakout! (USA) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Breakout! (USA) (GB Compatible)</description>
@@ -4493,7 +4501,7 @@
 		<url>https://retroachievements.org/game/15635/hashes</url>
 	</game>
 
-	<game name="Retail/Survival Kids 2/Survival Kids 2 (Japan) (En) (v0.9) (USC,hattontown)">
+	<game name="Retail/Survival Kids 2 - Dasshutsu!! Futagojima!/Survival Kids 2 (Japan) (En) (v0.9) (USC,hattontown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Survival Kids 2 (Japan) (En) (v0.9) (USC,hattontown)</description>
@@ -4501,7 +4509,7 @@
 		<ra_hash>20f638d4cf7fe7e7365dc8378222ddb1</ra_hash>
 		<url>https://retroachievements.org/game/12803/hashes</url>
 	</game>
-	<game name="Retail/Survival Kids 2/Survival Kids 2 - Dasshutsu!! Futago-Jima! (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Survival Kids 2 - Dasshutsu!! Futagojima!/Survival Kids 2 - Dasshutsu!! Futago-Jima! (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Survival Kids 2 - Dasshutsu!! Futago-Jima! (Japan) (SGB Enhanced) (GB Compatible)</description>
@@ -4925,7 +4933,7 @@
 		<url>https://retroachievements.org/game/741/hashes</url>
 	</game>
 
-	<game name="Hack/Wario Land 3 - Master Quest!/Wario Land 3 - Master Quest! (World) (v0.14) (Tiger21820)">
+	<game name="Hack/Wario Land 3 - The Master Quest/Wario Land 3 - Master Quest! (World) (v0.14) (Tiger21820)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wario Land 3 - Master Quest! (World) (v0.14) (Tiger21820)</description>
@@ -4933,7 +4941,7 @@
 		<ra_hash>b706ffbac4d97d13573bb20c0c2dace2</ra_hash>
 		<url>https://retroachievements.org/game/14226/hashes</url>
 	</game>
-	<game name="Hack/Wario Land 3 - Master Quest!/Wario Land 3 - Master Quest! (World) (v0.15) (Tiger21820)">
+	<game name="Hack/Wario Land 3 - The Master Quest/Wario Land 3 - Master Quest! (World) (v0.15) (Tiger21820)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wario Land 3 - Master Quest! (World) (v0.15) (Tiger21820)</description>
@@ -5085,7 +5093,7 @@
 		<url>https://retroachievements.org/game/4940/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories/Yu-Gi-Oh! - Dark Duel Stories (Europe)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! - Dark Duel Stories (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Dark Duel Stories (Europe)</description>
@@ -5093,7 +5101,7 @@
 		<ra_hash>036b4944895082f5895a475f4ced3bfb</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! - Dark Duel Stories (USA)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! - Dark Duel Stories (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Dark Duel Stories (USA)</description>
@@ -5101,7 +5109,7 @@
 		<ra_hash>c30add585d87114288ff8e3726c5381b</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! - Das Dunkle Duell (Germany)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! - Das Dunkle Duell (Germany)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Das Dunkle Duell (Germany)</description>
@@ -5109,7 +5117,7 @@
 		<ra_hash>b928699d63702e21a3599b887b947041</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (De)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (De)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (De)</description>
@@ -5117,7 +5125,7 @@
 		<ra_hash>deb664a34525670c74e7125ae1cb9b44</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (En)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (En)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (En)</description>
@@ -5125,7 +5133,7 @@
 		<ra_hash>415a515431f475a205677f5ce6e8f06f</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Es)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Es)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Es)</description>
@@ -5133,7 +5141,7 @@
 		<ra_hash>57668627e94a89a7af41106f1e824f29</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Fr)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Fr)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Fr)</description>
@@ -5141,7 +5149,7 @@
 		<ra_hash>874b0bd243476ea3e499c4a197340b7a</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (It)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (It)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (It)</description>
@@ -5149,7 +5157,7 @@
 		<ra_hash>5502be61fa069a471986660038855a49</ra_hash>
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Ja)">
+	<game name="Retail/Yu-Gi-Oh! Dark Duel Stories/Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Ja)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Dark Duel Stories (Ja)</description>
@@ -5158,7 +5166,7 @@
 		<url>https://retroachievements.org/game/577/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! - Monster Capsule GB/Yu-Gi-Oh! - Monster Capsule GB (Japan) (En) (v1.0) (Bownly)">
+	<game name="Retail/Yu-Gi-Oh! Monster Capsule GB/Yu-Gi-Oh! - Monster Capsule GB (Japan) (En) (v1.0) (Bownly)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Yu-Gi-Oh! - Monster Capsule GB (Japan) (En) (v1.0) (Bownly)</description>
@@ -5166,7 +5174,7 @@
 		<ra_hash>9dffcf7d5cf44bd85a09d2a3c379954a</ra_hash>
 		<url>https://retroachievements.org/game/597/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Monster Capsule GB/Yu-Gi-Oh! - Monster Capsule GB (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Yu-Gi-Oh! Monster Capsule GB/Yu-Gi-Oh! - Monster Capsule GB (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Monster Capsule GB (Japan) (SGB Enhanced) (GB Compatible)</description>
@@ -5175,7 +5183,7 @@
 		<url>https://retroachievements.org/game/597/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck (Japan)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck (Japan)</description>
@@ -5183,7 +5191,7 @@
 		<ra_hash>f84f21fd860d1d9cfb8ca6ea62a0da8f</ra_hash>
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (De)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (De)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (De)</description>
@@ -5191,7 +5199,7 @@
 		<ra_hash>ab07c5bc4e95338a130b64c39505a3fb</ra_hash>
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (En)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (En)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (En)</description>
@@ -5199,7 +5207,7 @@
 		<ra_hash>abd8693c2f03acd8c0e2508e61268b70</ra_hash>
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Es)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Es)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Es)</description>
@@ -5207,7 +5215,7 @@
 		<ra_hash>e4c2f4212e285a49083e860e38cfffcf</ra_hash>
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Fr)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Fr)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Fr)</description>
@@ -5215,7 +5223,7 @@
 		<ra_hash>acdc1e4ea90d13f055dfca2dab986e5a</ra_hash>
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (It)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (It)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (It)</description>
@@ -5223,7 +5231,7 @@
 		<ra_hash>ac56166a141560aaedf3a71e50a655d4</ra_hash>
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Ja)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jonouchi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Ja)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Joey Deck (Ja)</description>
@@ -5232,7 +5240,7 @@
 		<url>https://retroachievements.org/game/14109/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck (Japan)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck (Japan)</description>
@@ -5289,7 +5297,7 @@
 		<url>https://retroachievements.org/game/13801/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck (Japan)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck (Japan)</description>
@@ -5297,7 +5305,7 @@
 		<ra_hash>e3809354341cfb1f2ebb3e4dd1bc8828</ra_hash>
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (De)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (De)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (De)</description>
@@ -5305,7 +5313,7 @@
 		<ra_hash>54a5f9b4bae5ebd452e56277f5ee82df</ra_hash>
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (En)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (En)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (En)</description>
@@ -5313,7 +5321,7 @@
 		<ra_hash>0b9b51fdd41a15a10d02d7fbf64ac7de</ra_hash>
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Es)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Es)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Es)</description>
@@ -5321,7 +5329,7 @@
 		<ra_hash>1dcb73c62167339df4c848ba466547db</ra_hash>
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Fr)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Fr)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Fr)</description>
@@ -5329,7 +5337,7 @@
 		<ra_hash>0b7253cff85faac4dd2b9fc441f52feb</ra_hash>
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (It)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (It)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (It)</description>
@@ -5337,7 +5345,7 @@
 		<ra_hash>a47e4e4e97d8c78448af704df7db689f</ra_hash>
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Ja)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yugi Deck/Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Ja)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Yu-Gi-Oh! Early Days Collection - Duel Monsters 4 - Battle of Great Duelist - Yugi Deck (Ja)</description>
@@ -5346,7 +5354,7 @@
 		<url>https://retroachievements.org/game/14108/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Early Days Collection - Duel Monsters II - Dark Duel Stories/Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (Japan) (SGB Enhanced) (GB Compatible)">
+	<game name="Retail/Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories/Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (Japan) (SGB Enhanced) (GB Compatible)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (Japan) (SGB Enhanced) (GB Compatible)</description>

@@ -5,15 +5,15 @@
 		<name>RA - Nintendo Famicom Disk System</name>
 		<description>Nintendo Famicom Disk System</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/81-famicom-disk-system/games</url>
 		<titlecount>151</titlecount>
 		<hashcount>151</hashcount>
 	</header>
 
-	<game name="Retail/11 in 1 Ball Series/11 in 1 Ball Series (1992) (-) (AS) (p)">
+	<game name="Retail/Smash Ping Pong/11 in 1 Ball Series (1992) (-) (AS) (p)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>11 in 1 Ball Series (1992) (-) (AS) (p)</description>
@@ -21,7 +21,7 @@
 		<ra_hash>f80973d2e06e368e094a243ffb2520d7</ra_hash>
 		<url>https://retroachievements.org/game/5550/hashes</url>
 	</game>
-	<game name="Retail/11 in 1 Ball Series/Smash Ping Pong (Japan)">
+	<game name="Retail/Smash Ping Pong/Smash Ping Pong (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Smash Ping Pong (Japan)</description>
@@ -140,7 +140,7 @@
 		<url>https://retroachievements.org/game/1972/hashes</url>
 	</game>
 
-	<game name="Retail/Aspic - Majaou no Noroi/Aspic - Majaou no Noroi (Japan)">
+	<game name="Retail/Aspic - Mahebiou no Noroi/Aspic - Majaou no Noroi (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Aspic - Majaou no Noroi (Japan)</description>
@@ -148,7 +148,7 @@
 		<ra_hash>7d6153486d7103c639659a2256e88e5c</ra_hash>
 		<url>https://retroachievements.org/game/22889/hashes</url>
 	</game>
-	<game name="Retail/Aspic - Majaou no Noroi/Aspic - Majaou no Noroi (Japan) (En) (v1.0) (BlackPaladin)">
+	<game name="Retail/Aspic - Mahebiou no Noroi/Aspic - Majaou no Noroi (Japan) (En) (v1.0) (BlackPaladin)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Aspic - Majaou no Noroi (Japan) (En) (v1.0) (BlackPaladin)</description>
@@ -211,7 +211,7 @@
 		<url>https://retroachievements.org/game/38974/hashes</url>
 	</game>
 
-	<game name="Retail/New Clu Clu Land/Clu Clu Land - Welcome to New Clu Clu Land">
+	<game name="Retail/Clu Clu Land - Welcome to New Clu Clu Land/Clu Clu Land - Welcome to New Clu Clu Land">
 		<category></category>
 		<source>Unknown</source>
 		<description>Clu Clu Land - Welcome to New Clu Clu Land</description>
@@ -228,7 +228,7 @@
 		<url>https://retroachievements.org/game/14870/hashes</url>
 	</game>
 
-	<game name="Retail/Dandy - Zeuon No Fukkatsu/Dandy - Zeuon no Fukkatsu (Japan)">
+	<game name="Retail/Dandy - Zeuon no Fukkatsu/Dandy - Zeuon no Fukkatsu (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dandy - Zeuon no Fukkatsu (Japan)</description>
@@ -646,7 +646,7 @@
 		<ra_hash>46132bd343de7b172a430526353e7943</ra_hash>
 		<url>https://retroachievements.org/game/38246/hashes</url>
 	</game>
-	<game name="Retail/Hikari Shinwa - Palthena no Kagami/Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)">
+	<game name="Retail/Hikari Shinwa - Palutena no Kagami/Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)</description>
@@ -654,7 +654,7 @@
 		<ra_hash>e3761242b3be50c25c6837b203100f75</ra_hash>
 		<url>https://retroachievements.org/game/38246/hashes</url>
 	</game>
-	<game name="Retail/Hikari Shinwa - Palthena no Kagami/Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)">
+	<game name="Retail/Hikari Shinwa - Palutena no Kagami/Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)</description>
@@ -662,7 +662,7 @@
 		<ra_hash>962c031a7611e3a682e1bd3988a1c2f4</ra_hash>
 		<url>https://retroachievements.org/game/38246/hashes</url>
 	</game>
-	<game name="Retail/Hikari Shinwa - Palthena no Kagami/Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)">
+	<game name="Retail/Hikari Shinwa - Palutena no Kagami/Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Hikari Shinwa - Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)</description>
@@ -802,7 +802,7 @@
 		<url>https://retroachievements.org/game/6821/hashes</url>
 	</game>
 
-	<game name="Retail/Link no Bouken - The Legend of Zelda 2/Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)">
+	<game name="Retail/The Legend of Zelda 2 - Link no Bouken/Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)</description>
@@ -810,7 +810,7 @@
 		<ra_hash>4673e288b392efc26326d8fc00c18b26</ra_hash>
 		<url>https://retroachievements.org/game/6962/hashes</url>
 	</game>
-	<game name="Retail/Link no Bouken - The Legend of Zelda 2/Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (En) (v2.33) (Columbo)">
+	<game name="Retail/The Legend of Zelda 2 - Link no Bouken/Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (En) (v2.33) (Columbo)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (En) (v2.33) (Columbo)</description>
@@ -836,7 +836,7 @@
 		<url>https://retroachievements.org/game/38995/hashes</url>
 	</game>
 
-	<game name="Retail/Madou Senki - Deep Dungeon/Madou Senki - Deep Dungeon (Japan)">
+	<game name="Retail/Deep Dungeon - Madou Senki/Madou Senki - Deep Dungeon (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Madou Senki - Deep Dungeon (Japan)</description>
@@ -844,7 +844,7 @@
 		<ra_hash>d8927b0fceef207487b6f4ddb9d87eab</ra_hash>
 		<url>https://retroachievements.org/game/32980/hashes</url>
 	</game>
-	<game name="Retail/Madou Senki - Deep Dungeon/Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)">
+	<game name="Retail/Deep Dungeon - Madou Senki/Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Madou Senki - Deep Dungeon (Japan) (En) (v1.0) (KingMike)</description>
@@ -852,7 +852,7 @@
 		<ra_hash>d3869ba43603aed4ef4951fad84e7235</ra_hash>
 		<url>https://retroachievements.org/game/32980/hashes</url>
 	</game>
-	<game name="Retail/Madou Senki - Deep Dungeon/Madou Senki - Deep Dungeon (Japan) (Rev 1)">
+	<game name="Retail/Deep Dungeon - Madou Senki/Madou Senki - Deep Dungeon (Japan) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Madou Senki - Deep Dungeon (Japan) (Rev 1)</description>
@@ -928,7 +928,7 @@
 		<url>https://retroachievements.org/game/38073/hashes</url>
 	</game>
 
-	<game name="Retail/Monitor Puzzle Kineko, The - Kinetic Connection/Monitor Puzzle Kineko, The - Kinetic Connection (Japan)">
+	<game name="Retail/The Monitor Puzzle Kineko - Kinetic Connection/Monitor Puzzle Kineko, The - Kinetic Connection (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Monitor Puzzle Kineko, The - Kinetic Connection (Japan)</description>
@@ -936,7 +936,7 @@
 		<ra_hash>0c3315af1e2f666a5e1ad63764a45755</ra_hash>
 		<url>https://retroachievements.org/game/14924/hashes</url>
 	</game>
-	<game name="Retail/Monitor Puzzle Kineko, The - Kinetic Connection/Monitor Puzzle Kineko, The - Kinetic Connection (Japan) (Alt)">
+	<game name="Retail/The Monitor Puzzle Kineko - Kinetic Connection/Monitor Puzzle Kineko, The - Kinetic Connection (Japan) (Alt)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Monitor Puzzle Kineko, The - Kinetic Connection (Japan) (Alt)</description>
@@ -1245,7 +1245,7 @@
 		<url>https://retroachievements.org/game/39032/hashes</url>
 	</game>
 
-	<game name="Retail/Vs. Excitebike/Vs. Excitebike (Japan) (En)">
+	<game name="Retail/VS. Excitebike/Vs. Excitebike (Japan) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Vs. Excitebike (Japan) (En)</description>
@@ -1253,7 +1253,7 @@
 		<ra_hash>8681dd0370e520d52274ebd5dd7eac24</ra_hash>
 		<url>https://retroachievements.org/game/14869/hashes</url>
 	</game>
-	<game name="Retail/Vs. Excitebike/Vs. Excitebike (Japan, USA) (En) (Virtual Console)">
+	<game name="Retail/VS. Excitebike/Vs. Excitebike (Japan, USA) (En) (Virtual Console)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Vs. Excitebike (Japan, USA) (En) (Virtual Console)</description>

@@ -5,8 +5,8 @@
 		<name>RA - Sega CD</name>
 		<description>Sega CD</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/9-sega-cd/games</url>
 		<titlecount>100</titlecount>
@@ -31,7 +31,7 @@
 		<url>https://retroachievements.org/game/16006/hashes</url>
 	</machine>
 
-	<machine name="Retail/Amazing Spider-Man vs. The Kingpin, The/Amazing Spider-Man vs. The Kingpin, The (Europe)">
+	<machine name="Retail/The Amazing Spider-Man vs. the Kingpin/Amazing Spider-Man vs. The Kingpin, The (Europe)">
 		<category></category>
 		<source>Redump</source>
 		<description>Amazing Spider-Man vs. The Kingpin, The (Europe)</description>
@@ -39,7 +39,7 @@
 		<ra_hash>dde3d8f861c8e1a65c737ab454d13be4</ra_hash>
 		<url>https://retroachievements.org/game/14852/hashes</url>
 	</machine>
-	<machine name="Retail/Amazing Spider-Man vs. The Kingpin, The/Amazing Spider-Man vs. The Kingpin, The (USA) (Rev 1)">
+	<machine name="Retail/The Amazing Spider-Man vs. the Kingpin/Amazing Spider-Man vs. The Kingpin, The (USA) (Rev 1)">
 		<category></category>
 		<source>Redump</source>
 		<description>Amazing Spider-Man vs. The Kingpin, The (USA) (Rev 1)</description>
@@ -65,7 +65,7 @@
 		<ra_hash>7d0c4b69e866d8bb09c9e9a24ffc8c89</ra_hash>
 		<url>https://retroachievements.org/game/25914/hashes</url>
 	</machine>
-	<machine name="Retail/Battle Fantasy/Revengers of Vengeance (USA)">
+	<machine name="Retail/Revengers of Vengeance/Revengers of Vengeance (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Revengers of Vengeance (USA)</description>
@@ -154,7 +154,7 @@
 		<ra_hash>71967ae1a3446731e64ca18a5539191d</ra_hash>
 		<url>https://retroachievements.org/game/10068/hashes</url>
 	</machine>
-	<machine name="Retail/Dennin Aleste - Nobunaga and His Ninja Force/Robo Aleste (USA)">
+	<machine name="Retail/Robo Aleste/Robo Aleste (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Robo Aleste (USA)</description>
@@ -358,7 +358,7 @@
 		<url>https://retroachievements.org/game/17075/hashes</url>
 	</machine>
 
-	<machine name="Retail/Masked Rider, The - Kamen Rider ZO/Kamen Rider ZO (Japan)">
+	<machine name="Retail/The Masked Rider - Kamen Rider ZO/Kamen Rider ZO (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Kamen Rider ZO (Japan)</description>
@@ -366,7 +366,7 @@
 		<ra_hash>a4b82ee01e942c71bd45c890063fe808</ra_hash>
 		<url>https://retroachievements.org/game/15705/hashes</url>
 	</machine>
-	<machine name="Retail/Kamen Rider ZO/Masked Rider, The - Kamen Rider ZO (USA)">
+	<machine name="Retail/The Masked Rider - Kamen Rider ZO/Masked Rider, The - Kamen Rider ZO (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Masked Rider, The - Kamen Rider ZO (USA)</description>
@@ -473,7 +473,7 @@
 		<ra_hash>54339f3c874613f830a49001098bc725</ra_hash>
 		<url>https://retroachievements.org/game/16034/hashes</url>
 	</machine>
-	<machine name="Retail/Mickey Mania/Mickey Mania - The Timeless Adventures of Mickey Mouse (USA)">
+	<machine name="Retail/Mickey Mania - The Timeless Adventures of Mickey Mouse/Mickey Mania - The Timeless Adventures of Mickey Mouse (USA)">
 		<category></category>
 		<source>Redump</source>
 		<description>Mickey Mania - The Timeless Adventures of Mickey Mouse (USA)</description>
@@ -560,7 +560,7 @@
 		<url>https://retroachievements.org/game/10096/hashes</url>
 	</machine>
 
-	<machine name="Retail/Popful Mail (USA) - Un-Worked Design/Popful Mail (USA) (RE)">
+	<machine name="Retail/Popful Mail/Popful Mail (USA) (RE)">
 		<category></category>
 		<source>Redump</source>
 		<description>Popful Mail (USA) (RE)</description>

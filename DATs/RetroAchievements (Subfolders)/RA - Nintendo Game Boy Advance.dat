@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Game Boy Advance</name>
 		<description>Nintendo Game Boy Advance</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/5-game-boy-advance/games</url>
-		<titlecount>1262</titlecount>
-		<hashcount>1262</hashcount>
+		<titlecount>1265</titlecount>
+		<hashcount>1265</hashcount>
 	</header>
 
 	<game name="Retail/007 - NightFire (USA, Europe) (En,Fr,De)">
@@ -22,7 +22,7 @@
 		<url>https://retroachievements.org/game/6250/hashes</url>
 	</game>
 
-	<game name="Retail/2 Games in One! - Dr. Mario + Puzzle League/2 Games in 1 - Dr. Mario + Puzzle League (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Dr. Mario &amp; Puzzle League/2 Games in 1 - Dr. Mario + Puzzle League (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>2 Games in 1 - Dr. Mario + Puzzle League (Europe) (En,Fr,De,Es,It)</description>
@@ -30,7 +30,7 @@
 		<ra_hash>ec06f494be2a51170d7fd439bee5a057</ra_hash>
 		<url>https://retroachievements.org/game/4970/hashes</url>
 	</game>
-	<game name="Retail/2 Games in 1 - Dr. Mario + Puzzle League/2 Games in One! - Dr. Mario + Puzzle League (USA)">
+	<game name="Retail/Dr. Mario &amp; Puzzle League/2 Games in One! - Dr. Mario + Puzzle League (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>2 Games in One! - Dr. Mario + Puzzle League (USA)</description>
@@ -47,7 +47,7 @@
 		<ra_hash>f27ec053bccc03c8219a6d04169d402a</ra_hash>
 		<url>https://retroachievements.org/game/4996/hashes</url>
 	</game>
-	<game name="Retail/2 Games in 1 - SpongeBob SquarePants - Revenge of the Flying Dutchman + SpongeBob SquarePants - SuperSponge/SpongeBob SquarePants - Revenge of the Flying Dutchman (USA, Europe)">
+	<game name="Retail/SpongeBob SquarePants - Revenge of the Flying Dutchman/SpongeBob SquarePants - Revenge of the Flying Dutchman (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>SpongeBob SquarePants - Revenge of the Flying Dutchman (USA, Europe)</description>
@@ -162,7 +162,7 @@
 		<ra_hash>8ddb166cf79606f116f6bdf3e4bdbbe2</ra_hash>
 		<url>https://retroachievements.org/game/745/hashes</url>
 	</game>
-	<game name="Retail/Akumajou Dracula - Circle of the Moon/Castlevania (Europe)">
+	<game name="Retail/Castlevania - Circle of the Moon/Castlevania (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Castlevania (Europe)</description>
@@ -170,7 +170,7 @@
 		<ra_hash>b7b0e7a5f8e8bd22ac9f5766d1acef56</ra_hash>
 		<url>https://retroachievements.org/game/745/hashes</url>
 	</game>
-	<game name="Retail/Akumajou Dracula - Circle of the Moon/Castlevania - Circle of the Moon (USA)">
+	<game name="Retail/Castlevania - Circle of the Moon/Castlevania - Circle of the Moon (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Castlevania - Circle of the Moon (USA)</description>
@@ -178,7 +178,7 @@
 		<ra_hash>50a1089600603a94e15ecf287f8d5a1f</ra_hash>
 		<url>https://retroachievements.org/game/745/hashes</url>
 	</game>
-	<game name="Retail/Akumajou Dracula - Circle of the Moon/Castlevania - Circle of the Moon (USA) (Pt) (POBRE)">
+	<game name="Retail/Castlevania - Circle of the Moon/Castlevania - Circle of the Moon (USA) (Pt) (POBRE)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Castlevania - Circle of the Moon (USA) (Pt) (POBRE)</description>
@@ -239,7 +239,7 @@
 		<url>https://retroachievements.org/game/8404/hashes</url>
 	</game>
 
-	<game name="Retail/American Tail, An - Fievel's Gold Rush/American Tail, An - Fievel's Gold Rush (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/An American Tail - Fievel's Gold Rush/American Tail, An - Fievel's Gold Rush (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>American Tail, An - Fievel's Gold Rush (Europe) (En,Fr,De,Es,It)</description>
@@ -247,7 +247,7 @@
 		<ra_hash>2d434f2b0392f91f7715841a122621c1</ra_hash>
 		<url>https://retroachievements.org/game/4716/hashes</url>
 	</game>
-	<game name="Retail/American Tail, An - Fievel's Gold Rush/American Tail, An - Fievel's Gold Rush (USA) (En,Es)">
+	<game name="Retail/An American Tail - Fievel's Gold Rush/American Tail, An - Fievel's Gold Rush (USA) (En,Es)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>American Tail, An - Fievel's Gold Rush (USA) (En,Es)</description>
@@ -282,7 +282,7 @@
 		<url>https://retroachievements.org/game/8856/hashes</url>
 	</game>
 
-	<game name="Homebrew/Apotris (World) (v4.0.2) Ultimate Remix Soundpack/Apotris (World) (v4.0.2) (Aftermarket) (Unl)">
+	<game name="Homebrew/Apotris/Apotris (World) (v4.0.2) (Aftermarket) (Unl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Apotris (World) (v4.0.2) (Aftermarket) (Unl)</description>
@@ -334,7 +334,7 @@
 		<url>https://retroachievements.org/game/11675/hashes</url>
 	</game>
 
-	<game name="Retail/Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu/Astro Boy - Omega Factor (Europe) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Astro Boy - Omega Factor/Astro Boy - Omega Factor (Europe) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Astro Boy - Omega Factor (Europe) (En,Ja,Fr,De,Es,It)</description>
@@ -542,7 +542,7 @@
 		<url>https://retroachievements.org/game/8064/hashes</url>
 	</game>
 
-	<game name="Retail/Barbie Diaries, The - High School Mystery/Barbie Diaries, The - High School Mystery (Europe)">
+	<game name="Retail/The Barbie Diaries - High School Mystery/Barbie Diaries, The - High School Mystery (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Barbie Diaries, The - High School Mystery (Europe)</description>
@@ -550,7 +550,7 @@
 		<ra_hash>8e1c2672225640d441932424b5e11243</ra_hash>
 		<url>https://retroachievements.org/game/7959/hashes</url>
 	</game>
-	<game name="Retail/Barbie Diaries, The - High School Mystery/Barbie Diaries, The - High School Mystery (USA)">
+	<game name="Retail/The Barbie Diaries - High School Mystery/Barbie Diaries, The - High School Mystery (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Barbie Diaries, The - High School Mystery (USA)</description>
@@ -603,7 +603,7 @@
 		<url>https://retroachievements.org/game/7766/hashes</url>
 	</game>
 
-	<game name="Retail/Mega Man - Battle Network 2/Battle Network - Rockman EXE 2 (Japan) (Purple Star) (v1.1) (Souzooka)">
+	<game name="Retail/Mega Man Battle Network 2/Battle Network - Rockman EXE 2 (Japan) (Purple Star) (v1.1) (Souzooka)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Battle Network - Rockman EXE 2 (Japan) (Purple Star) (v1.1) (Souzooka)</description>
@@ -611,7 +611,7 @@
 		<ra_hash>6100f72725022c811f1ee5ddbfcb6a8c</ra_hash>
 		<url>https://retroachievements.org/game/773/hashes</url>
 	</game>
-	<game name="Retail/Battle Network - Rockman EXE 2/Mega Man - Battle Network 2 (Europe) (Purple Star) (v1.1) (Souzooka)">
+	<game name="Retail/Mega Man Battle Network 2/Mega Man - Battle Network 2 (Europe) (Purple Star) (v1.1) (Souzooka)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mega Man - Battle Network 2 (Europe) (Purple Star) (v1.1) (Souzooka)</description>
@@ -619,7 +619,7 @@
 		<ra_hash>5222b96b7c9555f825db96379a4b3d6d</ra_hash>
 		<url>https://retroachievements.org/game/773/hashes</url>
 	</game>
-	<game name="Retail/Battle Network - Rockman EXE 2/Mega Man - Battle Network 2 (USA) (Purple Star) (v1.1) (Souzooka)">
+	<game name="Retail/Mega Man Battle Network 2/Mega Man - Battle Network 2 (USA) (Purple Star) (v1.1) (Souzooka)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mega Man - Battle Network 2 (USA) (Purple Star) (v1.1) (Souzooka)</description>
@@ -754,7 +754,7 @@
 		<url>https://retroachievements.org/game/38188/hashes</url>
 	</game>
 
-	<game name="Retail/Boktai - The Sun Is in Your Hand/Boktai - The Sun Is in Your Hand (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Boktai - The Sun is in Your Hand/Boktai - The Sun Is in Your Hand (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Boktai - The Sun Is in Your Hand (Europe) (En,Fr,De,Es,It)</description>
@@ -762,7 +762,7 @@
 		<ra_hash>c8b49c53003b8d9a15d91a5a5d5cc91b</ra_hash>
 		<url>https://retroachievements.org/game/568/hashes</url>
 	</game>
-	<game name="Retail/Boktai - The Sun Is in Your Hand/Boktai - The Sun Is in Your Hand (USA)">
+	<game name="Retail/Boktai - The Sun is in Your Hand/Boktai - The Sun Is in Your Hand (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Boktai - The Sun Is in Your Hand (USA)</description>
@@ -770,7 +770,7 @@
 		<ra_hash>ff75c62ab690410cc8fca24204d783e9</ra_hash>
 		<url>https://retroachievements.org/game/568/hashes</url>
 	</game>
-	<game name="Retail/Boktai - The Sun Is in Your Hand/Bokura no Taiyou - Taiyou Action RPG (Japan)">
+	<game name="Retail/Boktai - The Sun is in Your Hand/Bokura no Taiyou - Taiyou Action RPG (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Bokura no Taiyou - Taiyou Action RPG (Japan)</description>
@@ -812,7 +812,7 @@
 		<ra_hash>d92308bc903f4e92587df2cedc89b477</ra_hash>
 		<url>https://retroachievements.org/game/4853/hashes</url>
 	</game>
-	<game name="Retail/Bokujou Monogatari - Mineral Town no Nakama-tachi/Harvest Moon - Friends of Mineral Town (Europe)">
+	<game name="Retail/Harvest Moon - Friends of Mineral Town/Harvest Moon - Friends of Mineral Town (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Harvest Moon - Friends of Mineral Town (Europe)</description>
@@ -820,7 +820,7 @@
 		<ra_hash>02a9fddd43013966303a043db1c0a479</ra_hash>
 		<url>https://retroachievements.org/game/4853/hashes</url>
 	</game>
-	<game name="Retail/Bokujou Monogatari - Mineral Town no Nakama-tachi/Harvest Moon - Friends of Mineral Town (Germany)">
+	<game name="Retail/Harvest Moon - Friends of Mineral Town/Harvest Moon - Friends of Mineral Town (Germany)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Harvest Moon - Friends of Mineral Town (Germany)</description>
@@ -828,7 +828,7 @@
 		<ra_hash>61d0616b30f8e111ccb68004be97d4eb</ra_hash>
 		<url>https://retroachievements.org/game/4853/hashes</url>
 	</game>
-	<game name="Retail/Bokujou Monogatari - Mineral Town no Nakama-tachi/Harvest Moon - Friends of Mineral Town (True Love Edition) (v4.0) (kataiki)">
+	<game name="Retail/Harvest Moon - Friends of Mineral Town/Harvest Moon - Friends of Mineral Town (True Love Edition) (v4.0) (kataiki)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Harvest Moon - Friends of Mineral Town (True Love Edition) (v4.0) (kataiki)</description>
@@ -836,7 +836,7 @@
 		<ra_hash>b284a36c70fd62b79e6c4588354f7c4f</ra_hash>
 		<url>https://retroachievements.org/game/4853/hashes</url>
 	</game>
-	<game name="Retail/Bokujou Monogatari - Mineral Town no Nakama-tachi/Harvest Moon - Friends of Mineral Town (USA)">
+	<game name="Retail/Harvest Moon - Friends of Mineral Town/Harvest Moon - Friends of Mineral Town (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Harvest Moon - Friends of Mineral Town (USA)</description>
@@ -1032,7 +1032,7 @@
 		<ra_hash>ca775010545c69bb28ec6635fa48cefd</ra_hash>
 		<url>https://retroachievements.org/game/6224/hashes</url>
 	</game>
-	<game name="Retail/Buffy contre les Vampires - La Colere de Darkhul/Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe)">
+	<game name="Retail/Buffy the Vampire Slayer - Wrath of the Darkhul King/Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe)</description>
@@ -1338,7 +1338,7 @@
 		<ra_hash>f146baf10cf767d2313c4da94a5845eb</ra_hash>
 		<url>https://retroachievements.org/game/2346/hashes</url>
 	</game>
-	<game name="Retail/Castleween/Mahou no Pumpkin - Ann to Greg no Daibouken (Japan)">
+	<game name="Retail/Spirits &amp; Spells/Mahou no Pumpkin - Ann to Greg no Daibouken (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mahou no Pumpkin - Ann to Greg no Daibouken (Japan)</description>
@@ -1346,7 +1346,7 @@
 		<ra_hash>8daee9fe02459c2084d461d4f2e8e481</ra_hash>
 		<url>https://retroachievements.org/game/2346/hashes</url>
 	</game>
-	<game name="Retail/Castleween/Spirits &amp; Spells (USA)">
+	<game name="Retail/Spirits &amp; Spells/Spirits &amp; Spells (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Spirits &amp; Spells (USA)</description>
@@ -1391,7 +1391,7 @@
 		<url>https://retroachievements.org/game/34096/hashes</url>
 	</game>
 
-	<game name="Unlicensed/Mario DX/Chaoji Maliou DX (Taiwan) (Unl)">
+	<game name="Unlicensed/Super Mario DX/Chaoji Maliou DX (Taiwan) (Unl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Chaoji Maliou DX (Taiwan) (Unl)</description>
@@ -1399,7 +1399,7 @@
 		<ra_hash>a6e8aa4c79ad8c68922c749ab7de7829</ra_hash>
 		<url>https://retroachievements.org/game/18426/hashes</url>
 	</game>
-	<game name="Unlicensed/Chaoji Maliou DX/Mario DX (USA) (Unl)">
+	<game name="Unlicensed/Super Mario DX/Mario DX (USA) (Unl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mario DX (USA) (Unl)</description>
@@ -1452,7 +1452,7 @@
 		<url>https://retroachievements.org/game/12925/hashes</url>
 	</game>
 
-	<game name="Retail/Chobits for Game Boy Advance - Atashi Dake no Hito/Chobits for Game Boy Advance - Atashi Dake no Hito (Japan)">
+	<game name="Retail/Chobits - Atashi dake no Hito/Chobits for Game Boy Advance - Atashi Dake no Hito (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Chobits for Game Boy Advance - Atashi Dake no Hito (Japan)</description>
@@ -1460,7 +1460,7 @@
 		<ra_hash>fa6a6fd3e3898a58977f468db9a1f6f9</ra_hash>
 		<url>https://retroachievements.org/game/27042/hashes</url>
 	</game>
-	<game name="Retail/Chobits for Game Boy Advance - Atashi Dake no Hito/Chobits for Game Boy Advance - Atashi Dake no Hito (Japan) (En) (v1.0) (Gopicolo)">
+	<game name="Retail/Chobits - Atashi dake no Hito/Chobits for Game Boy Advance - Atashi Dake no Hito (Japan) (En) (v1.0) (Gopicolo)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Chobits for Game Boy Advance - Atashi Dake no Hito (Japan) (En) (v1.0) (Gopicolo)</description>
@@ -1486,7 +1486,7 @@
 		<url>https://retroachievements.org/game/7211/hashes</url>
 	</game>
 
-	<game name="Retail/Shifting Gears - Road Trip/Choro Q Advance 2 (Japan)">
+	<game name="Retail/Choro Q Advance 2/Choro Q Advance 2 (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Choro Q Advance 2 (Japan)</description>
@@ -1624,7 +1624,7 @@
 		<url>https://retroachievements.org/game/18464/hashes</url>
 	</game>
 
-	<game name="Retail/Famicom Mini 01 - Super Mario Bros/Classic NES Series - Super Mario Bros. (USA, Europe)">
+	<game name="Retail/Classic NES Series - Super Mario Bros/Classic NES Series - Super Mario Bros. (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Classic NES Series - Super Mario Bros. (USA, Europe)</description>
@@ -1709,7 +1709,7 @@
 		<url>https://retroachievements.org/game/25945/hashes</url>
 	</game>
 
-	<game name="Retail/Contra Hard Spirits/Contra Advance - The Alien Wars EX (Europe)">
+	<game name="Retail/Contra Advance - The Alien Wars EX/Contra Advance - The Alien Wars EX (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Contra Advance - The Alien Wars EX (Europe)</description>
@@ -1775,7 +1775,7 @@
 		<ra_hash>7c6c9dcf9050ff306ef9a67b6cac2c6a</ra_hash>
 		<url>https://retroachievements.org/game/17408/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot - Ringo Bazooka de Oobare!/Crash Bandicoot Blast! (Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/Crash Bandicoot Blast!/Crash Bandicoot Blast! (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>Lost Level Archive</source>
 		<description>Crash Bandicoot Blast! (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -1783,7 +1783,7 @@
 		<ra_hash>0538ea9f0d8775ac355606d5240661b5</ra_hash>
 		<url>https://retroachievements.org/game/17408/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot - Ringo Bazooka de Oobare!/Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/Crash Bandicoot Blast!/Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>Lost Level Archive</source>
 		<description>Crash Bandicoot Blast! (USA) (En,Fr,De,Es,It,Nl)</description>
@@ -1842,7 +1842,7 @@
 		<ra_hash>10e701d275bb9b34b4c451bf8a611495</ra_hash>
 		<url>https://retroachievements.org/game/5127/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot Bakusou! Nitro Cart/Crash Nitro Kart (Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/Crash Nitro Kart/Crash Nitro Kart (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Crash Nitro Kart (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -1850,7 +1850,7 @@
 		<ra_hash>41832956ab0723ca79d6883c4492fe84</ra_hash>
 		<url>https://retroachievements.org/game/5127/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot Bakusou! Nitro Cart/Crash Nitro Kart (USA)">
+	<game name="Retail/Crash Nitro Kart/Crash Nitro Kart (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Crash Nitro Kart (USA)</description>
@@ -1867,7 +1867,7 @@
 		<ra_hash>15e37fb594c2dfe85b8b7ba3b7e565bd</ra_hash>
 		<url>https://retroachievements.org/game/3618/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot Fusion/Crash Bandicoot Fusion (Europe) (Ru) (Pirate)">
+	<game name="Retail/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Fusion (Europe) (Ru) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Crash Bandicoot Fusion (Europe) (Ru) (Pirate)</description>
@@ -1875,7 +1875,7 @@
 		<ra_hash>d62a474cc5635bb4b9e8604eae677444</ra_hash>
 		<url>https://retroachievements.org/game/3618/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot Fusion/Crash Bandicoot Purple - Ripto's Rampage (USA)">
+	<game name="Retail/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Purple - Ripto's Rampage (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Crash Bandicoot Purple - Ripto's Rampage (USA)</description>
@@ -1883,7 +1883,7 @@
 		<ra_hash>a9c93a07964aa816a8e226ae0c735a41</ra_hash>
 		<url>https://retroachievements.org/game/3618/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot Fusion/Crash Bandicoot Purple - Ripto's Rampage (USA) (Rev 1)">
+	<game name="Retail/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Purple - Ripto's Rampage (USA) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Crash Bandicoot Purple - Ripto's Rampage (USA) (Rev 1)</description>
@@ -2050,7 +2050,7 @@
 		<url>https://retroachievements.org/game/6759/hashes</url>
 	</game>
 
-	<game name="Retail/Legendary Starfy Origins, The/Densetsu no Stafy (Japan)">
+	<game name="Retail/Densetsu no Stafy/Densetsu no Stafy (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Densetsu no Stafy (Japan)</description>
@@ -2126,7 +2126,7 @@
 		<url>https://retroachievements.org/game/6193/hashes</url>
 	</game>
 
-	<game name="Retail/Digimon - Battle Spirit/Digimon - Battle Spirit (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Digimon Battle Spirit/Digimon - Battle Spirit (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Digimon - Battle Spirit (Europe) (En,Fr,De,Es,It)</description>
@@ -2134,7 +2134,7 @@
 		<ra_hash>23a85707e6b7bb14d559f207824b2389</ra_hash>
 		<url>https://retroachievements.org/game/5030/hashes</url>
 	</game>
-	<game name="Retail/Digimon - Battle Spirit/Digimon - Battle Spirit (USA)">
+	<game name="Retail/Digimon Battle Spirit/Digimon - Battle Spirit (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Digimon - Battle Spirit (USA)</description>
@@ -2143,7 +2143,7 @@
 		<url>https://retroachievements.org/game/5030/hashes</url>
 	</game>
 
-	<game name="Retail/Digimon - Battle Spirit 2/Digimon - Battle Spirit 2 (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Digimon Battle Spirit 2/Digimon - Battle Spirit 2 (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Digimon - Battle Spirit 2 (Europe) (En,Fr,De,Es,It)</description>
@@ -2151,7 +2151,7 @@
 		<ra_hash>898914fe623432c8cf062764cab39b9e</ra_hash>
 		<url>https://retroachievements.org/game/5491/hashes</url>
 	</game>
-	<game name="Retail/Digimon - Battle Spirit 2/Digimon - Battle Spirit 2 (USA) (En,Fr,De,Es,It)">
+	<game name="Retail/Digimon Battle Spirit 2/Digimon - Battle Spirit 2 (USA) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Digimon - Battle Spirit 2 (USA) (En,Fr,De,Es,It)</description>
@@ -2186,7 +2186,7 @@
 		<ra_hash>282f4032daee65c2cbf421ece93e4a41</ra_hash>
 		<url>https://retroachievements.org/game/7092/hashes</url>
 	</game>
-	<game name="Retail/Disney Princesas/Disney Princess (USA, Europe)">
+	<game name="Retail/Disney Princess/Disney Princess (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Disney Princess (USA, Europe)</description>
@@ -2194,7 +2194,7 @@
 		<ra_hash>434af1b315a2a337313ac82c3de078ff</ra_hash>
 		<url>https://retroachievements.org/game/7092/hashes</url>
 	</game>
-	<game name="Retail/Disney Princesas/Disney Princesse (France)">
+	<game name="Retail/Disney Princess/Disney Princesse (France)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Disney Princesse (France)</description>
@@ -2202,7 +2202,7 @@
 		<ra_hash>bbb91114b96a3b57bf40b15edfc12187</ra_hash>
 		<url>https://retroachievements.org/game/7092/hashes</url>
 	</game>
-	<game name="Retail/Disney Princesas/Disney Principesse (Italy)">
+	<game name="Retail/Disney Princess/Disney Principesse (Italy)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Disney Principesse (Italy)</description>
@@ -2210,7 +2210,7 @@
 		<ra_hash>1cd1d918e2730ac739bf2bcf14373382</ra_hash>
 		<url>https://retroachievements.org/game/7092/hashes</url>
 	</game>
-	<game name="Retail/Disney Princesas/Disneys Prinzessinnen (Germany)">
+	<game name="Retail/Disney Princess/Disneys Prinzessinnen (Germany)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Disneys Prinzessinnen (Germany)</description>
@@ -2263,7 +2263,7 @@
 		<url>https://retroachievements.org/game/4926/hashes</url>
 	</game>
 
-	<game name="Retail/Donald Duck Advance/Donald Duck Advance (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Donald Duck Advance!/Donald Duck Advance (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Donald Duck Advance (Europe) (En,Fr,De,Es,It)</description>
@@ -2271,7 +2271,7 @@
 		<ra_hash>028807ea1e01c6645d38e228f6915a31</ra_hash>
 		<url>https://retroachievements.org/game/6289/hashes</url>
 	</game>
-	<game name="Retail/Donald Duck Advance/Donald Duck Advance (USA)">
+	<game name="Retail/Donald Duck Advance!/Donald Duck Advance (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Donald Duck Advance (USA)</description>
@@ -2910,7 +2910,7 @@
 		<url>https://retroachievements.org/game/33600/hashes</url>
 	</game>
 
-	<game name="Hack/FE8 - Andaron Saga/FE8 - Andaron Saga (v20240803) (Mangs &amp; Team)">
+	<game name="Hack/Andaron Saga/FE8 - Andaron Saga (v20240803) (Mangs &amp; Team)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - Andaron Saga (v20240803) (Mangs &amp; Team)</description>
@@ -2918,7 +2918,7 @@
 		<ra_hash>8daa19fb099c4d726fb440d5b8caf518</ra_hash>
 		<url>https://retroachievements.org/game/26735/hashes</url>
 	</game>
-	<game name="Hack/FE8 - Andaron Saga/FE8 - Andaron Saga (v20250228) (Mangs &amp; Team)">
+	<game name="Hack/Andaron Saga/FE8 - Andaron Saga (v20250228) (Mangs &amp; Team)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - Andaron Saga (v20250228) (Mangs &amp; Team)</description>
@@ -2945,7 +2945,7 @@
 		<url>https://retroachievements.org/game/29689/hashes</url>
 	</game>
 
-	<game name="Hack/FE8 - Pokemblem/FE8 - Pokemblem (v1.20.03) (Vesly)">
+	<game name="Hack/Pokemblem/FE8 - Pokemblem (v1.20.03) (Vesly)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - Pokemblem (v1.20.03) (Vesly)</description>
@@ -2953,7 +2953,7 @@
 		<ra_hash>12d05fec1eec00f1697b9daf9915048f</ra_hash>
 		<url>https://retroachievements.org/game/17723/hashes</url>
 	</game>
-	<game name="Hack/FE8 - Pokemblem/FE8 - Pokemblem (v1.22.01) (Vesly)">
+	<game name="Hack/Pokemblem/FE8 - Pokemblem (v1.22.01) (Vesly)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - Pokemblem (v1.22.01) (Vesly)</description>
@@ -2971,7 +2971,7 @@
 		<url>https://retroachievements.org/game/26633/hashes</url>
 	</game>
 
-	<game name="Hack/FE8 - The Hag in White/FE8 - The Hag in White (v2.4) (SaintRubenio)">
+	<game name="Hack/Fire Emblem - The Hag in White/FE8 - The Hag in White (v2.4) (SaintRubenio)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - The Hag in White (v2.4) (SaintRubenio)</description>
@@ -2979,7 +2979,7 @@
 		<ra_hash>6ea329996dc6f918137b4de21af84414</ra_hash>
 		<url>https://retroachievements.org/game/36943/hashes</url>
 	</game>
-	<game name="Hack/FE8 - The Hag in White/FE8 - The Hag in White (v2.5) (SaintRubenio)">
+	<game name="Hack/Fire Emblem - The Hag in White/FE8 - The Hag in White (v2.5) (SaintRubenio)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>FE8 - The Hag in White (v2.5) (SaintRubenio)</description>
@@ -3060,7 +3060,7 @@
 		<url>https://retroachievements.org/game/519/hashes</url>
 	</game>
 
-	<game name="Retail/Final Fantasy V Advance/Final Fantasy V Advance (USA)">
+	<game name="Retail/Final Fantasy V - Advance/Final Fantasy V Advance (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Final Fantasy V Advance (USA)</description>
@@ -3068,7 +3068,7 @@
 		<ra_hash>9ed82843cc54876362be56faccb15d75</ra_hash>
 		<url>https://retroachievements.org/game/764/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy V Advance/Final Fantasy V Advance (USA) (Ru) (ConsolGames)">
+	<game name="Retail/Final Fantasy V - Advance/Final Fantasy V Advance (USA) (Ru) (ConsolGames)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy V Advance (USA) (Ru) (ConsolGames)</description>
@@ -3077,7 +3077,7 @@
 		<url>https://retroachievements.org/game/764/hashes</url>
 	</game>
 
-	<game name="Retail/Final Fantasy VI Advance/Final Fantasy VI Advance (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Final Fantasy VI - Advance/Final Fantasy VI Advance (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Final Fantasy VI Advance (Europe) (En,Fr,De,Es,It)</description>
@@ -3085,7 +3085,7 @@
 		<ra_hash>7f6bf3b4d84f113aa454136e5b53fd77</ra_hash>
 		<url>https://retroachievements.org/game/765/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy VI Advance/Final Fantasy VI Advance (Europe) (Sound Restoration + Orchestra) (v2.1) (Bregalad)">
+	<game name="Retail/Final Fantasy VI - Advance/Final Fantasy VI Advance (Europe) (Sound Restoration + Orchestra) (v2.1) (Bregalad)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy VI Advance (Europe) (Sound Restoration + Orchestra) (v2.1) (Bregalad)</description>
@@ -3093,7 +3093,7 @@
 		<ra_hash>c37ad70c9f64c40bf5be5118112f8fb8</ra_hash>
 		<url>https://retroachievements.org/game/765/hashes</url>
 	</game>
-	<game name="Retail/Final Fantasy VI Advance/Final Fantasy VI Advance (Europe) (Sound Restoration) (v2.1) (Bregalad)">
+	<game name="Retail/Final Fantasy VI - Advance/Final Fantasy VI Advance (Europe) (Sound Restoration) (v2.1) (Bregalad)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Final Fantasy VI Advance (Europe) (Sound Restoration) (v2.1) (Bregalad)</description>
@@ -3137,7 +3137,7 @@
 		<url>https://retroachievements.org/game/8377/hashes</url>
 	</game>
 
-	<game name="Retail/Fire Emblem/Fire Emblem (Europe) (En,Fr,De)">
+	<game name="Retail/Fire Emblem - The Blazing Blade/Fire Emblem (Europe) (En,Fr,De)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Fire Emblem (Europe) (En,Fr,De)</description>
@@ -3145,7 +3145,7 @@
 		<ra_hash>7b7a43f3ac4a3facc65aa6b616c0b887</ra_hash>
 		<url>https://retroachievements.org/game/554/hashes</url>
 	</game>
-	<game name="Retail/Fire Emblem/Fire Emblem (USA, Australia)">
+	<game name="Retail/Fire Emblem - The Blazing Blade/Fire Emblem (USA, Australia)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Fire Emblem (USA, Australia)</description>
@@ -3405,7 +3405,7 @@
 		<url>https://retroachievements.org/game/766/hashes</url>
 	</game>
 
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - All Grown Up! - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - All Grown Up! - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - All Grown Up! - Volume 1 (USA)</description>
@@ -3413,7 +3413,7 @@
 		<ra_hash>ecb42c36f389b45e7b93d14673dbe506</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Edition Platinum (France)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Edition Platinum (France)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Edition Platinum (France)</description>
@@ -3421,7 +3421,7 @@
 		<ra_hash>1577640560b3cbff587ee29ba073a2c1</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Edition Premium (France)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Edition Premium (France)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Edition Premium (France)</description>
@@ -3429,7 +3429,7 @@
 		<ra_hash>3fc8b5adf57d1c1975c132686d398fcf</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Edition Speciale (France)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Edition Speciale (France)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Edition Speciale (France)</description>
@@ -3437,7 +3437,7 @@
 		<ra_hash>fc8cb7b530c412e403b4b4eb98751586</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Limited Edition (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Limited Edition (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Limited Edition (USA)</description>
@@ -3445,7 +3445,7 @@
 		<ra_hash>cff33aabb6bdac294c1a250afe5248b0</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Platinum Edition (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Platinum Edition (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Platinum Edition (USA, Europe)</description>
@@ -3453,7 +3453,7 @@
 		<ra_hash>638d4c91d3119289573e94fc47aa2ab0</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Premium Edition (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Premium Edition (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Premium Edition (USA, Europe)</description>
@@ -3461,7 +3461,7 @@
 		<ra_hash>a1dcdf3f1625feb7ecd54d747d08fb37</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Special Edition (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Special Edition (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Special Edition (USA, Europe)</description>
@@ -3469,7 +3469,7 @@
 		<ra_hash>9e026e4c444ddd4cdcd275f7162835f1</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Volume 1 (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Volume 1 (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Volume 1 (USA, Europe)</description>
@@ -3477,7 +3477,7 @@
 		<ra_hash>9d88169f003267c96a4a42e8f4c377bd</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Cartoon Network Collection - Volume 2 (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Volume 2 (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Cartoon Network Collection - Volume 2 (USA, Europe)</description>
@@ -3485,7 +3485,7 @@
 		<ra_hash>80236c93c72dc4ee4bd0e3c22ffac303</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Codename - Kids Next Door - Volume 1 (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Codename - Kids Next Door - Volume 1 (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Codename - Kids Next Door - Volume 1 (USA, Europe)</description>
@@ -3493,7 +3493,7 @@
 		<ra_hash>09a08b8e39fa938d4dd121642f3a0cb1</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Disney Channel Collection - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Disney Channel Collection - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Disney Channel Collection - Volume 1 (USA)</description>
@@ -3501,7 +3501,7 @@
 		<ra_hash>340f5ce39c1d2ea31a7b61148b376f70</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Dora the Explorer - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Dora the Explorer - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Dora the Explorer - Volume 1 (USA)</description>
@@ -3509,7 +3509,7 @@
 		<ra_hash>cc49428f911d2a550c192e5829d8c8ae</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Dragon Ball GT - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Dragon Ball GT - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Dragon Ball GT - Volume 1 (USA)</description>
@@ -3517,7 +3517,7 @@
 		<ra_hash>e6bda86bedec314b4a2096afda57367f</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Nicktoons - Volume 3 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Nicktoons - Volume 3 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Nicktoons - Volume 3 (USA)</description>
@@ -3525,7 +3525,7 @@
 		<ra_hash>e45a12595bff7e3386c8ac2650972ac2</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Nicktoons Collection - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Nicktoons Collection - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Nicktoons Collection - Volume 1 (USA)</description>
@@ -3533,7 +3533,7 @@
 		<ra_hash>f0f7ba8c3766252a6e8d1d4fcf4eb5dd</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Nicktoons Collection - Volume 2 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Nicktoons Collection - Volume 2 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Nicktoons Collection - Volume 2 (USA)</description>
@@ -3541,7 +3541,7 @@
 		<ra_hash>10799ba44adde27fb8919a61be5c63f1</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Pokemon - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Pokemon - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Pokemon - Volume 1 (USA)</description>
@@ -3549,7 +3549,7 @@
 		<ra_hash>e6e925f30cd62e8bc0841935235d7703</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Pokemon - Volume 2 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Pokemon - Volume 2 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Pokemon - Volume 2 (USA)</description>
@@ -3557,7 +3557,7 @@
 		<ra_hash>156f42e151118269786d15db8b71f300</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Pokemon - Volume 3 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Pokemon - Volume 3 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Pokemon - Volume 3 (USA)</description>
@@ -3565,7 +3565,7 @@
 		<ra_hash>e3354800674c44704952a33556234b75</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Pokemon - Volume 4 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Pokemon - Volume 4 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Pokemon - Volume 4 (USA)</description>
@@ -3573,7 +3573,7 @@
 		<ra_hash>780dcd0cb1e1913bb68df762b4a0a873</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Sonic X - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Sonic X - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Sonic X - Volume 1 (USA)</description>
@@ -3581,7 +3581,7 @@
 		<ra_hash>36dfcab0d39bae344f1e9ecda2a226b7</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - SpongeBob SquarePants - Volume 1 (USA) (Rev 1)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - SpongeBob SquarePants - Volume 1 (USA) (Rev 1)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - SpongeBob SquarePants - Volume 1 (USA) (Rev 1)</description>
@@ -3589,7 +3589,7 @@
 		<ra_hash>5fd40871088818467ed5405aaf9644e1</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - SpongeBob SquarePants - Volume 2 (USA) (Rev 1)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - SpongeBob SquarePants - Volume 2 (USA) (Rev 1)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - SpongeBob SquarePants - Volume 2 (USA) (Rev 1)</description>
@@ -3597,7 +3597,7 @@
 		<ra_hash>7e3ff9dfb76c4160f3bc70f1727af203</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - SpongeBob SquarePants - Volume 3 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - SpongeBob SquarePants - Volume 3 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - SpongeBob SquarePants - Volume 3 (USA)</description>
@@ -3605,7 +3605,7 @@
 		<ra_hash>181ca9365d62bf3acfdbb4c6717d3c12</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Strawberry Shortcake - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Strawberry Shortcake - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Strawberry Shortcake - Volume 1 (USA)</description>
@@ -3613,7 +3613,7 @@
 		<ra_hash>224f20711583402f8575795b3ccea869</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Super Robot Monkey Team - Hyper Force Go! - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Super Robot Monkey Team - Hyper Force Go! - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Super Robot Monkey Team - Hyper Force Go! - Volume 1 (USA)</description>
@@ -3621,7 +3621,7 @@
 		<ra_hash>60fa719b84f02367addc3d0dad085aa8</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Teenage Mutant Ninja Turtles - Le Demenagement (France)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Teenage Mutant Ninja Turtles - Le Demenagement (France)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Teenage Mutant Ninja Turtles - Le Demenagement (France)</description>
@@ -3629,7 +3629,7 @@
 		<ra_hash>41322207c6b54012f094a3410df58c7a</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Teenage Mutant Ninja Turtles - Things Change (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Teenage Mutant Ninja Turtles - Things Change (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Teenage Mutant Ninja Turtles - Things Change (USA, Europe)</description>
@@ -3637,7 +3637,7 @@
 		<ra_hash>b38aa51c2c27bf689e3d3da520d77339</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - The Adventures of Jimmy Neutron Boy Genius - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - The Adventures of Jimmy Neutron Boy Genius - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - The Adventures of Jimmy Neutron Boy Genius - Volume 1 (USA)</description>
@@ -3645,7 +3645,7 @@
 		<ra_hash>933f0a8d75e55d098b977014c5a51309</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - The Fairly OddParents! - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - The Fairly OddParents! - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - The Fairly OddParents! - Volume 1 (USA)</description>
@@ -3653,7 +3653,7 @@
 		<ra_hash>b78c873cce43ce5559e71fea4ceffb52</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - The Fairly OddParents! - Volume 2 (USA) (Rev 1)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - The Fairly OddParents! - Volume 2 (USA) (Rev 1)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - The Fairly OddParents! - Volume 2 (USA) (Rev 1)</description>
@@ -3661,7 +3661,7 @@
 		<ra_hash>98668d516cc0753737118cdced3cafd4</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - The Proud Family - Volume 1 (USA)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - The Proud Family - Volume 1 (USA)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - The Proud Family - Volume 1 (USA)</description>
@@ -3669,7 +3669,7 @@
 		<ra_hash>4a6cf80d29a6e4ab9b4204e6783657e0</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (France)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (France)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (France)</description>
@@ -3677,7 +3677,7 @@
 		<ra_hash>d7b7aaa61d7dbc76ed84abe391dee6df</ra_hash>
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
-	<game name="Retail/Game Boy Advance Video - All Grown Up! - Volume 1/Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (USA, Europe)">
+	<game name="Retail/Game Boy Advance Video Series/Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (USA, Europe)">
 		<category>GBA Video</category>
 		<source>No-Intro</source>
 		<description>Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (USA, Europe)</description>
@@ -3686,7 +3686,7 @@
 		<url>https://retroachievements.org/game/11843/hashes</url>
 	</game>
 
-	<game name="Retail/Garfield and His Nine Lives/Garfield and His Nine Lives (Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/Garfield and his Nine Lives/Garfield and His Nine Lives (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Garfield and His Nine Lives (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -3694,7 +3694,7 @@
 		<ra_hash>5969f2b6f8f15afedcdb695fd3554133</ra_hash>
 		<url>https://retroachievements.org/game/6030/hashes</url>
 	</game>
-	<game name="Retail/Garfield and His Nine Lives/Garfield and His Nine Lives (USA) (En,Fr,Es)">
+	<game name="Retail/Garfield and his Nine Lives/Garfield and His Nine Lives (USA) (En,Fr,Es)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Garfield and His Nine Lives (USA) (En,Fr,Es)</description>
@@ -3730,7 +3730,7 @@
 		<url>https://retroachievements.org/game/7217/hashes</url>
 	</game>
 
-	<game name="Retail/Gensou Suikoden - Card Stories/Gensou Suikoden - Card Stories (Japan)">
+	<game name="Retail/Genso Suikoden Card Stories/Gensou Suikoden - Card Stories (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Gensou Suikoden - Card Stories (Japan)</description>
@@ -3738,7 +3738,7 @@
 		<ra_hash>0a3523db5fe9a0329d766d9d1ff5e654</ra_hash>
 		<url>https://retroachievements.org/game/5521/hashes</url>
 	</game>
-	<game name="Retail/Gensou Suikoden - Card Stories/Gensou Suikoden - Card Stories (Japan) (En) (v1.0) (Pokeytax)">
+	<game name="Retail/Genso Suikoden Card Stories/Gensou Suikoden - Card Stories (Japan) (En) (v1.0) (Pokeytax)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Gensou Suikoden - Card Stories (Japan) (En) (v1.0) (Pokeytax)</description>
@@ -3883,7 +3883,7 @@
 		<ra_hash>8b0fe9b5156781d1686b0add2a31b9b3</ra_hash>
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun - Die Vergessene Epoche/Golden Sun - L'Age Perdu (France)">
+	<game name="Retail/Golden Sun - The Lost Age/Golden Sun - L'Age Perdu (France)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Golden Sun - L'Age Perdu (France)</description>
@@ -3891,7 +3891,7 @@
 		<ra_hash>9b067d0ee54caad2171a00c50e3c35cd</ra_hash>
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun - Die Vergessene Epoche/Golden Sun - L'Era Perduta (Italy)">
+	<game name="Retail/Golden Sun - The Lost Age/Golden Sun - L'Era Perduta (Italy)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Golden Sun - L'Era Perduta (Italy)</description>
@@ -3899,7 +3899,7 @@
 		<ra_hash>a1be57cb0f1acc812f46657bbfe5904b</ra_hash>
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun - Die Vergessene Epoche/Golden Sun - La Edad Perdida (Spain)">
+	<game name="Retail/Golden Sun - The Lost Age/Golden Sun - La Edad Perdida (Spain)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Golden Sun - La Edad Perdida (Spain)</description>
@@ -3907,7 +3907,7 @@
 		<ra_hash>370cc3b832f905a2b5511c1665e4a8bc</ra_hash>
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun - Die Vergessene Epoche/Golden Sun - The Lost Age (Color Correction) (v1.1) (Granville)">
+	<game name="Retail/Golden Sun - The Lost Age/Golden Sun - The Lost Age (Color Correction) (v1.1) (Granville)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Golden Sun - The Lost Age (Color Correction) (v1.1) (Granville)</description>
@@ -3915,7 +3915,7 @@
 		<ra_hash>34626887281e3be3e5f75e3ccb792c55</ra_hash>
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun - Die Vergessene Epoche/Golden Sun - The Lost Age (USA, Europe)">
+	<game name="Retail/Golden Sun - The Lost Age/Golden Sun - The Lost Age (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Golden Sun - The Lost Age (USA, Europe)</description>
@@ -3923,7 +3923,7 @@
 		<ra_hash>8efe8b2aaed97149e897570cd123ff6e</ra_hash>
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun - Die Vergessene Epoche/Ougon no Taiyou - Ushinawareshi Toki (Japan)">
+	<game name="Retail/Golden Sun - The Lost Age/Ougon no Taiyou - Ushinawareshi Toki (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Ougon no Taiyou - Ushinawareshi Toki (Japan)</description>
@@ -3932,7 +3932,7 @@
 		<url>https://retroachievements.org/game/2592/hashes</url>
 	</game>
 
-	<game name="Homebrew/Starbi Daytrip Cassettedisk/Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (v1.2) (itch.io)">
+	<game name="Homebrew/Goodboy Galaxy/Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (v1.2) (itch.io)">
 		<category>GBA</category>
 		<source>No-Intro, itchio</source>
 		<description>Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (v1.2) (itch.io)</description>
@@ -4048,7 +4048,7 @@
 		<url>https://retroachievements.org/game/7437/hashes</url>
 	</game>
 
-	<game name="Retail/Grand Theft Auto/Grand Theft Auto (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Grand Theft Auto Advance/Grand Theft Auto (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Grand Theft Auto (Europe) (En,Fr,De,Es,It)</description>
@@ -4056,7 +4056,7 @@
 		<ra_hash>b4d933095f1be113f2b64f61e21b4055</ra_hash>
 		<url>https://retroachievements.org/game/1416/hashes</url>
 	</game>
-	<game name="Retail/Grand Theft Auto/Grand Theft Auto (USA)">
+	<game name="Retail/Grand Theft Auto Advance/Grand Theft Auto (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Grand Theft Auto (USA)</description>
@@ -4065,7 +4065,7 @@
 		<url>https://retroachievements.org/game/1416/hashes</url>
 	</game>
 
-	<game name="Retail/Grim Adventures of Billy &amp; Mandy, The/Grim Adventures of Billy &amp; Mandy, The (USA)">
+	<game name="Retail/The Grim Adventures of Billy &amp; Mandy/Grim Adventures of Billy &amp; Mandy, The (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Grim Adventures of Billy &amp; Mandy, The (USA)</description>
@@ -4073,7 +4073,7 @@
 		<ra_hash>15e493a90d9b8cc7935f01abd57393b2</ra_hash>
 		<url>https://retroachievements.org/game/6118/hashes</url>
 	</game>
-	<game name="Retail/Grim Adventures of Billy &amp; Mandy, The/Grim Adventures of Billy and Mandy, The (USA) (Pt) (v1.0) (Tradu-Gamex)">
+	<game name="Retail/The Grim Adventures of Billy &amp; Mandy/Grim Adventures of Billy and Mandy, The (USA) (Pt) (v1.0) (Tradu-Gamex)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Grim Adventures of Billy and Mandy, The (USA) (Pt) (v1.0) (Tradu-Gamex)</description>
@@ -4142,7 +4142,7 @@
 		<ra_hash>5a3db0c384d089bda397e395df4270f8</ra_hash>
 		<url>https://retroachievements.org/game/5077/hashes</url>
 	</game>
-	<game name="Retail/Gunstar Future Heroes/Gunstar Super Heroes (USA)">
+	<game name="Retail/Gunstar Super Heroes/Gunstar Super Heroes (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Gunstar Super Heroes (USA)</description>
@@ -4212,7 +4212,7 @@
 		<url>https://retroachievements.org/game/9704/hashes</url>
 	</game>
 
-	<game name="Retail/Hagane no Renkinjutsushi - Meisou no Rondo/Hagane no Renkinjutsushi - Meisou no Rondo (Japan)">
+	<game name="Retail/Fullmetal Alchemist - Meisou no Rondo/Hagane no Renkinjutsushi - Meisou no Rondo (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Hagane no Renkinjutsushi - Meisou no Rondo (Japan)</description>
@@ -4220,7 +4220,7 @@
 		<ra_hash>11a1c991749ededfce2cef42e1019cc7</ra_hash>
 		<url>https://retroachievements.org/game/13634/hashes</url>
 	</game>
-	<game name="Retail/Hagane no Renkinjutsushi - Meisou no Rondo/Hagane no Renkinjutsushi - Meisou no Rondo (Japan) (En) (v0.02) (mz)">
+	<game name="Retail/Fullmetal Alchemist - Meisou no Rondo/Hagane no Renkinjutsushi - Meisou no Rondo (Japan) (En) (v0.02) (mz)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Hagane no Renkinjutsushi - Meisou no Rondo (Japan) (En) (v0.02) (mz)</description>
@@ -4310,7 +4310,7 @@
 		<url>https://retroachievements.org/game/4198/hashes</url>
 	</game>
 
-	<game name="Retail/Harry Potter and The Prisoner of Azkaban/Harry Potter and the Prisoner of Azkaban (USA, Europe) (En,Fr,De,Es,It,Nl,Da)">
+	<game name="Retail/Harry Potter and the Prisoner of Azkaban/Harry Potter and the Prisoner of Azkaban (USA, Europe) (En,Fr,De,Es,It,Nl,Da)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Harry Potter and the Prisoner of Azkaban (USA, Europe) (En,Fr,De,Es,It,Nl,Da)</description>
@@ -4599,7 +4599,7 @@
 		<ra_hash>dd311f91e8792544af395c9e3690a478</ra_hash>
 		<url>https://retroachievements.org/game/3653/hashes</url>
 	</game>
-	<game name="Retail/Kaze no Klonoa - Yumemiru Teikoku/Klonoa - Empire of Dreams (Europe)">
+	<game name="Retail/Klonoa - Empire of Dreams/Klonoa - Empire of Dreams (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Klonoa - Empire of Dreams (Europe)</description>
@@ -4643,7 +4643,7 @@
 		<ra_hash>09bc6ab258b83508be5e9a0eb11417d4</ra_hash>
 		<url>https://retroachievements.org/game/9718/hashes</url>
 	</game>
-	<game name="Retail/Kim Possible/Kim Possible - Revenge of Monkey Fist (USA)">
+	<game name="Retail/Kim Possible - Revenge of Monkey Fist/Kim Possible - Revenge of Monkey Fist (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Kim Possible - Revenge of Monkey Fist (USA)</description>
@@ -4661,7 +4661,7 @@
 		<url>https://retroachievements.org/game/17340/hashes</url>
 	</game>
 
-	<game name="Retail/King of Fighters EX 2, The - Howling Blood/King of Fighters EX 2, The - Howling Blood (Japan) (Rev 1)">
+	<game name="Retail/The King of Fighters EX2 - Howling Blood/King of Fighters EX 2, The - Howling Blood (Japan) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>King of Fighters EX 2, The - Howling Blood (Japan) (Rev 1)</description>
@@ -4669,7 +4669,7 @@
 		<ra_hash>2ae7ae75669717e299671d26ea883f98</ra_hash>
 		<url>https://retroachievements.org/game/5312/hashes</url>
 	</game>
-	<game name="Retail/King of Fighters EX 2, The - Howling Blood/King of Fighters EX 2, The - Howling Blood (USA)">
+	<game name="Retail/The King of Fighters EX2 - Howling Blood/King of Fighters EX 2, The - Howling Blood (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>King of Fighters EX 2, The - Howling Blood (USA)</description>
@@ -4678,7 +4678,7 @@
 		<url>https://retroachievements.org/game/5312/hashes</url>
 	</game>
 
-	<game name="Retail/King of Fighters EX, The - NeoBlood/King of Fighters EX, The - NeoBlood (Europe)">
+	<game name="Retail/The King of Fighters EX - Neo Blood/King of Fighters EX, The - NeoBlood (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>King of Fighters EX, The - NeoBlood (Europe)</description>
@@ -4686,7 +4686,7 @@
 		<ra_hash>0632f298b6484b923c5e01d231ae4aa9</ra_hash>
 		<url>https://retroachievements.org/game/4738/hashes</url>
 	</game>
-	<game name="Retail/King of Fighters EX, The - NeoBlood/King of Fighters EX, The - NeoBlood (Japan)">
+	<game name="Retail/The King of Fighters EX - Neo Blood/King of Fighters EX, The - NeoBlood (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>King of Fighters EX, The - NeoBlood (Japan)</description>
@@ -4694,7 +4694,7 @@
 		<ra_hash>f18631a6e0af3301981848e521f1de9a</ra_hash>
 		<url>https://retroachievements.org/game/4738/hashes</url>
 	</game>
-	<game name="Retail/King of Fighters EX, The - NeoBlood/King of Fighters EX, The - NeoBlood (USA)">
+	<game name="Retail/The King of Fighters EX - Neo Blood/King of Fighters EX, The - NeoBlood (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>King of Fighters EX, The - NeoBlood (USA)</description>
@@ -4702,7 +4702,7 @@
 		<ra_hash>1266f7f9d73252d70b25ebfe966c9a2b</ra_hash>
 		<url>https://retroachievements.org/game/4738/hashes</url>
 	</game>
-	<game name="Retail/King of Fighters EX, The - NeoBlood/King of Fighters EX, The - NeoBlood (USA) (Rev 1)">
+	<game name="Retail/The King of Fighters EX - Neo Blood/King of Fighters EX, The - NeoBlood (USA) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>King of Fighters EX, The - NeoBlood (USA) (Rev 1)</description>
@@ -4756,7 +4756,7 @@
 		<url>https://retroachievements.org/game/5530/hashes</url>
 	</game>
 
-	<game name="Retail/Klonoa Heroes - The Legendary Star Medal/Klonoa Heroes - Densetsu no Star Medal (Japan)">
+	<game name="Retail/Klonoa Heroes - Densetsu no Star Medal/Klonoa Heroes - Densetsu no Star Medal (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Klonoa Heroes - Densetsu no Star Medal (Japan)</description>
@@ -4833,7 +4833,7 @@
 		<url>https://retroachievements.org/game/7306/hashes</url>
 	</game>
 
-	<game name="Retail/Kurukuru Kururin/Kurukuru Kururin (Europe)">
+	<game name="Retail/Kuru Kuru Kururin/Kurukuru Kururin (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Kurukuru Kururin (Europe)</description>
@@ -4841,7 +4841,7 @@
 		<ra_hash>48f3bc6bf59c34f057bd98b29fd7b848</ra_hash>
 		<url>https://retroachievements.org/game/5377/hashes</url>
 	</game>
-	<game name="Retail/Kurukuru Kururin/Kurukuru Kururin (Japan)">
+	<game name="Retail/Kuru Kuru Kururin/Kurukuru Kururin (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Kurukuru Kururin (Japan)</description>
@@ -4892,7 +4892,7 @@
 		<url>https://retroachievements.org/game/3681/hashes</url>
 	</game>
 
-	<game name="Retail/Lara Croft Tomb Raider - The Prophecy/Lara Croft Tomb Raider - The Prophecy (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Tomb Raider - The Prophecy/Lara Croft Tomb Raider - The Prophecy (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Lara Croft Tomb Raider - The Prophecy (Europe) (En,Fr,De,Es,It)</description>
@@ -4900,7 +4900,7 @@
 		<ra_hash>627fb1625974c4d04e9e38ced12795ce</ra_hash>
 		<url>https://retroachievements.org/game/8582/hashes</url>
 	</game>
-	<game name="Retail/Lara Croft Tomb Raider - The Prophecy/Lara Croft Tomb Raider - The Prophecy (USA) (En,Fr,De,Es,It)">
+	<game name="Retail/Tomb Raider - The Prophecy/Lara Croft Tomb Raider - The Prophecy (USA) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Lara Croft Tomb Raider - The Prophecy (USA) (En,Fr,De,Es,It)</description>
@@ -4909,7 +4909,7 @@
 		<url>https://retroachievements.org/game/8582/hashes</url>
 	</game>
 
-	<game name="Retail/Legend of Spyro, The - A New Beginning/Legend of Spyro, The - A New Beginning (USA)">
+	<game name="Retail/The Legend of Spyro - A New Beginning/Legend of Spyro, The - A New Beginning (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Legend of Spyro, The - A New Beginning (USA)</description>
@@ -4917,7 +4917,7 @@
 		<ra_hash>15fb7bb864e9876537890af774b43dbf</ra_hash>
 		<url>https://retroachievements.org/game/5315/hashes</url>
 	</game>
-	<game name="Retail/Legend of Spyro, The - A New Beginning/Legend of Spyro, The - A New Beginning (USA) (Ru) (MagicGame)">
+	<game name="Retail/The Legend of Spyro - A New Beginning/Legend of Spyro, The - A New Beginning (USA) (Ru) (MagicGame)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Spyro, The - A New Beginning (USA) (Ru) (MagicGame)</description>
@@ -4935,7 +4935,7 @@
 		<url>https://retroachievements.org/game/6953/hashes</url>
 	</game>
 
-	<game name="Retail/Legend of Zelda, The - A Link to the Past &amp; Four Swords/Legend of Zelda, The - A Link to the Past &amp; Four Swords (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/The Legend of Zelda - A Link to the Past &amp; Four Swords/Legend of Zelda, The - A Link to the Past &amp; Four Swords (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - A Link to the Past &amp; Four Swords (Europe) (En,Fr,De,Es,It)</description>
@@ -4943,7 +4943,7 @@
 		<ra_hash>9edf4f6e19d901d470aa1117cb0372b3</ra_hash>
 		<url>https://retroachievements.org/game/580/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - A Link to the Past &amp; Four Swords/Legend of Zelda, The - A Link to the Past &amp; Four Swords (USA)">
+	<game name="Retail/The Legend of Zelda - A Link to the Past &amp; Four Swords/Legend of Zelda, The - A Link to the Past &amp; Four Swords (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - A Link to the Past &amp; Four Swords (USA)</description>
@@ -4951,7 +4951,7 @@
 		<ra_hash>3287ca66e5cc285a9fe3a922051e84c6</ra_hash>
 		<url>https://retroachievements.org/game/580/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - A Link to the Past &amp; Four Swords/Legend of Zelda, The - A Link to the Past &amp; Four Swords (USA) (Pt) (Hyrule Legends) (Rev 2)">
+	<game name="Retail/The Legend of Zelda - A Link to the Past &amp; Four Swords/Legend of Zelda, The - A Link to the Past &amp; Four Swords (USA) (Pt) (Hyrule Legends) (Rev 2)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - A Link to the Past &amp; Four Swords (USA) (Pt) (Hyrule Legends) (Rev 2)</description>
@@ -4959,7 +4959,7 @@
 		<ra_hash>4414d304f1fb205e4f5da5d52c3deff0</ra_hash>
 		<url>https://retroachievements.org/game/580/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - A Link to the Past &amp; Four Swords/Zelda no Densetsu - Kamigami no Triforce &amp; 4tsu no Tsurugi (Japan)">
+	<game name="Retail/The Legend of Zelda - A Link to the Past &amp; Four Swords/Zelda no Densetsu - Kamigami no Triforce &amp; 4tsu no Tsurugi (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Zelda no Densetsu - Kamigami no Triforce &amp; 4tsu no Tsurugi (Japan)</description>
@@ -4968,7 +4968,7 @@
 		<url>https://retroachievements.org/game/580/hashes</url>
 	</game>
 
-	<game name="Retail/Legend of Zelda, The - The Minish Cap/Legend of Zelda, The - The Minish Cap (European Backport Edition) (v1.0) (Prof. 9)">
+	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (European Backport Edition) (v1.0) (Prof. 9)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - The Minish Cap (European Backport Edition) (v1.0) (Prof. 9)</description>
@@ -4976,7 +4976,7 @@
 		<ra_hash>626a6f1134455c879dd8a5cbb84b116a</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA)">
+	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Legend of Zelda, The - The Minish Cap (USA)</description>
@@ -4984,7 +4984,7 @@
 		<ra_hash>a104896da0047abe8bee2a6e3f4c7290</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
+	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)</description>
@@ -4992,7 +4992,7 @@
 		<ra_hash>dcd84f2cd26e40cfbc4c332677774473</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Retail/Legend of Zelda, The - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (Ru)">
+	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (Ru)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Legend of Zelda, The - The Minish Cap (USA) (Ru)</description>
@@ -5143,7 +5143,7 @@
 		<url>https://retroachievements.org/game/7202/hashes</url>
 	</game>
 
-	<game name="Retail/Lost Vikings, The/Lost Vikings, The (Europe) (En,Fr,De,Es)">
+	<game name="Retail/The Lost Vikings/Lost Vikings, The (Europe) (En,Fr,De,Es)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Lost Vikings, The (Europe) (En,Fr,De,Es)</description>
@@ -5151,7 +5151,7 @@
 		<ra_hash>092721060c0261c13de6ade3e8c87854</ra_hash>
 		<url>https://retroachievements.org/game/5747/hashes</url>
 	</game>
-	<game name="Retail/Lost Vikings, The/Lost Vikings, The (USA)">
+	<game name="Retail/The Lost Vikings/Lost Vikings, The (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Lost Vikings, The (USA)</description>
@@ -5159,7 +5159,7 @@
 		<ra_hash>36c04fe38ba46cff285b060907db94f6</ra_hash>
 		<url>https://retroachievements.org/game/5747/hashes</url>
 	</game>
-	<game name="Retail/Lost Vikings, The/Lost Vikings, The (USA) (Ru) (Shedevr)">
+	<game name="Retail/The Lost Vikings/Lost Vikings, The (USA) (Ru) (Shedevr)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Lost Vikings, The (USA) (Ru) (Shedevr)</description>
@@ -5168,7 +5168,7 @@
 		<url>https://retroachievements.org/game/5747/hashes</url>
 	</game>
 
-	<game name="Retail/Love Hina Advance - Shukufuku no Kane ha Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En) (v0.985) (Mandom&amp;Gangis)">
+	<game name="Retail/Love Hina Advance - Shukufuku no Kane wa Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En) (v0.985) (Mandom&amp;Gangis)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En) (v0.985) (Mandom&amp;Gangis)</description>
@@ -5176,7 +5176,7 @@
 		<ra_hash>4f1e7c60d4fe54fea13aacb135ab745a</ra_hash>
 		<url>https://retroachievements.org/game/6738/hashes</url>
 	</game>
-	<game name="Retail/Love Hina Advance - Shukufuku no Kane ha Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En) (v0.98L) (Mandom&amp;Gangis)">
+	<game name="Retail/Love Hina Advance - Shukufuku no Kane wa Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En) (v0.98L) (Mandom&amp;Gangis)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En) (v0.98L) (Mandom&amp;Gangis)</description>
@@ -5184,7 +5184,7 @@
 		<ra_hash>9029326a45e051b43e1480d8f1cb9136</ra_hash>
 		<url>https://retroachievements.org/game/6738/hashes</url>
 	</game>
-	<game name="Retail/Love Hina Advance - Shukufuku no Kane ha Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad)">
+	<game name="Retail/Love Hina Advance - Shukufuku no Kane wa Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad)</description>
@@ -5192,7 +5192,7 @@
 		<ra_hash>9893ecef0083de3f7235359ce29b7a73</ra_hash>
 		<url>https://retroachievements.org/game/6738/hashes</url>
 	</game>
-	<game name="Retail/Love Hina Advance - Shukufuku no Kane ha Naru Kana/Love Hina Advance - Shukufuku no Kane wa Naru Kana (Japan)">
+	<game name="Retail/Love Hina Advance - Shukufuku no Kane wa Naru Kana/Love Hina Advance - Shukufuku no Kane wa Naru Kana (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Love Hina Advance - Shukufuku no Kane wa Naru Kana (Japan)</description>
@@ -5289,7 +5289,7 @@
 		<ra_hash>7a856c8add82abb0e70e33d5d67411de</ra_hash>
 		<url>https://retroachievements.org/game/29874/hashes</url>
 	</game>
-	<game name="Demo/Made in Wario/WarioWare, Inc. - Trial Version (USA)">
+	<game name="Demo/WarioWare, Inc. - Trial Version/WarioWare, Inc. - Trial Version (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>WarioWare, Inc. - Trial Version (USA)</description>
@@ -5368,7 +5368,7 @@
 		<url>https://retroachievements.org/game/9949/hashes</url>
 	</game>
 
-	<game name="Retail/Mario and Luigi - Superstar Saga/Mario &amp; Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Mario &amp; Luigi - Superstar Saga/Mario &amp; Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mario &amp; Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It)</description>
@@ -5486,7 +5486,7 @@
 		<ra_hash>f6c0a645317d6ed90abc4e04f7b33b46</ra_hash>
 		<url>https://retroachievements.org/game/2171/hashes</url>
 	</game>
-	<game name="Retail/Mario Power Tennis/Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It)">
+	<game name="Retail/Mario Tennis - Power Tour/Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It)</description>
@@ -5494,7 +5494,7 @@
 		<ra_hash>928c0bd4cf82b3fd6f34b53d4fd02e69</ra_hash>
 		<url>https://retroachievements.org/game/2171/hashes</url>
 	</game>
-	<game name="Retail/Mario Power Tennis/Mario Tennis Advance (Japan)">
+	<game name="Retail/Mario Tennis - Power Tour/Mario Tennis Advance (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mario Tennis Advance (Japan)</description>
@@ -5521,7 +5521,7 @@
 		<url>https://retroachievements.org/game/28390/hashes</url>
 	</game>
 
-	<game name="Retail/WarioWare - Twisted/Mawaru - Made in Wario (Japan)">
+	<game name="Retail/WarioWare - Twisted!/Mawaru - Made in Wario (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mawaru - Made in Wario (Japan)</description>
@@ -5529,7 +5529,7 @@
 		<ra_hash>d76d992d936c308b7d1bb70ac71a1c37</ra_hash>
 		<url>https://retroachievements.org/game/801/hashes</url>
 	</game>
-	<game name="Retail/Mawaru - Made in Wario/Mawaru - Made in Wario (Japan) (Gyro Fix)">
+	<game name="Retail/WarioWare - Twisted!/Mawaru - Made in Wario (Japan) (Gyro Fix)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mawaru - Made in Wario (Japan) (Gyro Fix)</description>
@@ -5537,7 +5537,7 @@
 		<ra_hash>2cca01b2f9587ca10b267350488eb3fc</ra_hash>
 		<url>https://retroachievements.org/game/801/hashes</url>
 	</game>
-	<game name="Retail/Mawaru - Made in Wario/WarioWare - Twisted (USA) (Gyro Fix)">
+	<game name="Retail/WarioWare - Twisted!/WarioWare - Twisted (USA) (Gyro Fix)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>WarioWare - Twisted (USA) (Gyro Fix)</description>
@@ -5545,7 +5545,7 @@
 		<ra_hash>2fe6b141cef9eb1bfd2ab08f22a454a5</ra_hash>
 		<url>https://retroachievements.org/game/801/hashes</url>
 	</game>
-	<game name="Retail/Mawaru - Made in Wario/WarioWare - Twisted! (USA, Australia)">
+	<game name="Retail/WarioWare - Twisted!/WarioWare - Twisted! (USA, Australia)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>WarioWare - Twisted! (USA, Australia)</description>
@@ -5590,7 +5590,7 @@
 		<url>https://retroachievements.org/game/7367/hashes</url>
 	</game>
 
-	<game name="Retail/Medabots AX - Metabee Ver/Medabots AX - Metabee Ver. (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Medabots AX - Metabee Version/Medabots AX - Metabee Ver. (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Medabots AX - Metabee Ver. (Europe) (En,Fr,De,Es,It)</description>
@@ -5598,7 +5598,7 @@
 		<ra_hash>f14d377341c6afba46d3db0fabf12062</ra_hash>
 		<url>https://retroachievements.org/game/7365/hashes</url>
 	</game>
-	<game name="Retail/Medabots AX - Metabee Ver/Medabots AX - Metabee Ver. (USA)">
+	<game name="Retail/Medabots AX - Metabee Version/Medabots AX - Metabee Ver. (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Medabots AX - Metabee Ver. (USA)</description>
@@ -5607,7 +5607,7 @@
 		<url>https://retroachievements.org/game/7365/hashes</url>
 	</game>
 
-	<game name="Retail/Medabots AX - Rokusho Ver/Medabots AX - Rokusho Ver. (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Medabots AX - Rokusho Version/Medabots AX - Rokusho Ver. (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Medabots AX - Rokusho Ver. (Europe) (En,Fr,De,Es,It)</description>
@@ -5615,7 +5615,7 @@
 		<ra_hash>a6e3e17f96065a33c8ad3b540583fb64</ra_hash>
 		<url>https://retroachievements.org/game/5884/hashes</url>
 	</game>
-	<game name="Retail/Medabots AX - Rokusho Ver/Medabots AX - Rokusho Ver. (USA)">
+	<game name="Retail/Medabots AX - Rokusho Version/Medabots AX - Rokusho Ver. (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Medabots AX - Rokusho Ver. (USA)</description>
@@ -5668,7 +5668,7 @@
 		<url>https://retroachievements.org/game/2179/hashes</url>
 	</game>
 
-	<game name="Retail/Mega Man - Battle Network 5 - Team Colonel/Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)">
+	<game name="Retail/Mega Man Battle Network 5 - Team Colonel/Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)</description>
@@ -5676,7 +5676,7 @@
 		<ra_hash>759281beed4bfa975262fd49028efebb</ra_hash>
 		<url>https://retroachievements.org/game/778/hashes</url>
 	</game>
-	<game name="Retail/Mega Man - Battle Network 5 - Team Colonel/Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)">
+	<game name="Retail/Mega Man Battle Network 5 - Team Colonel/Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)</description>
@@ -5685,7 +5685,7 @@
 		<url>https://retroachievements.org/game/778/hashes</url>
 	</game>
 
-	<game name="Retail/Megaman - Battle Network/Mega Man Battle Network (Europe) (Pt) (TransFac)">
+	<game name="Retail/Mega Man Battle Network/Mega Man Battle Network (Europe) (Pt) (TransFac)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mega Man Battle Network (Europe) (Pt) (TransFac)</description>
@@ -5899,7 +5899,7 @@
 		<url>https://retroachievements.org/game/784/hashes</url>
 	</game>
 
-	<game name="Retail/Megaman - Battle Chip Challenge/Megaman - Battle Chip Challenge (Europe)">
+	<game name="Retail/Mega Man Battle Chip Challenge/Megaman - Battle Chip Challenge (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Chip Challenge (Europe)</description>
@@ -5907,7 +5907,7 @@
 		<ra_hash>e42148c3e79f7d5f7a9f3b63939b68c2</ra_hash>
 		<url>https://retroachievements.org/game/4909/hashes</url>
 	</game>
-	<game name="Retail/Megaman - Battle Chip Challenge/Megaman - Battle Chip Challenge (USA)">
+	<game name="Retail/Mega Man Battle Chip Challenge/Megaman - Battle Chip Challenge (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Chip Challenge (USA)</description>
@@ -5916,7 +5916,7 @@
 		<url>https://retroachievements.org/game/4909/hashes</url>
 	</game>
 
-	<game name="Retail/Megaman - Battle Network 3 - Blue Version/Megaman - Battle Network 3 - Blue Version (Europe)">
+	<game name="Retail/Mega Man Battle Network 3 - Blue Version/Megaman - Battle Network 3 - Blue Version (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 3 - Blue Version (Europe)</description>
@@ -5924,7 +5924,7 @@
 		<ra_hash>c1f7ade0ebce39a97c6efcad33661e20</ra_hash>
 		<url>https://retroachievements.org/game/774/hashes</url>
 	</game>
-	<game name="Retail/Megaman - Battle Network 3 - Blue Version/Megaman - Battle Network 3 - Blue Version (USA)">
+	<game name="Retail/Mega Man Battle Network 3 - Blue Version/Megaman - Battle Network 3 - Blue Version (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 3 - Blue Version (USA)</description>
@@ -5933,7 +5933,7 @@
 		<url>https://retroachievements.org/game/774/hashes</url>
 	</game>
 
-	<game name="Retail/Megaman - Battle Network 3 - White Version/Megaman - Battle Network 3 - White Version (USA)">
+	<game name="Retail/Mega Man Battle Network 3 - White Version/Megaman - Battle Network 3 - White Version (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 3 - White Version (USA)</description>
@@ -5941,7 +5941,7 @@
 		<ra_hash>68817204a691449e655cba739dbb0165</ra_hash>
 		<url>https://retroachievements.org/game/775/hashes</url>
 	</game>
-	<game name="Retail/Megaman - Battle Network 3 - White Version/Megaman - Battle Network 3 - White Version (USA) (BN3 Plus) (v1.0) (Prof. 9)">
+	<game name="Retail/Mega Man Battle Network 3 - White Version/Megaman - Battle Network 3 - White Version (USA) (BN3 Plus) (v1.0) (Prof. 9)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Megaman - Battle Network 3 - White Version (USA) (BN3 Plus) (v1.0) (Prof. 9)</description>
@@ -5959,7 +5959,7 @@
 		<url>https://retroachievements.org/game/777/hashes</url>
 	</game>
 
-	<game name="Retail/Megaman - Battle Network 5 - Team Protoman/Megaman - Battle Network 5 - Team Protoman (Europe)">
+	<game name="Retail/Mega Man Battle Network 5 - Team Protoman/Megaman - Battle Network 5 - Team Protoman (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 5 - Team Protoman (Europe)</description>
@@ -5967,7 +5967,7 @@
 		<ra_hash>a1b8d71fa43915d37b955a2b1a0ed80a</ra_hash>
 		<url>https://retroachievements.org/game/779/hashes</url>
 	</game>
-	<game name="Retail/Megaman - Battle Network 5 - Team Protoman/Megaman - Battle Network 5 - Team Protoman (USA)">
+	<game name="Retail/Mega Man Battle Network 5 - Team Protoman/Megaman - Battle Network 5 - Team Protoman (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 5 - Team Protoman (USA)</description>
@@ -5976,7 +5976,7 @@
 		<url>https://retroachievements.org/game/779/hashes</url>
 	</game>
 
-	<game name="Retail/Megaman - Battle Network 6 - Cybeast Falzar/Megaman - Battle Network 6 - Cybeast Falzar (Europe)">
+	<game name="Retail/Mega Man Battle Network 6 - Cybeast Falzar/Megaman - Battle Network 6 - Cybeast Falzar (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 6 - Cybeast Falzar (Europe)</description>
@@ -5984,7 +5984,7 @@
 		<ra_hash>56d29cad9e26f1d7465f803ed1d1426b</ra_hash>
 		<url>https://retroachievements.org/game/780/hashes</url>
 	</game>
-	<game name="Retail/Megaman - Battle Network 6 - Cybeast Falzar/Megaman - Battle Network 6 - Cybeast Falzar (USA)">
+	<game name="Retail/Mega Man Battle Network 6 - Cybeast Falzar/Megaman - Battle Network 6 - Cybeast Falzar (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Megaman - Battle Network 6 - Cybeast Falzar (USA)</description>
@@ -6166,7 +6166,7 @@
 		<url>https://retroachievements.org/game/12962/hashes</url>
 	</game>
 
-	<game name="Hack/Metroid - Zero Mission - Super Metroid GBA Edition/Metroid - Zero Mission - Super Metroid GBA Edition (v3.0) (The Brothers Crafters)">
+	<game name="Hack/Super Metroid - GBA Edition/Metroid - Zero Mission - Super Metroid GBA Edition (v3.0) (The Brothers Crafters)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Metroid - Zero Mission - Super Metroid GBA Edition (v3.0) (The Brothers Crafters)</description>
@@ -6174,7 +6174,7 @@
 		<ra_hash>ae340ff5e044ccca4b3efbb61c154c1c</ra_hash>
 		<url>https://retroachievements.org/game/9842/hashes</url>
 	</game>
-	<game name="Hack/Metroid - Zero Mission - Super Metroid GBA Edition/Metroid - Zero Mission - Super Metroid GBA Edition (v4.0) (The Brothers Crafters)">
+	<game name="Hack/Super Metroid - GBA Edition/Metroid - Zero Mission - Super Metroid GBA Edition (v4.0) (The Brothers Crafters)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Metroid - Zero Mission - Super Metroid GBA Edition (v4.0) (The Brothers Crafters)</description>
@@ -6511,6 +6511,31 @@
 		<url>https://retroachievements.org/game/6011/hashes</url>
 	</game>
 
+	<game name="Retail/Mr. Driller A/Mr. Driller A - Fushigi na Pacteria (Japan)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Mr. Driller A - Fushigi na Pacteria (Japan)</description>
+		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan).gba" size="000" crc="000" md5="000" sha1="000"/>
+		<ra_hash>d7f4cb6aea9409acf23e2eae5a697c5e</ra_hash>
+		<url>https://retroachievements.org/game/27750/hashes</url>
+	</game>
+	<game name="Retail/Mr. Driller A/Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International)">
+		<category>GBA</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International)</description>
+		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International).gba" size="000" crc="000" md5="000" sha1="000"/>
+		<ra_hash>3c1061b284c5550f0ad27421716c7a62</ra_hash>
+		<url>https://retroachievements.org/game/27750/hashes</url>
+	</game>
+	<game name="Retail/Mr. Driller A/Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA)">
+		<category>GBA</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA)</description>
+		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA).gba" size="000" crc="000" md5="000" sha1="000"/>
+		<ra_hash>c5dc62a439014502eb073959c7207a16</ra_hash>
+		<url>https://retroachievements.org/game/27750/hashes</url>
+	</game>
+
 	<game name="Retail/Ms. Pac-Man - Maze Madness (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
@@ -6714,7 +6739,7 @@
 		<url>https://retroachievements.org/game/29880/hashes</url>
 	</game>
 
-	<game name="Retail/Ninja Five-0/Ninja Five-0 (USA)">
+	<game name="Retail/Ninja Five-O/Ninja Five-0 (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Ninja Five-0 (USA)</description>
@@ -6722,7 +6747,7 @@
 		<ra_hash>04244f72a9b8f17ee33e0b5bff2b8b1f</ra_hash>
 		<url>https://retroachievements.org/game/4740/hashes</url>
 	</game>
-	<game name="Retail/Ninja Five-0/Ninja Five-O (USA) (Limited Run Games)">
+	<game name="Retail/Ninja Five-O/Ninja Five-O (USA) (Limited Run Games)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Ninja Five-O (USA) (Limited Run Games)</description>
@@ -6959,7 +6984,7 @@
 		<url>https://retroachievements.org/game/2578/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - Ruby Version/Pocket Monsters - Ruby (Japan)">
+	<game name="Retail/Pokémon Ruby Version/Pocket Monsters - Ruby (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pocket Monsters - Ruby (Japan)</description>
@@ -6967,7 +6992,7 @@
 		<ra_hash>27c9f37193977828f9808f3f76ff8c76</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Edicion Rubi (Spain) (Rev 1)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Edicion Rubi (Spain) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Edicion Rubi (Spain) (Rev 1)</description>
@@ -6975,7 +7000,7 @@
 		<ra_hash>61623a55ac0ff4cb97db7c9a78a477ad</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Rubin-Edition (Germany) (Rev 1)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Rubin-Edition (Germany) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Rubin-Edition (Germany) (Rev 1)</description>
@@ -6983,7 +7008,7 @@
 		<ra_hash>9aa6ac6fd369a686373a2e1bf8bb6aa3</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Ruby Version (USA) (Moemon) (v2018-04-21)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA) (Moemon) (v2018-04-21)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Ruby Version (USA) (Moemon) (v2018-04-21)</description>
@@ -6991,7 +7016,7 @@
 		<ra_hash>a943a52c790b966be2ed3140f46cd27f</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Ruby Version (USA) (Pt) (v1.0)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA) (Pt) (v1.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Ruby Version (USA) (Pt) (v1.0)</description>
@@ -6999,7 +7024,7 @@
 		<ra_hash>7088f5789736f6fcedc687b385033003</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Ruby Version (USA, Europe)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Ruby Version (USA, Europe)</description>
@@ -7007,7 +7032,7 @@
 		<ra_hash>53d1a2027ab49df34a689faa1fb14726</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Ruby Version (USA, Europe) (Rev 1)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA, Europe) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Ruby Version (USA, Europe) (Rev 1)</description>
@@ -7015,7 +7040,7 @@
 		<ra_hash>e0503182a2e699678bcf25a6897a24d6</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Ruby Version (USA, Europe) (Rev 2)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA, Europe) (Rev 2)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Ruby Version (USA, Europe) (Rev 2)</description>
@@ -7023,7 +7048,7 @@
 		<ra_hash>3e1b2065b3837c14ffbd03fe205fdfd7</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Version Rubis (France)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Version Rubis (France)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Version Rubis (France)</description>
@@ -7031,7 +7056,7 @@
 		<ra_hash>3c971ea747a4bbdbd305c6f85c1c99ff</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Ruby/Pokemon - Version Rubis (France) (Rev 1)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Version Rubis (France) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Version Rubis (France) (Rev 1)</description>
@@ -7040,7 +7065,7 @@
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - Sapphire Version/Pocket Monsters - Sapphire (Japan)">
+	<game name="Retail/Pokémon Sapphire Version/Pocket Monsters - Sapphire (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pocket Monsters - Sapphire (Japan)</description>
@@ -7048,7 +7073,7 @@
 		<ra_hash>5323f95f70f5d4f21bed6ec000332bda</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Edicion Zafiro (Spain) (Fix)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Edicion Zafiro (Spain) (Fix)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Edicion Zafiro (Spain) (Fix)</description>
@@ -7056,7 +7081,7 @@
 		<ra_hash>3c793a77ea0c6064dc9fb040fb0fb377</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Saphir-Edition (Germany) (Rev 1)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Saphir-Edition (Germany) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Saphir-Edition (Germany) (Rev 1)</description>
@@ -7064,7 +7089,7 @@
 		<ra_hash>9d816b369343d39b94af9a8b0ce7f63b</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Sapphire Version (USA) (Moemon Gen3) (v2.0)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Sapphire Version (USA) (Moemon Gen3) (v2.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Sapphire Version (USA) (Moemon Gen3) (v2.0)</description>
@@ -7072,7 +7097,7 @@
 		<ra_hash>033f4849d9dfe3af62353713a707895c</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Sapphire Version (USA) (Ru) (v1.0) (Gektor)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Sapphire Version (USA) (Ru) (v1.0) (Gektor)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Sapphire Version (USA) (Ru) (v1.0) (Gektor)</description>
@@ -7080,7 +7105,7 @@
 		<ra_hash>666527a5990e8736b493885b650a1bf9</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Sapphire Version (USA, Europe)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Sapphire Version (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Sapphire Version (USA, Europe)</description>
@@ -7088,7 +7113,7 @@
 		<ra_hash>f34e91399c719812e66e2c828a2e93d7</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Sapphire Version (USA, Europe) (Rev 2)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Sapphire Version (USA, Europe) (Rev 2)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Sapphire Version (USA, Europe) (Rev 2)</description>
@@ -7096,7 +7121,7 @@
 		<ra_hash>9bc2b765ca6997175fac51e6cdc29089</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Sapphire Version (USA, Europe) (Rev 2) (Fix)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Sapphire Version (USA, Europe) (Rev 2) (Fix)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Sapphire Version (USA, Europe) (Rev 2) (Fix)</description>
@@ -7104,7 +7129,7 @@
 		<ra_hash>49515946d6e40470f186a83007b7c427</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Version Saphir (France)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Version Saphir (France)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Version Saphir (France)</description>
@@ -7112,7 +7137,7 @@
 		<ra_hash>2e6e9e3b87f99f04a1ac44b01bfa6ecd</ra_hash>
 		<url>https://retroachievements.org/game/791/hashes</url>
 	</game>
-	<game name="Retail/Pocket Monsters - Sapphire/Pokemon - Version Saphir (France) (Rev 1)">
+	<game name="Retail/Pokémon Sapphire Version/Pokemon - Version Saphir (France) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Version Saphir (France) (Rev 1)</description>
@@ -7139,7 +7164,7 @@
 		<url>https://retroachievements.org/game/5554/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - Emerald Version/Pokemon - Edicion Esmeralda (Spain)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Edicion Esmeralda (Spain)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Edicion Esmeralda (Spain)</description>
@@ -7147,7 +7172,7 @@
 		<ra_hash>67b770405f7b87589e0342513b25fe9b</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Emerald Version (USA, Europe)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Emerald Version (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Emerald Version (USA, Europe)</description>
@@ -7155,7 +7180,7 @@
 		<ra_hash>605b89b67018abcea91e693a4dd25be3</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Emerald Version (USA, Europe) (32-bit RTC+TIMER RNG Fix) (v1.0) (MWisBest)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Emerald Version (USA, Europe) (32-bit RTC+TIMER RNG Fix) (v1.0) (MWisBest)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Emerald Version (USA, Europe) (32-bit RTC+TIMER RNG Fix) (v1.0) (MWisBest)</description>
@@ -7163,7 +7188,7 @@
 		<ra_hash>054b20eed28e84b0102062a89ae7ebb1</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Emerald Version (USA, Europe) (Moemon Emerald Gen 3) (v2.0)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Emerald Version (USA, Europe) (Moemon Emerald Gen 3) (v2.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Emerald Version (USA, Europe) (Moemon Emerald Gen 3) (v2.0)</description>
@@ -7171,7 +7196,7 @@
 		<ra_hash>21f934f5738b6f975709e46646b83e86</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Emerald Version (USA, Europe) (Pt) (Zambrakas)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Emerald Version (USA, Europe) (Pt) (Zambrakas)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Emerald Version (USA, Europe) (Pt) (Zambrakas)</description>
@@ -7179,7 +7204,7 @@
 		<ra_hash>5f91214a7b563c858a94920796817d83</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Smaragd-Edition (Germany)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Smaragd-Edition (Germany)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Smaragd-Edition (Germany)</description>
@@ -7187,7 +7212,7 @@
 		<ra_hash>f793a854654b467211fc32c4062cb183</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Version Emeraude (France)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Version Emeraude (France)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Version Emeraude (France)</description>
@@ -7195,7 +7220,7 @@
 		<ra_hash>2c00e335288a96650e34785b5e2a7588</ra_hash>
 		<url>https://retroachievements.org/game/668/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - Edicion Esmeralda/Pokemon - Versione Smeraldo (Italy)">
+	<game name="Retail/Pokémon Emerald Version/Pokemon - Versione Smeraldo (Italy)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - Versione Smeraldo (Italy)</description>
@@ -7222,7 +7247,7 @@
 		<url>https://retroachievements.org/game/24186/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon - Emerald Version - Glazed/Pokemon - Emerald Version - Glazed (Beta 7b) (Lucbui)">
+	<game name="Hack/Pokémon Glazed/Pokemon - Emerald Version - Glazed (Beta 7b) (Lucbui)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Emerald Version - Glazed (Beta 7b) (Lucbui)</description>
@@ -7230,7 +7255,7 @@
 		<ra_hash>c381103f45cba2c5357150292b1be794</ra_hash>
 		<url>https://retroachievements.org/game/6353/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Emerald Version - Glazed/Pokemon - Emerald Version - Glazed (v7.0) (Lucbui)">
+	<game name="Hack/Pokémon Glazed/Pokemon - Emerald Version - Glazed (v7.0) (Lucbui)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Emerald Version - Glazed (v7.0) (Lucbui)</description>
@@ -7257,7 +7282,7 @@
 		<url>https://retroachievements.org/game/9877/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version/Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version">
+	<game name="Hack/Pokémon WaterBlue Version/Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version</description>
@@ -7265,7 +7290,7 @@
 		<ra_hash>51709fdb15ddc75b0023f28502b2db93</ra_hash>
 		<url>https://retroachievements.org/game/16195/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version/Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version (v1.5)">
+	<game name="Hack/Pokémon WaterBlue Version/Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version (v1.5)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version (v1.5)</description>
@@ -7274,7 +7299,7 @@
 		<url>https://retroachievements.org/game/16195/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - FireRed Version/Pokemon - FireRed (USA) (QoL Enhancement)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed (USA) (QoL Enhancement)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed (USA) (QoL Enhancement)</description>
@@ -7282,7 +7307,7 @@
 		<ra_hash>e7e95ab0d167ea062a74c2accb299002</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Cosmetic) (Magikarp-tan)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Cosmetic) (Magikarp-tan)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Cosmetic) (Magikarp-tan)</description>
@@ -7290,7 +7315,7 @@
 		<ra_hash>9ed8f007c7548716f81ddd0700a6bce7</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Eo) (v0.93) (Kaifi)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Eo) (v0.93) (Kaifi)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Eo) (v0.93) (Kaifi)</description>
@@ -7298,7 +7323,7 @@
 		<ra_hash>21c75cf6ea782231121270606bdd2e76</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Moemon Gen 3) (v2.0)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Moemon Gen 3) (v2.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Moemon Gen 3) (v2.0)</description>
@@ -7306,7 +7331,7 @@
 		<ra_hash>5c5c04fcc3640ef7f8e545d9bdcd2404</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Moemon-Revival Project)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Moemon-Revival Project)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Moemon-Revival Project)</description>
@@ -7314,7 +7339,7 @@
 		<ra_hash>69ea9b894e5fae7684129f59c01b94ab</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0)</description>
@@ -7322,7 +7347,7 @@
 		<ra_hash>cfbecda514aee8b964e5e5603e60b925</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0) (Magikarp-tan)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0) (Magikarp-tan)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0) (Magikarp-tan)</description>
@@ -7330,7 +7355,7 @@
 		<ra_hash>3135915853aa557889dbb36afb7d08f3</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.2)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.2)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.2)</description>
@@ -7338,7 +7363,7 @@
 		<ra_hash>8cd2a5aaee48b501748de1c8f7b420ed</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA) (Vanilla Moemon) (Unknown)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA) (Vanilla Moemon) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version (USA) (Vanilla Moemon) (Unknown)</description>
@@ -7346,7 +7371,7 @@
 		<ra_hash>4fcc165aab4b781c75afb68d4290aa8c</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA, Europe)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - FireRed Version (USA, Europe)</description>
@@ -7354,7 +7379,7 @@
 		<ra_hash>e26ee0d44e809351c8ce2d73c7400cdd</ra_hash>
 		<url>https://retroachievements.org/game/515/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - FireRed/Pokemon - FireRed Version (USA, Europe) (Rev 1)">
+	<game name="Retail/Pokémon FireRed Version/Pokemon - FireRed Version (USA, Europe) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - FireRed Version (USA, Europe) (Rev 1)</description>
@@ -7435,7 +7460,7 @@
 		<url>https://retroachievements.org/game/17361/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon - FireRed Version - Rocket Edition/Pokemon - FireRed Version - Rocket Edition (v1.0) (colonelsalt)">
+	<game name="Hack/Pokémon FireRed - Rocket Edition/Pokemon - FireRed Version - Rocket Edition (v1.0) (colonelsalt)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version - Rocket Edition (v1.0) (colonelsalt)</description>
@@ -7443,7 +7468,7 @@
 		<ra_hash>08dec67ed4d8305d45c575050b2efd7a</ra_hash>
 		<url>https://retroachievements.org/game/14408/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - FireRed Version - Rocket Edition/Pokemon - FireRed Version - Rocket Edition (v1.0.2) (colonelsalt)">
+	<game name="Hack/Pokémon FireRed - Rocket Edition/Pokemon - FireRed Version - Rocket Edition (v1.0.2) (colonelsalt)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - FireRed Version - Rocket Edition (v1.0.2) (colonelsalt)</description>
@@ -7470,7 +7495,7 @@
 		<url>https://retroachievements.org/game/15988/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon - LeafGreen Version/Pokemon - LeafGreen Version (USA) (Moemon Gen3) (v2.0)">
+	<game name="Retail/Pokémon LeafGreen Version/Pokemon - LeafGreen Version (USA) (Moemon Gen3) (v2.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - LeafGreen Version (USA) (Moemon Gen3) (v2.0)</description>
@@ -7478,7 +7503,7 @@
 		<ra_hash>a9335c0c1a61c11910a355fb65cd3d82</ra_hash>
 		<url>https://retroachievements.org/game/788/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - LeafGreen Version/Pokemon - LeafGreen Version (USA, Europe)">
+	<game name="Retail/Pokémon LeafGreen Version/Pokemon - LeafGreen Version (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - LeafGreen Version (USA, Europe)</description>
@@ -7486,7 +7511,7 @@
 		<ra_hash>612ca9473451fa42b51d1711031ed5f6</ra_hash>
 		<url>https://retroachievements.org/game/788/hashes</url>
 	</game>
-	<game name="Retail/Pokemon - LeafGreen Version/Pokemon - LeafGreen Version (USA, Europe) (Rev 1)">
+	<game name="Retail/Pokémon LeafGreen Version/Pokemon - LeafGreen Version (USA, Europe) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon - LeafGreen Version (USA, Europe) (Rev 1)</description>
@@ -7495,7 +7520,7 @@
 		<url>https://retroachievements.org/game/788/hashes</url>
 	</game>
 
-	<game name="Specialty Subset/Pokemon - Ruby Version/Pokemon - Ruby Version (Rev 1) (Specialty Subset - Professor Oak Challenge)">
+	<game name="Specialty Subset/Pokémon Ruby Version [Subset - Professor Oak Challenge]/Pokemon - Ruby Version (Rev 1) (Specialty Subset - Professor Oak Challenge)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Ruby Version (Rev 1) (Specialty Subset - Professor Oak Challenge)</description>
@@ -7503,7 +7528,7 @@
 		<ra_hash>c62c3386c3c49dcde7a678dce2b2d0e8</ra_hash>
 		<url>https://retroachievements.org/game/24099/hashes</url>
 	</game>
-	<game name="Specialty Subset/Pokemon - Ruby Version/Pokemon - Ruby Version (Specialty Subset - Professor Oak Challenge)">
+	<game name="Specialty Subset/Pokémon Ruby Version [Subset - Professor Oak Challenge]/Pokemon - Ruby Version (Specialty Subset - Professor Oak Challenge)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Ruby Version (Specialty Subset - Professor Oak Challenge)</description>
@@ -7521,7 +7546,7 @@
 		<url>https://retroachievements.org/game/9045/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon - Ruby Version - Snakewood/Pokemon - Ruby Version - Snakewood (Alt) (Cutlerine)">
+	<game name="Hack/Pokémon Snakewood/Pokemon - Ruby Version - Snakewood (Alt) (Cutlerine)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Ruby Version - Snakewood (Alt) (Cutlerine)</description>
@@ -7529,7 +7554,7 @@
 		<ra_hash>3e18faadb97ea0dc129240fca69f8336</ra_hash>
 		<url>https://retroachievements.org/game/5106/hashes</url>
 	</game>
-	<game name="Hack/Pokemon - Ruby Version - Snakewood/Pokemon - Ruby Version - Snakewood (Cutlerine)">
+	<game name="Hack/Pokémon Snakewood/Pokemon - Ruby Version - Snakewood (Cutlerine)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon - Ruby Version - Snakewood (Cutlerine)</description>
@@ -7565,7 +7590,7 @@
 		<url>https://retroachievements.org/game/32839/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon Emerald - Emerald Rogue/Pokemon Emerald - Emerald Rogue (v2.0-EX) (Pokabbie)">
+	<game name="Hack/Pokémon Emerald Rogue V2/Pokemon Emerald - Emerald Rogue (v2.0-EX) (Pokabbie)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Emerald Rogue (v2.0-EX) (Pokabbie)</description>
@@ -7573,7 +7598,7 @@
 		<ra_hash>d433c84e2a0d267cd2e30bb15fdbfcce</ra_hash>
 		<url>https://retroachievements.org/game/30137/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Emerald Rogue/Pokemon Emerald - Emerald Rogue (v2.0.1-EX) (Pokabbie)">
+	<game name="Hack/Pokémon Emerald Rogue V2/Pokemon Emerald - Emerald Rogue (v2.0.1-EX) (Pokabbie)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Emerald Rogue (v2.0.1-EX) (Pokabbie)</description>
@@ -7581,7 +7606,7 @@
 		<ra_hash>a0992265d19175678b2ed4e61c522500</ra_hash>
 		<url>https://retroachievements.org/game/30137/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Emerald Rogue/Pokemon Emerald - Emerald Rogue (v2.0.1a-EX) (Pokabbie)">
+	<game name="Hack/Pokémon Emerald Rogue V2/Pokemon Emerald - Emerald Rogue (v2.0.1a-EX) (Pokabbie)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Emerald Rogue (v2.0.1a-EX) (Pokabbie)</description>
@@ -7671,7 +7696,7 @@
 		<url>https://retroachievements.org/game/28320/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon Emerald - Recharged Emerald/Pokemon Emerald - Recharged Emerald (v2.2.5) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Emerald/Pokemon Emerald - Recharged Emerald (v2.2.5) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Emerald (v2.2.5) (Jaizu)</description>
@@ -7679,7 +7704,7 @@
 		<ra_hash>eceaa049048a61ebe66f3f58e3723a5b</ra_hash>
 		<url>https://retroachievements.org/game/32844/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Recharged Emerald/Pokemon Emerald - Recharged Emerald (v2.2.6) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Emerald/Pokemon Emerald - Recharged Emerald (v2.2.6) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Emerald (v2.2.6) (Jaizu)</description>
@@ -7687,7 +7712,7 @@
 		<ra_hash>f258589489cb284a1115ae26db5f8111</ra_hash>
 		<url>https://retroachievements.org/game/32844/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Recharged Emerald/Pokemon Emerald - Recharged Emerald (v2.2.7) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Emerald/Pokemon Emerald - Recharged Emerald (v2.2.7) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Emerald (v2.2.7) (Jaizu)</description>
@@ -7696,7 +7721,7 @@
 		<url>https://retroachievements.org/game/32844/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon Emerald - Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.8.0) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.8.0) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Yellow (v1.8.0) (Jaizu)</description>
@@ -7704,7 +7729,7 @@
 		<ra_hash>9d54170472e5a37fc92602b838fe754e</ra_hash>
 		<url>https://retroachievements.org/game/29758/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.9.0) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.9.0) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Yellow (v1.9.0) (Jaizu)</description>
@@ -7712,7 +7737,7 @@
 		<ra_hash>3d26111c90fc3041abe5b1ac4c8257b3</ra_hash>
 		<url>https://retroachievements.org/game/29758/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.9.3) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.9.3) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Yellow (v1.9.3) (Jaizu)</description>
@@ -7720,7 +7745,7 @@
 		<ra_hash>f82b2f98c0c38191cc1f88b9a1df2678</ra_hash>
 		<url>https://retroachievements.org/game/29758/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.9.4) (Jaizu)">
+	<game name="Hack/Pokémon Recharged Yellow/Pokemon Emerald - Recharged Yellow (v1.9.4) (Jaizu)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Emerald - Recharged Yellow (v1.9.4) (Jaizu)</description>
@@ -7756,7 +7781,7 @@
 		<url>https://retroachievements.org/game/30894/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon Emerald - Super Mariomon/Pokemon Emerald - Super Mariomon (v1.4.1) (Too Many Productions)">
+	<game name="Hack/Super Mariomon/Pokemon Emerald - Super Mariomon (v1.4.1) (Too Many Productions)">
 		<category>GBA</category>
 		<source>No-Intro, pokecommunity, RAPatches</source>
 		<description>Pokemon Emerald - Super Mariomon (v1.4.1) (Too Many Productions)</description>
@@ -7764,7 +7789,7 @@
 		<ra_hash>90490aa75c2884914d0c13fb94277e04</ra_hash>
 		<url>https://retroachievements.org/game/33398/hashes</url>
 	</game>
-	<game name="Hack/Pokemon Emerald - Super Mariomon/Pokemon Emerald - Super Mariomon (v1.4.2) (Too Many Productions)">
+	<game name="Hack/Super Mariomon/Pokemon Emerald - Super Mariomon (v1.4.2) (Too Many Productions)">
 		<category>GBA</category>
 		<source>No-Intro, pokecommunity, RAPatches</source>
 		<description>Pokemon Emerald - Super Mariomon (v1.4.2) (Too Many Productions)</description>
@@ -7800,7 +7825,7 @@
 		<url>https://retroachievements.org/game/22853/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon FireRed - DarkViolet Version/Pokemon FireRed - DarkViolet Version (2019) (Chaos Rush)">
+	<game name="Hack/Pokémon DarkViolet Version/Pokemon FireRed - DarkViolet Version (2019) (Chaos Rush)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches, pokecommunity</source>
 		<description>Pokemon FireRed - DarkViolet Version (2019) (Chaos Rush)</description>
@@ -7808,7 +7833,7 @@
 		<ra_hash>47f9eeb51ffe48a8c28636f25a9543e8</ra_hash>
 		<url>https://retroachievements.org/game/2224/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - DarkViolet Version/Pokemon FireRed - DarkViolet Version (v20220907) (ChaosRush)">
+	<game name="Hack/Pokémon DarkViolet Version/Pokemon FireRed - DarkViolet Version (v20220907) (ChaosRush)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches, pokecommunity</source>
 		<description>Pokemon FireRed - DarkViolet Version (v20220907) (ChaosRush)</description>
@@ -7871,7 +7896,7 @@
 		<url>https://retroachievements.org/game/30709/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon FireRed - Pokemon Elysium/Pokemon FireRed - Pokemon Elysium (Part A) (v2.5) (BlackKaiser)">
+	<game name="Hack/Pokémon Elysium/Pokemon FireRed - Pokemon Elysium (Part A) (v2.5) (BlackKaiser)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches, pokecommunity</source>
 		<description>Pokemon FireRed - Pokemon Elysium (Part A) (v2.5) (BlackKaiser)</description>
@@ -7879,7 +7904,7 @@
 		<ra_hash>b16d27ee00538824ad70cdbed976b763</ra_hash>
 		<url>https://retroachievements.org/game/33298/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - Pokemon Elysium/Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser)">
+	<game name="Hack/Pokémon Elysium/Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser)</description>
@@ -7888,7 +7913,7 @@
 		<url>https://retroachievements.org/game/33298/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon FireRed - Pokemon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.0.0) (Yggdrasil Project)">
+	<game name="Hack/Pokémon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.0.0) (Yggdrasil Project)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Odyssey (v4.0.0) (Yggdrasil Project)</description>
@@ -7896,7 +7921,7 @@
 		<ra_hash>6074f5ee69d1af489a48cfa3d9492ceb</ra_hash>
 		<url>https://retroachievements.org/game/33063/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - Pokemon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.0.1) (Yggdrasil Project)">
+	<game name="Hack/Pokémon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.0.1) (Yggdrasil Project)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Odyssey (v4.0.1) (Yggdrasil Project)</description>
@@ -7904,7 +7929,7 @@
 		<ra_hash>f08d1b00fdd11bbb7a0a7b26b1e34e3f</ra_hash>
 		<url>https://retroachievements.org/game/33063/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - Pokemon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.0.3) (Yggdrasil Project)">
+	<game name="Hack/Pokémon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.0.3) (Yggdrasil Project)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Odyssey (v4.0.3) (Yggdrasil Project)</description>
@@ -7912,7 +7937,7 @@
 		<ra_hash>4d05834b0e72362bc19681eb718acf8c</ra_hash>
 		<url>https://retroachievements.org/game/33063/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - Pokemon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.1.0) (Yggdrasil Project)">
+	<game name="Hack/Pokémon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.1.0) (Yggdrasil Project)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Odyssey (v4.1.0) (Yggdrasil Project)</description>
@@ -7920,7 +7945,7 @@
 		<ra_hash>c2f1f0d5a1659c05e2686c23a448b48c</ra_hash>
 		<url>https://retroachievements.org/game/33063/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - Pokemon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.1.1) (Yggdrasil Project)">
+	<game name="Hack/Pokémon Odyssey/Pokemon FireRed - Pokemon Odyssey (v4.1.1) (Yggdrasil Project)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Pokemon Odyssey (v4.1.1) (Yggdrasil Project)</description>
@@ -7965,7 +7990,7 @@
 		<url>https://retroachievements.org/game/18985/hashes</url>
 	</game>
 
-	<game name="Hack/Pokemon FireRed - Unbound/Pokemon FireRed - Unbound (v2.1.0) (Skeli)">
+	<game name="Hack/Pokémon Unbound/Pokemon FireRed - Unbound (v2.1.0) (Skeli)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Unbound (v2.1.0) (Skeli)</description>
@@ -7973,7 +7998,7 @@
 		<ra_hash>6dc50eda0c537b60c0163be3591773dd</ra_hash>
 		<url>https://retroachievements.org/game/17530/hashes</url>
 	</game>
-	<game name="Hack/Pokemon FireRed - Unbound/Pokemon FireRed - Unbound (v2.1.1) (Skeli)">
+	<game name="Hack/Pokémon Unbound/Pokemon FireRed - Unbound (v2.1.1) (Skeli)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon FireRed - Unbound (v2.1.1) (Skeli)</description>
@@ -8000,7 +8025,7 @@
 		<url>https://retroachievements.org/game/14655/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru)">
+	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru)</description>
@@ -8008,7 +8033,7 @@
 		<ra_hash>d3fa079587d3f1180491f49b0b6a60c9</ra_hash>
 		<url>https://retroachievements.org/game/2816/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate)">
+	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate)</description>
@@ -8016,7 +8041,7 @@
 		<ra_hash>dd694bf96b08fb92a7450d991aae9afc</ra_hash>
 		<url>https://retroachievements.org/game/2816/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia)">
+	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia)</description>
@@ -8024,7 +8049,7 @@
 		<ra_hash>2100cf6f17e12cd34f1513647dfa506b</ra_hash>
 		<url>https://retroachievements.org/game/2816/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia) (Pt) (v1.0) (TransFac)">
+	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia) (Pt) (v1.0) (TransFac)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia) (Pt) (v1.0) (TransFac)</description>
@@ -8443,7 +8468,7 @@
 		<url>https://retroachievements.org/game/5031/hashes</url>
 	</game>
 
-	<game name="Retail/Rock 'N Roll Racing/Rock 'N Roll Racing (Europe)">
+	<game name="Retail/Rock n' Roll Racing/Rock 'N Roll Racing (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Rock 'N Roll Racing (Europe)</description>
@@ -8451,7 +8476,7 @@
 		<ra_hash>4c56e0d7fd251ab8ebe562c25e0ddfdf</ra_hash>
 		<url>https://retroachievements.org/game/5139/hashes</url>
 	</game>
-	<game name="Retail/Rock 'N Roll Racing/Rock 'N Roll Racing (USA)">
+	<game name="Retail/Rock n' Roll Racing/Rock 'N Roll Racing (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Rock 'N Roll Racing (USA)</description>
@@ -8469,7 +8494,7 @@
 		<url>https://retroachievements.org/game/13635/hashes</url>
 	</game>
 
-	<game name="Retail/Rockman EXE 6 - Dennoujuu Gregar/Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (exeguy11)">
+	<game name="Retail/Mega Man Battle Network 6 - Cybeast Gregar/Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (exeguy11)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (exeguy11)</description>
@@ -8477,7 +8502,7 @@
 		<ra_hash>734d1cc470ce6823d29d600c6032bc44</ra_hash>
 		<url>https://retroachievements.org/game/781/hashes</url>
 	</game>
-	<game name="Retail/Rockman EXE 6 - Dennoujuu Gregar/Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (Wii U Extras) (exeguy11)">
+	<game name="Retail/Mega Man Battle Network 6 - Cybeast Gregar/Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (Wii U Extras) (exeguy11)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (Wii U Extras) (exeguy11)</description>
@@ -8539,7 +8564,7 @@
 		<url>https://retroachievements.org/game/2481/hashes</url>
 	</game>
 
-	<game name="Retail/Santa Clause 3, The - The Escape Clause/Santa Clause 3, The - The Escape Clause (USA)">
+	<game name="Retail/The Santa Clause 3 - The Escape Clause/Santa Clause 3, The - The Escape Clause (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Santa Clause 3, The - The Escape Clause (USA)</description>
@@ -8547,7 +8572,7 @@
 		<ra_hash>b3a719f647a84f5496c0ad97d5de6370</ra_hash>
 		<url>https://retroachievements.org/game/7158/hashes</url>
 	</game>
-	<game name="Retail/Santa Clause 3, The - The Escape Clause/Santa Clause 3, The - The Escape Clause (USA) (Ru) (MagicGame)">
+	<game name="Retail/The Santa Clause 3 - The Escape Clause/Santa Clause 3, The - The Escape Clause (USA) (Ru) (MagicGame)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Santa Clause 3, The - The Escape Clause (USA) (Ru) (MagicGame)</description>
@@ -8591,7 +8616,7 @@
 		<url>https://retroachievements.org/game/6771/hashes</url>
 	</game>
 
-	<game name="Retail/Scooby-Doo! - Unmasked/Scooby-Doo! - Unmasked (Europe) (En,Fr)">
+	<game name="Retail/Scooby-Doo! Unmasked/Scooby-Doo! - Unmasked (Europe) (En,Fr)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Scooby-Doo! - Unmasked (Europe) (En,Fr)</description>
@@ -8599,7 +8624,7 @@
 		<ra_hash>6544c0e0b23bb831ddf42895cfc6a528</ra_hash>
 		<url>https://retroachievements.org/game/6772/hashes</url>
 	</game>
-	<game name="Retail/Scooby-Doo! - Unmasked/Scooby-Doo! - Unmasked (Europe) (Es,It)">
+	<game name="Retail/Scooby-Doo! Unmasked/Scooby-Doo! - Unmasked (Europe) (Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Scooby-Doo! - Unmasked (Europe) (Es,It)</description>
@@ -8607,7 +8632,7 @@
 		<ra_hash>00e44d439cdef2014c67ffced1cb90d7</ra_hash>
 		<url>https://retroachievements.org/game/6772/hashes</url>
 	</game>
-	<game name="Retail/Scooby-Doo! - Unmasked/Scooby-Doo! - Unmasked (USA) (En,Fr)">
+	<game name="Retail/Scooby-Doo! Unmasked/Scooby-Doo! - Unmasked (USA) (En,Fr)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Scooby-Doo! - Unmasked (USA) (En,Fr)</description>
@@ -8616,7 +8641,7 @@
 		<url>https://retroachievements.org/game/6772/hashes</url>
 	</game>
 
-	<game name="Retail/Scorpion King, The - Sword of Osiris/Scorpion King, The - Sword of Osiris (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/The Scorpion King - Sword of Osiris/Scorpion King, The - Sword of Osiris (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Scorpion King, The - Sword of Osiris (Europe) (En,Fr,De,Es,It)</description>
@@ -8624,7 +8649,7 @@
 		<ra_hash>bf8fac941521947c92ba860d570927c4</ra_hash>
 		<url>https://retroachievements.org/game/9339/hashes</url>
 	</game>
-	<game name="Retail/Scorpion King, The - Sword of Osiris/Scorpion King, The - Sword of Osiris (USA)">
+	<game name="Retail/The Scorpion King - Sword of Osiris/Scorpion King, The - Sword of Osiris (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Scorpion King, The - Sword of Osiris (USA)</description>
@@ -8869,7 +8894,7 @@
 		<url>https://retroachievements.org/game/5345/hashes</url>
 	</game>
 
-	<game name="Retail/Shin chan - Aventuras en Cineland/Shin chan - Aventuras en Cineland (Spain)">
+	<game name="Retail/Shin-chan - Aventuras en Cineland/Shin chan - Aventuras en Cineland (Spain)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Shin chan - Aventuras en Cineland (Spain)</description>
@@ -8877,7 +8902,7 @@
 		<ra_hash>0dbc85a954aba764a3bbae2e078d26f0</ra_hash>
 		<url>https://retroachievements.org/game/6814/hashes</url>
 	</game>
-	<game name="Retail/Shin chan - Aventuras en Cineland/Shin chan - Aventuras en Cineland (Spain) (En) (v1.0) (LeonarthCG)">
+	<game name="Retail/Shin-chan - Aventuras en Cineland/Shin chan - Aventuras en Cineland (Spain) (En) (v1.0) (LeonarthCG)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Shin chan - Aventuras en Cineland (Spain) (En) (v1.0) (LeonarthCG)</description>
@@ -9007,7 +9032,7 @@
 		<url>https://retroachievements.org/game/5179/hashes</url>
 	</game>
 
-	<game name="Retail/Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws/Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws (Japan)">
+	<game name="Retail/The Itsudemo Puzzle - Massugu Soroete Straws/Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws (Japan)</description>
@@ -9015,7 +9040,7 @@
 		<ra_hash>d9a3d6ae2ec335fe8cf8008539ac14e7</ra_hash>
 		<url>https://retroachievements.org/game/31452/hashes</url>
 	</game>
-	<game name="Retail/Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws/Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws (Japan) (En) (v1.0) (AnotherBlob)">
+	<game name="Retail/The Itsudemo Puzzle - Massugu Soroete Straws/Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws (Japan) (En) (v1.0) (AnotherBlob)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws (Japan) (En) (v1.0) (AnotherBlob)</description>
@@ -9033,7 +9058,7 @@
 		<url>https://retroachievements.org/game/2540/hashes</url>
 	</game>
 
-	<game name="Retail/Sims 2, The/Sims 2, The (USA, Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/The Sims 2/Sims 2, The (USA, Europe) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Sims 2, The (USA, Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -9041,7 +9066,7 @@
 		<ra_hash>51455002b0daa27de8eaa5d9ad1afd6f</ra_hash>
 		<url>https://retroachievements.org/game/5854/hashes</url>
 	</game>
-	<game name="Retail/Sims 2, The/Sims 2, The (USA, Europe) (Ru) (MagicGame)">
+	<game name="Retail/The Sims 2/Sims 2, The (USA, Europe) (Ru) (MagicGame)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sims 2, The (USA, Europe) (Ru) (MagicGame)</description>
@@ -9050,7 +9075,7 @@
 		<url>https://retroachievements.org/game/5854/hashes</url>
 	</game>
 
-	<game name="Retail/Sims 2, The - Pets/Sims 2, The - Pets (Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/The Sims 2 - Pets/Sims 2, The - Pets (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Sims 2, The - Pets (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -9058,7 +9083,7 @@
 		<ra_hash>58180e01eae5278b9a8dc355d80d21cd</ra_hash>
 		<url>https://retroachievements.org/game/7492/hashes</url>
 	</game>
-	<game name="Retail/Sims 2, The - Pets/Sims 2, The - Pets (USA, Europe)">
+	<game name="Retail/The Sims 2 - Pets/Sims 2, The - Pets (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Sims 2, The - Pets (USA, Europe)</description>
@@ -9334,7 +9359,7 @@
 		<url>https://retroachievements.org/game/16286/hashes</url>
 	</game>
 
-	<game name="Retail/Sound of Thunder, A/Sound of Thunder, A (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/A Sound of Thunder/Sound of Thunder, A (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Sound of Thunder, A (Europe) (En,Fr,De,Es,It)</description>
@@ -9342,7 +9367,7 @@
 		<ra_hash>4a0e450c74e3e07f261a9a8f5624b788</ra_hash>
 		<url>https://retroachievements.org/game/9135/hashes</url>
 	</game>
-	<game name="Retail/Sound of Thunder, A/Sound of Thunder, A (USA) (En,Fr,De,Es,It)">
+	<game name="Retail/A Sound of Thunder/Sound of Thunder, A (USA) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Sound of Thunder, A (USA) (En,Fr,De,Es,It)</description>
@@ -9484,7 +9509,7 @@
 		<url>https://retroachievements.org/game/6609/hashes</url>
 	</game>
 
-	<game name="Retail/SpongeBob SquarePants Movie, The/SpongeBob SquarePants Movie, The (USA)">
+	<game name="Retail/The SpongeBob SquarePants Movie/SpongeBob SquarePants Movie, The (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>SpongeBob SquarePants Movie, The (USA)</description>
@@ -9492,7 +9517,7 @@
 		<ra_hash>8d76ff1a5411fbd8ba0010dbcd0e5aa2</ra_hash>
 		<url>https://retroachievements.org/game/4073/hashes</url>
 	</game>
-	<game name="Retail/SpongeBob SquarePants Movie, The/SpongeBob SquarePants Movie, The (USA) (Beta 2)">
+	<game name="Retail/The SpongeBob SquarePants Movie/SpongeBob SquarePants Movie, The (USA) (Beta 2)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>SpongeBob SquarePants Movie, The (USA) (Beta 2)</description>
@@ -9586,7 +9611,7 @@
 		<ra_hash>44faf5ba9c3025ad59f53e82c8243631</ra_hash>
 		<url>https://retroachievements.org/game/4205/hashes</url>
 	</game>
-	<game name="Retail/Spyro Fusion/Spyro Orange - The Cortex Conspiracy (USA)">
+	<game name="Retail/Spyro Orange - The Cortex Conspiracy/Spyro Orange - The Cortex Conspiracy (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Spyro Orange - The Cortex Conspiracy (USA)</description>
@@ -9594,7 +9619,7 @@
 		<ra_hash>6a496546576101291a97a93846f0d9dd</ra_hash>
 		<url>https://retroachievements.org/game/4205/hashes</url>
 	</game>
-	<game name="Retail/Spyro Fusion/Spyro Orange - The Cortex Conspiracy (USA) (Rev 1)">
+	<game name="Retail/Spyro Orange - The Cortex Conspiracy/Spyro Orange - The Cortex Conspiracy (USA) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Spyro Orange - The Cortex Conspiracy (USA) (Rev 1)</description>
@@ -9801,7 +9826,7 @@
 		<url>https://retroachievements.org/game/505/hashes</url>
 	</game>
 
-	<game name="Retail/Super Mario Advance 2 - Super Mario World/Super Mario Advance 2 - Super Mario World (Europe) (Color Restoration) (v0.91) (Asaki)">
+	<game name="Retail/Super Mario World - Super Mario Advance 2/Super Mario Advance 2 - Super Mario World (Europe) (Color Restoration) (v0.91) (Asaki)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Mario Advance 2 - Super Mario World (Europe) (Color Restoration) (v0.91) (Asaki)</description>
@@ -9809,7 +9834,7 @@
 		<ra_hash>db39788465999f269354d0b605f511be</ra_hash>
 		<url>https://retroachievements.org/game/4969/hashes</url>
 	</game>
-	<game name="Retail/Super Mario Advance 2 - Super Mario World/Super Mario Advance 2 - Super Mario World (Europe) (En,Fr,De,Es)">
+	<game name="Retail/Super Mario World - Super Mario Advance 2/Super Mario Advance 2 - Super Mario World (Europe) (En,Fr,De,Es)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Super Mario Advance 2 - Super Mario World (Europe) (En,Fr,De,Es)</description>
@@ -9921,7 +9946,7 @@
 		<url>https://retroachievements.org/game/9383/hashes</url>
 	</game>
 
-	<game name="Retail/Super Robot Taisen J/Super Robot Taisen J (Japan)">
+	<game name="Retail/Super Robot Wars J/Super Robot Taisen J (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Super Robot Taisen J (Japan)</description>
@@ -9929,7 +9954,7 @@
 		<ra_hash>ef32f93816b6dbcf788f08faf1e71450</ra_hash>
 		<url>https://retroachievements.org/game/6236/hashes</url>
 	</game>
-	<game name="Retail/Super Robot Taisen J/Super Robot Taisen J (Japan) (En) (Aerie)">
+	<game name="Retail/Super Robot Wars J/Super Robot Taisen J (Japan) (En) (Aerie)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Robot Taisen J (Japan) (En) (Aerie)</description>
@@ -9937,7 +9962,7 @@
 		<ra_hash>6caff32286c768d3bf9f7986d535ef7b</ra_hash>
 		<url>https://retroachievements.org/game/6236/hashes</url>
 	</game>
-	<game name="Retail/Super Robot Taisen J/Super Robot Taisen J (Japan) (Zh) (v1.0) (starteams)">
+	<game name="Retail/Super Robot Wars J/Super Robot Taisen J (Japan) (Zh) (v1.0) (starteams)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Robot Taisen J (Japan) (Zh) (v1.0) (starteams)</description>
@@ -9946,7 +9971,7 @@
 		<url>https://retroachievements.org/game/6236/hashes</url>
 	</game>
 
-	<game name="Retail/Super Street Fighter II Turbo - Revival/Super Street Fighter II Turbo - Revival (Europe)">
+	<game name="Retail/Super Street Fighter II Turbo Revival/Super Street Fighter II Turbo - Revival (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Super Street Fighter II Turbo - Revival (Europe)</description>
@@ -9954,7 +9979,7 @@
 		<ra_hash>b9e0b9a3d0b7afbde1aaf9a26a827723</ra_hash>
 		<url>https://retroachievements.org/game/2585/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II Turbo - Revival/Super Street Fighter II Turbo - Revival (USA)">
+	<game name="Retail/Super Street Fighter II Turbo Revival/Super Street Fighter II Turbo - Revival (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Super Street Fighter II Turbo - Revival (USA)</description>
@@ -9962,7 +9987,7 @@
 		<ra_hash>7a36a7486ef2c534111ee417b8acf9b7</ra_hash>
 		<url>https://retroachievements.org/game/2585/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II Turbo - Revival/Super Street Fighter II Turbo - Revival (USA) (Akuma Glitch) (v1.0) (Exeguy11)">
+	<game name="Retail/Super Street Fighter II Turbo Revival/Super Street Fighter II Turbo - Revival (USA) (Akuma Glitch) (v1.0) (Exeguy11)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Street Fighter II Turbo - Revival (USA) (Akuma Glitch) (v1.0) (Exeguy11)</description>
@@ -9970,7 +9995,7 @@
 		<ra_hash>dbfc3a4a54d6d41a60efac39639e311e</ra_hash>
 		<url>https://retroachievements.org/game/2585/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II Turbo - Revival/Super Street Fighter II X - Revival (Japan)">
+	<game name="Retail/Super Street Fighter II Turbo Revival/Super Street Fighter II X - Revival (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Super Street Fighter II X - Revival (Japan)</description>
@@ -10302,7 +10327,7 @@
 		<url>https://retroachievements.org/game/8587/hashes</url>
 	</game>
 
-	<game name="Retail/Tweety and the Magic Gems/Tweety and the Magic Gems (Europe)">
+	<game name="Retail/Tweety &amp; the Magic Gems/Tweety and the Magic Gems (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Tweety and the Magic Gems (Europe)</description>
@@ -10310,7 +10335,7 @@
 		<ra_hash>8e4687980914d70581c376f084ed8e06</ra_hash>
 		<url>https://retroachievements.org/game/9051/hashes</url>
 	</game>
-	<game name="Retail/Tweety and the Magic Gems/Tweety no Hearty Party (Japan)">
+	<game name="Retail/Tweety &amp; the Magic Gems/Tweety no Hearty Party (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Tweety no Hearty Party (Japan)</description>
@@ -10364,7 +10389,7 @@
 		<url>https://retroachievements.org/game/17701/hashes</url>
 	</game>
 
-	<game name="Retail/Urbz, The - Sims in the City/Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl)">
+	<game name="Retail/The Urbz - Sims in the City/Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -10372,7 +10397,7 @@
 		<ra_hash>0821eea9bf87804ec1d700ec458a04e5</ra_hash>
 		<url>https://retroachievements.org/game/5057/hashes</url>
 	</game>
-	<game name="Retail/Urbz, The - Sims in the City/Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl) (Trash Fix + LGBT) (v1.01) (Souzooka)">
+	<game name="Retail/The Urbz - Sims in the City/Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl) (Trash Fix + LGBT) (v1.01) (Souzooka)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl) (Trash Fix + LGBT) (v1.01) (Souzooka)</description>
@@ -10502,7 +10527,7 @@
 		<url>https://retroachievements.org/game/17910/hashes</url>
 	</game>
 
-	<game name="Retail/WarioWare, Inc. - Mega Microgame_!/WarioWare, Inc. - Mega Microgame_! (USA)">
+	<game name="Retail/WarioWare, Inc. - Mega Microgame$!/WarioWare, Inc. - Mega Microgame_! (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>WarioWare, Inc. - Mega Microgame_! (USA)</description>
@@ -10510,7 +10535,7 @@
 		<ra_hash>a2d26dc774cec9a0b47388a5dd727b03</ra_hash>
 		<url>https://retroachievements.org/game/802/hashes</url>
 	</game>
-	<game name="Retail/WarioWare, Inc. - Mega Microgame_!/WarioWare, Inc. - Minigame Mania (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/WarioWare, Inc. - Mega Microgame$!/WarioWare, Inc. - Minigame Mania (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>WarioWare, Inc. - Minigame Mania (Europe) (En,Fr,De,Es,It)</description>
@@ -10582,7 +10607,7 @@
 		<url>https://retroachievements.org/game/9552/hashes</url>
 	</game>
 
-	<game name="Retail/Worms - World Party/Worms - World Party (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Worms World Party/Worms - World Party (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Worms - World Party (Europe) (En,Fr,De,Es,It)</description>
@@ -10590,7 +10615,7 @@
 		<ra_hash>78724b3f7e5de9f1c931d5b196e7f19b</ra_hash>
 		<url>https://retroachievements.org/game/651/hashes</url>
 	</game>
-	<game name="Retail/Worms - World Party/Worms - World Party (USA) (En,Fr,De,Es,It)">
+	<game name="Retail/Worms World Party/Worms - World Party (USA) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Worms - World Party (USA) (En,Fr,De,Es,It)</description>
@@ -10661,7 +10686,7 @@
 		<url>https://retroachievements.org/game/5089/hashes</url>
 	</game>
 
-	<game name="Retail/Yu Yu Hakusho - Ghostfiles - Tournament Tactics/Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe)">
+	<game name="Retail/Yu Yu Hakusho - Ghost Files - Tournament Tactics/Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe)</description>
@@ -10669,7 +10694,7 @@
 		<ra_hash>acefebbe5fdf25ae83a386a6d1c09bca</ra_hash>
 		<url>https://retroachievements.org/game/5564/hashes</url>
 	</game>
-	<game name="Retail/Yu Yu Hakusho - Ghostfiles - Tournament Tactics/Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe) (Pt) (v1.0b) (Wolfwood)">
+	<game name="Retail/Yu Yu Hakusho - Ghost Files - Tournament Tactics/Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe) (Pt) (v1.0b) (Wolfwood)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe) (Pt) (v1.0b) (Wolfwood)</description>
@@ -10705,7 +10730,7 @@
 		<url>https://retroachievements.org/game/5537/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! - Reshef of Destruction/Yu-Gi-Oh! - Reshef of Destruction (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! Reshef of Destruction/Yu-Gi-Oh! - Reshef of Destruction (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Reshef of Destruction (Europe) (En,Fr,De,Es,It)</description>
@@ -10713,7 +10738,7 @@
 		<ra_hash>4f71a4e021f4b9319c9d4443dd710666</ra_hash>
 		<url>https://retroachievements.org/game/4710/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Reshef of Destruction/Yu-Gi-Oh! - Reshef of Destruction (USA)">
+	<game name="Retail/Yu-Gi-Oh! Reshef of Destruction/Yu-Gi-Oh! - Reshef of Destruction (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Reshef of Destruction (USA)</description>
@@ -10731,7 +10756,7 @@
 		<url>https://retroachievements.org/game/5004/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! - The Sacred Cards/Yu-Gi-Oh! - The Sacred Cards (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! The Sacred Cards/Yu-Gi-Oh! - The Sacred Cards (Europe) (En,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - The Sacred Cards (Europe) (En,Fr,De,Es,It)</description>
@@ -10739,7 +10764,7 @@
 		<ra_hash>c43587fca1f7e02f611baab02d26716d</ra_hash>
 		<url>https://retroachievements.org/game/5117/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - The Sacred Cards/Yu-Gi-Oh! - The Sacred Cards (USA)">
+	<game name="Retail/Yu-Gi-Oh! The Sacred Cards/Yu-Gi-Oh! - The Sacred Cards (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - The Sacred Cards (USA)</description>
@@ -10748,7 +10773,7 @@
 		<url>https://retroachievements.org/game/5117/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! - Ultimate Masters - World Championship Tournament 2006/Yu-Gi-Oh! - Ultimate Masters - World Championship Tournament 2006 (USA) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! Ultimate Masters - World Championship Tournament 2006/Yu-Gi-Oh! - Ultimate Masters - World Championship Tournament 2006 (USA) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Ultimate Masters - World Championship Tournament 2006 (USA) (En,Ja,Fr,De,Es,It)</description>
@@ -10756,7 +10781,7 @@
 		<ra_hash>b8a7c976b28172995fe9e465d654297a</ra_hash>
 		<url>https://retroachievements.org/game/5131/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Ultimate Masters - World Championship Tournament 2006/Yu-Gi-Oh! - Ultimate Masters Edition - World Championship Tournament 2006 (Europe) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! Ultimate Masters - World Championship Tournament 2006/Yu-Gi-Oh! - Ultimate Masters Edition - World Championship Tournament 2006 (Europe) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Ultimate Masters Edition - World Championship Tournament 2006 (Europe) (En,Ja,Fr,De,Es,It)</description>
@@ -10765,7 +10790,7 @@
 		<url>https://retroachievements.org/game/5131/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! - World Championship Tournament 2004/Yu-Gi-Oh! - World Championship Tournament 2004 (Europe) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! World Championship Tournament 2004/Yu-Gi-Oh! - World Championship Tournament 2004 (Europe) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - World Championship Tournament 2004 (Europe) (En,Ja,Fr,De,Es,It)</description>
@@ -10773,7 +10798,7 @@
 		<ra_hash>6f0f891c1d8e8dcda39eea116f2bd957</ra_hash>
 		<url>https://retroachievements.org/game/5114/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - World Championship Tournament 2004/Yu-Gi-Oh! - World Championship Tournament 2004 (USA) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! World Championship Tournament 2004/Yu-Gi-Oh! - World Championship Tournament 2004 (USA) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - World Championship Tournament 2004 (USA) (En,Ja,Fr,De,Es,It)</description>
@@ -10782,7 +10807,7 @@
 		<url>https://retroachievements.org/game/5114/hashes</url>
 	</game>
 
-	<game name="Retail/Yu-Gi-Oh! Duel Monsters International - Worldwide Edition/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (Europe) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (Europe) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (Europe) (En,Ja,Fr,De,Es,It)</description>
@@ -10790,7 +10815,7 @@
 		<ra_hash>15dbde22ef467c503e09f75b233da539</ra_hash>
 		<url>https://retroachievements.org/game/2412/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (USA) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (USA) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (USA) (En,Ja,Fr,De,Es,It)</description>
@@ -10798,7 +10823,7 @@
 		<ra_hash>1e52d66f5f8a7c4f207d80ba4fccf55e</ra_hash>
 		<url>https://retroachievements.org/game/2412/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It)">
+	<game name="Retail/Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It)</description>
@@ -10806,7 +10831,7 @@
 		<ra_hash>9a8abbb9e95ad1ead235e3ade9b7b429</ra_hash>
 		<url>https://retroachievements.org/game/2412/hashes</url>
 	</game>
-	<game name="Retail/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It) (Rev 1)">
+	<game name="Retail/Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It) (Rev 1)</description>

@@ -5,8 +5,8 @@
 		<name>RA - Atari 2600</name>
 		<description>Atari 2600</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/25-atari-2600/games</url>
 		<titlecount>212</titlecount>
@@ -39,7 +39,7 @@
 		<url>https://retroachievements.org/game/12902/hashes</url>
 	</game>
 
-	<game name="Retail/Activision Decathlon, The/Activision Decathlon, The (Europe)">
+	<game name="Retail/The Activision Decathlon/Activision Decathlon, The (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Activision Decathlon, The (Europe)</description>
@@ -47,7 +47,7 @@
 		<ra_hash>883258dcd68cefc6cd4d40b1185116dc</ra_hash>
 		<url>https://retroachievements.org/game/13208/hashes</url>
 	</game>
-	<game name="Retail/Activision Decathlon, The/Activision Decathlon, The (France)">
+	<game name="Retail/The Activision Decathlon/Activision Decathlon, The (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Activision Decathlon, The (France)</description>
@@ -55,7 +55,7 @@
 		<ra_hash>ede4ab11ca346bd023b2c21d941e0c50</ra_hash>
 		<url>https://retroachievements.org/game/13208/hashes</url>
 	</game>
-	<game name="Retail/Activision Decathlon, The/Activision Decathlon, The (USA)">
+	<game name="Retail/The Activision Decathlon/Activision Decathlon, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Activision Decathlon, The (USA)</description>
@@ -1462,7 +1462,7 @@
 		<url>https://retroachievements.org/game/11439/hashes</url>
 	</game>
 
-	<game name="Homebrew/Sheep It Up! - NTSC/Sheep It Up! - NTSC (World) (Aftermarket) (Unl)">
+	<game name="Homebrew/Sheep It Up!/Sheep It Up! - NTSC (World) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sheep It Up! - NTSC (World) (Aftermarket) (Unl)</description>
@@ -1470,7 +1470,7 @@
 		<ra_hash>8debebc61916692e2d66f2edf4bed29c</ra_hash>
 		<url>https://retroachievements.org/game/13456/hashes</url>
 	</game>
-	<game name="Homebrew/Sheep It Up! - NTSC/Sheep It Up! - PAL (World) (Aftermarket) (Unl)">
+	<game name="Homebrew/Sheep It Up!/Sheep It Up! - PAL (World) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sheep It Up! - PAL (World) (Aftermarket) (Unl)</description>
@@ -1478,7 +1478,7 @@
 		<ra_hash>1f6267db16ffeb90ba48890d5f84ac9e</ra_hash>
 		<url>https://retroachievements.org/game/13456/hashes</url>
 	</game>
-	<game name="Homebrew/Sheep It Up! - NTSC/Sheep It Up! - SECAM (World) (Aftermarket) (Unl)">
+	<game name="Homebrew/Sheep It Up!/Sheep It Up! - SECAM (World) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sheep It Up! - SECAM (World) (Aftermarket) (Unl)</description>

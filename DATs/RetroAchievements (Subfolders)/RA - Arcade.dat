@@ -5,15 +5,15 @@
 		<name>RA - Arcade</name>
 		<description>Arcade</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/27-arcade/games</url>
 		<titlecount>547</titlecount>
 		<hashcount>795</hashcount>
 	</header>
 
-	<game name="Retail/captcomm/captcomm">
+	<game name="Retail/Captain Commando/captcomm">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain Commando (World 911202)</description>
@@ -49,7 +49,7 @@
 		<ra_hash>f6267c0019e7006bab5875b27be32478</ra_hash>
 		<url>https://retroachievements.org/game/11726/hashes</url>
 	</game>
-	<game name="Retail/captcomm/captcommb">
+	<game name="Retail/Captain Commando/captcommb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -71,7 +71,7 @@
 		<ra_hash>33d1f8bc44a414a1f2f76cfe4c197c66</ra_hash>
 		<url>https://retroachievements.org/game/11726/hashes</url>
 	</game>
-	<game name="Retail/captcomm/captcommj">
+	<game name="Retail/Captain Commando/captcommj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain Commando (Japan 911202)</description>
@@ -107,7 +107,7 @@
 		<ra_hash>af13b049084ba6917ade6d6f01cd33dd</ra_hash>
 		<url>https://retroachievements.org/game/11726/hashes</url>
 	</game>
-	<game name="Retail/captcomm/captcommjr1">
+	<game name="Retail/Captain Commando/captcommjr1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain Commando (Japan 910928)</description>
@@ -143,7 +143,7 @@
 		<ra_hash>f9505345203b7c29fcf0c227a198dfc2</ra_hash>
 		<url>https://retroachievements.org/game/11726/hashes</url>
 	</game>
-	<game name="Retail/captcomm/captcommr1">
+	<game name="Retail/Captain Commando/captcommr1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain Commando (World 911014)</description>
@@ -179,7 +179,7 @@
 		<ra_hash>b7cf5aa4176917b597eac76d364e449c</ra_hash>
 		<url>https://retroachievements.org/game/11726/hashes</url>
 	</game>
-	<game name="Retail/captcomm/captcommu">
+	<game name="Retail/Captain Commando/captcommu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain Commando (USA 910928)</description>
@@ -502,7 +502,7 @@
 		<url>https://retroachievements.org/game/11753/hashes</url>
 	</game>
 
-	<game name="Retail/kof2003/kof2003">
+	<game name="Retail/The King of Fighters 2003/kof2003">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters 2003 (NGM-2710, Export)</description>
@@ -565,7 +565,7 @@
 		<ra_hash>904f07b8b684e7914977b4f127b84f53</ra_hash>
 		<url>https://retroachievements.org/game/11754/hashes</url>
 	</game>
-	<game name="Retail/kof2003/kf2k3pl">
+	<game name="Retail/The King of Fighters 2003/kf2k3pl">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -630,7 +630,7 @@
 		<ra_hash>8ef8c30ea57b67e045d3ebf36e3cd380</ra_hash>
 		<url>https://retroachievements.org/game/11754/hashes</url>
 	</game>
-	<game name="Retail/kof2003/kof2003h">
+	<game name="Retail/The King of Fighters 2003/kof2003h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters 2003 (NGH-2710)</description>
@@ -1229,7 +1229,7 @@
 		<url>https://retroachievements.org/game/11768/hashes</url>
 	</game>
 
-	<game name="Retail/svc/svc">
+	<game name="Retail/SNK vs. Capcom - SVC Chaos/svc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>SNK vs. Capcom - SVC Chaos (NGM-2690 ~ NGH-2690)</description>
@@ -1291,7 +1291,7 @@
 		<ra_hash>961e38b5146c0b07d078f53dec9b699a</ra_hash>
 		<url>https://retroachievements.org/game/11769/hashes</url>
 	</game>
-	<game name="Retail/svc/svcpcb">
+	<game name="Retail/SNK vs. Capcom - SVC Chaos/svcpcb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>SNK vs. Capcom - SVC Chaos (JAMMA PCB, NEO-MVH MVO PCB)</description>
@@ -1311,7 +1311,7 @@
 		<ra_hash>4095f20aad3a6f24baa34e5a443d71d5</ra_hash>
 		<url>https://retroachievements.org/game/11769/hashes</url>
 	</game>
-	<game name="Retail/svc/svcpcba">
+	<game name="Retail/SNK vs. Capcom - SVC Chaos/svcpcba">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>SNK vs. Capcom - SVC Chaos (JAMMA PCB, NEO-MVH MVOB PCB)</description>
@@ -1333,7 +1333,7 @@
 		<ra_hash>3aec393b257a3e4d30dbc0d5c22fb2cf</ra_hash>
 		<url>https://retroachievements.org/game/11769/hashes</url>
 	</game>
-	<game name="Retail/svc/svcsplus">
+	<game name="Retail/SNK vs. Capcom - SVC Chaos/svcsplus">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -1767,7 +1767,7 @@
 		<url>https://retroachievements.org/game/11787/hashes</url>
 	</game>
 
-	<game name="Retail/megaman/megaman">
+	<game name="Retail/Mega Man - The Power Battle/megaman">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mega Man - The Power Battle (CPS1, USA 951006)</description>
@@ -1810,7 +1810,7 @@
 		<ra_hash>209b01d5d9b045d8cbcc9311e661e94d</ra_hash>
 		<url>https://retroachievements.org/game/11794/hashes</url>
 	</game>
-	<game name="Retail/megaman/rockmanj">
+	<game name="Retail/Mega Man - The Power Battle/rockmanj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Rockman - The Power Battle (CPS1, Japan 950922)</description>
@@ -1854,7 +1854,7 @@
 		<url>https://retroachievements.org/game/11794/hashes</url>
 	</game>
 
-	<game name="Retail/sfiii3/sfiii3">
+	<game name="Retail/Street Fighter III - 3rd Strike - Fight for the Future/sfiii3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter III 3rd Strike - Fight for the Future (Europe 990608)</description>
@@ -1906,7 +1906,7 @@
 		<ra_hash>bf02f7b4e9c7b535d368e878566c14a0</ra_hash>
 		<url>https://retroachievements.org/game/11795/hashes</url>
 	</game>
-	<game name="Retail/sfiii3/sfiii3n">
+	<game name="Retail/Street Fighter III - 3rd Strike - Fight for the Future/sfiii3n">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter III 3rd Strike - Fight for the Future (Japan 990608, NO CD)</description>
@@ -1958,7 +1958,7 @@
 		<ra_hash>002180613c2131abce28ae5bd4a8a2fb</ra_hash>
 		<url>https://retroachievements.org/game/11795/hashes</url>
 	</game>
-	<game name="Retail/sfiii3/sfiii3nr1">
+	<game name="Retail/Street Fighter III - 3rd Strike - Fight for the Future/sfiii3nr1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter III 3rd Strike - Fight for the Future (Japan 990512, NO CD)</description>
@@ -2010,7 +2010,7 @@
 		<ra_hash>e8f7bc4c1fbc62db919f2a59e7953c5f</ra_hash>
 		<url>https://retroachievements.org/game/11795/hashes</url>
 	</game>
-	<game name="Retail/sfiii3/sfiii3u">
+	<game name="Retail/Street Fighter III - 3rd Strike - Fight for the Future/sfiii3u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter III 3rd Strike - Fight for the Future (USA 990608)</description>
@@ -2062,7 +2062,7 @@
 		<ra_hash>d38692661c72f0381e82e325c0e55f87</ra_hash>
 		<url>https://retroachievements.org/game/11795/hashes</url>
 	</game>
-	<game name="Retail/sfiii3/sfiii3ur1">
+	<game name="Retail/Street Fighter III - 3rd Strike - Fight for the Future/sfiii3ur1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter III 3rd Strike - Fight for the Future (USA 990512)</description>
@@ -2114,7 +2114,7 @@
 		<ra_hash>7f6640b9ee259b3277c4e7e8733f0245</ra_hash>
 		<url>https://retroachievements.org/game/11795/hashes</url>
 	</game>
-	<game name="Retail/sfiii3/sfiii3ws">
+	<game name="Retail/Street Fighter III - 3rd Strike - Fight for the Future/sfiii3ws">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -2350,7 +2350,7 @@
 		<url>https://retroachievements.org/game/11800/hashes</url>
 	</game>
 
-	<game name="Retail/bjourney/bjourney">
+	<game name="Retail/Blue's Journey/bjourney">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Blue's Journey / Raguy (ALM-001 ~ ALH-001)</description>
@@ -2408,7 +2408,7 @@
 		<ra_hash>98a59e2482e9e4779ed2e2f36c37e462</ra_hash>
 		<url>https://retroachievements.org/game/11801/hashes</url>
 	</game>
-	<game name="Retail/bjourney/bjourneyh">
+	<game name="Retail/Blue's Journey/bjourneyh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Blue's Journey / Raguy (ALH-001)</description>
@@ -2467,7 +2467,7 @@
 		<url>https://retroachievements.org/game/11801/hashes</url>
 	</game>
 
-	<game name="Retail/vendetta2pu/vendetta2pu">
+	<game name="Retail/Vendetta/vendetta2pu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vendetta (Asia, 2 Players, ver. U)</description>
@@ -2490,7 +2490,7 @@
 		<ra_hash>0f21fbc2b96826d67ae314d46ea4fc6d</ra_hash>
 		<url>https://retroachievements.org/game/11804/hashes</url>
 	</game>
-	<game name="Retail/vendetta2pu/vendettaz">
+	<game name="Retail/Vendetta/vendettaz">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vendetta (Asia, 4 Players, ver. Z)</description>
@@ -2514,7 +2514,7 @@
 		<url>https://retroachievements.org/game/11804/hashes</url>
 	</game>
 
-	<game name="Retail/sfa/sfa">
+	<game name="Retail/Street Fighter Alpha - Warriors' Dreams/sfa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Alpha - Warriors' Dreams (Europe 950727)</description>
@@ -2538,7 +2538,7 @@
 		<ra_hash>dea3cdbe10c327ec87c6058f8b48cc7b</ra_hash>
 		<url>https://retroachievements.org/game/11805/hashes</url>
 	</game>
-	<game name="Retail/sfa/sfzj">
+	<game name="Retail/Street Fighter Alpha - Warriors' Dreams/sfzj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Zero (Japan 950727)</description>
@@ -2563,7 +2563,7 @@
 		<url>https://retroachievements.org/game/11805/hashes</url>
 	</game>
 
-	<game name="Retail/mvsc/mvsc">
+	<game name="Retail/Marvel vs. Capcom - Clash of Super Heroes/mvsc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Vs. Capcom - Clash of Super Heroes (Europe 980123)</description>
@@ -2595,7 +2595,7 @@
 		<ra_hash>7280b613c4597b4a4bbbae6f634bb886</ra_hash>
 		<url>https://retroachievements.org/game/11806/hashes</url>
 	</game>
-	<game name="Retail/mvsc/mvsca">
+	<game name="Retail/Marvel vs. Capcom - Clash of Super Heroes/mvsca">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Vs. Capcom - Clash of Super Heroes (Asia 980123)</description>
@@ -2627,7 +2627,7 @@
 		<ra_hash>b81c3fcde2756cee6d7c0463c6c9ab8c</ra_hash>
 		<url>https://retroachievements.org/game/11806/hashes</url>
 	</game>
-	<game name="Retail/mvsc/mvscj">
+	<game name="Retail/Marvel vs. Capcom - Clash of Super Heroes/mvscj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Vs. Capcom - Clash of Super Heroes (Japan 980123)</description>
@@ -2659,7 +2659,7 @@
 		<ra_hash>fb8d9c9f10142fb2a89c607ec8ebcd21</ra_hash>
 		<url>https://retroachievements.org/game/11806/hashes</url>
 	</game>
-	<game name="Retail/mvsc/mvscu">
+	<game name="Retail/Marvel vs. Capcom - Clash of Super Heroes/mvscu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Vs. Capcom - Clash of Super Heroes (USA 980123)</description>
@@ -2735,7 +2735,7 @@
 		<url>https://retroachievements.org/game/11808/hashes</url>
 	</game>
 
-	<game name="Retail/sfa3/sfa3">
+	<game name="Retail/Street Fighter Alpha 3/sfa3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Alpha 3 (Europe 980904)</description>
@@ -2767,7 +2767,7 @@
 		<ra_hash>9d34a5ddda57b3fb20d85cbe9d708919</ra_hash>
 		<url>https://retroachievements.org/game/11812/hashes</url>
 	</game>
-	<game name="Retail/sfa3/sfa3u">
+	<game name="Retail/Street Fighter Alpha 3/sfa3u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Alpha 3 (USA 980904)</description>
@@ -2799,7 +2799,7 @@
 		<ra_hash>477d8b325a16a852a9550129787af665</ra_hash>
 		<url>https://retroachievements.org/game/11812/hashes</url>
 	</game>
-	<game name="Retail/sfa3/sfz3j">
+	<game name="Retail/Street Fighter Alpha 3/sfz3j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Zero 3 (Japan 980904)</description>
@@ -2831,7 +2831,7 @@
 		<ra_hash>40073b2681a50f17ae0b325503a0365c</ra_hash>
 		<url>https://retroachievements.org/game/11812/hashes</url>
 	</game>
-	<game name="Retail/sfa3/sfz3jr2d">
+	<game name="Retail/Street Fighter Alpha 3/sfz3jr2d">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -2865,7 +2865,7 @@
 		<url>https://retroachievements.org/game/11812/hashes</url>
 	</game>
 
-	<game name="Retail/3wonders/3wonders">
+	<game name="Retail/Three Wonders/3wonders">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Three Wonders (World 910520)</description>
@@ -2903,7 +2903,7 @@
 		<ra_hash>7ee7cde16a82fe5e8615f01d75c0b642</ra_hash>
 		<url>https://retroachievements.org/game/11813/hashes</url>
 	</game>
-	<game name="Retail/3wonders/wonder3">
+	<game name="Retail/Three Wonders/wonder3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Wonder 3 (Japan 910520)</description>
@@ -3078,7 +3078,7 @@
 		<url>https://retroachievements.org/game/11821/hashes</url>
 	</game>
 
-	<game name="Retail/msh/msh">
+	<game name="Retail/Marvel Super Heroes/msh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Super Heroes (Europe 951024)</description>
@@ -3110,7 +3110,7 @@
 		<ra_hash>86a7de326868fc46d5bb46f724a17792</ra_hash>
 		<url>https://retroachievements.org/game/11822/hashes</url>
 	</game>
-	<game name="Retail/msh/msha">
+	<game name="Retail/Marvel Super Heroes/msha">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Super Heroes (Asia 951024)</description>
@@ -3142,7 +3142,7 @@
 		<ra_hash>b5e869fdadfee117203293faa33eab00</ra_hash>
 		<url>https://retroachievements.org/game/11822/hashes</url>
 	</game>
-	<game name="Retail/msh/mshb">
+	<game name="Retail/Marvel Super Heroes/mshb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Super Heroes (Brazil 951117)</description>
@@ -3174,7 +3174,7 @@
 		<ra_hash>ed65c4fe38d520f0033858a2847a6060</ra_hash>
 		<url>https://retroachievements.org/game/11822/hashes</url>
 	</game>
-	<game name="Retail/msh/mshh">
+	<game name="Retail/Marvel Super Heroes/mshh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Super Heroes (Hispanic 951117)</description>
@@ -3206,7 +3206,7 @@
 		<ra_hash>1c90c082845e4b6a52ef8b5f2a0050a0</ra_hash>
 		<url>https://retroachievements.org/game/11822/hashes</url>
 	</game>
-	<game name="Retail/msh/mshj">
+	<game name="Retail/Marvel Super Heroes/mshj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Super Heroes (Japan 951117)</description>
@@ -3238,7 +3238,7 @@
 		<ra_hash>d674fa80556700a504bf94674a8461b6</ra_hash>
 		<url>https://retroachievements.org/game/11822/hashes</url>
 	</game>
-	<game name="Retail/msh/mshu">
+	<game name="Retail/Marvel Super Heroes/mshu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Marvel Super Heroes (USA 951024)</description>
@@ -3271,7 +3271,7 @@
 		<url>https://retroachievements.org/game/11822/hashes</url>
 	</game>
 
-	<game name="Retail/mslug2/mslug2">
+	<game name="Retail/Metal Slug 2 - Super Vehicle-001 - II/mslug2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Metal Slug 2 - Super Vehicle-001/II (NGM-2410 ~ NGH-2410)</description>
@@ -3330,7 +3330,7 @@
 		<ra_hash>b1475b391ad385c16feae3a2bfbfc2a0</ra_hash>
 		<url>https://retroachievements.org/game/11825/hashes</url>
 	</game>
-	<game name="Retail/mslug2/mslug2t">
+	<game name="Retail/Metal Slug 2 - Super Vehicle-001 - II/mslug2t">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -3418,7 +3418,7 @@
 		<url>https://retroachievements.org/game/11829/hashes</url>
 	</game>
 
-	<game name="Retail/progear/progear">
+	<game name="Retail/Progear/progear">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Progear (Europe 010117)</description>
@@ -3445,7 +3445,7 @@
 		<ra_hash>69f495b39a48003d5e4d359aac9f7669</ra_hash>
 		<url>https://retroachievements.org/game/11830/hashes</url>
 	</game>
-	<game name="Retail/progear/progearj">
+	<game name="Retail/Progear/progearj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Progear no Arashi (Japan 010117)</description>
@@ -3473,7 +3473,7 @@
 		<url>https://retroachievements.org/game/11830/hashes</url>
 	</game>
 
-	<game name="Retail/sfz2al/sfz2al">
+	<game name="Retail/Street Fighter Zero 2 Alpha/sfz2al">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Zero 2 Alpha (Asia 960826)</description>
@@ -3503,7 +3503,7 @@
 		<ra_hash>509cf3b79fa57d7a13217f32efbdc0c4</ra_hash>
 		<url>https://retroachievements.org/game/11832/hashes</url>
 	</game>
-	<game name="Retail/sfz2al/sfz2alb">
+	<game name="Retail/Street Fighter Zero 2 Alpha/sfz2alb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Zero 2 Alpha (Brazil 960813)</description>
@@ -3533,7 +3533,7 @@
 		<ra_hash>0ccb683be8343aed11f3464be25fe439</ra_hash>
 		<url>https://retroachievements.org/game/11832/hashes</url>
 	</game>
-	<game name="Retail/sfz2al/sfz2ald">
+	<game name="Retail/Street Fighter Zero 2 Alpha/sfz2ald">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -3564,7 +3564,7 @@
 		<ra_hash>811f4d506a0cfd0c80251f0d16d70277</ra_hash>
 		<url>https://retroachievements.org/game/11832/hashes</url>
 	</game>
-	<game name="Retail/sfz2al/sfz2alh">
+	<game name="Retail/Street Fighter Zero 2 Alpha/sfz2alh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Zero 2 Alpha (Hispanic 960813)</description>
@@ -3594,7 +3594,7 @@
 		<ra_hash>aef606af1bd0be57f61087315c745a2e</ra_hash>
 		<url>https://retroachievements.org/game/11832/hashes</url>
 	</game>
-	<game name="Retail/sfz2al/sfz2alj">
+	<game name="Retail/Street Fighter Zero 2 Alpha/sfz2alj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter Zero 2 Alpha (Japan 960805)</description>
@@ -3670,7 +3670,7 @@
 		<url>https://retroachievements.org/game/11834/hashes</url>
 	</game>
 
-	<game name="Retail/willow/willow">
+	<game name="Retail/Willow/willow">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Willow (World)</description>
@@ -3708,7 +3708,7 @@
 		<ra_hash>592cec0a3fc4d8cf9b6e57a09bff554b</ra_hash>
 		<url>https://retroachievements.org/game/11836/hashes</url>
 	</game>
-	<game name="Retail/willow/willowu">
+	<game name="Retail/Willow/willowu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Willow (USA)</description>
@@ -3810,7 +3810,7 @@
 		<url>https://retroachievements.org/game/11850/hashes</url>
 	</game>
 
-	<game name="Retail/spatter/spatter">
+	<game name="Retail/Spatter/spatter">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Spatter (315-5096)</description>
@@ -3836,7 +3836,7 @@
 		<ra_hash>7763bc4660a7f95c8e6c1e7c6c284e19</ra_hash>
 		<url>https://retroachievements.org/game/11852/hashes</url>
 	</game>
-	<game name="Retail/spatter/ssanchan">
+	<game name="Retail/Spatter/ssanchan">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Sanrin San Chan (Japan, 315-5096)</description>
@@ -4214,7 +4214,7 @@
 		<url>https://retroachievements.org/game/11873/hashes</url>
 	</game>
 
-	<game name="Retail/osman/osman">
+	<game name="Retail/Osman/osman">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Osman (World)</description>
@@ -4234,7 +4234,7 @@
 		<ra_hash>eff99cfe6876008c6a6e080e4a382be1</ra_hash>
 		<url>https://retroachievements.org/game/11875/hashes</url>
 	</game>
-	<game name="Retail/osman/candance">
+	<game name="Retail/Osman/candance">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Cannon Dancer (Japan)</description>
@@ -4255,7 +4255,7 @@
 		<url>https://retroachievements.org/game/11875/hashes</url>
 	</game>
 
-	<game name="Retail/cninja/cninja">
+	<game name="Retail/Caveman Ninja/cninja">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Caveman Ninja (World ver 4)</description>
@@ -4291,7 +4291,7 @@
 		<ra_hash>30e74ce9ab4f90150919617c227c779b</ra_hash>
 		<url>https://retroachievements.org/game/11883/hashes</url>
 	</game>
-	<game name="Retail/cninja/cninjau">
+	<game name="Retail/Caveman Ninja/cninjau">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Caveman Ninja (US ver 4)</description>
@@ -4438,7 +4438,7 @@
 		<url>https://retroachievements.org/game/11896/hashes</url>
 	</game>
 
-	<game name="Retail/ecofghtr/ecofghtr">
+	<game name="Retail/Eco Fighters/ecofghtr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Eco Fighters (World 931203)</description>
@@ -4465,7 +4465,7 @@
 		<ra_hash>26d362b97c82ef1c1aa9e56c6ac0e479</ra_hash>
 		<url>https://retroachievements.org/game/11898/hashes</url>
 	</game>
-	<game name="Retail/ecofghtr/uecology">
+	<game name="Retail/Eco Fighters/uecology">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ultimate Ecology (Japan 931203)</description>
@@ -4493,7 +4493,7 @@
 		<url>https://retroachievements.org/game/11898/hashes</url>
 	</game>
 
-	<game name="Retail/megaman2/megaman2">
+	<game name="Retail/Mega Man 2 - The Power Fighters/megaman2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mega Man 2 - The Power Fighters (USA 960708)</description>
@@ -4516,7 +4516,7 @@
 		<ra_hash>523555ae3bd12f5cc3ec406a4c8da0e9</ra_hash>
 		<url>https://retroachievements.org/game/11900/hashes</url>
 	</game>
-	<game name="Retail/megaman2/megaman2a">
+	<game name="Retail/Mega Man 2 - The Power Fighters/megaman2a">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mega Man 2 - The Power Fighters (Asia 960708)</description>
@@ -4539,7 +4539,7 @@
 		<ra_hash>80a0ae02ca0e9905e9baae671be9eea2</ra_hash>
 		<url>https://retroachievements.org/game/11900/hashes</url>
 	</game>
-	<game name="Retail/megaman2/rockman2j">
+	<game name="Retail/Mega Man 2 - The Power Fighters/rockman2j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Rockman 2 - The Power Fighters (Japan 960708)</description>
@@ -4586,7 +4586,7 @@
 		<url>https://retroachievements.org/game/11902/hashes</url>
 	</game>
 
-	<game name="Retail/ghouls/ghouls">
+	<game name="Retail/Ghouls 'n Ghosts/ghouls">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ghouls'n Ghosts (World)</description>
@@ -4630,7 +4630,7 @@
 		<ra_hash>0d52f5c4bb4701002f55625040435aea</ra_hash>
 		<url>https://retroachievements.org/game/11903/hashes</url>
 	</game>
-	<game name="Retail/ghouls/daimakai">
+	<game name="Retail/Ghouls 'n Ghosts/daimakai">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Daimakaimura (Japan)</description>
@@ -4745,7 +4745,7 @@
 		<url>https://retroachievements.org/game/11905/hashes</url>
 	</game>
 
-	<game name="Retail/vendetta2pp/vendetta2pp">
+	<game name="Retail/Crime Fighters 2/vendetta2pp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Crime Fighters 2 (Japan, 2 Players, ver. P)</description>
@@ -4768,7 +4768,7 @@
 		<ra_hash>633dcb7cb694b0d6986b0a917ff40293</ra_hash>
 		<url>https://retroachievements.org/game/11909/hashes</url>
 	</game>
-	<game name="Retail/vendetta2pp/vendettan">
+	<game name="Retail/Crime Fighters 2/vendettan">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Crime Fighters 2 (Japan, 4 Players, ver. N)</description>
@@ -4818,7 +4818,7 @@
 		<url>https://retroachievements.org/game/11912/hashes</url>
 	</game>
 
-	<game name="Retail/pengo/pengo">
+	<game name="Retail/Pengo/pengo">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pengo (World, not encrypted, rev A)</description>
@@ -4843,7 +4843,7 @@
 		<ra_hash>7cdb5efe98f456512df2e90de54ac85e</ra_hash>
 		<url>https://retroachievements.org/game/11914/hashes</url>
 	</game>
-	<game name="Retail/pengo/pengoc">
+	<game name="Retail/Pengo/pengoc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pengo (World, 315-5010 type, set 3)</description>
@@ -4868,7 +4868,7 @@
 		<ra_hash>b0bc7cc5cbb2c885c4713202a940a4c1</ra_hash>
 		<url>https://retroachievements.org/game/11914/hashes</url>
 	</game>
-	<game name="Retail/pengo/pengoj">
+	<game name="Retail/Pengo/pengoj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pengo (Japan, not encrypted)</description>
@@ -4893,7 +4893,7 @@
 		<ra_hash>faa432a099ad166025ee41835a797928</ra_hash>
 		<url>https://retroachievements.org/game/11914/hashes</url>
 	</game>
-	<game name="Retail/pengo/pengoja">
+	<game name="Retail/Pengo/pengoja">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pengo (Japan, 315-5010 type, rev C)</description>
@@ -4967,7 +4967,7 @@
 		<url>https://retroachievements.org/game/11919/hashes</url>
 	</game>
 
-	<game name="Retail/pacnpal/pacnpal">
+	<game name="Retail/Pac &amp; Pal/pacnpal">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pac &amp; Pal</description>
@@ -4988,7 +4988,7 @@
 		<ra_hash>45e29a533f272f2ec99ad6ea3966c1de</ra_hash>
 		<url>https://retroachievements.org/game/11920/hashes</url>
 	</game>
-	<game name="Retail/pacnpal/pacnchmp">
+	<game name="Retail/Pac &amp; Pal/pacnchmp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pac-Man &amp; Chomp Chomp</description>
@@ -5209,7 +5209,7 @@
 		<url>https://retroachievements.org/game/11941/hashes</url>
 	</game>
 
-	<game name="Retail/xmvsf/xmvsf">
+	<game name="Retail/X-Men vs. Street Fighter/xmvsf">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men Vs. Street Fighter (Europe 961004)</description>
@@ -5240,7 +5240,7 @@
 		<ra_hash>d822240ddc24863944c78f241ff9a9a9</ra_hash>
 		<url>https://retroachievements.org/game/11942/hashes</url>
 	</game>
-	<game name="Retail/xmvsf/xmvsfb">
+	<game name="Retail/X-Men vs. Street Fighter/xmvsfb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men Vs. Street Fighter (Brazil 961023)</description>
@@ -5443,7 +5443,7 @@
 		<url>https://retroachievements.org/game/11948/hashes</url>
 	</game>
 
-	<game name="Retail/punchout/punchout">
+	<game name="Retail/Punch-Out!!/punchout">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Punch-Out!! (Rev B)</description>
@@ -5493,7 +5493,7 @@
 		<ra_hash>c196e3119590ab1959c6bcdf50c846fd</ra_hash>
 		<url>https://retroachievements.org/game/11949/hashes</url>
 	</game>
-	<game name="Retail/punchout/punchouta">
+	<game name="Retail/Punch-Out!!/punchouta">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Punch-Out!! (Rev A)</description>
@@ -5543,7 +5543,7 @@
 		<ra_hash>ba86b176b5bf031c77861126dab4eff7</ra_hash>
 		<url>https://retroachievements.org/game/11949/hashes</url>
 	</game>
-	<game name="Retail/punchout/punchoutj">
+	<game name="Retail/Punch-Out!!/punchoutj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Punch-Out!! (Japan)</description>
@@ -5733,7 +5733,7 @@
 		<url>https://retroachievements.org/game/11954/hashes</url>
 	</game>
 
-	<game name="Retail/strider/strider">
+	<game name="Retail/Strider/strider">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Strider (USA, B-Board 89624B-2)</description>
@@ -5767,7 +5767,7 @@
 		<ra_hash>a27e29f4186914735ee68e23357012f8</ra_hash>
 		<url>https://retroachievements.org/game/11955/hashes</url>
 	</game>
-	<game name="Retail/strider/striderj">
+	<game name="Retail/Strider/striderj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Strider Hiryu (Japan)</description>
@@ -5828,7 +5828,7 @@
 		<ra_hash>bcf90b4c244f2af8ee9193c9a1f334f7</ra_hash>
 		<url>https://retroachievements.org/game/11955/hashes</url>
 	</game>
-	<game name="Retail/strider/striderjr">
+	<game name="Retail/Strider/striderjr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Strider Hiryu (Japan Resale Ver.)</description>
@@ -6114,7 +6114,7 @@
 		<url>https://retroachievements.org/game/11972/hashes</url>
 	</game>
 
-	<game name="Retail/aso/aso">
+	<game name="Retail/Alpha Mission/aso">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>ASO - Armored Scrum Object</description>
@@ -6145,7 +6145,7 @@
 		<ra_hash>d77e52c972dd92c6fa6934ab5641d10c</ra_hash>
 		<url>https://retroachievements.org/game/11973/hashes</url>
 	</game>
-	<game name="Retail/aso/alphamis">
+	<game name="Retail/Alpha Mission/alphamis">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alpha Mission</description>
@@ -6176,7 +6176,7 @@
 		<ra_hash>70e84b059c577f9523c0a25aa8046ad9</ra_hash>
 		<url>https://retroachievements.org/game/11973/hashes</url>
 	</game>
-	<game name="Retail/aso/arian">
+	<game name="Retail/Alpha Mission/arian">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Arian Mission</description>
@@ -6208,7 +6208,7 @@
 		<url>https://retroachievements.org/game/11973/hashes</url>
 	</game>
 
-	<game name="Retail/altbeast/altbeast">
+	<game name="Retail/Altered Beast/altbeast">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Altered Beast (set 8) (8751 317-0078)</description>
@@ -6237,7 +6237,7 @@
 		<ra_hash>ffd3fe067fcc35a30e5ba34415e01507</ra_hash>
 		<url>https://retroachievements.org/game/11975/hashes</url>
 	</game>
-	<game name="Retail/altbeast/altbeast2">
+	<game name="Retail/Altered Beast/altbeast2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Altered Beast (set 2) (MC-8123B 317-0066)</description>
@@ -6288,7 +6288,7 @@
 		<url>https://retroachievements.org/game/11977/hashes</url>
 	</game>
 
-	<game name="Retail/unsquad/unsquad">
+	<game name="Retail/U.N. Squadron/unsquad">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>U.N. Squadron (USA)</description>
@@ -6317,7 +6317,7 @@
 		<ra_hash>e67d7cbd0b5aac0d9d7a9193e7b69653</ra_hash>
 		<url>https://retroachievements.org/game/11979/hashes</url>
 	</game>
-	<game name="Retail/unsquad/area88">
+	<game name="Retail/U.N. Squadron/area88">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Area 88 (Japan)</description>
@@ -6387,7 +6387,7 @@
 		<url>https://retroachievements.org/game/11980/hashes</url>
 	</game>
 
-	<game name="Retail/arkretrn/arkretrn">
+	<game name="Retail/Arkanoid Returns/arkretrn">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Arkanoid Returns (Ver 2.02O 1997/02/10)</description>
@@ -6416,7 +6416,7 @@
 		<ra_hash>f7ec4f8f6364a61ed9c0097870cfe476</ra_hash>
 		<url>https://retroachievements.org/game/11982/hashes</url>
 	</game>
-	<game name="Retail/arkretrn/arkretrnj">
+	<game name="Retail/Arkanoid Returns/arkretrnj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Arkanoid Returns (Ver 2.02J 1997/02/10)</description>
@@ -6445,7 +6445,7 @@
 		<ra_hash>43b6f5738f955823b291260b41040352</ra_hash>
 		<url>https://retroachievements.org/game/11982/hashes</url>
 	</game>
-	<game name="Retail/arkretrn/arkretrnu">
+	<game name="Retail/Arkanoid Returns/arkretrnu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Arkanoid Returns (Ver 2.02A 1997/02/10)</description>
@@ -6508,7 +6508,7 @@
 		<url>https://retroachievements.org/game/11983/hashes</url>
 	</game>
 
-	<game name="Retail/asterix/asterix">
+	<game name="Retail/Astérix/asterix">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Asterix (ver EAD)</description>
@@ -6530,7 +6530,7 @@
 		<ra_hash>79cfab624c6f02057146c1cdadff2edf</ra_hash>
 		<url>https://retroachievements.org/game/11984/hashes</url>
 	</game>
-	<game name="Retail/asterix/asterixeac">
+	<game name="Retail/Astérix/asterixeac">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Asterix (ver EAC)</description>
@@ -6648,7 +6648,7 @@
 		<url>https://retroachievements.org/game/11989/hashes</url>
 	</game>
 
-	<game name="Retail/baddudes/baddudes">
+	<game name="Retail/Bad Dudes vs. DragonNinja/baddudes">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Bad Dudes vs. Dragonninja (US, revision 1)</description>
@@ -6684,7 +6684,7 @@
 		<ra_hash>75d86ead4097fb1123ef54ca07d16f6e</ra_hash>
 		<url>https://retroachievements.org/game/11991/hashes</url>
 	</game>
-	<game name="Retail/baddudes/drgninjab">
+	<game name="Retail/Bad Dudes vs. DragonNinja/drgninjab">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -6768,7 +6768,7 @@
 		<url>https://retroachievements.org/game/11995/hashes</url>
 	</game>
 
-	<game name="Retail/pang/pang">
+	<game name="Retail/Buster Bros/pang">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pang (World)</description>
@@ -6788,7 +6788,7 @@
 		<ra_hash>1fd9da83be5bae079c8188a2e799020c</ra_hash>
 		<url>https://retroachievements.org/game/11996/hashes</url>
 	</game>
-	<game name="Retail/pang/bbros">
+	<game name="Retail/Buster Bros/bbros">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Buster Bros. (USA)</description>
@@ -6884,7 +6884,7 @@
 		<url>https://retroachievements.org/game/12004/hashes</url>
 	</game>
 
-	<game name="Retail/blswhstl/blswhstl">
+	<game name="Retail/Detana!! TwinBee/blswhstl">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Bells &amp; Whistles (World, version L)</description>
@@ -6906,7 +6906,7 @@
 		<ra_hash>87cb40111232c62b2e0c747b0419a6fb</ra_hash>
 		<url>https://retroachievements.org/game/12005/hashes</url>
 	</game>
-	<game name="Retail/blswhstl/detatwin">
+	<game name="Retail/Detana!! TwinBee/detatwin">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Detana!! Twin Bee (Japan, version J)</description>
@@ -6929,7 +6929,7 @@
 		<url>https://retroachievements.org/game/12005/hashes</url>
 	</game>
 
-	<game name="Retail/bmaster/bmaster">
+	<game name="Retail/Blade Master/bmaster">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Blade Master (World)</description>
@@ -6960,7 +6960,7 @@
 		<ra_hash>9e226fab11cfe8f248c9452de02fd9c9</ra_hash>
 		<url>https://retroachievements.org/game/12008/hashes</url>
 	</game>
-	<game name="Retail/bmaster/crossbld">
+	<game name="Retail/Blade Master/crossbld">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Cross Blades! (Japan)</description>
@@ -7141,7 +7141,7 @@
 		<url>https://retroachievements.org/game/12026/hashes</url>
 	</game>
 
-	<game name="Retail/mslug5/mslug5">
+	<game name="Retail/Metal Slug 5/mslug5">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Metal Slug 5 (NGM-2680)</description>
@@ -7203,7 +7203,7 @@
 		<ra_hash>024e350be5736b014d80c32330f03e2a</ra_hash>
 		<url>https://retroachievements.org/game/12027/hashes</url>
 	</game>
-	<game name="Retail/mslug5/mslug5h">
+	<game name="Retail/Metal Slug 5/mslug5h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Metal Slug 5 (NGH-2680)</description>
@@ -7394,7 +7394,7 @@
 		<url>https://retroachievements.org/game/12029/hashes</url>
 	</game>
 
-	<game name="Retail/kof96/kof96">
+	<game name="Retail/The King of Fighters '96/kof96">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '96 (NGM-214)</description>
@@ -7458,7 +7458,7 @@
 		<ra_hash>3cfc8c16d865610ec01beb115c307874</ra_hash>
 		<url>https://retroachievements.org/game/12030/hashes</url>
 	</game>
-	<game name="Retail/kof96/kof96h">
+	<game name="Retail/The King of Fighters '96/kof96h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '96 (NGH-214)</description>
@@ -7523,7 +7523,7 @@
 		<url>https://retroachievements.org/game/12030/hashes</url>
 	</game>
 
-	<game name="Retail/kof97/kof97">
+	<game name="Retail/The King of Fighters '97/kof97">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '97 (NGM-2320)</description>
@@ -7585,7 +7585,7 @@
 		<ra_hash>5bf98ad5e7c70133d8e41bdc36172a24</ra_hash>
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
-	<game name="Retail/kof97/kof97h">
+	<game name="Retail/The King of Fighters '97/kof97h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '97 (NGH-2320)</description>
@@ -7647,7 +7647,7 @@
 		<ra_hash>7e950909d250e360570c83052824ffbe</ra_hash>
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
-	<game name="Retail/kof97/kof97k">
+	<game name="Retail/The King of Fighters '97/kof97k">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '97 (Korean release)</description>
@@ -7709,7 +7709,7 @@
 		<ra_hash>cc4859439b96cad014423c432484f1fe</ra_hash>
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
-	<game name="Retail/kof97/kof97oro">
+	<game name="Retail/The King of Fighters '97/kof97oro">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -7773,7 +7773,7 @@
 		<ra_hash>94003f2519edbaf151bfbeed5d6b20ea</ra_hash>
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
-	<game name="Retail/kof97/kof97pls">
+	<game name="Retail/The King of Fighters '97/kof97pls">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -7836,7 +7836,7 @@
 		<ra_hash>de5accc436a9a8fc925aa203d07d6cdd</ra_hash>
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
-	<game name="Retail/kof97/kof97pm">
+	<game name="Retail/The King of Fighters '97/kof97pm">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -7899,7 +7899,7 @@
 		<ra_hash>41696af24fbacad34d1c9bd451e72f2f</ra_hash>
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
-	<game name="Retail/kof97/kog">
+	<game name="Retail/The King of Fighters '97/kog">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -7963,7 +7963,7 @@
 		<url>https://retroachievements.org/game/12031/hashes</url>
 	</game>
 
-	<game name="Retail/kof99/kof99">
+	<game name="Retail/The King of Fighters '99 - Millennium Battle/kof99">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '99 - Millennium Battle (NGM-2510)</description>
@@ -8028,7 +8028,7 @@
 		<ra_hash>31de2d3eeb556034f322aa06453cf0d1</ra_hash>
 		<url>https://retroachievements.org/game/12032/hashes</url>
 	</game>
-	<game name="Retail/kof99/kof99h">
+	<game name="Retail/The King of Fighters '99 - Millennium Battle/kof99h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters '99 - Millennium Battle (NGH-2510)</description>
@@ -8094,7 +8094,7 @@
 		<url>https://retroachievements.org/game/12032/hashes</url>
 	</game>
 
-	<game name="Retail/kof2000/kof2000">
+	<game name="Retail/The King of Fighters 2000/kof2000">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters 2000 (NGM-2570 ~ NGH-2570)</description>
@@ -8159,7 +8159,7 @@
 		<ra_hash>eee9ad69cc7b25a4ce0f0392eaaf2f94</ra_hash>
 		<url>https://retroachievements.org/game/12033/hashes</url>
 	</game>
-	<game name="Retail/kof2000/kof2000n">
+	<game name="Retail/The King of Fighters 2000/kof2000n">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The King of Fighters 2000 (not encrypted)</description>
@@ -8392,7 +8392,7 @@
 		<url>https://retroachievements.org/game/12036/hashes</url>
 	</game>
 
-	<game name="Retail/lastblad/lastblad">
+	<game name="Retail/The Last Blade/lastblad">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The Last Blade / Bakumatsu Roman - Gekka no Kenshi (NGM-2340)</description>
@@ -8455,7 +8455,7 @@
 		<ra_hash>99f1459f643a1abb0fd8b1c2e806aaa8</ra_hash>
 		<url>https://retroachievements.org/game/12040/hashes</url>
 	</game>
-	<game name="Retail/lastblad/lastblada">
+	<game name="Retail/The Last Blade/lastblada">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The Last Blade / Bakumatsu Roman - Gekka no Kenshi (NGM-2340, alt board)</description>
@@ -8560,7 +8560,7 @@
 		<url>https://retroachievements.org/game/12043/hashes</url>
 	</game>
 
-	<game name="Retail/tnzs/tnzs">
+	<game name="Retail/The NewZealand Story/tnzs">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The NewZealand Story (World, new version) (P0-043A PCB)</description>
@@ -8585,7 +8585,7 @@
 		<ra_hash>ed04fef824534f2b8e0aef0ba765a811</ra_hash>
 		<url>https://retroachievements.org/game/12044/hashes</url>
 	</game>
-	<game name="Retail/tnzs/tnzsjo">
+	<game name="Retail/The NewZealand Story/tnzsjo">
 		<category>FBNeo</category>
 		<source>fbneo, main</source>
 		<description>The NewZealand Story (Japan, old version) (P0-041A PCB)</description>
@@ -8611,7 +8611,7 @@
 		<ra_hash>b66fea7a9d1df4ecc1b80377debaaea6</ra_hash>
 		<url>https://retroachievements.org/game/12044/hashes</url>
 	</game>
-	<game name="Retail/tnzs/tnzsoa">
+	<game name="Retail/The NewZealand Story/tnzsoa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>The NewZealand Story (World, unknown version) (P0-041A PCB)</description>
@@ -8725,7 +8725,7 @@
 		<url>https://retroachievements.org/game/12052/hashes</url>
 	</game>
 
-	<game name="Retail/crimec/crimec">
+	<game name="Retail/Crime City/crimec">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Crime City (World)</description>
@@ -8744,7 +8744,7 @@
 		<ra_hash>86a4c6d16759772c9c0ccb5f99344de2</ra_hash>
 		<url>https://retroachievements.org/game/12067/hashes</url>
 	</game>
-	<game name="Retail/crimec/crimecj">
+	<game name="Retail/Crime City/crimecj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Crime City (Japan)</description>
@@ -8763,7 +8763,7 @@
 		<ra_hash>6aeef43a1e06acadb5ef11271550025b</ra_hash>
 		<url>https://retroachievements.org/game/12067/hashes</url>
 	</game>
-	<game name="Retail/crimec/crimecu">
+	<game name="Retail/Crime City/crimecu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Crime City (US)</description>
@@ -8876,7 +8876,7 @@
 		<url>https://retroachievements.org/game/12076/hashes</url>
 	</game>
 
-	<game name="Retail/darkseal/darkseal">
+	<game name="Retail/Gate of Doom/darkseal">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Dark Seal (World revision 3)</description>
@@ -8900,7 +8900,7 @@
 		<ra_hash>6863bf5dcdf0b87432aa49da67551917</ra_hash>
 		<url>https://retroachievements.org/game/12077/hashes</url>
 	</game>
-	<game name="Retail/darkseal/gatedoom">
+	<game name="Retail/Gate of Doom/gatedoom">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gate of Doom (US revision 4)</description>
@@ -9118,7 +9118,7 @@
 		<url>https://retroachievements.org/game/12097/hashes</url>
 	</game>
 
-	<game name="Retail/dstlk/dstlk">
+	<game name="Retail/Darkstalkers - The Night Warriors/dstlk">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Darkstalkers - The Night Warriors (Europe 940705)</description>
@@ -9150,7 +9150,7 @@
 		<ra_hash>6917407020977114942fec31ab56184d</ra_hash>
 		<url>https://retroachievements.org/game/12104/hashes</url>
 	</game>
-	<game name="Retail/dstlk/vampj">
+	<game name="Retail/Darkstalkers - The Night Warriors/vampj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vampire - The Night Warriors (Japan 940705)</description>
@@ -9183,7 +9183,7 @@
 		<url>https://retroachievements.org/game/12104/hashes</url>
 	</game>
 
-	<game name="Retail/elvactr/elvactr">
+	<game name="Retail/Elevator Action Returns/elvactr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Elevator Action Returns (Ver 2.2O 1995/02/20)</description>
@@ -9215,7 +9215,7 @@
 		<ra_hash>3180d6cdfd39a897d6aabc818887a000</ra_hash>
 		<url>https://retroachievements.org/game/12111/hashes</url>
 	</game>
-	<game name="Retail/elvactr/elvact2u">
+	<game name="Retail/Elevator Action Returns/elvact2u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Elevator Action II (Ver 2.2A 1995/02/20)</description>
@@ -9240,7 +9240,7 @@
 		<ra_hash>98ff592c4894fbaa0519683021935bc8</ra_hash>
 		<url>https://retroachievements.org/game/12111/hashes</url>
 	</game>
-	<game name="Retail/elvactr/elvactrj">
+	<game name="Retail/Elevator Action Returns/elvactrj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Elevator Action Returns (Ver 2.2J 1995/02/20)</description>
@@ -9360,7 +9360,7 @@
 		<url>https://retroachievements.org/game/12139/hashes</url>
 	</game>
 
-	<game name="Retail/galaga88/galaga88">
+	<game name="Retail/Galaga '88/galaga88">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Galaga '88</description>
@@ -9396,7 +9396,7 @@
 		<ra_hash>372ec6bf0d3ee67b7bb9578dff9ff044</ra_hash>
 		<url>https://retroachievements.org/game/12140/hashes</url>
 	</game>
-	<game name="Retail/galaga88/galaga88j">
+	<game name="Retail/Galaga '88/galaga88j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Galaga '88 (Japan)</description>
@@ -9433,7 +9433,7 @@
 		<url>https://retroachievements.org/game/12140/hashes</url>
 	</game>
 
-	<game name="Retail/geebee/geebee">
+	<game name="Retail/Gee Bee/geebee">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gee Bee (Japan)</description>
@@ -9446,7 +9446,7 @@
 		<ra_hash>7db2cfb619385ae8919da6cb36567b61</ra_hash>
 		<url>https://retroachievements.org/game/12146/hashes</url>
 	</game>
-	<game name="Retail/geebee/geebeeg">
+	<game name="Retail/Gee Bee/geebeeg">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gee Bee (US)</description>
@@ -9600,7 +9600,7 @@
 		<url>https://retroachievements.org/game/12153/hashes</url>
 	</game>
 
-	<game name="Retail/goldnaxe/goldnaxe">
+	<game name="Retail/Golden Axe/goldnaxe">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Golden Axe (set 6, US) (8751 317-123A)</description>
@@ -9626,7 +9626,7 @@
 		<ra_hash>9ee40dc7f7869a5393f7b049fd81aa11</ra_hash>
 		<url>https://retroachievements.org/game/12154/hashes</url>
 	</game>
-	<game name="Retail/goldnaxe/goldnaxej">
+	<game name="Retail/Golden Axe/goldnaxej">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Golden Axe (set 4, Japan) (FD1094 317-0121)</description>
@@ -9745,7 +9745,7 @@
 		<url>https://retroachievements.org/game/12163/hashes</url>
 	</game>
 
-	<game name="Retail/gunforc2/gunforc2">
+	<game name="Retail/GunForce II/gunforc2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gun Force II (US)</description>
@@ -9777,7 +9777,7 @@
 		<ra_hash>07430874aea03c1a5c0c9baf80694d74</ra_hash>
 		<url>https://retroachievements.org/game/12165/hashes</url>
 	</game>
-	<game name="Retail/gunforc2/geostorm">
+	<game name="Retail/GunForce II/geostorm">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Geo Storm (Japan, 014 custom sound CPU)</description>
@@ -9969,7 +9969,7 @@
 		<url>https://retroachievements.org/game/12178/hashes</url>
 	</game>
 
-	<game name="Retail/hharry/hharry">
+	<game name="Retail/Hammerin' Harry/hharry">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Hammerin' Harry (World, M81 hardware)</description>
@@ -10000,7 +10000,7 @@
 		<ra_hash>d839ddb56936db16219f9b82b4e253db</ra_hash>
 		<url>https://retroachievements.org/game/12180/hashes</url>
 	</game>
-	<game name="Retail/hharry/dkgensan">
+	<game name="Retail/Hammerin' Harry/dkgensan">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Daiku no Gensan (Japan, M84 hardware)</description>
@@ -10031,7 +10031,7 @@
 		<ra_hash>aa220ce627983e3e87974b5886a5f09b</ra_hash>
 		<url>https://retroachievements.org/game/12180/hashes</url>
 	</game>
-	<game name="Retail/hharry/dkgensanm72">
+	<game name="Retail/Hammerin' Harry/dkgensanm72">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Daiku no Gensan (Japan, M72 hardware)</description>
@@ -10065,7 +10065,7 @@
 		<ra_hash>6cd5aa604a417a2892a0dd80cc622658</ra_hash>
 		<url>https://retroachievements.org/game/12180/hashes</url>
 	</game>
-	<game name="Retail/hharry/hharryu">
+	<game name="Retail/Hammerin' Harry/hharryu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Hammerin' Harry (US, M84 hardware)</description>
@@ -10136,7 +10136,7 @@
 		<url>https://retroachievements.org/game/12181/hashes</url>
 	</game>
 
-	<game name="Retail/hook/hook">
+	<game name="Retail/Hook/hook">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Hook (World)</description>
@@ -10167,7 +10167,7 @@
 		<ra_hash>5a582ef17d6a088d9cb644e4c1ea3cdd</ra_hash>
 		<url>https://retroachievements.org/game/12183/hashes</url>
 	</game>
-	<game name="Retail/hook/hookj">
+	<game name="Retail/Hook/hookj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Hook (Japan)</description>
@@ -10198,7 +10198,7 @@
 		<ra_hash>e3ad3ba2734c6866e7d6903ba113a375</ra_hash>
 		<url>https://retroachievements.org/game/12183/hashes</url>
 	</game>
-	<game name="Retail/hook/hooku">
+	<game name="Retail/Hook/hooku">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Hook (US)</description>
@@ -10307,7 +10307,7 @@
 		<url>https://retroachievements.org/game/12193/hashes</url>
 	</game>
 
-	<game name="Retail/superpac/superpac">
+	<game name="Retail/Super Pac-Man/superpac">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Pac-Man</description>
@@ -10327,7 +10327,7 @@
 		<ra_hash>78c20093f836a476cd19d689681178ae</ra_hash>
 		<url>https://retroachievements.org/game/12195/hashes</url>
 	</game>
-	<game name="Retail/superpac/superpacm">
+	<game name="Retail/Super Pac-Man/superpacm">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Pac-Man (Midway)</description>
@@ -10452,7 +10452,7 @@
 		<url>https://retroachievements.org/game/12209/hashes</url>
 	</game>
 
-	<game name="Retail/tmnt/tmnt">
+	<game name="Retail/Teenage Mutant Ninja Turtles/tmnt">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Teenage Mutant Ninja Turtles (World 4 Players, version X)</description>
@@ -10479,7 +10479,7 @@
 		<ra_hash>344f706dd7fa89df2b38166b5f300c48</ra_hash>
 		<url>https://retroachievements.org/game/12210/hashes</url>
 	</game>
-	<game name="Retail/tmnt/tmnt2pj">
+	<game name="Retail/Teenage Mutant Ninja Turtles/tmnt2pj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Teenage Mutant Ninja Turtles (Japan 2 Players, version 1)</description>
@@ -10507,7 +10507,7 @@
 		<url>https://retroachievements.org/game/12210/hashes</url>
 	</game>
 
-	<game name="Retail/tmnt2/tmnt2">
+	<game name="Retail/Teenage Mutant Ninja Turtles - Turtles in Time/tmnt2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Teenage Mutant Ninja Turtles - Turtles in Time (4 Players ver UAA)</description>
@@ -10531,7 +10531,7 @@
 		<ra_hash>505481ca77e38c86b36b118433011a39</ra_hash>
 		<url>https://retroachievements.org/game/12211/hashes</url>
 	</game>
-	<game name="Retail/tmnt2/tmnt22pu">
+	<game name="Retail/Teenage Mutant Ninja Turtles - Turtles in Time/tmnt22pu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Teenage Mutant Ninja Turtles - Turtles in Time (2 Players ver UDA)</description>
@@ -10675,7 +10675,7 @@
 		<url>https://retroachievements.org/game/12220/hashes</url>
 	</game>
 
-	<game name="Retail/nwarr/nwarr">
+	<game name="Retail/Night Warriors - Darkstalkers' Revenge/nwarr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Night Warriors - Darkstalkers' Revenge (Europe 950316)</description>
@@ -10707,7 +10707,7 @@
 		<ra_hash>d96ff3c1a1cd640c7796d00c517c6cf7</ra_hash>
 		<url>https://retroachievements.org/game/12221/hashes</url>
 	</game>
-	<game name="Retail/nwarr/vhuntj">
+	<game name="Retail/Night Warriors - Darkstalkers' Revenge/vhuntj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vampire Hunter - Darkstalkers' Revenge (Japan 950316)</description>
@@ -10740,7 +10740,7 @@
 		<url>https://retroachievements.org/game/12221/hashes</url>
 	</game>
 
-	<game name="Retail/pang3/pang3">
+	<game name="Retail/Pang! 3/pang3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pang! 3 (Europe 950601)</description>
@@ -10768,7 +10768,7 @@
 		<ra_hash>3a610e07dc157ecf7a784aa10dc27524</ra_hash>
 		<url>https://retroachievements.org/game/12222/hashes</url>
 	</game>
-	<game name="Retail/pang3/pang3j">
+	<game name="Retail/Pang! 3/pang3j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pang! 3 - Kaitou Tachi no Karei na Gogo (Japan 950511)</description>
@@ -10796,7 +10796,7 @@
 		<ra_hash>c7fb9120ed5966360b1d46c9003ac502</ra_hash>
 		<url>https://retroachievements.org/game/12222/hashes</url>
 	</game>
-	<game name="Retail/pang3/pang3r1">
+	<game name="Retail/Pang! 3/pang3r1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pang! 3 (Europe 950511)</description>
@@ -10824,7 +10824,7 @@
 		<ra_hash>93da565107774b5f36e919876cef9f45</ra_hash>
 		<url>https://retroachievements.org/game/12222/hashes</url>
 	</game>
-	<game name="Retail/pang3/pang3r1a">
+	<game name="Retail/Pang! 3/pang3r1a">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pang! 3 (Europe 950511, alt)</description>
@@ -10894,7 +10894,7 @@
 		<url>https://retroachievements.org/game/12227/hashes</url>
 	</game>
 
-	<game name="Retail/rotd/rotd">
+	<game name="Retail/Rage of the Dragons/rotd">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Rage of the Dragons (NGM-2640?)</description>
@@ -10955,7 +10955,7 @@
 		<ra_hash>6a8f93c8604f7ce5feb3598abfda4a03</ra_hash>
 		<url>https://retroachievements.org/game/12228/hashes</url>
 	</game>
-	<game name="Retail/rotd/rotdbr">
+	<game name="Retail/Rage of the Dragons/rotdbr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -11049,7 +11049,7 @@
 		<url>https://retroachievements.org/game/12230/hashes</url>
 	</game>
 
-	<game name="Retail/snowbros/snowbros">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbros">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Snow Bros. - Nick &amp; Tom (set 1)</description>
@@ -11064,7 +11064,7 @@
 		<ra_hash>209ce030a7f237fb382d0e0f33b1a7bd</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/snowbrosa">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbrosa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Snow Bros. - Nick &amp; Tom (set 2)</description>
@@ -11079,7 +11079,7 @@
 		<ra_hash>6ba512d34d9dc048bf957ebcbcac5071</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/snowbrosb">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbrosb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Snow Bros. - Nick &amp; Tom (set 3)</description>
@@ -11094,7 +11094,7 @@
 		<ra_hash>1a926ac8ceb89d0f010c79d46b7663c7</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/snowbrosc">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbrosc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Snow Bros. - Nick &amp; Tom (set 4)</description>
@@ -11109,7 +11109,7 @@
 		<ra_hash>22c1ee3719ecbbf500912405d3871f46</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/snowbrosd">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbrosd">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Snow Bros. - Nick &amp; Tom (Dooyong license)</description>
@@ -11124,7 +11124,7 @@
 		<ra_hash>65718b284fa6608b9d794f2435943dd6</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/snowbrosj">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbrosj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Snow Bros. - Nick &amp; Tom (Japan)</description>
@@ -11139,7 +11139,7 @@
 		<ra_hash>8145f0bfabe65541dace0c42c2bfa3e6</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/snowbroswb">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/snowbroswb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -11164,7 +11164,7 @@
 		<ra_hash>03dbb0b68ea5361acf9ccdc726c22d2b</ra_hash>
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
-	<game name="Retail/snowbros/wintbob">
+	<game name="Retail/Snow Bros. - Nick &amp; Tom/wintbob">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Bootleg</comment>
@@ -11190,7 +11190,7 @@
 		<url>https://retroachievements.org/game/12236/hashes</url>
 	</game>
 
-	<game name="Retail/spang/spang">
+	<game name="Retail/Super Buster Bros/spang">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Pang (World 900914)</description>
@@ -11212,7 +11212,7 @@
 		<ra_hash>cb0f93018340d3e639053139fb4c8e30</ra_hash>
 		<url>https://retroachievements.org/game/12239/hashes</url>
 	</game>
-	<game name="Retail/spang/sbbros">
+	<game name="Retail/Super Buster Bros/sbbros">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Buster Bros. (USA 901001)</description>
@@ -11235,7 +11235,7 @@
 		<url>https://retroachievements.org/game/12239/hashes</url>
 	</game>
 
-	<game name="Retail/maglord/maglord">
+	<game name="Retail/Magician Lord/maglord">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Magician Lord (NGM-005)</description>
@@ -11296,7 +11296,7 @@
 		<ra_hash>14ebcd8fa440a279fae066617a13cabc</ra_hash>
 		<url>https://retroachievements.org/game/12241/hashes</url>
 	</game>
-	<game name="Retail/maglord/maglordh">
+	<game name="Retail/Magician Lord/maglordh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Magician Lord (NGH-005)</description>
@@ -11358,7 +11358,7 @@
 		<url>https://retroachievements.org/game/12241/hashes</url>
 	</game>
 
-	<game name="Retail/spf2t/spf2t">
+	<game name="Retail/Super Puzzle Fighter II Turbo/spf2t">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Puzzle Fighter II Turbo (Europe 960529)</description>
@@ -11380,7 +11380,7 @@
 		<ra_hash>1f839bd504a3b87b16e783d55e7f99f9</ra_hash>
 		<url>https://retroachievements.org/game/12242/hashes</url>
 	</game>
-	<game name="Retail/spf2t/spf2tu">
+	<game name="Retail/Super Puzzle Fighter II Turbo/spf2tu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Puzzle Fighter II Turbo (USA 960620)</description>
@@ -11402,7 +11402,7 @@
 		<ra_hash>e5e373fd8709431a661aa6a10dad1ef2</ra_hash>
 		<url>https://retroachievements.org/game/12242/hashes</url>
 	</game>
-	<game name="Retail/spf2t/spf2xj">
+	<game name="Retail/Super Puzzle Fighter II Turbo/spf2xj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Puzzle Fighter II X (Japan 960531)</description>
@@ -11646,7 +11646,7 @@
 		<url>https://retroachievements.org/game/12248/hashes</url>
 	</game>
 
-	<game name="Retail/pbobble3/pbobble3">
+	<game name="Retail/Puzzle Bobble 3/pbobble3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Puzzle Bobble 3 (Ver 2.1O 1996/09/27)</description>
@@ -11671,7 +11671,7 @@
 		<ra_hash>d4e733d8b3cff7a9f023ab86ebf66230</ra_hash>
 		<url>https://retroachievements.org/game/12249/hashes</url>
 	</game>
-	<game name="Retail/pbobble3/pbobble3j">
+	<game name="Retail/Puzzle Bobble 3/pbobble3j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Puzzle Bobble 3 (Ver 2.1J 1996/09/27)</description>
@@ -11701,7 +11701,7 @@
 		<ra_hash>e685edadac15ccc7e21e055f2fd224f2</ra_hash>
 		<url>https://retroachievements.org/game/12249/hashes</url>
 	</game>
-	<game name="Retail/pbobble3/pbobble3u">
+	<game name="Retail/Puzzle Bobble 3/pbobble3u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Puzzle Bobble 3 (Ver 2.1A 1996/09/27)</description>
@@ -11727,7 +11727,7 @@
 		<url>https://retroachievements.org/game/12249/hashes</url>
 	</game>
 
-	<game name="Retail/sf2hf/sf2hf">
+	<game name="Retail/Street Fighter II Turbo - Hyper Fighting/sf2hf">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter II' - Hyper Fighting (World 921209)</description>
@@ -11766,7 +11766,7 @@
 		<ra_hash>25909c40b4cd53fea6a806bf334bb3f0</ra_hash>
 		<url>https://retroachievements.org/game/12255/hashes</url>
 	</game>
-	<game name="Retail/sf2hf/sf2hfj">
+	<game name="Retail/Street Fighter II Turbo - Hyper Fighting/sf2hfj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Street Fighter II' Turbo - Hyper Fighting (Japan 921209)</description>
@@ -12072,7 +12072,7 @@
 		<url>https://retroachievements.org/game/12268/hashes</url>
 	</game>
 
-	<game name="Retail/ssf2/ssf2">
+	<game name="Retail/Super Street Fighter II - The New Challengers/ssf2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II - The New Challengers (World 931005)</description>
@@ -12106,7 +12106,7 @@
 		<ra_hash>97d51a14bd78bc8a07e0af48e3e002c9</ra_hash>
 		<url>https://retroachievements.org/game/12271/hashes</url>
 	</game>
-	<game name="Retail/ssf2/ssf2j">
+	<game name="Retail/Super Street Fighter II - The New Challengers/ssf2j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II - The New Challengers (Japan 931005)</description>
@@ -12140,7 +12140,7 @@
 		<ra_hash>358633096a3d3a4e1f93f61ea009b766</ra_hash>
 		<url>https://retroachievements.org/game/12271/hashes</url>
 	</game>
-	<game name="Retail/ssf2/ssf2jr1">
+	<game name="Retail/Super Street Fighter II - The New Challengers/ssf2jr1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II - The New Challengers (Japan 930911)</description>
@@ -12174,7 +12174,7 @@
 		<ra_hash>881c550ab19535c35103e62a2f77059a</ra_hash>
 		<url>https://retroachievements.org/game/12271/hashes</url>
 	</game>
-	<game name="Retail/ssf2/ssf2jr2">
+	<game name="Retail/Super Street Fighter II - The New Challengers/ssf2jr2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II - The New Challengers (Japan 930910)</description>
@@ -12208,7 +12208,7 @@
 		<ra_hash>7998598e5b65e41a02d2be95c88f72e8</ra_hash>
 		<url>https://retroachievements.org/game/12271/hashes</url>
 	</game>
-	<game name="Retail/ssf2/ssf2r1">
+	<game name="Retail/Super Street Fighter II - The New Challengers/ssf2r1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II - The New Challengers (World 930911)</description>
@@ -12242,7 +12242,7 @@
 		<ra_hash>bb64d6141ada8980feb35071351adfb2</ra_hash>
 		<url>https://retroachievements.org/game/12271/hashes</url>
 	</game>
-	<game name="Retail/ssf2/ssf2u">
+	<game name="Retail/Super Street Fighter II - The New Challengers/ssf2u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II - The New Challengers (USA 930911)</description>
@@ -12277,7 +12277,7 @@
 		<url>https://retroachievements.org/game/12271/hashes</url>
 	</game>
 
-	<game name="Retail/ssf2t/ssf2t">
+	<game name="Retail/Super Street Fighter II Turbo/ssf2t">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II Turbo (World 940223)</description>
@@ -12312,7 +12312,7 @@
 		<ra_hash>b4bb0a649e27548e69e916ae46a41db6</ra_hash>
 		<url>https://retroachievements.org/game/12273/hashes</url>
 	</game>
-	<game name="Retail/ssf2t/ssf2tu">
+	<game name="Retail/Super Street Fighter II Turbo/ssf2tu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II Turbo (USA 940323)</description>
@@ -12347,7 +12347,7 @@
 		<ra_hash>61b6a4c3068b9c4f185b59b6bd4221f7</ra_hash>
 		<url>https://retroachievements.org/game/12273/hashes</url>
 	</game>
-	<game name="Retail/ssf2t/ssf2tur1">
+	<game name="Retail/Super Street Fighter II Turbo/ssf2tur1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II Turbo (USA 940223)</description>
@@ -12382,7 +12382,7 @@
 		<ra_hash>9a953781b4274df4f7e2016d85e9f830</ra_hash>
 		<url>https://retroachievements.org/game/12273/hashes</url>
 	</game>
-	<game name="Retail/ssf2t/ssf2xj">
+	<game name="Retail/Super Street Fighter II Turbo/ssf2xj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II X - Grand Master Challenge (Japan 940311)</description>
@@ -12417,7 +12417,7 @@
 		<ra_hash>f2746aca49a8f485565a19f8123daa58</ra_hash>
 		<url>https://retroachievements.org/game/12273/hashes</url>
 	</game>
-	<game name="Retail/ssf2t/ssf2xjr1">
+	<game name="Retail/Super Street Fighter II Turbo/ssf2xjr1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Street Fighter II X - Grand Master Challenge (Japan 940223)</description>
@@ -12488,7 +12488,7 @@
 		<url>https://retroachievements.org/game/12274/hashes</url>
 	</game>
 
-	<game name="Retail/xmcota/xmcota">
+	<game name="Retail/X-Men - Children of the Atom/xmcota">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (Europe 950331)</description>
@@ -12520,7 +12520,7 @@
 		<ra_hash>3fd26a4a43ec4b92222fbd2e20717eee</ra_hash>
 		<url>https://retroachievements.org/game/12275/hashes</url>
 	</game>
-	<game name="Retail/xmcota/xmcotab">
+	<game name="Retail/X-Men - Children of the Atom/xmcotab">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (Brazil 950331)</description>
@@ -12552,7 +12552,7 @@
 		<ra_hash>43a9c047e83e8e47acaa4132dc37a4d0</ra_hash>
 		<url>https://retroachievements.org/game/12275/hashes</url>
 	</game>
-	<game name="Retail/xmcota/xmcotah">
+	<game name="Retail/X-Men - Children of the Atom/xmcotah">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (Hispanic 950331)</description>
@@ -12584,7 +12584,7 @@
 		<ra_hash>f83483c6b4200045a35401006f436c4b</ra_hash>
 		<url>https://retroachievements.org/game/12275/hashes</url>
 	</game>
-	<game name="Retail/xmcota/xmcotaj">
+	<game name="Retail/X-Men - Children of the Atom/xmcotaj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (Japan 950105)</description>
@@ -12616,7 +12616,7 @@
 		<ra_hash>0c8ec9be0c6a2a2c0fb49b17bafe11d1</ra_hash>
 		<url>https://retroachievements.org/game/12275/hashes</url>
 	</game>
-	<game name="Retail/xmcota/xmcotaj1">
+	<game name="Retail/X-Men - Children of the Atom/xmcotaj1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (Japan 941222)</description>
@@ -12648,7 +12648,7 @@
 		<ra_hash>bb4f15e2d8b4f39e71bcc329c95d7c43</ra_hash>
 		<url>https://retroachievements.org/game/12275/hashes</url>
 	</game>
-	<game name="Retail/xmcota/xmcotaj3">
+	<game name="Retail/X-Men - Children of the Atom/xmcotaj3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (Japan 941217)</description>
@@ -12680,7 +12680,7 @@
 		<ra_hash>6ae222d58b04960bc66735566ea9d0fe</ra_hash>
 		<url>https://retroachievements.org/game/12275/hashes</url>
 	</game>
-	<game name="Retail/xmcota/xmcotau">
+	<game name="Retail/X-Men - Children of the Atom/xmcotau">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>X-Men - Children of the Atom (USA 950105)</description>
@@ -12887,7 +12887,7 @@
 		<url>https://retroachievements.org/game/12311/hashes</url>
 	</game>
 
-	<game name="Retail/nbbatman/nbbatman">
+	<game name="Retail/Ninja Baseball Bat Man/nbbatman">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ninja Baseball Bat Man (World)</description>
@@ -12918,7 +12918,7 @@
 		<ra_hash>4362770dd254bdd3086d6ab4faf380a7</ra_hash>
 		<url>https://retroachievements.org/game/12321/hashes</url>
 	</game>
-	<game name="Retail/nbbatman/leaguemn">
+	<game name="Retail/Ninja Baseball Bat Man/leaguemn">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Yakyuu Kakutou League-Man (Japan, set 1)</description>
@@ -12949,7 +12949,7 @@
 		<ra_hash>f46bf36a273222a49f330a9fba363bf1</ra_hash>
 		<url>https://retroachievements.org/game/12321/hashes</url>
 	</game>
-	<game name="Retail/nbbatman/nbbatmanu">
+	<game name="Retail/Ninja Baseball Bat Man/nbbatmanu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ninja Baseball Bat Man (US)</description>
@@ -13153,7 +13153,7 @@
 		<url>https://retroachievements.org/game/12324/hashes</url>
 	</game>
 
-	<game name="Retail/nightstr/nightstr">
+	<game name="Retail/Night Striker/nightstr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Night Striker (World)</description>
@@ -13193,7 +13193,7 @@
 		<ra_hash>a939c6367a772a1ddec8003a83a6448f</ra_hash>
 		<url>https://retroachievements.org/game/12326/hashes</url>
 	</game>
-	<game name="Retail/nightstr/nightstrj">
+	<game name="Retail/Night Striker/nightstrj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Night Striker (Japan)</description>
@@ -13233,7 +13233,7 @@
 		<ra_hash>404449ebe68d65e05fe38a796b63da76</ra_hash>
 		<url>https://retroachievements.org/game/12326/hashes</url>
 	</game>
-	<game name="Retail/nightstr/nightstru">
+	<game name="Retail/Night Striker/nightstru">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Night Striker (US)</description>
@@ -13383,7 +13383,7 @@
 		<url>https://retroachievements.org/game/12335/hashes</url>
 	</game>
 
-	<game name="Retail/plotting/plotting">
+	<game name="Retail/Plotting/plotting">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Plotting (World set 1)</description>
@@ -13398,7 +13398,7 @@
 		<ra_hash>1e35c0e87b1f2aa1346b44c7cf010c31</ra_hash>
 		<url>https://retroachievements.org/game/12339/hashes</url>
 	</game>
-	<game name="Retail/plotting/flipull">
+	<game name="Retail/Plotting/flipull">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Flipull (Japan)</description>
@@ -13413,7 +13413,7 @@
 		<ra_hash>e0a2f312e41b23a459aaebc048509a84</ra_hash>
 		<url>https://retroachievements.org/game/12339/hashes</url>
 	</game>
-	<game name="Retail/plotting/plottinga">
+	<game name="Retail/Plotting/plottinga">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Plotting (World set 2, protected)</description>
@@ -13428,7 +13428,7 @@
 		<ra_hash>bd052fb4b2e0904ff81540f9f681d9c6</ra_hash>
 		<url>https://retroachievements.org/game/12339/hashes</url>
 	</game>
-	<game name="Retail/plotting/plottingb">
+	<game name="Retail/Plotting/plottingb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Plotting (World set 3, earliest version)</description>
@@ -13443,7 +13443,7 @@
 		<ra_hash>2691f02a239e9bf876c1b3beaad7d074</ra_hash>
 		<url>https://retroachievements.org/game/12339/hashes</url>
 	</game>
-	<game name="Retail/plotting/plottingu">
+	<game name="Retail/Plotting/plottingu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Plotting (US)</description>
@@ -13459,7 +13459,7 @@
 		<url>https://retroachievements.org/game/12339/hashes</url>
 	</game>
 
-	<game name="Retail/powerins/powerins">
+	<game name="Retail/Power Instinct/powerins">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Power Instinct (USA)</description>
@@ -13492,7 +13492,7 @@
 		<ra_hash>9f5c99c44c69a3610465b0d6517e7975</ra_hash>
 		<url>https://retroachievements.org/game/12341/hashes</url>
 	</game>
-	<game name="Retail/powerins/powerinsj">
+	<game name="Retail/Power Instinct/powerinsj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gouketsuji Ichizoku (Japan)</description>
@@ -13525,7 +13525,7 @@
 		<ra_hash>a252015d094cfaf25aaed55990cf7817</ra_hash>
 		<url>https://retroachievements.org/game/12341/hashes</url>
 	</game>
-	<game name="Retail/powerins/powernbr">
+	<game name="Retail/Power Instinct/powernbr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack, Portuguese translation</comment>
@@ -13560,7 +13560,7 @@
 		<url>https://retroachievements.org/game/12341/hashes</url>
 	</game>
 
-	<game name="Retail/prehisle/prehisle">
+	<game name="Retail/Prehistoric Isle in 1930/prehisle">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Prehistoric Isle in 1930 (World, set 1)</description>
@@ -13581,7 +13581,7 @@
 		<ra_hash>9ea695f8a32ddd4d0366990a99812bff</ra_hash>
 		<url>https://retroachievements.org/game/12342/hashes</url>
 	</game>
-	<game name="Retail/prehisle/gensitou">
+	<game name="Retail/Prehistoric Isle in 1930/gensitou">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Genshitou 1930's (Japan)</description>
@@ -13808,7 +13808,7 @@
 		<url>https://retroachievements.org/game/12358/hashes</url>
 	</game>
 
-	<game name="Retail/rambo3/rambo3">
+	<game name="Retail/Rambo III/rambo3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Rambo III (Europe)</description>
@@ -13831,7 +13831,7 @@
 		<ra_hash>35698b1d754dc1d7f5cfec9ec790ee72</ra_hash>
 		<url>https://retroachievements.org/game/12359/hashes</url>
 	</game>
-	<game name="Retail/rambo3/rambo3u">
+	<game name="Retail/Rambo III/rambo3u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Rambo III (US)</description>
@@ -13881,7 +13881,7 @@
 		<url>https://retroachievements.org/game/12360/hashes</url>
 	</game>
 
-	<game name="Retail/ridingf/ridingf">
+	<game name="Retail/Riding Fight/ridingf">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Riding Fight (Ver 1.0O)</description>
@@ -13904,7 +13904,7 @@
 		<ra_hash>85607663f054701b66ef3ab70ed2a53a</ra_hash>
 		<url>https://retroachievements.org/game/12361/hashes</url>
 	</game>
-	<game name="Retail/ridingf/ridingfj">
+	<game name="Retail/Riding Fight/ridingfj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Riding Fight (Ver 1.0J)</description>
@@ -13927,7 +13927,7 @@
 		<ra_hash>66213b6ccc2698ac096bb9ae22963e02</ra_hash>
 		<url>https://retroachievements.org/game/12361/hashes</url>
 	</game>
-	<game name="Retail/ridingf/ridingfu">
+	<game name="Retail/Riding Fight/ridingfu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Riding Fight (Ver 1.0A)</description>
@@ -14142,7 +14142,7 @@
 		<url>https://retroachievements.org/game/12380/hashes</url>
 	</game>
 
-	<game name="Retail/secretag/secretag">
+	<game name="Retail/Sly Spy/secretag">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Secret Agent (World, revision 3)</description>
@@ -14174,7 +14174,7 @@
 		<ra_hash>21839727be4d0cc99cfdbe2c0da4bfbb</ra_hash>
 		<url>https://retroachievements.org/game/12383/hashes</url>
 	</game>
-	<game name="Retail/secretag/slyspy">
+	<game name="Retail/Sly Spy/slyspy">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Sly Spy (US, revision 4)</description>
@@ -14365,7 +14365,7 @@
 		<url>https://retroachievements.org/game/12420/hashes</url>
 	</game>
 
-	<game name="Retail/gberet/gberet">
+	<game name="Retail/Green Beret/gberet">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Green Beret</description>
@@ -14387,7 +14387,7 @@
 		<ra_hash>bd7722a998dbb4cfed80080088f3d4c2</ra_hash>
 		<url>https://retroachievements.org/game/12431/hashes</url>
 	</game>
-	<game name="Retail/gberet/rushatck">
+	<game name="Retail/Green Beret/rushatck">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Rush'n Attack (US)</description>
@@ -14469,7 +14469,7 @@
 		<url>https://retroachievements.org/game/12436/hashes</url>
 	</game>
 
-	<game name="Retail/superman/superman">
+	<game name="Retail/Superman/superman">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Superman (World)</description>
@@ -14492,7 +14492,7 @@
 		<ra_hash>84d961568a65073a3bcf0eb216b2a576</ra_hash>
 		<url>https://retroachievements.org/game/12442/hashes</url>
 	</game>
-	<game name="Retail/superman/supermanj">
+	<game name="Retail/Superman/supermanj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Superman (Japan)</description>
@@ -14515,7 +14515,7 @@
 		<ra_hash>255811fcee48c4a9c11af093310e1200</ra_hash>
 		<url>https://retroachievements.org/game/12442/hashes</url>
 	</game>
-	<game name="Retail/superman/supermanu">
+	<game name="Retail/Superman/supermanu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Superman (US)</description>
@@ -14539,7 +14539,7 @@
 		<url>https://retroachievements.org/game/12442/hashes</url>
 	</game>
 
-	<game name="Retail/suprloco/suprloco">
+	<game name="Retail/Super Locomotive/suprloco">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Locomotive (Rev.A)</description>
@@ -14562,7 +14562,7 @@
 		<ra_hash>f8f98d3deb3d1dca8121f3b33ee03c31</ra_hash>
 		<url>https://retroachievements.org/game/12446/hashes</url>
 	</game>
-	<game name="Retail/suprloco/suprlocoo">
+	<game name="Retail/Super Locomotive/suprlocoo">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Super Locomotive</description>
@@ -14608,7 +14608,7 @@
 		<url>https://retroachievements.org/game/12451/hashes</url>
 	</game>
 
-	<game name="Retail/aliensec/aliensec">
+	<game name="Retail/Alien Sector/aliensec">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alien Sector</description>
@@ -14634,7 +14634,7 @@
 		<ra_hash>14178286e1c963d8d523452e3a8c4285</ra_hash>
 		<url>https://retroachievements.org/game/12452/hashes</url>
 	</game>
-	<game name="Retail/aliensec/baraduke">
+	<game name="Retail/Alien Sector/baraduke">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Baraduke</description>
@@ -14661,7 +14661,7 @@
 		<url>https://retroachievements.org/game/12452/hashes</url>
 	</game>
 
-	<game name="Retail/boxyboy/boxyboy">
+	<game name="Retail/Boxy Boy/boxyboy">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Boxy Boy (World, SB2)</description>
@@ -14684,7 +14684,7 @@
 		<ra_hash>ced46190ef09156deaa2e11f7bd0e09a</ra_hash>
 		<url>https://retroachievements.org/game/12461/hashes</url>
 	</game>
-	<game name="Retail/boxyboy/soukobdx">
+	<game name="Retail/Boxy Boy/soukobdx">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Souko Ban Deluxe (Japan, SB1)</description>
@@ -14827,7 +14827,7 @@
 		<url>https://retroachievements.org/game/12489/hashes</url>
 	</game>
 
-	<game name="Retail/sonicfgt/sonicfgt">
+	<game name="Retail/SegaSonic Cosmo Fighter Galaxy Patrol/sonicfgt">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>SegaSonic Cosmo Fighter (World)</description>
@@ -14843,7 +14843,7 @@
 		<ra_hash>7249254f32cb5f6e69322e3dfeb53213</ra_hash>
 		<url>https://retroachievements.org/game/12491/hashes</url>
 	</game>
-	<game name="Retail/sonicfgt/sonicfgtj">
+	<game name="Retail/SegaSonic Cosmo Fighter Galaxy Patrol/sonicfgtj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>SegaSonic Cosmo Fighter (Japan)</description>
@@ -15323,7 +15323,7 @@
 		<url>https://retroachievements.org/game/12544/hashes</url>
 	</game>
 
-	<game name="Retail/vigilant/vigilant">
+	<game name="Retail/Vigilante/vigilant">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (World, Rev E)</description>
@@ -15351,7 +15351,7 @@
 		<ra_hash>45a7e89075cd49a0358ee904eae3d140</ra_hash>
 		<url>https://retroachievements.org/game/12556/hashes</url>
 	</game>
-	<game name="Retail/vigilant/vigilanta">
+	<game name="Retail/Vigilante/vigilanta">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (World, Rev A)</description>
@@ -15378,7 +15378,7 @@
 		<ra_hash>0910ab7b7ff971b35fa63294c3e66a9c</ra_hash>
 		<url>https://retroachievements.org/game/12556/hashes</url>
 	</game>
-	<game name="Retail/vigilant/vigilantb">
+	<game name="Retail/Vigilante/vigilantb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (US, Rev B)</description>
@@ -15405,7 +15405,7 @@
 		<ra_hash>5f6c8eb95fd2b3b366a33030b26571a2</ra_hash>
 		<url>https://retroachievements.org/game/12556/hashes</url>
 	</game>
-	<game name="Retail/vigilant/vigilantc">
+	<game name="Retail/Vigilante/vigilantc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (World, Rev C)</description>
@@ -15432,7 +15432,7 @@
 		<ra_hash>b504d9d8acd58c5a5e4b8844221eeae5</ra_hash>
 		<url>https://retroachievements.org/game/12556/hashes</url>
 	</game>
-	<game name="Retail/vigilant/vigilantd">
+	<game name="Retail/Vigilante/vigilantd">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (Japan, Rev D)</description>
@@ -15459,7 +15459,7 @@
 		<ra_hash>092fca50b286862609bd82accbfe35cd</ra_hash>
 		<url>https://retroachievements.org/game/12556/hashes</url>
 	</game>
-	<game name="Retail/vigilant/vigilantg">
+	<game name="Retail/Vigilante/vigilantg">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (US, Rev G)</description>
@@ -15487,7 +15487,7 @@
 		<ra_hash>5b1ff2974a679c08be4634568fc9d77b</ra_hash>
 		<url>https://retroachievements.org/game/12556/hashes</url>
 	</game>
-	<game name="Retail/vigilant/vigilanto">
+	<game name="Retail/Vigilante/vigilanto">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Vigilante (US)</description>
@@ -15566,7 +15566,7 @@
 		<url>https://retroachievements.org/game/12560/hashes</url>
 	</game>
 
-	<game name="Retail/xsleena/xsleena">
+	<game name="Retail/Xain'd Sleena/xsleena">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Xain'd Sleena (World)</description>
@@ -15607,7 +15607,7 @@
 		<ra_hash>fa729a7b7b130f80a91a9595f6a70624</ra_hash>
 		<url>https://retroachievements.org/game/12571/hashes</url>
 	</game>
-	<game name="Retail/xsleena/solrwarr">
+	<game name="Retail/Xain'd Sleena/solrwarr">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Solar-Warrior (US)</description>
@@ -15649,7 +15649,7 @@
 		<url>https://retroachievements.org/game/12571/hashes</url>
 	</game>
 
-	<game name="Retail/cookbib/cookbib">
+	<game name="Retail/Cookie &amp; Bibi/cookbib">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Cookie &amp; Bibi (set 1)</description>
@@ -15672,7 +15672,7 @@
 		<ra_hash>1a68eeede4748e5f00f26e2955b174b7</ra_hash>
 		<url>https://retroachievements.org/game/12581/hashes</url>
 	</game>
-	<game name="Retail/cookbib/cookbiba">
+	<game name="Retail/Cookie &amp; Bibi/cookbiba">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Cookie &amp; Bibi (set 2)</description>
@@ -15717,7 +15717,7 @@
 		<url>https://retroachievements.org/game/12591/hashes</url>
 	</game>
 
-	<game name="Retail/gpilots/gpilots">
+	<game name="Retail/Ghost Pilots/gpilots">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ghost Pilots (NGM-020 ~ NGH-020)</description>
@@ -15777,7 +15777,7 @@
 		<ra_hash>6d3c7153a85a30717da03786217d4abe</ra_hash>
 		<url>https://retroachievements.org/game/12601/hashes</url>
 	</game>
-	<game name="Retail/gpilots/gpilotsh">
+	<game name="Retail/Ghost Pilots/gpilotsh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ghost Pilots (NGH-020, US)</description>
@@ -15838,7 +15838,7 @@
 		<url>https://retroachievements.org/game/12601/hashes</url>
 	</game>
 
-	<game name="Retail/shadoww/shadoww">
+	<game name="Retail/Ninja Gaiden/shadoww">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Shadow Warriors (World, set 1)</description>
@@ -15870,7 +15870,7 @@
 		<ra_hash>7c8993945292305924ed33105607ecc7</ra_hash>
 		<url>https://retroachievements.org/game/12611/hashes</url>
 	</game>
-	<game name="Retail/shadoww/gaiden">
+	<game name="Retail/Ninja Gaiden/gaiden">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ninja Gaiden (US)</description>
@@ -15902,7 +15902,7 @@
 		<ra_hash>d017020969fac0ee115087816c18c788</ra_hash>
 		<url>https://retroachievements.org/game/12611/hashes</url>
 	</game>
-	<game name="Retail/shadoww/ryukendn">
+	<game name="Retail/Ninja Gaiden/ryukendn">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ninja Ryukenden (Japan, set 1)</description>
@@ -15935,7 +15935,7 @@
 		<url>https://retroachievements.org/game/12611/hashes</url>
 	</game>
 
-	<game name="Retail/bshark/bshark">
+	<game name="Retail/Battle Shark/bshark">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Battle Shark (World)</description>
@@ -15974,7 +15974,7 @@
 		<ra_hash>e62289e5c5533840f77b6e842a93572c</ra_hash>
 		<url>https://retroachievements.org/game/12617/hashes</url>
 	</game>
-	<game name="Retail/bshark/bsharkj">
+	<game name="Retail/Battle Shark/bsharkj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Battle Shark (Japan)</description>
@@ -16013,7 +16013,7 @@
 		<ra_hash>979a28833bda5151275c75d15cd09fa7</ra_hash>
 		<url>https://retroachievements.org/game/12617/hashes</url>
 	</game>
-	<game name="Retail/bshark/bsharkjjs">
+	<game name="Retail/Battle Shark/bsharkjjs">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Battle Shark (Japan, Joystick)</description>
@@ -16052,7 +16052,7 @@
 		<ra_hash>d3a945247b401d87aa24551c9f1776f7</ra_hash>
 		<url>https://retroachievements.org/game/12617/hashes</url>
 	</game>
-	<game name="Retail/bshark/bsharku">
+	<game name="Retail/Battle Shark/bsharku">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Battle Shark (US)</description>
@@ -16155,7 +16155,7 @@
 		<url>https://retroachievements.org/game/12661/hashes</url>
 	</game>
 
-	<game name="Retail/rbffspec/rbffspec">
+	<game name="Retail/Real Bout Fatal Fury Special/rbffspec">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special</description>
@@ -16219,7 +16219,7 @@
 		<ra_hash>78883dde65ba8ffb3b7801aab9fefea7</ra_hash>
 		<url>https://retroachievements.org/game/12662/hashes</url>
 	</game>
-	<game name="Retail/rbffspec/rbffspeck">
+	<game name="Retail/Real Bout Fatal Fury Special/rbffspeck">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special (Korean release)</description>
@@ -16284,7 +16284,7 @@
 		<url>https://retroachievements.org/game/12662/hashes</url>
 	</game>
 
-	<game name="Retail/aof2/aof2">
+	<game name="Retail/Art of Fighting 2/aof2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Art of Fighting 2 / Ryuuko no Ken 2 (NGM-056)</description>
@@ -16347,7 +16347,7 @@
 		<ra_hash>193e47e4c332a32fada099d99d40f32b</ra_hash>
 		<url>https://retroachievements.org/game/12663/hashes</url>
 	</game>
-	<game name="Retail/aof2/aof2a">
+	<game name="Retail/Art of Fighting 2/aof2a">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Art of Fighting 2 / Ryuuko no Ken 2 (NGH-056)</description>
@@ -16499,7 +16499,7 @@
 		<url>https://retroachievements.org/game/12675/hashes</url>
 	</game>
 
-	<game name="Retail/mikie/mikie">
+	<game name="Retail/Mikie/mikie">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mikie</description>
@@ -16524,7 +16524,7 @@
 		<ra_hash>32b1328f6b8b6d10780084f7a8eb78e7</ra_hash>
 		<url>https://retroachievements.org/game/12690/hashes</url>
 	</game>
-	<game name="Retail/mikie/mikiej">
+	<game name="Retail/Mikie/mikiej">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Shinnyuushain Tooru-kun</description>
@@ -16632,7 +16632,7 @@
 		<url>https://retroachievements.org/game/12707/hashes</url>
 	</game>
 
-	<game name="Retail/samsho2/samsho2">
+	<game name="Retail/Samurai Shodown II/samsho2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Samurai Shodown II / Shin Samurai Spirits - Haohmaru Jigokuhen (NGM-063 ~ NGH-063)</description>
@@ -16696,7 +16696,7 @@
 		<ra_hash>f1170bcbe7bc8fffdb76dc390052aed1</ra_hash>
 		<url>https://retroachievements.org/game/12708/hashes</url>
 	</game>
-	<game name="Retail/samsho2/samsho2k">
+	<game name="Retail/Samurai Shodown II/samsho2k">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Saulabi Spirits / Jin Saulabi Tu Hon (Korean release of Samurai Shodown II, set 1)</description>
@@ -16762,7 +16762,7 @@
 		<ra_hash>d32b94ad2780e0de66615bb2effae910</ra_hash>
 		<url>https://retroachievements.org/game/12708/hashes</url>
 	</game>
-	<game name="Retail/samsho2/samsho2ka">
+	<game name="Retail/Samurai Shodown II/samsho2ka">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Saulabi Spirits / Jin Saulabi Tu Hon (Korean release of Samurai Shodown II, set 2)</description>
@@ -16827,7 +16827,7 @@
 		<url>https://retroachievements.org/game/12708/hashes</url>
 	</game>
 
-	<game name="Retail/fatfursp/fatfursp">
+	<game name="Retail/Fatal Fury Special/fatfursp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Fatal Fury Special / Garou Densetsu Special (NGM-058 ~ NGH-058, set 1)</description>
@@ -16889,7 +16889,7 @@
 		<ra_hash>3020ffcb129267e20384fe60aa59f355</ra_hash>
 		<url>https://retroachievements.org/game/12709/hashes</url>
 	</game>
-	<game name="Retail/fatfursp/fatfurspa">
+	<game name="Retail/Fatal Fury Special/fatfurspa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Fatal Fury Special / Garou Densetsu Special (NGM-058 ~ NGH-058, set 2)</description>
@@ -16953,7 +16953,7 @@
 		<url>https://retroachievements.org/game/12709/hashes</url>
 	</game>
 
-	<game name="Retail/rbff2/rbff2">
+	<game name="Retail/Real Bout Fatal Fury 2 - The Newcomers/rbff2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - The Newcomers (NGM-2400)</description>
@@ -17016,7 +17016,7 @@
 		<ra_hash>13e11e70ad7adebe942bc00fd3c6e892</ra_hash>
 		<url>https://retroachievements.org/game/12710/hashes</url>
 	</game>
-	<game name="Retail/rbff2/rbff2h">
+	<game name="Retail/Real Bout Fatal Fury 2 - The Newcomers/rbff2h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - The Newcomers (NGH-2400)</description>
@@ -17079,7 +17079,7 @@
 		<ra_hash>8c26072bf9819a2ffd819fef949d2836</ra_hash>
 		<url>https://retroachievements.org/game/12710/hashes</url>
 	</game>
-	<game name="Retail/rbff2/rbff2k">
+	<game name="Retail/Real Bout Fatal Fury 2 - The Newcomers/rbff2k">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury 2 - The Newcomers (Korean release)</description>
@@ -17143,7 +17143,7 @@
 		<url>https://retroachievements.org/game/12710/hashes</url>
 	</game>
 
-	<game name="Retail/rbff1/rbff1">
+	<game name="Retail/Real Bout Fatal Fury/rbff1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury / Real Bout Garou Densetsu (NGM-095 ~ NGH-095)</description>
@@ -17207,7 +17207,7 @@
 		<ra_hash>c536ab83917a1c7d626ed5be7cd312b7</ra_hash>
 		<url>https://retroachievements.org/game/12724/hashes</url>
 	</game>
-	<game name="Retail/rbff1/rbff1a">
+	<game name="Retail/Real Bout Fatal Fury/rbff1a">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Real Bout Fatal Fury / Real Bout Garou Densetsu (bug fix revision)</description>
@@ -17559,7 +17559,7 @@
 		<url>https://retroachievements.org/game/12774/hashes</url>
 	</game>
 
-	<game name="Retail/lresort/lresort">
+	<game name="Retail/Last Resort/lresort">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Last Resort</description>
@@ -17617,7 +17617,7 @@
 		<ra_hash>deff1024b8ce1c7f02c4ea5fe26c95bb</ra_hash>
 		<url>https://retroachievements.org/game/12792/hashes</url>
 	</game>
-	<game name="Retail/lresort/lresortp">
+	<game name="Retail/Last Resort/lresortp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Prototype</comment>
@@ -17684,7 +17684,7 @@
 		<url>https://retroachievements.org/game/12792/hashes</url>
 	</game>
 
-	<game name="Retail/samsho4/samsho4">
+	<game name="Retail/Samurai Shodown IV - Amakusa's Revenge/samsho4">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin (NGM-222 ~ NGH-222)</description>
@@ -17748,7 +17748,7 @@
 		<ra_hash>f1b0e1dd18eb6df18ddbe5db53e1d8b2</ra_hash>
 		<url>https://retroachievements.org/game/12793/hashes</url>
 	</game>
-	<game name="Retail/samsho4/samsho4k">
+	<game name="Retail/Samurai Shodown IV - Amakusa's Revenge/samsho4k">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Paewang Jeonseol / Legend of a Warrior (Korean censored Samurai Shodown IV)</description>
@@ -17997,7 +17997,7 @@
 		<url>https://retroachievements.org/game/12860/hashes</url>
 	</game>
 
-	<game name="Retail/nslasher/nslasher">
+	<game name="Retail/Night Slashers/nslasher">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Night Slashers (Korea Rev 1.3, DE-0397-0 PCB)</description>
@@ -18027,7 +18027,7 @@
 		<ra_hash>26647c09aa06dd6ddde2c27ba60f3231</ra_hash>
 		<url>https://retroachievements.org/game/13250/hashes</url>
 	</game>
-	<game name="Retail/nslasher/nslashers">
+	<game name="Retail/Night Slashers/nslashers">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Night Slashers (Over Sea Rev 1.2, DE-0397-0 PCB)</description>
@@ -18058,7 +18058,7 @@
 		<url>https://retroachievements.org/game/13250/hashes</url>
 	</game>
 
-	<game name="Retail/captaven/captaven">
+	<game name="Retail/Captain America and the Avengers/captaven">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (Asia Rev 1.4)</description>
@@ -18093,7 +18093,7 @@
 		<ra_hash>11f196411b3498239f1d2bc84ada32b9</ra_hash>
 		<url>https://retroachievements.org/game/13251/hashes</url>
 	</game>
-	<game name="Retail/captaven/captavena">
+	<game name="Retail/Captain America and the Avengers/captavena">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (Asia Rev 1.0)</description>
@@ -18128,7 +18128,7 @@
 		<ra_hash>56fe782de4777887233c2f479df07f3e</ra_hash>
 		<url>https://retroachievements.org/game/13251/hashes</url>
 	</game>
-	<game name="Retail/captaven/captavene">
+	<game name="Retail/Captain America and the Avengers/captavene">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (UK Rev 1.4)</description>
@@ -18164,7 +18164,7 @@
 		<ra_hash>6c837f22141b0e9924613128e05b2a7a</ra_hash>
 		<url>https://retroachievements.org/game/13251/hashes</url>
 	</game>
-	<game name="Retail/captaven/captavenj">
+	<game name="Retail/Captain America and the Avengers/captavenj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (Japan Rev 0.2)</description>
@@ -18199,7 +18199,7 @@
 		<ra_hash>d927ae81593564da12a32c801d93c1c6</ra_hash>
 		<url>https://retroachievements.org/game/13251/hashes</url>
 	</game>
-	<game name="Retail/captaven/captavenu">
+	<game name="Retail/Captain America and the Avengers/captavenu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (US Rev 1.9)</description>
@@ -18234,7 +18234,7 @@
 		<ra_hash>428a170ecafc811d605df7a9740b3018</ra_hash>
 		<url>https://retroachievements.org/game/13251/hashes</url>
 	</game>
-	<game name="Retail/captaven/captavenua">
+	<game name="Retail/Captain America and the Avengers/captavenua">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (US Rev 1.4)</description>
@@ -18269,7 +18269,7 @@
 		<ra_hash>0e8f30dd57f7973764980ba991c6d396</ra_hash>
 		<url>https://retroachievements.org/game/13251/hashes</url>
 	</game>
-	<game name="Retail/captaven/captavenuu">
+	<game name="Retail/Captain America and the Avengers/captavenuu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Captain America and The Avengers (US Rev 1.6)</description>
@@ -18332,7 +18332,7 @@
 		<url>https://retroachievements.org/game/13276/hashes</url>
 	</game>
 
-	<game name="Retail/fghthist/fghthist">
+	<game name="Retail/Fighter's History/fghthist">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Fighter's History (World ver 43-09, DE-0395-1 PCB)</description>
@@ -18357,7 +18357,7 @@
 		<ra_hash>cecfe940a0ba0b7bd6cbb7433beaffc8</ra_hash>
 		<url>https://retroachievements.org/game/13284/hashes</url>
 	</game>
-	<game name="Retail/fghthist/fghthistu">
+	<game name="Retail/Fighter's History/fghthistu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Fighter's History (US ver 42-09, DE-0396-0 PCB)</description>
@@ -18532,7 +18532,7 @@
 		<url>https://retroachievements.org/game/13399/hashes</url>
 	</game>
 
-	<game name="Retail/asuka/asuka">
+	<game name="Retail/Asuka &amp; Asuka/asuka">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Asuka &amp; Asuka (World)</description>
@@ -18554,7 +18554,7 @@
 		<ra_hash>99028f5b6288daf4f5d378477e6ba8e7</ra_hash>
 		<url>https://retroachievements.org/game/13461/hashes</url>
 	</game>
-	<game name="Retail/asuka/asukaj">
+	<game name="Retail/Asuka &amp; Asuka/asukaj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Asuka &amp; Asuka (Japan, rev 1)</description>
@@ -18750,7 +18750,7 @@
 		<url>https://retroachievements.org/game/13581/hashes</url>
 	</game>
 
-	<game name="Retail/gunlock/gunlock">
+	<game name="Retail/RayForce/gunlock">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gunlock (Ver 2.3O 1994/01/20)</description>
@@ -18775,7 +18775,7 @@
 		<ra_hash>bac7d1ac90de58d5afc9d76026f16eaf</ra_hash>
 		<url>https://retroachievements.org/game/13588/hashes</url>
 	</game>
-	<game name="Retail/gunlock/rayforce">
+	<game name="Retail/RayForce/rayforce">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ray Force (Ver 2.3A 1994/01/20)</description>
@@ -18800,7 +18800,7 @@
 		<ra_hash>eda1ae4204bdc9068ae02162015e84d7</ra_hash>
 		<url>https://retroachievements.org/game/13588/hashes</url>
 	</game>
-	<game name="Retail/gunlock/rayforcej">
+	<game name="Retail/RayForce/rayforcej">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ray Force (Ver 2.3J 1994/01/20)</description>
@@ -18884,7 +18884,7 @@
 		<url>https://retroachievements.org/game/13598/hashes</url>
 	</game>
 
-	<game name="Retail/contcirc/contcirc">
+	<game name="Retail/Continental Circus/contcirc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Continental Circus (World)</description>
@@ -18914,7 +18914,7 @@
 		<ra_hash>b500065c31d6cdd7717940453a76e6b6</ra_hash>
 		<url>https://retroachievements.org/game/13613/hashes</url>
 	</game>
-	<game name="Retail/contcirc/contcircj">
+	<game name="Retail/Continental Circus/contcircj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>3D Effect cannot be disabled, use World romset instead!</comment>
@@ -18945,7 +18945,7 @@
 		<ra_hash>3bad79d23d6796d7e35279949e8a0abf</ra_hash>
 		<url>https://retroachievements.org/game/13613/hashes</url>
 	</game>
-	<game name="Retail/contcirc/contcircu">
+	<game name="Retail/Continental Circus/contcircu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Continental Circus (US set 1)</description>
@@ -18975,7 +18975,7 @@
 		<ra_hash>ef8272966589776b27eaeee7e84ca67b</ra_hash>
 		<url>https://retroachievements.org/game/13613/hashes</url>
 	</game>
-	<game name="Retail/contcirc/contcircua">
+	<game name="Retail/Continental Circus/contcircua">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>3D Effect cannot be disabled, use US Set 1 instead!</comment>
@@ -19235,7 +19235,7 @@
 		<url>https://retroachievements.org/game/13761/hashes</url>
 	</game>
 
-	<game name="Retail/burningf/burningf">
+	<game name="Retail/Burning Fight/burningf">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Burning Fight (NGM-018 ~ NGH-018)</description>
@@ -19293,7 +19293,7 @@
 		<ra_hash>504d6fc6bb4a767eca363474d9bb644d</ra_hash>
 		<url>https://retroachievements.org/game/13762/hashes</url>
 	</game>
-	<game name="Retail/burningf/burningfh">
+	<game name="Retail/Burning Fight/burningfh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Burning Fight (NGH-018, US)</description>
@@ -19351,7 +19351,7 @@
 		<ra_hash>5d43cd3332f65ceb9f9a9f780408f730</ra_hash>
 		<url>https://retroachievements.org/game/13762/hashes</url>
 	</game>
-	<game name="Retail/burningf/burningfp">
+	<game name="Retail/Burning Fight/burningfp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Prototype</comment>
@@ -19416,7 +19416,7 @@
 		<ra_hash>62726b181c25c497d2f2a9f28ed125cc</ra_hash>
 		<url>https://retroachievements.org/game/13762/hashes</url>
 	</game>
-	<game name="Retail/burningf/burningfpa">
+	<game name="Retail/Burning Fight/burningfpa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Prototype</comment>
@@ -19606,7 +19606,7 @@
 		<url>https://retroachievements.org/game/13770/hashes</url>
 	</game>
 
-	<game name="Retail/fatfury3/fatfury3">
+	<game name="Retail/Fatal Fury 3 - Road to the Final Victory/fatfury3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai (NGM-069 ~ NGH-069)</description>
@@ -19668,7 +19668,7 @@
 		<ra_hash>6c85b5d3bc968b68634bf17e1e09065c</ra_hash>
 		<url>https://retroachievements.org/game/13773/hashes</url>
 	</game>
-	<game name="Retail/fatfury3/ffury3bs">
+	<game name="Retail/Fatal Fury 3 - Road to the Final Victory/ffury3bs">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -19732,7 +19732,7 @@
 		<url>https://retroachievements.org/game/13773/hashes</url>
 	</game>
 
-	<game name="Retail/samsho3/samsho3">
+	<game name="Retail/Samurai Shodown III - Blades of Blood/samsho3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Samurai Shodown III / Samurai Spirits - Zankurou Musouken (NGM-087)</description>
@@ -19798,7 +19798,7 @@
 		<ra_hash>42557655bd7484156c2d1287392374b0</ra_hash>
 		<url>https://retroachievements.org/game/13775/hashes</url>
 	</game>
-	<game name="Retail/samsho3/fswords">
+	<game name="Retail/Samurai Shodown III - Blades of Blood/fswords">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Fighters Swords (Korean release of Samurai Shodown III)</description>
@@ -19861,7 +19861,7 @@
 		<ra_hash>6b854f2a57cdbabc9e43e7d201841dc3</ra_hash>
 		<url>https://retroachievements.org/game/13775/hashes</url>
 	</game>
-	<game name="Retail/samsho3/samsho3h">
+	<game name="Retail/Samurai Shodown III - Blades of Blood/samsho3h">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Samurai Shodown III / Samurai Spirits - Zankurou Musouken (NGH-087)</description>
@@ -20079,7 +20079,7 @@
 		<url>https://retroachievements.org/game/13781/hashes</url>
 	</game>
 
-	<game name="Retail/kotm/kotm">
+	<game name="Retail/King of the Monsters/kotm">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>King of the Monsters (set 1)</description>
@@ -20138,7 +20138,7 @@
 		<ra_hash>057827b74ba1259423d9c00de10b4300</ra_hash>
 		<url>https://retroachievements.org/game/13784/hashes</url>
 	</game>
-	<game name="Retail/kotm/kotmh">
+	<game name="Retail/King of the Monsters/kotmh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>King of the Monsters (set 2)</description>
@@ -20198,7 +20198,7 @@
 		<url>https://retroachievements.org/game/13784/hashes</url>
 	</game>
 
-	<game name="Retail/matrim/matrim">
+	<game name="Retail/Power Instinct Matrimelee/matrim">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Matrimelee / Shin Gouketsuji Ichizoku Toukon (NGM-2660 ~ NGH-2660)</description>
@@ -20260,7 +20260,7 @@
 		<ra_hash>4bf46d93cdc05b1235a08a287ee9174b</ra_hash>
 		<url>https://retroachievements.org/game/13790/hashes</url>
 	</game>
-	<game name="Retail/matrim/matrimbh">
+	<game name="Retail/Power Instinct Matrimelee/matrimbh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -20324,7 +20324,7 @@
 		<url>https://retroachievements.org/game/13790/hashes</url>
 	</game>
 
-	<game name="Retail/plegends/plegends">
+	<game name="Retail/Gogetsuji Legends/plegends">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gogetsuji Legends (US, Ver. 95.06.20)</description>
@@ -20361,7 +20361,7 @@
 		<ra_hash>17de5ec2342b3018c892a13e3cb37660</ra_hash>
 		<url>https://retroachievements.org/game/13791/hashes</url>
 	</game>
-	<game name="Retail/plegends/plegendsj">
+	<game name="Retail/Gogetsuji Legends/plegendsj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Gouketsuji Gaiden - Saikyou Densetsu (Japan, Ver. 95.06.20)</description>
@@ -20517,7 +20517,7 @@
 		<url>https://retroachievements.org/game/13796/hashes</url>
 	</game>
 
-	<game name="Retail/ncombat/ncombat">
+	<game name="Retail/Ninja Combat/ncombat">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ninja Combat (NGM-009)</description>
@@ -20579,7 +20579,7 @@
 		<ra_hash>039dc12553654c56e3c78f321ad6e620</ra_hash>
 		<url>https://retroachievements.org/game/13798/hashes</url>
 	</game>
-	<game name="Retail/ncombat/ncombath">
+	<game name="Retail/Ninja Combat/ncombath">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Ninja Combat (NGH-009)</description>
@@ -20706,7 +20706,7 @@
 		<url>https://retroachievements.org/game/13799/hashes</url>
 	</game>
 
-	<game name="Retail/samsho/samsho">
+	<game name="Retail/Samurai Shodown/samsho">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Samurai Shodown / Samurai Spirits (NGM-045)</description>
@@ -20767,7 +20767,7 @@
 		<ra_hash>71584ce454046d8b5c63ce863e8b6a42</ra_hash>
 		<url>https://retroachievements.org/game/13802/hashes</url>
 	</game>
-	<game name="Retail/samsho/samshoh">
+	<game name="Retail/Samurai Shodown/samshoh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Samurai Shodown / Samurai Spirits (NGH-045)</description>
@@ -20888,7 +20888,7 @@
 		<url>https://retroachievements.org/game/13808/hashes</url>
 	</game>
 
-	<game name="Retail/socbrawl/socbrawl">
+	<game name="Retail/Soccer Brawl/socbrawl">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Soccer Brawl (NGM-031)</description>
@@ -20946,7 +20946,7 @@
 		<ra_hash>4c56ad041c708f398cf553591d81caa1</ra_hash>
 		<url>https://retroachievements.org/game/13811/hashes</url>
 	</game>
-	<game name="Retail/socbrawl/socbrawlh">
+	<game name="Retail/Soccer Brawl/socbrawlh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Soccer Brawl (NGH-031)</description>
@@ -21461,7 +21461,7 @@
 		<url>https://retroachievements.org/game/13851/hashes</url>
 	</game>
 
-	<game name="Retail/tengai/tengai">
+	<game name="Retail/Sengoku Blade - Sengoku Ace Episode II/tengai">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Tengai (World)</description>
@@ -21483,7 +21483,7 @@
 		<ra_hash>22fdc9c5a205d18516d3782ae8c40a8a</ra_hash>
 		<url>https://retroachievements.org/game/13853/hashes</url>
 	</game>
-	<game name="Retail/tengai/tengaij">
+	<game name="Retail/Sengoku Blade - Sengoku Ace Episode II/tengaij">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Sengoku Blade - Sengoku Ace Episode II (Japan) / Tengai (World)</description>
@@ -21650,7 +21650,7 @@
 		<url>https://retroachievements.org/game/14654/hashes</url>
 	</game>
 
-	<game name="Retail/alcon/alcon">
+	<game name="Retail/Alcon/alcon">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alcon (US)</description>
@@ -21683,7 +21683,7 @@
 		<ra_hash>2d0ac987f2742d80be501b9334b9f064</ra_hash>
 		<url>https://retroachievements.org/game/14765/hashes</url>
 	</game>
-	<game name="Retail/alcon/slapfigh">
+	<game name="Retail/Alcon/slapfigh">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Slap Fight (A77 set, 8606M PCB)</description>
@@ -21716,7 +21716,7 @@
 		<ra_hash>73d6a4ad8ba46b255f33c32b94c989f7</ra_hash>
 		<url>https://retroachievements.org/game/14765/hashes</url>
 	</game>
-	<game name="Retail/alcon/slapfigha">
+	<game name="Retail/Alcon/slapfigha">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Slap Fight (A76 set, GX-006-A PCB)</description>
@@ -21818,7 +21818,7 @@
 		<url>https://retroachievements.org/game/14887/hashes</url>
 	</game>
 
-	<game name="Retail/kov/kov">
+	<game name="Retail/Knights of Valour/kov">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Knights of Valour / San Guo Zhan Ji / Sangoku Senki (ver. 117, Hong Kong)</description>
@@ -21845,7 +21845,7 @@
 		<ra_hash>a9e888a7a1585f349ffd77cc99bb2996</ra_hash>
 		<url>https://retroachievements.org/game/14890/hashes</url>
 	</game>
-	<game name="Retail/kov/kov115">
+	<game name="Retail/Knights of Valour/kov115">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Knights of Valour / San Guo Zhan Ji / Sangoku Senki (ver. 115)</description>
@@ -21903,7 +21903,7 @@
 		<url>https://retroachievements.org/game/14893/hashes</url>
 	</game>
 
-	<game name="Retail/mk/mk">
+	<game name="Retail/Mortal Kombat/mk">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mortal Kombat (rev 5.0 T-Unit 03/19/93)</description>
@@ -21931,7 +21931,7 @@
 		<ra_hash>07d935680b6501b2e42fe4baea021389</ra_hash>
 		<url>https://retroachievements.org/game/14976/hashes</url>
 	</game>
-	<game name="Retail/mk/mkr4">
+	<game name="Retail/Mortal Kombat/mkr4">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mortal Kombat (rev 4.0 T-Unit 02/11/93)</description>
@@ -21960,7 +21960,7 @@
 		<url>https://retroachievements.org/game/14976/hashes</url>
 	</game>
 
-	<game name="Retail/mk2/mk2">
+	<game name="Retail/Mortal Kombat II/mk2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mortal Kombat II (rev L3.1)</description>
@@ -21991,7 +21991,7 @@
 		<ra_hash>a683090976ec0f04dca81f6db9ca7484</ra_hash>
 		<url>https://retroachievements.org/game/14978/hashes</url>
 	</game>
-	<game name="Retail/mk2/mk2r21">
+	<game name="Retail/Mortal Kombat II/mk2r21">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mortal Kombat II (rev L2.1)</description>
@@ -22022,7 +22022,7 @@
 		<ra_hash>cd09b08224c91d656d8dedc31f91af04</ra_hash>
 		<url>https://retroachievements.org/game/14978/hashes</url>
 	</game>
-	<game name="Retail/mk2/mk2r31e">
+	<game name="Retail/Mortal Kombat II/mk2r31e">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mortal Kombat II (rev L3.1, European)</description>
@@ -22053,7 +22053,7 @@
 		<ra_hash>fba1208e9f306cd61b8bf6e6a1c5a5a4</ra_hash>
 		<url>https://retroachievements.org/game/14978/hashes</url>
 	</game>
-	<game name="Retail/mk2/mk2r42">
+	<game name="Retail/Mortal Kombat II/mk2r42">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -22085,7 +22085,7 @@
 		<ra_hash>1a1e7711672de486ce29704029108aa1</ra_hash>
 		<url>https://retroachievements.org/game/14978/hashes</url>
 	</game>
-	<game name="Retail/mk2/mk2r91">
+	<game name="Retail/Mortal Kombat II/mk2r91">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -22185,7 +22185,7 @@
 		<url>https://retroachievements.org/game/14988/hashes</url>
 	</game>
 
-	<game name="Retail/alpine/alpine">
+	<game name="Retail/Alpine Ski/alpine">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alpine Ski (set 1)</description>
@@ -22210,7 +22210,7 @@
 		<ra_hash>7c9fb847d117531433435b68b61f91f6</ra_hash>
 		<url>https://retroachievements.org/game/14993/hashes</url>
 	</game>
-	<game name="Retail/alpine/alpinea">
+	<game name="Retail/Alpine Ski/alpinea">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alpine Ski (set 2)</description>
@@ -22316,7 +22316,7 @@
 		<url>https://retroachievements.org/game/15003/hashes</url>
 	</game>
 
-	<game name="Retail/asteroid/asteroid">
+	<game name="Retail/Asteroids/asteroid">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Asteroids (rev 4)</description>
@@ -22332,7 +22332,7 @@
 		<ra_hash>cd76adfdb0f7227ec28f6dc8d0cb3221</ra_hash>
 		<url>https://retroachievements.org/game/15009/hashes</url>
 	</game>
-	<game name="Retail/asteroid/asteroid2">
+	<game name="Retail/Asteroids/asteroid2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Asteroids (rev 2)</description>
@@ -22479,7 +22479,7 @@
 		<url>https://retroachievements.org/game/15020/hashes</url>
 	</game>
 
-	<game name="Retail/starwars/starwars">
+	<game name="Retail/Star Wars/starwars">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Star Wars (set 1)</description>
@@ -22503,7 +22503,7 @@
 		<ra_hash>5badcaf789d3d1d09794d8f021f40f0e</ra_hash>
 		<url>https://retroachievements.org/game/15024/hashes</url>
 	</game>
-	<game name="Retail/starwars/starwars1">
+	<game name="Retail/Star Wars/starwars1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Star Wars (set 2)</description>
@@ -22527,7 +22527,7 @@
 		<ra_hash>1f47dd98fe25d457b49bd9c38f2d84b8</ra_hash>
 		<url>https://retroachievements.org/game/15024/hashes</url>
 	</game>
-	<game name="Retail/starwars/starwarso">
+	<game name="Retail/Star Wars/starwarso">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Star Wars (set 3)</description>
@@ -22718,7 +22718,7 @@
 		<url>https://retroachievements.org/game/15070/hashes</url>
 	</game>
 
-	<game name="Retail/psychos/psychos">
+	<game name="Retail/Psycho Soldier/psychos">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Psycho Soldier (US)</description>
@@ -22758,7 +22758,7 @@
 		<ra_hash>467dc3767af125f37b839e2426e1ee52</ra_hash>
 		<url>https://retroachievements.org/game/15071/hashes</url>
 	</game>
-	<game name="Retail/psychos/psychosj">
+	<game name="Retail/Psycho Soldier/psychosj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Psycho Soldier (Japan)</description>
@@ -22936,7 +22936,7 @@
 		<url>https://retroachievements.org/game/15090/hashes</url>
 	</game>
 
-	<game name="Retail/matmania/matmania">
+	<game name="Retail/Mat Mania/matmania">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Mat Mania</description>
@@ -22983,7 +22983,7 @@
 		<ra_hash>0a5d972e65cfa114eecdead24a8b0644</ra_hash>
 		<url>https://retroachievements.org/game/15106/hashes</url>
 	</game>
-	<game name="Retail/matmania/excthour">
+	<game name="Retail/Mat Mania/excthour">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Exciting Hour</description>
@@ -23191,7 +23191,7 @@
 		<url>https://retroachievements.org/game/15149/hashes</url>
 	</game>
 
-	<game name="Retail/qix/qix">
+	<game name="Retail/Qix/qix">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Qix (Rev 2)</description>
@@ -23218,7 +23218,7 @@
 		<ra_hash>1a8dba0e84b07d9100b47b280923f8b1</ra_hash>
 		<url>https://retroachievements.org/game/15158/hashes</url>
 	</game>
-	<game name="Retail/qix/qixa">
+	<game name="Retail/Qix/qixa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Qix (set 2, smaller roms)</description>
@@ -23246,7 +23246,7 @@
 		<ra_hash>bba186dc796c89c4d3c806b8a9905200</ra_hash>
 		<url>https://retroachievements.org/game/15158/hashes</url>
 	</game>
-	<game name="Retail/qix/qixb">
+	<game name="Retail/Qix/qixb">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Qix (set 2, larger roms)</description>
@@ -23266,7 +23266,7 @@
 		<ra_hash>96eeb76b416b340364bcb0fc09ab1cc9</ra_hash>
 		<url>https://retroachievements.org/game/15158/hashes</url>
 	</game>
-	<game name="Retail/qix/qixo">
+	<game name="Retail/Qix/qixo">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Qix (set 3, earlier)</description>
@@ -23293,7 +23293,7 @@
 		<url>https://retroachievements.org/game/15158/hashes</url>
 	</game>
 
-	<game name="Retail/sdungeon/sdungeon">
+	<game name="Retail/Space Dungeon/sdungeon">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Space Dungeon</description>
@@ -23319,7 +23319,7 @@
 		<ra_hash>78ab5f405b8c5f733036301fe75b7684</ra_hash>
 		<url>https://retroachievements.org/game/15160/hashes</url>
 	</game>
-	<game name="Retail/sdungeon/sdungeona">
+	<game name="Retail/Space Dungeon/sdungeona">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Space Dungeon (larger roms)</description>
@@ -23339,7 +23339,7 @@
 		<url>https://retroachievements.org/game/15160/hashes</url>
 	</game>
 
-	<game name="Retail/turtship/turtship">
+	<game name="Retail/Turtle Ship/turtship">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Turtle Ship (North America)</description>
@@ -23369,7 +23369,7 @@
 		<ra_hash>2b386e29c220b4d5ab89c718ee7efff7</ra_hash>
 		<url>https://retroachievements.org/game/15192/hashes</url>
 	</game>
-	<game name="Retail/turtship/turtshipj">
+	<game name="Retail/Turtle Ship/turtshipj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Turtle Ship (Japan)</description>
@@ -23399,7 +23399,7 @@
 		<ra_hash>0b2e44b3fc2833928d9e4595764281b4</ra_hash>
 		<url>https://retroachievements.org/game/15192/hashes</url>
 	</game>
-	<game name="Retail/turtship/turtshipk">
+	<game name="Retail/Turtle Ship/turtshipk">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Turtle Ship (Korea)</description>
@@ -23429,7 +23429,7 @@
 		<ra_hash>59b2e0523ec43c20c30c3f11dba2ac3d</ra_hash>
 		<url>https://retroachievements.org/game/15192/hashes</url>
 	</game>
-	<game name="Retail/turtship/turtshipkn">
+	<game name="Retail/Turtle Ship/turtshipkn">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Turtle Ship (Korea, 88/9)</description>
@@ -23488,7 +23488,7 @@
 		<url>https://retroachievements.org/game/15196/hashes</url>
 	</game>
 
-	<game name="Retail/nibbler/nibbler">
+	<game name="Retail/Nibbler/nibbler">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 9, set 1)</description>
@@ -23514,7 +23514,7 @@
 		<ra_hash>b1f28005494c5c2a58ac92b5b78d4eeb</ra_hash>
 		<url>https://retroachievements.org/game/15207/hashes</url>
 	</game>
-	<game name="Retail/nibbler/nibbler6">
+	<game name="Retail/Nibbler/nibbler6">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 6)</description>
@@ -23540,7 +23540,7 @@
 		<ra_hash>71b0dbe1d874e69211596b6c69e49d00</ra_hash>
 		<url>https://retroachievements.org/game/15207/hashes</url>
 	</game>
-	<game name="Retail/nibbler/nibbler7">
+	<game name="Retail/Nibbler/nibbler7">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 7)</description>
@@ -23566,7 +23566,7 @@
 		<ra_hash>7998964cb9535ea6f1b179d05ce1c818</ra_hash>
 		<url>https://retroachievements.org/game/15207/hashes</url>
 	</game>
-	<game name="Retail/nibbler/nibbler8">
+	<game name="Retail/Nibbler/nibbler8">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 8)</description>
@@ -23592,7 +23592,7 @@
 		<ra_hash>d5d9404e6e3dba04bb3f8db697d4ad46</ra_hash>
 		<url>https://retroachievements.org/game/15207/hashes</url>
 	</game>
-	<game name="Retail/nibbler/nibblera">
+	<game name="Retail/Nibbler/nibblera">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 9, set 2)</description>
@@ -23618,7 +23618,7 @@
 		<ra_hash>f9d39017ba0e348098c2d572c400d349</ra_hash>
 		<url>https://retroachievements.org/game/15207/hashes</url>
 	</game>
-	<game name="Retail/nibbler/nibblero">
+	<game name="Retail/Nibbler/nibblero">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 8, Olympia)</description>
@@ -23644,7 +23644,7 @@
 		<ra_hash>95d7ba2539c81661b2ac8c5844266b0c</ra_hash>
 		<url>https://retroachievements.org/game/15207/hashes</url>
 	</game>
-	<game name="Retail/nibbler/nibblerp">
+	<game name="Retail/Nibbler/nibblerp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Nibbler (rev 6, Pioneer Balloon conversion)</description>
@@ -23879,7 +23879,7 @@
 		<url>https://retroachievements.org/game/15570/hashes</url>
 	</game>
 
-	<game name="Retail/mpatrol/mpatrol">
+	<game name="Retail/Moon Patrol/mpatrol">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Moon Patrol</description>
@@ -23907,7 +23907,7 @@
 		<ra_hash>061555cc74fbca251edf86aa99cfeab7</ra_hash>
 		<url>https://retroachievements.org/game/15659/hashes</url>
 	</game>
-	<game name="Retail/mpatrol/mpatrolw">
+	<game name="Retail/Moon Patrol/mpatrolw">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Moon Patrol (Williams)</description>
@@ -24114,7 +24114,7 @@
 		<url>https://retroachievements.org/game/15760/hashes</url>
 	</game>
 
-	<game name="Retail/congo/congo">
+	<game name="Retail/Congo Bongo/congo">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Congo Bongo (Rev C, 2 board stack)</description>
@@ -24148,7 +24148,7 @@
 		<ra_hash>443fd8c93d17446bad49472af0e22dc3</ra_hash>
 		<url>https://retroachievements.org/game/15762/hashes</url>
 	</game>
-	<game name="Retail/congo/congoa">
+	<game name="Retail/Congo Bongo/congoa">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Congo Bongo (Rev C, 3 board stack)</description>
@@ -24182,7 +24182,7 @@
 		<ra_hash>0985c37cf39a01fe36336b638c66fc4c</ra_hash>
 		<url>https://retroachievements.org/game/15762/hashes</url>
 	</game>
-	<game name="Retail/congo/tiptop">
+	<game name="Retail/Congo Bongo/tiptop">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Tip Top (3 board stack)</description>
@@ -24308,7 +24308,7 @@
 		<url>https://retroachievements.org/game/15814/hashes</url>
 	</game>
 
-	<game name="Prototype/leds2011/leds2011">
+	<game name="Prototype/Led Storm Rally 2011/leds2011">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Led Storm Rally 2011 (World)</description>
@@ -24332,7 +24332,7 @@
 		<ra_hash>4ae7b96bde0e9aae7a1f98c7da8111e7</ra_hash>
 		<url>https://retroachievements.org/game/15823/hashes</url>
 	</game>
-	<game name="Prototype/leds2011/leds2011u">
+	<game name="Prototype/Led Storm Rally 2011/leds2011u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Led Storm Rally 2011 (US)</description>
@@ -24544,7 +24544,7 @@
 		<url>https://retroachievements.org/game/15882/hashes</url>
 	</game>
 
-	<game name="Retail/wwallyj/wwallyj">
+	<game name="Retail/Wally wo Sagase!/wwallyj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Wally wo Sagase! (rev B, Japan, 2 players) (FD1094 317-0197B)</description>
@@ -24571,7 +24571,7 @@
 		<ra_hash>92fc20b693365a65d96529406149db3e</ra_hash>
 		<url>https://retroachievements.org/game/15902/hashes</url>
 	</game>
-	<game name="Retail/wwallyj/wwallyja">
+	<game name="Retail/Wally wo Sagase!/wwallyja">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Wally wo Sagase! (rev A, Japan, 2 players) (FD1094 317-0197A)</description>
@@ -25100,7 +25100,7 @@
 		<url>https://retroachievements.org/game/17540/hashes</url>
 	</game>
 
-	<game name="Retail/spidman/spidman">
+	<game name="Retail/Spider-Man - The Videogame/spidman">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Spider-Man - The Videogame (World)</description>
@@ -25131,7 +25131,7 @@
 		<ra_hash>b941a3d48abe86d690a93261002f6e2d</ra_hash>
 		<url>https://retroachievements.org/game/17678/hashes</url>
 	</game>
-	<game name="Retail/spidman/spidmanj">
+	<game name="Retail/Spider-Man - The Videogame/spidmanj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Spider-Man - The Videogame (Japan)</description>
@@ -25162,7 +25162,7 @@
 		<ra_hash>2748ea9d5ed36485f2386dc298838697</ra_hash>
 		<url>https://retroachievements.org/game/17678/hashes</url>
 	</game>
-	<game name="Retail/spidman/spidmanu">
+	<game name="Retail/Spider-Man - The Videogame/spidmanu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Spider-Man - The Videogame (US, Rev A)</description>
@@ -25511,7 +25511,7 @@
 		<url>https://retroachievements.org/game/17893/hashes</url>
 	</game>
 
-	<game name="Retail/alien3/alien3">
+	<game name="Retail/Alien 3 - The Gun/alien3">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alien3 - The Gun (World)</description>
@@ -25541,7 +25541,7 @@
 		<ra_hash>5af10052357aafcef08cc73f1219ea3e</ra_hash>
 		<url>https://retroachievements.org/game/18013/hashes</url>
 	</game>
-	<game name="Retail/alien3/alien3j">
+	<game name="Retail/Alien 3 - The Gun/alien3j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alien3 - The Gun (Japan)</description>
@@ -25571,7 +25571,7 @@
 		<ra_hash>e4d0b48863b07d8e8f1da471598fea69</ra_hash>
 		<url>https://retroachievements.org/game/18013/hashes</url>
 	</game>
-	<game name="Retail/alien3/alien3u">
+	<game name="Retail/Alien 3 - The Gun/alien3u">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Alien3 - The Gun (US, Rev A)</description>
@@ -26487,7 +26487,7 @@
 		<url>https://retroachievements.org/game/20439/hashes</url>
 	</game>
 
-	<game name="Hack/dkongbp/dkongbp">
+	<game name="Hack/Donkey Kong Barrelpalooza/dkongbp">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -26519,7 +26519,7 @@
 		<ra_hash>efa3e20380304fb411aa33d759e84c37</ra_hash>
 		<url>https://retroachievements.org/game/20533/hashes</url>
 	</game>
-	<game name="Hack/dkongbp/dkongbp1">
+	<game name="Hack/Donkey Kong Barrelpalooza/dkongbp1">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -27061,7 +27061,7 @@
 		<url>https://retroachievements.org/game/25046/hashes</url>
 	</game>
 
-	<game name="Retail/tetrisp2/tetrisp2">
+	<game name="Retail/Tetris Plus 2/tetrisp2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Tetris Plus 2 (World, V2.8)</description>
@@ -27080,7 +27080,7 @@
 		<ra_hash>1f8a8cfc43febb48d0d6959d2db359b4</ra_hash>
 		<url>https://retroachievements.org/game/25299/hashes</url>
 	</game>
-	<game name="Retail/tetrisp2/tetrisp2a">
+	<game name="Retail/Tetris Plus 2/tetrisp2a">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Tetris Plus 2 (World, V2.7)</description>
@@ -27099,7 +27099,7 @@
 		<ra_hash>cf4ee87aff984487ac99b243526f9af6</ra_hash>
 		<url>https://retroachievements.org/game/25299/hashes</url>
 	</game>
-	<game name="Retail/tetrisp2/tetrisp2j">
+	<game name="Retail/Tetris Plus 2/tetrisp2j">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Tetris Plus 2 (Japan, V2.2)</description>
@@ -27118,7 +27118,7 @@
 		<ra_hash>babb98a6c9df4bd340475bbca90b8a5a</ra_hash>
 		<url>https://retroachievements.org/game/25299/hashes</url>
 	</game>
-	<game name="Retail/tetrisp2/tetrisp2ja">
+	<game name="Retail/Tetris Plus 2/tetrisp2ja">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Tetris Plus 2 (Japan, V2.1)</description>
@@ -27506,7 +27506,7 @@
 		<url>https://retroachievements.org/game/28438/hashes</url>
 	</game>
 
-	<game name="Subset/hsf2/hsf2">
+	<game name="Subset/Hyper Street Fighter II - The Anniversary Edition [Subset - Bonus]/hsf2">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Hyper Street Fighter II - The Anniversary Edition (USA 040202) (Subset - Bonus)</description>
@@ -27533,7 +27533,7 @@
 		<ra_hash>f96e4c55808d96982735479d6df65ca4</ra_hash>
 		<url>https://retroachievements.org/game/28555/hashes</url>
 	</game>
-	<game name="Subset/hsf2/hsf2df">
+	<game name="Subset/Hyper Street Fighter II - The Anniversary Edition [Subset - Bonus]/hsf2df">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<comment>Hack</comment>
@@ -28116,7 +28116,7 @@
 		<url>https://retroachievements.org/game/29732/hashes</url>
 	</game>
 
-	<game name="Retail/funybubl/funybubl">
+	<game name="Retail/Funny Bubble/funybubl">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Funny Bubble</description>
@@ -28143,7 +28143,7 @@
 		<ra_hash>98ae2acc7accff338ed5ac6b1b355b5d</ra_hash>
 		<url>https://retroachievements.org/game/29807/hashes</url>
 	</game>
-	<game name="Retail/funybubl/funybublc">
+	<game name="Retail/Funny Bubble/funybublc">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Funny Bubble (Comad version)</description>
@@ -28754,7 +28754,7 @@
 		<url>https://retroachievements.org/game/45795/hashes</url>
 	</game>
 
-	<game name="Retail/sailormn/sailormn">
+	<game name="Retail/Pretty Soldier Sailor Moon/sailormn">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Bishoujo Senshi Sailor Moon (Version 95/03/22B, Japan)</description>
@@ -28783,7 +28783,7 @@
 		<ra_hash>1ff635b6dd49c1b03bb02c35c3823cf6</ra_hash>
 		<url>https://retroachievements.org/game/4845/hashes</url>
 	</game>
-	<game name="Retail/sailormn/sailormnj">
+	<game name="Retail/Pretty Soldier Sailor Moon/sailormnj">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Bishoujo Senshi Sailor Moon (Version 95/03/22B, Japan)</description>
@@ -28828,7 +28828,7 @@
 		<ra_hash>6fea1b51387e327e43e06222b2755b4e</ra_hash>
 		<url>https://retroachievements.org/game/4845/hashes</url>
 	</game>
-	<game name="Retail/sailormn/sailormnu">
+	<game name="Retail/Pretty Soldier Sailor Moon/sailormnu">
 		<category>FBNeo</category>
 		<source>fbneo</source>
 		<description>Pretty Soldier Sailor Moon (Version 95/03/22B, USA)</description>

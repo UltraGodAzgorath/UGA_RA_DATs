@@ -5,12 +5,12 @@
 		<name>RA - Nintendo DSi</name>
 		<description>Nintendo DSi</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/78-nintendo-dsi/games</url>
-		<titlecount>82</titlecount>
-		<hashcount>82</hashcount>
+		<titlecount>84</titlecount>
+		<hashcount>84</hashcount>
 	</header>
 
 	<game name="Retail/1001 Blockbusters (Europe)">
@@ -513,7 +513,15 @@
 		<url>https://retroachievements.org/game/22310/hashes</url>
 	</game>
 
-	<game name="Retail/Mario Calculator (USA) (Rev 1)">
+	<game name="Retail/Mario Calculator/Mario Calculator (Europe, Australia)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Mario Calculator (Europe, Australia)</description>
+		<rom name="Mario Calculator (Europe, Australia).nds" size="000" crc="000" md5="000" sha1="000"/>
+		<ra_hash>38dc13aefec33eaad2ff6eb962d57128</ra_hash>
+		<url>https://retroachievements.org/game/27462/hashes</url>
+	</game>
+	<game name="Retail/Mario Calculator/Mario Calculator (USA) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mario Calculator (USA) (Rev 1)</description>
@@ -724,6 +732,15 @@
 		<rom name="Word Searcher (USA).nds" size="4971520" crc="CEEA65E0" md5="6705f14725d6bb078980aba684d749d3" sha1="8c58f897874f6e412178950200ead88798a38931"/>
 		<ra_hash>4411b1b83184976fe32264de70717de0</ra_hash>
 		<url>https://retroachievements.org/game/22369/hashes</url>
+	</game>
+
+	<game name="Retail/X-Scape (USA)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>X-Scape (USA)</description>
+		<rom name="X-Scape (USA).nds" size="000" crc="000" md5="000" sha1="000"/>
+		<ra_hash>61d78c2231a515a3099cf36bee2edf8c</ra_hash>
+		<url>https://retroachievements.org/game/26490/hashes</url>
 	</game>
 
 	<game name="Retail/Zuma's Revenge! (DSiware) (Europe, Australia) (En)">

@@ -5,8 +5,8 @@
 		<name>RA - Microsoft MSX</name>
 		<description>Microsoft MSX</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/29-microsoft-msx/games</url>
 		<titlecount>210</titlecount>
@@ -150,7 +150,7 @@
 		<url>https://retroachievements.org/game/22026/hashes</url>
 	</game>
 
-	<game name="Retail/Ancient Ys Vanished - Omen/Ancient Ys Vanished - Omen (1987) (Falcom) (jp)">
+	<game name="Retail/Ys - The Vanished Omens/Ancient Ys Vanished - Omen (1987) (Falcom) (jp)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Ancient Ys Vanished - Omen (1987) (Falcom) (jp)</description>
@@ -158,7 +158,7 @@
 		<ra_hash>c4060a8ec561305decef0814581deba2</ra_hash>
 		<url>https://retroachievements.org/game/17363/hashes</url>
 	</game>
-	<game name="Retail/Ancient Ys Vanished - Omen/Ancient Ys Vanished - Omen (1987) (Falcom) (JP) (a3)">
+	<game name="Retail/Ys - The Vanished Omens/Ancient Ys Vanished - Omen (1987) (Falcom) (JP) (a3)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Ancient Ys Vanished - Omen (1987) (Falcom) (JP) (a3)</description>
@@ -228,7 +228,7 @@
 		<url>https://retroachievements.org/game/33879/hashes</url>
 	</game>
 
-	<game name="Retail/Becky/Becky (Japan)">
+	<game name="Retail/Otenba Becky no Daibouken/Becky (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Becky (Japan)</description>
@@ -236,7 +236,7 @@
 		<ra_hash>c47b53b72c6c3588ea5b881c0fcdba2b</ra_hash>
 		<url>https://retroachievements.org/game/4026/hashes</url>
 	</game>
-	<game name="Retail/Becky/Becky (Japan) (En) (v1.0) (Sargon,hap)">
+	<game name="Retail/Otenba Becky no Daibouken/Becky (Japan) (En) (v1.0) (Sargon,hap)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Becky (Japan) (En) (v1.0) (Sargon,hap)</description>
@@ -415,15 +415,15 @@
 		<url>https://retroachievements.org/game/34402/hashes</url>
 	</game>
 
-	<game name="Retail/Dragon Quest/Dragon Quest (1986) (Enix) (JP) (a)">
-		<category></category>
+	<game name="Retail/Dragon Quest (MSX2)/Dragon Quest (1986) (Enix) (JP) (a)">
+		<category>MSX2</category>
 		<source>TOSEC</source>
 		<description>Dragon Quest (1986) (Enix) (JP) (a)</description>
 		<rom name="Dragon Quest (1986) (Enix) (JP) (a).rom" size="131072" crc="0C48FF9E" md5="63672a3fdc8a481e3ac38ab1a36b5167" sha1="27f9144fb24b434f7a75737aa694283084782766"/>
 		<ra_hash>63672a3fdc8a481e3ac38ab1a36b5167</ra_hash>
 		<url>https://retroachievements.org/game/16400/hashes</url>
 	</game>
-	<game name="Retail/Dragon Quest/Dragon Quest (Japan) (MSX2)">
+	<game name="Retail/Dragon Quest (MSX2)/Dragon Quest (Japan) (MSX2)">
 		<category>MSX2</category>
 		<source>No-Intro</source>
 		<description>Dragon Quest (Japan) (MSX2)</description>
@@ -431,8 +431,8 @@
 		<ra_hash>b6a39a89fb0df0be5dff7d64f5fe8900</ra_hash>
 		<url>https://retroachievements.org/game/16400/hashes</url>
 	</game>
-	<game name="Retail/Dragon Quest/Dragon Quest (Japan) (En) (v201804xx) (Django)">
-		<category></category>
+	<game name="Retail/Dragon Quest (MSX2)/Dragon Quest (Japan) (En) (v201804xx) (Django)">
+		<category>MSX2</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Quest (Japan) (En) (v201804xx) (Django)</description>
 		<rom name="Dragon Quest (Japan) (En) (v201804xx) (Django).rom" size="131072" crc="37E616F3" md5="32d02eee52a1bce4f21958d98571140b" sha1="cae1f38614fac53c414bd515d8c7a6be29a81525"/>
@@ -449,16 +449,16 @@
 		<url>https://retroachievements.org/game/16399/hashes</url>
 	</game>
 
-	<game name="Retail/Dragon Quest II/Dragon Quest II (Japan)">
-		<category></category>
+	<game name="Retail/Dragon Quest II - Pantheon of Evil Spirits (MSX2)/Dragon Quest II (Japan)">
+		<category>MSX2</category>
 		<source>No-Intro</source>
 		<description>Dragon Quest II (Japan)</description>
 		<rom name="Dragon Quest II (Japan).rom" size="262144" crc="0BF0C3F5" md5="b2e0120f0a937fab09a37a252ab0faea" sha1="05280f0a26ac5c42ab63b80a487bb909683e7461"/>
 		<ra_hash>b2e0120f0a937fab09a37a252ab0faea</ra_hash>
 		<url>https://retroachievements.org/game/16402/hashes</url>
 	</game>
-	<game name="Retail/Dragon Quest II/Dragon Quest II (Japan) (Alt)">
-		<category></category>
+	<game name="Retail/Dragon Quest II - Pantheon of Evil Spirits (MSX2)/Dragon Quest II (Japan) (Alt)">
+		<category>MSX2</category>
 		<source>No-Intro</source>
 		<description>Dragon Quest II (Japan) (Alt)</description>
 		<rom name="Dragon Quest II (Japan) (Alt).rom" size="262144" crc="E012EE7A" md5="92139e59f1e8fe30d5550112b300cc5c" sha1="77fcce7b7c9c915fb0adff059141d4d4307f5a22"/>
@@ -536,7 +536,7 @@
 		<url>https://retroachievements.org/game/19726/hashes</url>
 	</game>
 
-	<game name="Retail/Ganbare Goemon! - Karakuri Douchuu/Ganbare Goemon! - Karakuri Douchuu (Japan) (En) (v0.9.5) (MSX Translations)">
+	<game name="Retail/Ganbare Goemon! Karakuri Douchuu/Ganbare Goemon! - Karakuri Douchuu (Japan) (En) (v0.9.5) (MSX Translations)">
 		<category>MSX</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ganbare Goemon! - Karakuri Douchuu (Japan) (En) (v0.9.5) (MSX Translations)</description>
@@ -544,7 +544,7 @@
 		<ra_hash>c5ec0e2d716c3ba652b5cdfa908546e5</ra_hash>
 		<url>https://retroachievements.org/game/3269/hashes</url>
 	</game>
-	<game name="Retail/Ganbare Goemon! - Karakuri Douchuu/Ganbare Goemon! - Karakuri Douchuu (Japan) (Wii U Virtual Console)">
+	<game name="Retail/Ganbare Goemon! Karakuri Douchuu/Ganbare Goemon! - Karakuri Douchuu (Japan) (Wii U Virtual Console)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ganbare Goemon! - Karakuri Douchuu (Japan) (Wii U Virtual Console)</description>
@@ -596,7 +596,7 @@
 		<url>https://retroachievements.org/game/3263/hashes</url>
 	</game>
 
-	<game name="Retail/Golvellius II/Golvellius II (1988) (Compile) (JP)">
+	<game name="Retail/Shin Maou Golvellius/Golvellius II (1988) (Compile) (JP)">
 		<category></category>
 		<source>TOSEC</source>
 		<description>Golvellius II (1988) (Compile) (JP)</description>
@@ -609,7 +609,7 @@
 		<ra_hash>3d7e912a3a61765bf5c2c30d7973fe33</ra_hash>
 		<url>https://retroachievements.org/game/16404/hashes</url>
 	</game>
-	<game name="Retail/Golvellius II/Golvellius II (Japan) (En) (v1.0) (Woomb)">
+	<game name="Retail/Shin Maou Golvellius/Golvellius II (Japan) (En) (v1.0) (Woomb)">
 		<category></category>
 		<source>TOSEC, RAPatches</source>
 		<description>Golvellius II (Japan) (En) (v1.0) (Woomb)</description>
@@ -668,7 +668,7 @@
 		<url>https://retroachievements.org/game/20355/hashes</url>
 	</game>
 
-	<game name="Retail/Kekkyoku Nankyoku Dai Bouken/Kekkyoku Nankyoku Dai Bouken (Japan) (Joystick Patch) (v1.0) (gdx)">
+	<game name="Retail/Antarctic Adventure/Kekkyoku Nankyoku Dai Bouken (Japan) (Joystick Patch) (v1.0) (gdx)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Kekkyoku Nankyoku Dai Bouken (Japan) (Joystick Patch) (v1.0) (gdx)</description>
@@ -676,7 +676,7 @@
 		<ra_hash>52f1cbeedbf24ebf04aab1ef11098941</ra_hash>
 		<url>https://retroachievements.org/game/18099/hashes</url>
 	</game>
-	<game name="Retail/Kekkyoku Nankyoku Dai Bouken/Kekkyoku Nankyoku Dai Bouken (Japan) (Wii U Virtual Console)">
+	<game name="Retail/Antarctic Adventure/Kekkyoku Nankyoku Dai Bouken (Japan) (Wii U Virtual Console)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kekkyoku Nankyoku Dai Bouken (Japan) (Wii U Virtual Console)</description>
@@ -685,7 +685,7 @@
 		<url>https://retroachievements.org/game/18099/hashes</url>
 	</game>
 
-	<game name="Retail/Kick It/Kick It (Japan)">
+	<game name="Retail/Kick It!/Kick It (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kick It (Japan)</description>
@@ -693,7 +693,7 @@
 		<ra_hash>b8e00a95125c7f0a1bc082cc52cbd006</ra_hash>
 		<url>https://retroachievements.org/game/32486/hashes</url>
 	</game>
-	<game name="Retail/Kick It/Kick It (Japan) (Alt)">
+	<game name="Retail/Kick It!/Kick It (Japan) (Alt)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Kick It (Japan) (Alt)</description>
@@ -702,7 +702,7 @@
 		<url>https://retroachievements.org/game/32486/hashes</url>
 	</game>
 
-	<game name="Retail/King Kong 2 - Yomigaeru Densetu/King Kong 2 - Yomigaeru Densetsu (Japan)">
+	<game name="Retail/King Kong 2 - Yomigaeru Densetsu/King Kong 2 - Yomigaeru Densetsu (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>King Kong 2 - Yomigaeru Densetsu (Japan)</description>
@@ -710,11 +710,11 @@
 		<ra_hash>a7bc0525d6367fe9b32eb568a14133e7</ra_hash>
 		<url>https://retroachievements.org/game/25625/hashes</url>
 	</game>
-	<game name="Retail/King Kong 2 - Yomigaeru Densetsu/King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok)">
+	<game name="Retail/King Kong 2 - Yomigaeru Densetsu/King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok)</description>
-		<rom name="King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok).rom" size="131072" crc="7E73DD51" md5="63d47b222f8e54a69d7702daee2e9cb3" sha1="e178917d1974ac85fd58cb93b936eb9a6f44ba0d"/>
+		<description>King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok)</description>
+		<rom name="King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok).rom" size="131072" crc="7E73DD51" md5="63d47b222f8e54a69d7702daee2e9cb3" sha1="e178917d1974ac85fd58cb93b936eb9a6f44ba0d"/>
 		<ra_hash>63d47b222f8e54a69d7702daee2e9cb3</ra_hash>
 		<url>https://retroachievements.org/game/25625/hashes</url>
 	</game>
@@ -1267,7 +1267,7 @@
 		<url>https://retroachievements.org/game/16395/hashes</url>
 	</game>
 
-	<game name="Retail/Picture Puzzle/Picture Puzzle (Japan)">
+	<game name="Retail/Picture Puzzle (HAL Laboratory)/Picture Puzzle (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Picture Puzzle (Japan)</description>
@@ -1275,7 +1275,7 @@
 		<ra_hash>9383ba8643fd1000b5cc099cf9d46822</ra_hash>
 		<url>https://retroachievements.org/game/16396/hashes</url>
 	</game>
-	<game name="Retail/Picture Puzzle/Picture Puzzle (Japan) (Alt)">
+	<game name="Retail/Picture Puzzle (HAL Laboratory)/Picture Puzzle (Japan) (Alt)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Picture Puzzle (Japan) (Alt)</description>
@@ -1576,7 +1576,7 @@
 		<url>https://retroachievements.org/game/34169/hashes</url>
 	</game>
 
-	<game name="Retail/Stone of Wisdom, The/Stone of Wisdom, The (Japan)">
+	<game name="Retail/The Stone of Wisdom/Stone of Wisdom, The (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Stone of Wisdom, The (Japan)</description>
@@ -1584,7 +1584,7 @@
 		<ra_hash>c5b05f12e6c3bfe8f8391e949508eff7</ra_hash>
 		<url>https://retroachievements.org/game/33195/hashes</url>
 	</game>
-	<game name="Retail/Stone of Wisdom, The/Stone of Wisdom, The (Japan) (En) (v1.0) (GDX)">
+	<game name="Retail/The Stone of Wisdom/Stone of Wisdom, The (Japan) (En) (v1.0) (GDX)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Stone of Wisdom, The (Japan) (En) (v1.0) (GDX)</description>
@@ -1655,7 +1655,7 @@
 		<url>https://retroachievements.org/game/17024/hashes</url>
 	</game>
 
-	<game name="Homebrew/Sword of Ianna, The/Sword of Ianna, The (World) (En,Es) (v1.2) (Aftermarket) (Unl)">
+	<game name="Homebrew/The Sword of Ianna/Sword of Ianna, The (World) (En,Es) (v1.2) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sword of Ianna, The (World) (En,Es) (v1.2) (Aftermarket) (Unl)</description>
@@ -1663,7 +1663,7 @@
 		<ra_hash>a5cbdd2d012cccd49b8bce76db66e55c</ra_hash>
 		<url>https://retroachievements.org/game/18786/hashes</url>
 	</game>
-	<game name="Homebrew/Sword of Ianna, The/Sword of Ianna, The (World) (Fr) (v1.2) (Aftermarket) (Unl)">
+	<game name="Homebrew/The Sword of Ianna/Sword of Ianna, The (World) (Fr) (v1.2) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sword of Ianna, The (World) (Fr) (v1.2) (Aftermarket) (Unl)</description>
@@ -1872,7 +1872,7 @@
 		<url>https://retroachievements.org/game/31894/hashes</url>
 	</game>
 
-	<game name="Retail/Yuureikun - Mr. Ghost/Yuurei-kun (Japan)">
+	<game name="Retail/Yuurei-kun/Yuurei-kun (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yuurei-kun (Japan)</description>

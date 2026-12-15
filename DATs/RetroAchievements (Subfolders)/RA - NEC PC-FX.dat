@@ -5,8 +5,8 @@
 		<name>RA - NEC PC-FX</name>
 		<description>NEC PC-FX</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/49-pc-fx/games</url>
 		<titlecount>21</titlecount>
@@ -210,7 +210,7 @@
 		<url>https://retroachievements.org/game/16464/hashes</url>
 	</machine>
 
-	<machine name="Retail/Team Innocent - The Point of No Return - G.C.P.O.SS/Team Innocent - The Point of No Return - G.C.P.O.SS (Japan)">
+	<machine name="Retail/Team Innocent - The Point of No Return/Team Innocent - The Point of No Return - G.C.P.O.SS (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Team Innocent - The Point of No Return - G.C.P.O.SS (Japan)</description>
@@ -218,7 +218,7 @@
 		<ra_hash>3827b255e716ef0670378fb6e0b47fb1</ra_hash>
 		<url>https://retroachievements.org/game/16465/hashes</url>
 	</machine>
-	<machine name="Retail/Team Innocent - The Point of No Return - G.C.P.O.SS/Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (En) (v0.9.1) (Derek Pascarella)">
+	<machine name="Retail/Team Innocent - The Point of No Return/Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (En) (v0.9.1) (Derek Pascarella)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (En) (v0.9.1) (Derek Pascarella)</description>

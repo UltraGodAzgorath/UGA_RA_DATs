@@ -5,8 +5,8 @@
 		<name>RA - Sega Saturn</name>
 		<description>Sega Saturn</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/39-saturn/games</url>
 		<titlecount>208</titlecount>
@@ -429,7 +429,7 @@
 		<url>https://retroachievements.org/game/32865/hashes</url>
 	</machine>
 
-	<machine name="Retail/Densetsu no Ogre Battle/Densetsu no Ogre Battle (Japan)">
+	<machine name="Retail/Ogre Battle - The March of the Black Queen/Densetsu no Ogre Battle (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Densetsu no Ogre Battle (Japan)</description>
@@ -437,7 +437,7 @@
 		<ra_hash>4bdd3da6e9fe5e81190a4de0d69aa40f</ra_hash>
 		<url>https://retroachievements.org/game/20248/hashes</url>
 	</machine>
-	<machine name="Retail/Densetsu no Ogre Battle/Densetsu no Ogre Battle (Japan) (En) (v1.3.1) (Stardust Crusaders)">
+	<machine name="Retail/Ogre Battle - The March of the Black Queen/Densetsu no Ogre Battle (Japan) (En) (v1.3.1) (Stardust Crusaders)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Densetsu no Ogre Battle (Japan) (En) (v1.3.1) (Stardust Crusaders)</description>
@@ -922,7 +922,7 @@
 		<url>https://retroachievements.org/game/6767/hashes</url>
 	</machine>
 
-	<machine name="Retail/Magical Night Dreams - Cotton 2/Magical Night Dreams - Cotton 2 (Japan)">
+	<machine name="Retail/Cotton 2 - Magical Night Dreams/Magical Night Dreams - Cotton 2 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Magical Night Dreams - Cotton 2 (Japan)</description>
@@ -930,7 +930,7 @@
 		<ra_hash>548e48c29ea58291c36d823519b2fca1</ra_hash>
 		<url>https://retroachievements.org/game/3604/hashes</url>
 	</machine>
-	<machine name="Retail/Magical Night Dreams - Cotton 2/Magical Night Dreams - Cotton 2 (Japan) (En) (v0.9) (nanashi)">
+	<machine name="Retail/Cotton 2 - Magical Night Dreams/Magical Night Dreams - Cotton 2 (Japan) (En) (v0.9) (nanashi)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Magical Night Dreams - Cotton 2 (Japan) (En) (v0.9) (nanashi)</description>

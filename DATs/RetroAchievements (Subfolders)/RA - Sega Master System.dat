@@ -5,8 +5,8 @@
 		<name>RA - Sega Master System</name>
 		<description>Sega Master System</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/11-master-system/games</url>
 		<titlecount>242</titlecount>
@@ -21,7 +21,7 @@
 		<ra_hash>e8b26871629b938887757a64798df6dc</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Alex Kidd in Miracle World (USA, Europe)</description>
@@ -29,7 +29,7 @@
 		<ra_hash>3d9a8d5c2d6d3f8ff63a8f7c77ffa983</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)</description>
@@ -37,7 +37,7 @@
 		<ra_hash>f43e74ffec58ddf62f0b8667d31f22c0</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Es) (v1.0) (Wave Trans)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Es) (v1.0) (Wave Trans)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Es) (v1.0) (Wave Trans)</description>
@@ -45,7 +45,7 @@
 		<ra_hash>8d3df8d20e5beb5682c44bc2e2da16fa</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0)</description>
@@ -53,7 +53,7 @@
 		<ra_hash>f69a7b54835381e7a91333c4d78a51f2</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0)</description>
@@ -61,7 +61,7 @@
 		<ra_hash>e53f30ba87d1efeb8c5652e2d29737cb</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Pt) (v1.0) (CBT)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Pt) (v1.0) (CBT)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Pt) (v1.0) (CBT)</description>
@@ -69,7 +69,7 @@
 		<ra_hash>ba4e6991da1b864b24089e2ea642cce6</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Alex Kidd in Miracle World/Alex Kidd no Miracle World (Japan)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd no Miracle World (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Alex Kidd no Miracle World (Japan)</description>
@@ -78,7 +78,7 @@
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
 
-	<game name="Retail/Snail Maze - SMS BIOS/(BIOS) Sega Master System (USA, Europe) (v1.3)">
+	<game name="Retail/Snail Maze/(BIOS) Sega Master System (USA, Europe) (v1.3)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>(BIOS) Sega Master System (USA, Europe) (v1.3)</description>
@@ -86,7 +86,7 @@
 		<ra_hash>840481177270d5642a14ca71ee72844c</ra_hash>
 		<url>https://retroachievements.org/game/11612/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Sega Master System/Snail Maze - Music Demo (USA, Europe)">
+	<game name="Retail/Snail Maze/Snail Maze - Music Demo (USA, Europe)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Snail Maze - Music Demo (USA, Europe)</description>
@@ -94,7 +94,7 @@
 		<ra_hash>ffcb0fedde6b7f8377ca99232c123597</ra_hash>
 		<url>https://retroachievements.org/game/11612/hashes</url>
 	</game>
-	<game name="Retail/(BIOS) Sega Master System/Snail Maze - SMS BIOS (v1.3) (USA, Europe)">
+	<game name="Retail/Snail Maze/Snail Maze - SMS BIOS (v1.3) (USA, Europe)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Snail Maze - SMS BIOS (v1.3) (USA, Europe)</description>
@@ -207,7 +207,7 @@
 		<ra_hash>810f65d7a7a8462c40c01bea3d5d7d01</ra_hash>
 		<url>https://retroachievements.org/game/10000/hashes</url>
 	</game>
-	<game name="Retail/Aleste/Power Strike (USA, Europe, Brazil) (En)">
+	<game name="Retail/Power Strike/Power Strike (USA, Europe, Brazil) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Power Strike (USA, Europe, Brazil) (En)</description>
@@ -724,7 +724,7 @@
 		<url>https://retroachievements.org/game/10880/hashes</url>
 	</game>
 
-	<game name="Retail/Ecco The Dolphin/Ecco The Dolphin (Europe, Brazil) (En)">
+	<game name="Retail/Ecco the Dolphin/Ecco The Dolphin (Europe, Brazil) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ecco The Dolphin (Europe, Brazil) (En)</description>
@@ -732,7 +732,7 @@
 		<ra_hash>bea00f9b73ac248bafa7e406a5489b32</ra_hash>
 		<url>https://retroachievements.org/game/13228/hashes</url>
 	</game>
-	<game name="Retail/Ecco The Dolphin/Ecco The Dolphin (Europe, Brazil) (Es) (v1.0) (Wave)">
+	<game name="Retail/Ecco the Dolphin/Ecco The Dolphin (Europe, Brazil) (Es) (v1.0) (Wave)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ecco The Dolphin (Europe, Brazil) (Es) (v1.0) (Wave)</description>
@@ -1120,7 +1120,7 @@
 		<ra_hash>a5736126ed7e8569a189065ec20adf72</ra_hash>
 		<url>https://retroachievements.org/game/10712/hashes</url>
 	</game>
-	<game name="Retail/Lord of Sword/Lord of the Sword (USA, Europe, Brazil) (En)">
+	<game name="Retail/Lord of the Sword/Lord of the Sword (USA, Europe, Brazil) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Lord of the Sword (USA, Europe, Brazil) (En)</description>
@@ -1129,7 +1129,7 @@
 		<url>https://retroachievements.org/game/10712/hashes</url>
 	</game>
 
-	<game name="Retail/Lucky Dime Caper Starring Donald Duck, The/Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En)">
+	<game name="Retail/The Lucky Dime Caper starring Donald Duck/Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En)</description>
@@ -1137,7 +1137,7 @@
 		<ra_hash>653f10042a5ee5854ccf971456641a4d</ra_hash>
 		<url>https://retroachievements.org/game/10714/hashes</url>
 	</game>
-	<game name="Retail/Lucky Dime Caper Starring Donald Duck, The/Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt)">
+	<game name="Retail/The Lucky Dime Caper starring Donald Duck/Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt)</description>
@@ -1253,7 +1253,7 @@
 		<ra_hash>d649ce52d05d88efdaca81d2ccc57d2d</ra_hash>
 		<url>https://retroachievements.org/game/10777/hashes</url>
 	</game>
-	<game name="Retail/Monica no Castelo do Dragao/Wonder Boy in Monster Land (USA, Europe)">
+	<game name="Retail/Wonder Boy in Monster Land/Wonder Boy in Monster Land (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wonder Boy in Monster Land (USA, Europe)</description>
@@ -1497,7 +1497,7 @@
 		<url>https://retroachievements.org/game/10058/hashes</url>
 	</game>
 
-	<game name="Retail/Rambo - First Blood Part II/Rambo - First Blood Part II (USA)">
+	<game name="Retail/Rambo - First Blood Part 2/Rambo - First Blood Part II (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Rambo - First Blood Part II (USA)</description>
@@ -1505,7 +1505,7 @@
 		<ra_hash>7a080a155ad6a806da88aa1d3576d78c</ra_hash>
 		<url>https://retroachievements.org/game/10440/hashes</url>
 	</game>
-	<game name="Retail/Rambo - First Blood Part II/Secret Command (Europe)">
+	<game name="Retail/Rambo - First Blood Part 2/Secret Command (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Secret Command (Europe)</description>
@@ -1684,7 +1684,7 @@
 		<ra_hash>dc13a61eafe75c13c15b5ece419ac57b</ra_hash>
 		<url>https://retroachievements.org/game/9962/hashes</url>
 	</game>
-	<game name="Retail/Sonic The Hedgehog/Sonic the Hedgehog (USA, Europe, Brazil) (En) (FM Hack) (Valleybell) (1.00)">
+	<game name="Retail/Sonic the Hedgehog/Sonic the Hedgehog (USA, Europe, Brazil) (En) (FM Hack) (Valleybell) (1.00)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic the Hedgehog (USA, Europe, Brazil) (En) (FM Hack) (Valleybell) (1.00)</description>
@@ -1692,7 +1692,7 @@
 		<ra_hash>287c73df22264483efb3434b7d58908a</ra_hash>
 		<url>https://retroachievements.org/game/9962/hashes</url>
 	</game>
-	<game name="Retail/Sonic The Hedgehog/Sonic the Hedgehog (USA, Europe, Brazil) (En) (FM Hack) (Valleybell) (1.02)">
+	<game name="Retail/Sonic the Hedgehog/Sonic the Hedgehog (USA, Europe, Brazil) (En) (FM Hack) (Valleybell) (1.02)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic the Hedgehog (USA, Europe, Brazil) (En) (FM Hack) (Valleybell) (1.02)</description>
@@ -1700,7 +1700,7 @@
 		<ra_hash>624d2e4fb85dc714f34a7c6e80035a7f</ra_hash>
 		<url>https://retroachievements.org/game/9962/hashes</url>
 	</game>
-	<game name="Retail/Sonic The Hedgehog/Sonic The Hedgehog (USA, Europe, Brazil) (Fr) (Terminus) (Final)">
+	<game name="Retail/Sonic the Hedgehog/Sonic The Hedgehog (USA, Europe, Brazil) (Fr) (Terminus) (Final)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic The Hedgehog (USA, Europe, Brazil) (Fr) (Terminus) (Final)</description>
@@ -1718,7 +1718,7 @@
 		<url>https://retroachievements.org/game/10922/hashes</url>
 	</game>
 
-	<game name="Retail/Sonic The Hedgehog 2/Sonic The Hedgehog 2 (Europe, Brazil) (En)">
+	<game name="Retail/Sonic the Hedgehog 2/Sonic The Hedgehog 2 (Europe, Brazil) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog 2 (Europe, Brazil) (En)</description>
@@ -1726,7 +1726,7 @@
 		<ra_hash>bf3b7a41e7da9de23416473a33c6ac2b</ra_hash>
 		<url>https://retroachievements.org/game/9997/hashes</url>
 	</game>
-	<game name="Retail/Sonic The Hedgehog 2/Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1)">
+	<game name="Retail/Sonic the Hedgehog 2/Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1)</description>
@@ -1734,7 +1734,7 @@
 		<ra_hash>0ac157b6b7e839953fc8eba7538fb74a</ra_hash>
 		<url>https://retroachievements.org/game/9997/hashes</url>
 	</game>
-	<game name="Retail/Sonic The Hedgehog 2/Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1) (Hack) (Sonic 2 Rebirth)">
+	<game name="Retail/Sonic the Hedgehog 2/Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1) (Hack) (Sonic 2 Rebirth)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1) (Hack) (Sonic 2 Rebirth)</description>
@@ -1958,7 +1958,7 @@
 		<ra_hash>56b3436304b8cecfe4e321ca029d5e80</ra_hash>
 		<url>https://retroachievements.org/game/10007/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica em O Resgate/Wonder Boy III - The Dragon's Trap (USA, Europe)">
+	<game name="Retail/Wonder Boy III - The Dragon's Trap/Wonder Boy III - The Dragon's Trap (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wonder Boy III - The Dragon's Trap (USA, Europe)</description>
@@ -1966,7 +1966,7 @@
 		<ra_hash>e7f86c049e4bd8b26844ff62bd067d57</ra_hash>
 		<url>https://retroachievements.org/game/10007/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica em O Resgate/Wonder Boy III - The Dragon's Trap (USA, Europe) (SRAM and Pad Detect) (v1.2) (Ichigobankai)">
+	<game name="Retail/Wonder Boy III - The Dragon's Trap/Wonder Boy III - The Dragon's Trap (USA, Europe) (SRAM and Pad Detect) (v1.2) (Ichigobankai)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wonder Boy III - The Dragon's Trap (USA, Europe) (SRAM and Pad Detect) (v1.2) (Ichigobankai)</description>
@@ -1974,7 +1974,7 @@
 		<ra_hash>c7e1464e9ac0805f08ae7151796f69da</ra_hash>
 		<url>https://retroachievements.org/game/10007/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica em O Resgate/Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr)">
+	<game name="Retail/Wonder Boy III - The Dragon's Trap/Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr)</description>
@@ -1982,7 +1982,7 @@
 		<ra_hash>3f780a4b30384578c27157dbf5c21713</ra_hash>
 		<url>https://retroachievements.org/game/10007/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica em O Resgate/Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Sv) (Metalhead) (0.7b)">
+	<game name="Retail/Wonder Boy III - The Dragon's Trap/Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Sv) (Metalhead) (0.7b)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Sv) (Metalhead) (0.7b)</description>

@@ -5,8 +5,8 @@
 		<name>RA - Nintendo Pokemon Mini</name>
 		<description>Nintendo Pokemon Mini</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/24-pokemon-mini/games</url>
 		<titlecount>52</titlecount>
@@ -112,7 +112,7 @@
 		<url>https://retroachievements.org/game/21715/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Party Mini/Lunch Time (USA) (GameCube)">
+	<game name="Retail/Pokémon Party mini/Lunch Time (USA) (GameCube)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Lunch Time (USA) (GameCube)</description>
@@ -120,7 +120,7 @@
 		<ra_hash>199aaed9afb5851c4d39ef78c29b86d1</ra_hash>
 		<url>https://retroachievements.org/game/11781/hashes</url>
 	</game>
-	<game name="Retail/Lunch Time/Pokemon Party Mini (Japan)">
+	<game name="Retail/Pokémon Party mini/Pokemon Party Mini (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Party Mini (Japan)</description>
@@ -128,7 +128,7 @@
 		<ra_hash>4266d987e4203c3da2a2da1b3c2e2d39</ra_hash>
 		<url>https://retroachievements.org/game/11781/hashes</url>
 	</game>
-	<game name="Retail/Lunch Time/Pokemon Party Mini (USA)">
+	<game name="Retail/Pokémon Party mini/Pokemon Party Mini (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Party Mini (USA)</description>
@@ -136,7 +136,7 @@
 		<ra_hash>E0A064E6D758F958752A49C0CE798388</ra_hash>
 		<url>https://retroachievements.org/game/11781/hashes</url>
 	</game>
-	<game name="Retail/Lunch Time/Snorlax's Lunch Time (Europe) (GameCube)">
+	<game name="Retail/Pokémon Party mini/Snorlax's Lunch Time (Europe) (GameCube)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Snorlax's Lunch Time (Europe) (GameCube)</description>
@@ -144,7 +144,7 @@
 		<ra_hash>0823b8d49dc88033659f0d4eae114907</ra_hash>
 		<url>https://retroachievements.org/game/11781/hashes</url>
 	</game>
-	<game name="Retail/Lunch Time/Snorlax's Lunch Time (Japan) (GameCube)">
+	<game name="Retail/Pokémon Party mini/Snorlax's Lunch Time (Japan) (GameCube)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Snorlax's Lunch Time (Japan) (GameCube)</description>
@@ -207,7 +207,7 @@
 		<url>https://retroachievements.org/game/15730/hashes</url>
 	</game>
 
-	<game name="Retail/Pichu Bros. Mini/Pichu Bros. Mini (Japan)">
+	<game name="Retail/Pichu Bros. mini/Pichu Bros. Mini (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pichu Bros. Mini (Japan)</description>
@@ -215,7 +215,7 @@
 		<ra_hash>a587b6f5aa51fc8506ae818127e5d1b3</ra_hash>
 		<url>https://retroachievements.org/game/14714/hashes</url>
 	</game>
-	<game name="Retail/Pichu Bros. Mini/Pichu Bros. Mini (Japan) (En) (NikcDC) (1.0)">
+	<game name="Retail/Pichu Bros. mini/Pichu Bros. Mini (Japan) (En) (NikcDC) (1.0)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pichu Bros. Mini (Japan) (En) (NikcDC) (1.0)</description>
@@ -269,7 +269,7 @@
 		<url>https://retroachievements.org/game/19709/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Pinball Mini/Pokemon Pinball Mini (Japan)">
+	<game name="Retail/Pokémon Pinball mini/Pokemon Pinball Mini (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Pinball Mini (Japan)</description>
@@ -277,7 +277,7 @@
 		<ra_hash>842551cdd9e0cafdf2a6a57159d5bbc8</ra_hash>
 		<url>https://retroachievements.org/game/14715/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Pinball Mini/Pokemon Pinball Mini (USA, Europe)">
+	<game name="Retail/Pokémon Pinball mini/Pokemon Pinball Mini (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Pinball Mini (USA, Europe)</description>
@@ -286,7 +286,7 @@
 		<url>https://retroachievements.org/game/14715/hashes</url>
 	</game>
 
-	<game name="Homebrew/Pokemon Psychic Seeds/Pokemon Psychic Seeds (World) (Aftermarket) (Unl)">
+	<game name="Homebrew/Pokémon Psychic Seeds/Pokemon Psychic Seeds (World) (Aftermarket) (Unl)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Pokemon Psychic Seeds (World) (Aftermarket) (Unl)</description>
@@ -294,7 +294,7 @@
 		<ra_hash>092819a9abe895f6a0b70a685a854aa7</ra_hash>
 		<url>https://retroachievements.org/game/15724/hashes</url>
 	</game>
-	<game name="Homebrew/Pokemon Psychic Seeds/Pokemon Psychic Seeds (World) (Demo) (Aftermarket) (Unl)">
+	<game name="Homebrew/Pokémon Psychic Seeds/Pokemon Psychic Seeds (World) (Demo) (Aftermarket) (Unl)">
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Pokemon Psychic Seeds (World) (Demo) (Aftermarket) (Unl)</description>
@@ -312,7 +312,7 @@
 		<url>https://retroachievements.org/game/14703/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Puzzle Collection Vol. 2/Pokemon Puzzle Collection Vol. 2 (Japan)">
+	<game name="Retail/Pokémon Puzzle Collection Vol. 2/Pokemon Puzzle Collection Vol. 2 (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Puzzle Collection Vol. 2 (Japan)</description>
@@ -320,7 +320,7 @@
 		<ra_hash>66809741517a2f0809cacd6acdd77b27</ra_hash>
 		<url>https://retroachievements.org/game/14707/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Puzzle Collection Vol. 2/Pokemon Puzzle Collection Vol. 2 (Japan) (En) (Mr. Blinky) (1.2)">
+	<game name="Retail/Pokémon Puzzle Collection Vol. 2/Pokemon Puzzle Collection Vol. 2 (Japan) (En) (Mr. Blinky) (1.2)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Puzzle Collection Vol. 2 (Japan) (En) (Mr. Blinky) (1.2)</description>
@@ -329,7 +329,7 @@
 		<url>https://retroachievements.org/game/14707/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Race Mini/Pokemon Race Mini (Japan)">
+	<game name="Retail/Pokémon Race mini/Pokemon Race Mini (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Race Mini (Japan)</description>
@@ -337,7 +337,7 @@
 		<ra_hash>8b50be4cf91a6a3268f5be5e67120056</ra_hash>
 		<url>https://retroachievements.org/game/14716/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Race Mini/Pokemon Race Mini (Japan) (En) (Mr. Blinky) (1.0)">
+	<game name="Retail/Pokémon Race mini/Pokemon Race Mini (Japan) (En) (Mr. Blinky) (1.0)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Race Mini (Japan) (En) (Mr. Blinky) (1.0)</description>
@@ -346,7 +346,7 @@
 		<url>https://retroachievements.org/game/14716/hashes</url>
 	</game>
 
-	<game name="Retail/Pokemon Sodateyasan Mini/Pokemon Sodateyasan Mini (Japan)">
+	<game name="Retail/Pokémon Sodateyasan mini/Pokemon Sodateyasan Mini (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pokemon Sodateyasan Mini (Japan)</description>
@@ -354,7 +354,7 @@
 		<ra_hash>0eb5e7e191ce056f3ee2c6572bc61906</ra_hash>
 		<url>https://retroachievements.org/game/11789/hashes</url>
 	</game>
-	<game name="Retail/Pokemon Sodateyasan Mini/Pokemon Sodateyasan Mini (Japan) (En) (Mr. Blinky) (1.0)">
+	<game name="Retail/Pokémon Sodateyasan mini/Pokemon Sodateyasan Mini (Japan) (En) (Mr. Blinky) (1.0)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Pokemon Sodateyasan Mini (Japan) (En) (Mr. Blinky) (1.0)</description>

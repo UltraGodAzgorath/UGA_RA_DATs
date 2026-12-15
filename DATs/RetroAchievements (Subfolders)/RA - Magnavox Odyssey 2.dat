@@ -5,8 +5,8 @@
 		<name>RA - Magnavox Odyssey 2</name>
 		<description>Magnavox Odyssey 2</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/23-odyssey-2/games</url>
 		<titlecount>33</titlecount>
@@ -40,7 +40,7 @@
 		<url>https://retroachievements.org/game/16960/hashes</url>
 	</game>
 
-	<game name="Retail/Billiard Americain/Billiard Americain (France)">
+	<game name="Retail/Pocket Billiards/Billiard Americain (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Billiard Americain (France)</description>
@@ -48,7 +48,7 @@
 		<ra_hash>7bf1a49928971514a73e674ff0356e02</ra_hash>
 		<url>https://retroachievements.org/game/22627/hashes</url>
 	</game>
-	<game name="Retail/Billiard Americain/Pocket Billiards (USA, Europe)">
+	<game name="Retail/Pocket Billiards/Pocket Billiards (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pocket Billiards (USA, Europe)</description>
@@ -57,7 +57,7 @@
 		<url>https://retroachievements.org/game/22627/hashes</url>
 	</game>
 
-	<game name="Retail/Blackjack/Blackjack (France)">
+	<game name="Retail/Las Vegas Blackjack/Blackjack (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Blackjack (France)</description>
@@ -65,7 +65,7 @@
 		<ra_hash>3430691fb9c0367505634909be0297be</ra_hash>
 		<url>https://retroachievements.org/game/22628/hashes</url>
 	</game>
-	<game name="Retail/Blackjack/Las Vegas Blackjack (USA, Europe)">
+	<game name="Retail/Las Vegas Blackjack/Las Vegas Blackjack (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Las Vegas Blackjack (USA, Europe)</description>
@@ -74,7 +74,7 @@
 		<url>https://retroachievements.org/game/22628/hashes</url>
 	</game>
 
-	<game name="Retail/Mur Magique, Le/Blockout + Breakdown (USA, Europe)">
+	<game name="Retail/Blockout + Breakdown/Blockout + Breakdown (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Blockout + Breakdown (USA, Europe)</description>
@@ -206,7 +206,7 @@
 		<url>https://retroachievements.org/game/17525/hashes</url>
 	</game>
 
-	<game name="Retail/La Quete des Anneaux/La Quete des Anneaux (France)">
+	<game name="Retail/The Quest for the Rings/La Quete des Anneaux (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>La Quete des Anneaux (France)</description>
@@ -214,7 +214,7 @@
 		<ra_hash>331b299e3b041884bd59c3bad2d3f507</ra_hash>
 		<url>https://retroachievements.org/game/16564/hashes</url>
 	</game>
-	<game name="Retail/La Quete des Anneaux/Quest for the Rings (USA, Europe)">
+	<game name="Retail/The Quest for the Rings/Quest for the Rings (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Quest for the Rings (USA, Europe)</description>

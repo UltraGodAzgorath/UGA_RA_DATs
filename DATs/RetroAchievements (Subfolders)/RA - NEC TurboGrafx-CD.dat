@@ -5,8 +5,8 @@
 		<name>RA - NEC TurboGrafx-CD</name>
 		<description>NEC TurboGrafx-CD</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/76-pc-engine-cd-turbografx-cd/games</url>
 		<titlecount>82</titlecount>
@@ -58,7 +58,7 @@
 		<url>https://retroachievements.org/game/13309/hashes</url>
 	</machine>
 
-	<machine name="Retail/Bazar de Gozarre no Game de Gozarre/Bazar de Gozarre no Game de Gozarre (Japan)">
+	<machine name="Retail/Bazaru de Gozaru no Game de Gozaru/Bazar de Gozarre no Game de Gozarre (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Bazar de Gozarre no Game de Gozarre (Japan)</description>
@@ -66,7 +66,7 @@
 		<ra_hash>141d90fa244e3d90c03bb2d735afdaaf</ra_hash>
 		<url>https://retroachievements.org/game/17137/hashes</url>
 	</machine>
-	<machine name="Retail/Bazar de Gozarre no Game de Gozarre/Bazar de Gozarre no Game de Gozarre (Japan) (En) (v1.0) (Unknown)">
+	<machine name="Retail/Bazaru de Gozaru no Game de Gozaru/Bazar de Gozarre no Game de Gozarre (Japan) (En) (v1.0) (Unknown)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Bazar de Gozarre no Game de Gozarre (Japan) (En) (v1.0) (Unknown)</description>
@@ -182,7 +182,7 @@
 		<url>https://retroachievements.org/game/12890/hashes</url>
 	</machine>
 
-	<machine name="Retail/Dead of the Brain 1&amp;2/Dead of the Brain 1&amp;2 (Japan)">
+	<machine name="Retail/Dead of the Brain 1 and 2/Dead of the Brain 1&amp;2 (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Dead of the Brain 1&amp;2 (Japan)</description>
@@ -190,7 +190,7 @@
 		<ra_hash>e441fad7de8fdc71d25b104ae45d90fb</ra_hash>
 		<url>https://retroachievements.org/game/13166/hashes</url>
 	</machine>
-	<machine name="Retail/Dead of the Brain 1&amp;2/Dead of the Brain 1&amp;2 (Japan) (En) (v1.0e) (Dave Shadoff)">
+	<machine name="Retail/Dead of the Brain 1 and 2/Dead of the Brain 1&amp;2 (Japan) (En) (v1.0e) (Dave Shadoff)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Dead of the Brain 1&amp;2 (Japan) (En) (v1.0e) (Dave Shadoff)</description>
@@ -262,7 +262,7 @@
 		<url>https://retroachievements.org/game/9174/hashes</url>
 	</machine>
 
-	<machine name="Retail/Far East of Eden - Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7)">
+	<machine name="Retail/Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7)">
 		<category></category>
 		<source>Redump</source>
 		<description>Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7)</description>
@@ -270,7 +270,7 @@
 		<ra_hash>6a5357c92dd8313ca3ebc80593f77cea</ra_hash>
 		<url>https://retroachievements.org/game/27679/hashes</url>
 	</machine>
-	<machine name="Retail/Far East of Eden - Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.0) (LIPEMCO! Translations)">
+	<machine name="Retail/Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.0) (LIPEMCO! Translations)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.0) (LIPEMCO! Translations)</description>
@@ -278,7 +278,7 @@
 		<ra_hash>80703df09e4bfb3f46fabd4cc1c359ce</ra_hash>
 		<url>https://retroachievements.org/game/27679/hashes</url>
 	</machine>
-	<machine name="Retail/Far East of Eden - Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.2) (LIPEMCO! Translations)">
+	<machine name="Retail/Tengai Makyou - Ziria/Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.2) (LIPEMCO! Translations)">
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (En) (v1.2) (LIPEMCO! Translations)</description>

@@ -5,8 +5,8 @@
 		<name>RA - Sega Genesis</name>
 		<description>Sega Genesis</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/1-mega-drive-genesis/games</url>
 		<titlecount>955</titlecount>
@@ -85,7 +85,7 @@
 		<url>https://retroachievements.org/game/12/hashes</url>
 	</game>
 
-	<game name="Retail/Advanced Busterhawk Gleylancer/Advanced Busterhawk Gley Lancer (Japan)">
+	<game name="Retail/Advanced Busterhawk - Gley Lancer/Advanced Busterhawk Gley Lancer (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Advanced Busterhawk Gley Lancer (Japan)</description>
@@ -93,7 +93,7 @@
 		<ra_hash>8bd4a97783cda077c342173df0a9b51e</ra_hash>
 		<url>https://retroachievements.org/game/3684/hashes</url>
 	</game>
-	<game name="Retail/Advanced Busterhawk Gley Lancer/Advanced Busterhawk Gleylancer (Japan) (En) (MIJET)">
+	<game name="Retail/Advanced Busterhawk - Gley Lancer/Advanced Busterhawk Gleylancer (Japan) (En) (MIJET)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Advanced Busterhawk Gleylancer (Japan) (En) (MIJET)</description>
@@ -216,7 +216,7 @@
 		<ra_hash>088bdda3f56e794f06c02eeea1c033b6</ra_hash>
 		<url>https://retroachievements.org/game/20/hashes</url>
 	</game>
-	<game name="Retail/Alex Kidd - Cheongong Maseong/Alex Kidd in the Enchanted Castle (Europe)">
+	<game name="Retail/Alex Kidd in the Enchanted Castle/Alex Kidd in the Enchanted Castle (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Alex Kidd in the Enchanted Castle (Europe)</description>
@@ -224,7 +224,7 @@
 		<ra_hash>cdcabca95b071e06eb278f67d700557c</ra_hash>
 		<url>https://retroachievements.org/game/20/hashes</url>
 	</game>
-	<game name="Retail/Alex Kidd - Cheongong Maseong/Alex Kidd in the Enchanted Castle (USA)">
+	<game name="Retail/Alex Kidd in the Enchanted Castle/Alex Kidd in the Enchanted Castle (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Alex Kidd in the Enchanted Castle (USA)</description>
@@ -429,7 +429,7 @@
 		<url>https://retroachievements.org/game/485/hashes</url>
 	</game>
 
-	<game name="Retail/Ariel - The Little Mermaid/Ariel - The Little Mermaid (USA, Europe)">
+	<game name="Retail/Ariel the Little Mermaid/Ariel - The Little Mermaid (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ariel - The Little Mermaid (USA, Europe)</description>
@@ -437,7 +437,7 @@
 		<ra_hash>4916ade6b213b1f56864239db56fef0d</ra_hash>
 		<url>https://retroachievements.org/game/486/hashes</url>
 	</game>
-	<game name="Retail/Ariel - The Little Mermaid/Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown)">
+	<game name="Retail/Ariel the Little Mermaid/Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Ariel the Little Mermaid (USA, Europe) (Ru) (v1.0) (Unknown)</description>
@@ -621,7 +621,7 @@
 		<ra_hash>c4bc694fcc7ee608bd4b857a5ad49f86</ra_hash>
 		<url>https://retroachievements.org/game/45/hashes</url>
 	</game>
-	<game name="Retail/Batman/Batman - The Video Game (USA)">
+	<game name="Retail/Batman - The Video Game/Batman - The Video Game (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Batman - The Video Game (USA)</description>
@@ -629,7 +629,7 @@
 		<ra_hash>5ae78355da64cf17755175e9cfe48405</ra_hash>
 		<url>https://retroachievements.org/game/45/hashes</url>
 	</game>
-	<game name="Retail/Batman/Batman - The Video Game (USA) (Ru) (v1.0) (Unknown)">
+	<game name="Retail/Batman - The Video Game/Batman - The Video Game (USA) (Ru) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Batman - The Video Game (USA) (Ru) (v1.0) (Unknown)</description>
@@ -682,7 +682,7 @@
 		<ra_hash>2857b7730fb7dbc5f7c1ec1a4ba1b0ee</ra_hash>
 		<url>https://retroachievements.org/game/4726/hashes</url>
 	</game>
-	<game name="Retail/Battle Mania/Trouble Shooter (USA)">
+	<game name="Retail/Trouble Shooter/Trouble Shooter (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Trouble Shooter (USA)</description>
@@ -734,7 +734,7 @@
 		<url>https://retroachievements.org/game/137/hashes</url>
 	</game>
 
-	<game name="Retail/Battletoads-Double Dragon/Battletoads-Double Dragon (USA)">
+	<game name="Retail/Battletoads and Double Dragon - The Ultimate Team/Battletoads-Double Dragon (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Battletoads-Double Dragon (USA)</description>
@@ -742,7 +742,7 @@
 		<ra_hash>78f3ea32bcb4f627e4f9bc9711e017b8</ra_hash>
 		<url>https://retroachievements.org/game/180/hashes</url>
 	</game>
-	<game name="Retail/Battletoads-Double Dragon/Battletoads-Double Dragon (USA) (Ru) (NewGame)">
+	<game name="Retail/Battletoads and Double Dragon - The Ultimate Team/Battletoads-Double Dragon (USA) (Ru) (NewGame)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Battletoads-Double Dragon (USA) (Ru) (NewGame)</description>
@@ -1030,7 +1030,7 @@
 		<url>https://retroachievements.org/game/8474/hashes</url>
 	</game>
 
-	<game name="Retail/Captain America/Captain America (USA) (Enhanced Colors) (v1.0) (Pyron)">
+	<game name="Retail/Captain America and the Avengers/Captain America (USA) (Enhanced Colors) (v1.0) (Pyron)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Captain America (USA) (Enhanced Colors) (v1.0) (Pyron)</description>
@@ -1038,7 +1038,7 @@
 		<ra_hash>9afb134b35794b133b0a61cabba16f9d</ra_hash>
 		<url>https://retroachievements.org/game/290/hashes</url>
 	</game>
-	<game name="Retail/Captain America/Captain America (USA) (Ru) (MagicGame)">
+	<game name="Retail/Captain America and the Avengers/Captain America (USA) (Ru) (MagicGame)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Captain America (USA) (Ru) (MagicGame)</description>
@@ -1046,7 +1046,7 @@
 		<ra_hash>64afda2b5c26117f77cae0b9985a144d</ra_hash>
 		<url>https://retroachievements.org/game/290/hashes</url>
 	</game>
-	<game name="Retail/Captain America/Captain America and the Avengers (USA)">
+	<game name="Retail/Captain America and the Avengers/Captain America and the Avengers (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Captain America and the Avengers (USA)</description>
@@ -1488,7 +1488,7 @@
 		<url>https://retroachievements.org/game/5356/hashes</url>
 	</game>
 
-	<game name="Homebrew/Curse of Illmoore Bay, The/Curse of Illmoore Bay, The (World) (Digital) (Aftermarket) (Unl)">
+	<game name="Homebrew/The Curse of Illmoore Bay/Curse of Illmoore Bay, The (World) (Digital) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Curse of Illmoore Bay, The (World) (Digital) (Aftermarket) (Unl)</description>
@@ -1496,7 +1496,7 @@
 		<ra_hash>ef4ecc2e5cfdd5d94a2c71e55034ecf8</ra_hash>
 		<url>https://retroachievements.org/game/5452/hashes</url>
 	</game>
-	<game name="Homebrew/Curse of Illmoore Bay, The/Curse of Illmoore Bay, The (World) (Steam) (Aftermarket) (Unl)">
+	<game name="Homebrew/The Curse of Illmoore Bay/Curse of Illmoore Bay, The (World) (Steam) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Curse of Illmoore Bay, The (World) (Steam) (Aftermarket) (Unl)</description>
@@ -1523,7 +1523,7 @@
 		<url>https://retroachievements.org/game/8598/hashes</url>
 	</game>
 
-	<game name="Retail/ESWAT - City under Siege/Cyber Police - ESWAT (Japan)">
+	<game name="Retail/ESWAT - City Under Siege/Cyber Police - ESWAT (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Cyber Police - ESWAT (Japan)</description>
@@ -1531,7 +1531,7 @@
 		<ra_hash>79d155b41da306f95d3dc39f0e8e189c</ra_hash>
 		<url>https://retroachievements.org/game/302/hashes</url>
 	</game>
-	<game name="Retail/Cyber Police - ESWAT/ESWAT - City under Siege (USA, Europe) (Rev A)">
+	<game name="Retail/ESWAT - City Under Siege/ESWAT - City under Siege (USA, Europe) (Rev A)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>ESWAT - City under Siege (USA, Europe) (Rev A)</description>
@@ -1927,7 +1927,7 @@
 		<url>https://retroachievements.org/game/129/hashes</url>
 	</game>
 
-	<game name="Retail/Dune - The Battle for Arrakis/Dune - The Battle for Arrakis (USA)">
+	<game name="Retail/DUNE - The Battle for Arrakis/Dune - The Battle for Arrakis (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dune - The Battle for Arrakis (USA)</description>
@@ -1935,7 +1935,7 @@
 		<ra_hash>d4df66f77d52718798ec07d350d3a3cd</ra_hash>
 		<url>https://retroachievements.org/game/4239/hashes</url>
 	</game>
-	<game name="Retail/Dune - The Battle for Arrakis/Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown)">
+	<game name="Retail/DUNE - The Battle for Arrakis/Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dune - The Battle for Arrakis (USA) (Ru) (v1.0) (Unknown)</description>
@@ -1970,7 +1970,7 @@
 		<url>https://retroachievements.org/game/5362/hashes</url>
 	</game>
 
-	<game name="Retail/Dynamite Headdy/Dynamite Headdy (Japan)">
+	<game name="Retail/Dynamite Headdy (Japan)/Dynamite Headdy (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Dynamite Headdy (Japan)</description>
@@ -1978,7 +1978,7 @@
 		<ra_hash>cdb36911439289d3453060f58682057c</ra_hash>
 		<url>https://retroachievements.org/game/22188/hashes</url>
 	</game>
-	<game name="Retail/Dynamite Headdy/Dynamite Headdy (Japan) (En) (v070428) (Jon Najar)">
+	<game name="Retail/Dynamite Headdy (Japan)/Dynamite Headdy (Japan) (En) (v070428) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dynamite Headdy (Japan) (En) (v070428) (Jon Najar)</description>
@@ -1986,7 +1986,7 @@
 		<ra_hash>d43cd7d31616d2992e3b1ac389ef4eb1</ra_hash>
 		<url>https://retroachievements.org/game/22188/hashes</url>
 	</game>
-	<game name="Retail/Dynamite Headdy/Dynamite Headdy (Japan) (Es) (v1.1) (Wave)">
+	<game name="Retail/Dynamite Headdy (Japan)/Dynamite Headdy (Japan) (Es) (v1.1) (Wave)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dynamite Headdy (Japan) (Es) (v1.1) (Wave)</description>
@@ -2065,7 +2065,7 @@
 		<url>https://retroachievements.org/game/2186/hashes</url>
 	</game>
 
-	<game name="Retail/Ecco the Dolphin/Ecco the Dolphin (Japan)">
+	<game name="Retail/Ecco the Dolphin (Japan)/Ecco the Dolphin (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ecco the Dolphin (Japan)</description>
@@ -2073,7 +2073,7 @@
 		<ra_hash>fdfc181b6f949788f336662dbabf5929</ra_hash>
 		<url>https://retroachievements.org/game/4374/hashes</url>
 	</game>
-	<game name="Retail/Ecco the Dolphin/Ecco the Dolphin (USA, Europe, Korea) (En) (Rev A) (Beta) (1993-06-29)">
+	<game name="Retail/Ecco the Dolphin (Japan)/Ecco the Dolphin (USA, Europe, Korea) (En) (Rev A) (Beta) (1993-06-29)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ecco the Dolphin (USA, Europe, Korea) (En) (Rev A) (Beta) (1993-06-29)</description>
@@ -2345,7 +2345,7 @@
 		<ra_hash>afe56361b8bbe014dee830baffa8257d</ra_hash>
 		<url>https://retroachievements.org/game/165/hashes</url>
 	</game>
-	<game name="Retail/Flashback/Flashback - The Quest for Identity (USA) (En,Fr)">
+	<game name="Retail/Flashback - The Quest for Identity/Flashback - The Quest for Identity (USA) (En,Fr)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Flashback - The Quest for Identity (USA) (En,Fr)</description>
@@ -2353,7 +2353,7 @@
 		<ra_hash>385e4e66174a76fd4a05639f24b54562</ra_hash>
 		<url>https://retroachievements.org/game/165/hashes</url>
 	</game>
-	<game name="Retail/Flashback/Flashback - The Quest for Identity (USA) (En,Fr) (Ru) (NewGame)">
+	<game name="Retail/Flashback - The Quest for Identity/Flashback - The Quest for Identity (USA) (En,Fr) (Ru) (NewGame)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Flashback - The Quest for Identity (USA) (En,Fr) (Ru) (NewGame)</description>
@@ -2371,7 +2371,7 @@
 		<url>https://retroachievements.org/game/59/hashes</url>
 	</game>
 
-	<game name="Retail/Flintstones, The/Flintstones, The (USA) (Taito)">
+	<game name="Retail/The Flintstones/Flintstones, The (USA) (Taito)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Flintstones, The (USA) (Taito)</description>
@@ -2379,7 +2379,7 @@
 		<ra_hash>60ea3535c8a939d26ded83bde0f4809d</ra_hash>
 		<url>https://retroachievements.org/game/1360/hashes</url>
 	</game>
-	<game name="Retail/Flintstones, The/Flintstones, The (USA) (Taito) (Pt) (EmuROMS)">
+	<game name="Retail/The Flintstones/Flintstones, The (USA) (Taito) (Pt) (EmuROMS)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Flintstones, The (USA) (Taito) (Pt) (EmuROMS)</description>
@@ -2387,7 +2387,7 @@
 		<ra_hash>2e083a43e387675cc817282da565dd55</ra_hash>
 		<url>https://retroachievements.org/game/1360/hashes</url>
 	</game>
-	<game name="Retail/Flintstones, The/Flintstones, The (USA) (Taito) (Ru) (Shedevr)">
+	<game name="Retail/The Flintstones/Flintstones, The (USA) (Taito) (Ru) (Shedevr)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Flintstones, The (USA) (Taito) (Ru) (Shedevr)</description>
@@ -2535,7 +2535,7 @@
 		<ra_hash>9aad96cc5364d2289f470b75c59907a5</ra_hash>
 		<url>https://retroachievements.org/game/4275/hashes</url>
 	</game>
-	<game name="Retail/Gauntlet/Gauntlet IV (USA, Europe) (En,Ja)">
+	<game name="Retail/Gauntlet IV/Gauntlet IV (USA, Europe) (En,Ja)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Gauntlet IV (USA, Europe) (En,Ja)</description>
@@ -2570,7 +2570,7 @@
 		<url>https://retroachievements.org/game/19/hashes</url>
 	</game>
 
-	<game name="Retail/Ghouls'n Ghosts/Ghouls'n Ghosts (Japan, USA) (En)">
+	<game name="Retail/Ghouls 'n Ghosts/Ghouls'n Ghosts (Japan, USA) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ghouls'n Ghosts (Japan, USA) (En)</description>
@@ -2578,7 +2578,7 @@
 		<ra_hash>815aab1193bf534063e8f032ec76852a</ra_hash>
 		<url>https://retroachievements.org/game/212/hashes</url>
 	</game>
-	<game name="Retail/Ghouls'n Ghosts/Ghouls'n Ghosts (World) (Rev A)">
+	<game name="Retail/Ghouls 'n Ghosts/Ghouls'n Ghosts (World) (Rev A)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ghouls'n Ghosts (World) (Rev A)</description>
@@ -2792,7 +2792,7 @@
 		<ra_hash>fa0609181242f4b5fd59598273f138ec</ra_hash>
 		<url>https://retroachievements.org/game/330/hashes</url>
 	</game>
-	<game name="Retail/Gynoug/Gynoug (Japan)">
+	<game name="Retail/Wings of Wor/Gynoug (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Gynoug (Japan)</description>
@@ -2800,7 +2800,7 @@
 		<ra_hash>fa49fa5c1eec5bfae59fb87f310c0852</ra_hash>
 		<url>https://retroachievements.org/game/330/hashes</url>
 	</game>
-	<game name="Retail/Gynoug/Wings of Wor (USA)">
+	<game name="Retail/Wings of Wor/Wings of Wor (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wings of Wor (USA)</description>
@@ -2870,7 +2870,7 @@
 		<ra_hash>f5e327aa603b334fd5713fda10464748</ra_hash>
 		<url>https://retroachievements.org/game/289/hashes</url>
 	</game>
-	<game name="Retail/Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu/Last Battle (USA, Europe, Korea) (En)">
+	<game name="Retail/Last Battle/Last Battle (USA, Europe, Korea) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Last Battle (USA, Europe, Korea) (En)</description>
@@ -3092,7 +3092,7 @@
 		<url>https://retroachievements.org/game/4318/hashes</url>
 	</game>
 
-	<game name="Retail/Jungle Book, The/Jungle Book, The (Europe)">
+	<game name="Retail/The Jungle Book/Jungle Book, The (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Jungle Book, The (Europe)</description>
@@ -3100,7 +3100,7 @@
 		<ra_hash>03a83c6c7392549b47b006c6e9c38fe0</ra_hash>
 		<url>https://retroachievements.org/game/4148/hashes</url>
 	</game>
-	<game name="Retail/Jungle Book, The/Jungle Book, The (USA)">
+	<game name="Retail/The Jungle Book/Jungle Book, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Jungle Book, The (USA)</description>
@@ -3108,7 +3108,7 @@
 		<ra_hash>2e1c1f784c9463152cd1a772f87677af</ra_hash>
 		<url>https://retroachievements.org/game/4148/hashes</url>
 	</game>
-	<game name="Retail/Jungle Book, The/Jungle Book, The (USA) (Ru) (Shedevr)">
+	<game name="Retail/The Jungle Book/Jungle Book, The (USA) (Ru) (Shedevr)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Jungle Book, The (USA) (Ru) (Shedevr)</description>
@@ -3224,7 +3224,7 @@
 		<url>https://retroachievements.org/game/8496/hashes</url>
 	</game>
 
-	<game name="Retail/Landstalker/Landstalker (USA)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker (USA)</description>
@@ -3232,7 +3232,7 @@
 		<ra_hash>04ae2b65f3a11a7504339e60735beed8</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker (USA) (1993-07-13) (Sega Channel)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA) (1993-07-13) (Sega Channel)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker (USA) (1993-07-13) (Sega Channel)</description>
@@ -3240,7 +3240,7 @@
 		<ra_hash>ff2dec1b3e41e5012a2fbe0cf0eaa9e0</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker (USA) (Alternate Controls Patch) (v1.0) (MagicianLord)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA) (Alternate Controls Patch) (v1.0) (MagicianLord)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker (USA) (Alternate Controls Patch) (v1.0) (MagicianLord)</description>
@@ -3248,7 +3248,7 @@
 		<ra_hash>62d468dbb3f1c4a864c65c64b8dfcbe4</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker (USA) (Controls Patch) (v1.0) (MIJET)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA) (Controls Patch) (v1.0) (MIJET)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker (USA) (Controls Patch) (v1.0) (MIJET)</description>
@@ -3256,7 +3256,7 @@
 		<ra_hash>2569e90fae793cd4b826075e5010e17b</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker (USA) (Genesis Mini)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA) (Genesis Mini)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker (USA) (Genesis Mini)</description>
@@ -3264,7 +3264,7 @@
 		<ra_hash>dbaa50ee8b061b573c33337e18329ecd</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker (USA) (It) (v1.0) (Gufino2)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA) (It) (v1.0) (Gufino2)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker (USA) (It) (v1.0) (Gufino2)</description>
@@ -3272,7 +3272,7 @@
 		<ra_hash>6937a9617fa421be00cbd6407775da6a</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker (USA) (Ru) (v2.0) (tapk, Ghost, Umka)</description>
@@ -3280,7 +3280,7 @@
 		<ra_hash>3ef80fe678f1765ff340ab78e884dc4b</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Die Schatze von Konig Nolo (Germany)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Die Schatze von Konig Nolo (Germany)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - Die Schatze von Konig Nolo (Germany)</description>
@@ -3288,7 +3288,7 @@
 		<ra_hash>2b6ee5677a6233fd98f0b90b51684991</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Die Schatze von Konig Nolo (Germany) (Mega Drive Mini)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Die Schatze von Konig Nolo (Germany) (Mega Drive Mini)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - Die Schatze von Konig Nolo (Germany) (Mega Drive Mini)</description>
@@ -3296,7 +3296,7 @@
 		<ra_hash>890171e3d0671b0ac49470e592f0ea99</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Koutei no Zaihou (Japan)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Koutei no Zaihou (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - Koutei no Zaihou (Japan)</description>
@@ -3304,7 +3304,7 @@
 		<ra_hash>d9a7922681a126653dc16a0d907d7f32</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Koutei no Zaihou (Japan) (Ko) (Cyjzero) (Rev 1)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Koutei no Zaihou (Japan) (Ko) (Cyjzero) (Rev 1)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker - Koutei no Zaihou (Japan) (Ko) (Cyjzero) (Rev 1)</description>
@@ -3312,7 +3312,7 @@
 		<ra_hash>3a4a21f894f011b3f57bf636a3386f53</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Koutei no Zaihou (Japan) (Mega Drive Mini)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Koutei no Zaihou (Japan) (Mega Drive Mini)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - Koutei no Zaihou (Japan) (Mega Drive Mini)</description>
@@ -3320,7 +3320,7 @@
 		<ra_hash>dcc153ec3ca6b4e84f987782038c82c0</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Le Tresor du Roi Nole (France)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Le Tresor du Roi Nole (France)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - Le Tresor du Roi Nole (France)</description>
@@ -3328,7 +3328,7 @@
 		<ra_hash>0bee733207842672479cc0f2775290ba</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Le Tresor du Roi Nole (France) (Improvement) (v1.0) (Arunotaku)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Le Tresor du Roi Nole (France) (Improvement) (v1.0) (Arunotaku)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker - Le Tresor du Roi Nole (France) (Improvement) (v1.0) (Arunotaku)</description>
@@ -3336,7 +3336,7 @@
 		<ra_hash>2cad7a202eaf98c27248d99680ca38b5</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - Le Tresor du Roi Nole (France) (Mega Drive Mini)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - Le Tresor du Roi Nole (France) (Mega Drive Mini)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - Le Tresor du Roi Nole (France) (Mega Drive Mini)</description>
@@ -3344,7 +3344,7 @@
 		<ra_hash>a8e797ebaae6dc09020074b03b57ed75</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - The Treasures of King Nole (Europe)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - The Treasures of King Nole (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - The Treasures of King Nole (Europe)</description>
@@ -3352,7 +3352,7 @@
 		<ra_hash>6397f7029f90f59881bdc4174eafb52f</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - The Treasures of King Nole (Europe) (Es) (v1.0 Expanded) (Paspallas)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - The Treasures of King Nole (Europe) (Es) (v1.0 Expanded) (Paspallas)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker - The Treasures of King Nole (Europe) (Es) (v1.0 Expanded) (Paspallas)</description>
@@ -3360,7 +3360,7 @@
 		<ra_hash>38b00b29431634e2348579687855410b</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - The Treasures of King Nole (Europe) (Es) (v1.0) (Paspallas)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - The Treasures of King Nole (Europe) (Es) (v1.0) (Paspallas)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Landstalker - The Treasures of King Nole (Europe) (Es) (v1.0) (Paspallas)</description>
@@ -3368,7 +3368,7 @@
 		<ra_hash>8efeb8e3f5eef7f4e76f96e430de65be</ra_hash>
 		<url>https://retroachievements.org/game/561/hashes</url>
 	</game>
-	<game name="Retail/Landstalker/Landstalker - The Treasures of King Nole (Europe) (Mega Drive Mini)">
+	<game name="Retail/Landstalker - The Treasures of King Nole/Landstalker - The Treasures of King Nole (Europe) (Mega Drive Mini)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Landstalker - The Treasures of King Nole (Europe) (Mega Drive Mini)</description>
@@ -3455,7 +3455,7 @@
 		<url>https://retroachievements.org/game/207/hashes</url>
 	</game>
 
-	<game name="Retail/Lightening Force - Quest for the Darkstar/Lightening Force - Quest for the Darkstar (USA)">
+	<game name="Retail/Thunder Force IV/Lightening Force - Quest for the Darkstar (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Lightening Force - Quest for the Darkstar (USA)</description>
@@ -3463,7 +3463,7 @@
 		<ra_hash>bb6b10927e6238206e9a7ba8c7d91a14</ra_hash>
 		<url>https://retroachievements.org/game/293/hashes</url>
 	</game>
-	<game name="Retail/Lightening Force - Quest for the Darkstar/Thunder Force IV (Europe)">
+	<game name="Retail/Thunder Force IV/Thunder Force IV (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Thunder Force IV (Europe)</description>
@@ -3471,7 +3471,7 @@
 		<ra_hash>66cac77bb663a6951c942b0722232a03</ra_hash>
 		<url>https://retroachievements.org/game/293/hashes</url>
 	</game>
-	<game name="Retail/Lightening Force - Quest for the Darkstar/Thunder Force IV (Japan)">
+	<game name="Retail/Thunder Force IV/Thunder Force IV (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Thunder Force IV (Japan)</description>
@@ -3506,7 +3506,7 @@
 		<url>https://retroachievements.org/game/4345/hashes</url>
 	</game>
 
-	<game name="Retail/Lost Vikings, The/Lost Vikings, The (USA) (November, 1993)">
+	<game name="Retail/The Lost Vikings/Lost Vikings, The (USA) (November, 1993)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Lost Vikings, The (USA) (November, 1993)</description>
@@ -3514,7 +3514,7 @@
 		<ra_hash>a8dcb5476855a83702e2f49ebd4e2d57</ra_hash>
 		<url>https://retroachievements.org/game/4346/hashes</url>
 	</game>
-	<game name="Retail/Lost Vikings, The/Lost Vikings, The (USA) (November, 1993) (Ru) (Shedevr)">
+	<game name="Retail/The Lost Vikings/Lost Vikings, The (USA) (November, 1993) (Ru) (Shedevr)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Lost Vikings, The (USA) (November, 1993) (Ru) (Shedevr)</description>
@@ -3673,7 +3673,7 @@
 		<ra_hash>f3ae6147d9ad2d40e781a49c7263f746</ra_hash>
 		<url>https://retroachievements.org/game/2413/hashes</url>
 	</game>
-	<game name="Retail/Mazin Saga/Mazin Saga - Mutant Fighter (USA)">
+	<game name="Retail/Mazin Saga - Mutant Fighter/Mazin Saga - Mutant Fighter (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Mazin Saga - Mutant Fighter (USA)</description>
@@ -4109,7 +4109,7 @@
 		<url>https://retroachievements.org/game/60/hashes</url>
 	</game>
 
-	<game name="Hack/Mortal Kombat II - Unlimited/Mortal Kombat II - Unlimited (v1.0) (Smoke)">
+	<game name="Hack/Mortal Kombat II Unlimited/Mortal Kombat II - Unlimited (v1.0) (Smoke)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mortal Kombat II - Unlimited (v1.0) (Smoke)</description>
@@ -4117,7 +4117,7 @@
 		<ra_hash>094b427a6c6e049e8c612c2f3fe19b49</ra_hash>
 		<url>https://retroachievements.org/game/8005/hashes</url>
 	</game>
-	<game name="Hack/Mortal Kombat II - Unlimited/Mortal Kombat II - Unlimited (v1.0) (Smoke) (Enhanced Colors)">
+	<game name="Hack/Mortal Kombat II Unlimited/Mortal Kombat II - Unlimited (v1.0) (Smoke) (Enhanced Colors)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mortal Kombat II - Unlimited (v1.0) (Smoke) (Enhanced Colors)</description>
@@ -4125,7 +4125,7 @@
 		<ra_hash>3f1aa570edddc5c5e2879a94d6f62e11</ra_hash>
 		<url>https://retroachievements.org/game/8005/hashes</url>
 	</game>
-	<game name="Hack/Mortal Kombat II - Unlimited/Mortal Kombat II - Unlimited (v1.0) (Smoke) (MD+) (PepilloPEV)">
+	<game name="Hack/Mortal Kombat II Unlimited/Mortal Kombat II - Unlimited (v1.0) (Smoke) (MD+) (PepilloPEV)">
 		<category></category>
 		<source>No-Intro, mdplus, RAPatches</source>
 		<description>Mortal Kombat II - Unlimited (v1.0) (Smoke) (MD+) (PepilloPEV)</description>
@@ -4143,7 +4143,7 @@
 		<url>https://retroachievements.org/game/805/hashes</url>
 	</game>
 
-	<game name="Retail/MUSHA - Metallic Uniframe Super Hybrid Armor/MUSHA - Metallic Uniframe Super Hybrid Armor (USA)">
+	<game name="Retail/M.U.S.H.A. - Metallic Uniframe Super Hybrid Armor/MUSHA - Metallic Uniframe Super Hybrid Armor (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>MUSHA - Metallic Uniframe Super Hybrid Armor (USA)</description>
@@ -4151,7 +4151,7 @@
 		<ra_hash>d5ced66ba18ec2b8eb69b8b1a6baf0d0</ra_hash>
 		<url>https://retroachievements.org/game/644/hashes</url>
 	</game>
-	<game name="Retail/MUSHA - Metallic Uniframe Super Hybrid Armor/Musha Aleste - Full Metal Fighter Ellinor (Japan)">
+	<game name="Retail/M.U.S.H.A. - Metallic Uniframe Super Hybrid Armor/Musha Aleste - Full Metal Fighter Ellinor (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Musha Aleste - Full Metal Fighter Ellinor (Japan)</description>
@@ -4345,7 +4345,7 @@
 		<url>https://retroachievements.org/game/12933/hashes</url>
 	</game>
 
-	<game name="Retail/Pagemaster, The/Pagemaster, The (Europe)">
+	<game name="Retail/The Pagemaster/Pagemaster, The (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pagemaster, The (Europe)</description>
@@ -4353,7 +4353,7 @@
 		<ra_hash>46b265c3ea4e739656363e5232c8c56b</ra_hash>
 		<url>https://retroachievements.org/game/4381/hashes</url>
 	</game>
-	<game name="Retail/Pagemaster, The/Pagemaster, The (USA)">
+	<game name="Retail/The Pagemaster/Pagemaster, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pagemaster, The (USA)</description>
@@ -4447,7 +4447,7 @@
 		<url>https://retroachievements.org/game/1436/hashes</url>
 	</game>
 
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Amia's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Amia's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Amia's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4455,7 +4455,7 @@
 		<ra_hash>cbdf6fe34574675dbd9da1cfccd6b9f5</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Amia's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Amia's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Amia's Adventure (Japan) (SegaNet)</description>
@@ -4463,7 +4463,7 @@
 		<ra_hash>76cb3b2ec8b827ec9288d28bc8d0cd3b</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Anne's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Anne's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Anne's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4471,7 +4471,7 @@
 		<ra_hash>cee72632b13d435674b2ddac637c5f8e</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Anne's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Anne's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Anne's Adventure (Japan) (SegaNet)</description>
@@ -4479,7 +4479,7 @@
 		<ra_hash>10195dfcde401acafd406f2640e384de</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Huey's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Huey's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Huey's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4487,7 +4487,7 @@
 		<ra_hash>12260bf5b7863f4489d627865dba1eec</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Huey's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Huey's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Huey's Adventure (Japan) (SegaNet)</description>
@@ -4495,7 +4495,7 @@
 		<ra_hash>4efb0bc21c9df35ff39eb1862f972c47</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Kinds's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Kinds's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Kinds's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4503,7 +4503,7 @@
 		<ra_hash>ca9c437ccf387fb581f9ee00cfb14f34</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Kinds's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Kinds's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Kinds's Adventure (Japan) (SegaNet)</description>
@@ -4511,7 +4511,7 @@
 		<ra_hash>dbe39f02548beaae0aa652dc4874c09e</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Nei's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Nei's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Nei's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4519,7 +4519,7 @@
 		<ra_hash>30fb373aa2d47af800712f6897823309</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Nei's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Nei's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Nei's Adventure (Japan) (SegaNet)</description>
@@ -4527,7 +4527,7 @@
 		<ra_hash>d60bc80b482dfc1b31cb6c383f3fd88c</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Rudger's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Rudger's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Rudger's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4535,7 +4535,7 @@
 		<ra_hash>dbc8487b78b63efc151b80ea89de17ff</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Rudger's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Rudger's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Rudger's Adventure (Japan) (SegaNet)</description>
@@ -4543,7 +4543,7 @@
 		<ra_hash>8ce3458a47e1dcb75982403e8b3cbf3f</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Shiika's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Shiika's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Shiika's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4551,7 +4551,7 @@
 		<ra_hash>35d2cd35f238c59b645f77be6e64ab81</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Shilka's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Shilka's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Shilka's Adventure (Japan) (SegaNet)</description>
@@ -4559,7 +4559,7 @@
 		<ra_hash>5abe74899da838cc9dc7cabfb4d8f816</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Yushis's Adventure (Japan) (En) (v20100710) (Jon Najar)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Yushis's Adventure (Japan) (En) (v20100710) (Jon Najar)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star II - Yushis's Adventure (Japan) (En) (v20100710) (Jon Najar)</description>
@@ -4567,7 +4567,7 @@
 		<ra_hash>3c1ce24f8d84735d67fc6e0380c5e4c5</ra_hash>
 		<url>https://retroachievements.org/game/408/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star II - Amia's Adventure/Phantasy Star II - Yushis's Adventure (Japan) (SegaNet)">
+	<game name="Retail/Phantasy Star II - Text Adventures/Phantasy Star II - Yushis's Adventure (Japan) (SegaNet)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star II - Yushis's Adventure (Japan) (SegaNet)</description>
@@ -4585,7 +4585,7 @@
 		<url>https://retroachievements.org/game/1435/hashes</url>
 	</game>
 
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (Europe)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star IV (Europe)</description>
@@ -4593,7 +4593,7 @@
 		<ra_hash>58646828bbe100f37df663ccdc3ace0e</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star IV (USA)</description>
@@ -4601,7 +4601,7 @@
 		<ra_hash>84cbd0ff47f3c8e9d21d2c2fc39185fa</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Bugfix) (v1.5) (Iory1990)</description>
@@ -4609,7 +4609,7 @@
 		<ra_hash>6dd68b9decdb6fbbbc8d1c78ac044efd</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Enemy Restoration) (v1.0) (sourkraut)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Enemy Restoration) (v1.0) (sourkraut)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Enemy Restoration) (v1.0) (sourkraut)</description>
@@ -4617,7 +4617,7 @@
 		<ra_hash>ac58425a75a17a8d4db5d27e86dda207</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Enemy Restoration) (v1.0) (sourkraut) (Bug Fixes) (v1.5) (Iory1990)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Enemy Restoration) (v1.0) (sourkraut) (Bug Fixes) (v1.5) (Iory1990)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Enemy Restoration) (v1.0) (sourkraut) (Bug Fixes) (v1.5) (Iory1990)</description>
@@ -4625,7 +4625,7 @@
 		<ra_hash>b7580d424fa09efe54a15aacbcd0e114</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Es) (v1.1) (Sayans Traductions)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Es) (v1.1) (Sayans Traductions)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Es) (v1.1) (Sayans Traductions)</description>
@@ -4633,7 +4633,7 @@
 		<ra_hash>436d74341ce1885c5151d49da4b202f3</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Fr) (v1.0) (Terminus)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Fr) (v1.0) (Terminus)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Fr) (v1.0) (Terminus)</description>
@@ -4641,7 +4641,7 @@
 		<ra_hash>a98b963b51368db77b12cf7ea6547b71</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Fr) (v3.0 + Music Fix) (bge)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Fr) (v3.0 + Music Fix) (bge)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Fr) (v3.0 + Music Fix) (bge)</description>
@@ -4649,7 +4649,7 @@
 		<ra_hash>9cf7f6a0ca8cf5a42427529d12f18b8c</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Fr) (v3.0) (bge)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Fr) (v3.0) (bge)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Fr) (v3.0) (bge)</description>
@@ -4657,7 +4657,7 @@
 		<ra_hash>6c7b046ca2be8b319f66232feb682cbb</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Genesis Mini)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Genesis Mini)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Phantasy Star IV (USA) (Genesis Mini)</description>
@@ -4665,7 +4665,7 @@
 		<ra_hash>fb78e5fb68d21e38e5f11fd318db793c</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Lv99 Fix) (v1.0) (Sixfortyfive)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Lv99 Fix) (v1.0) (Sixfortyfive)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Lv99 Fix) (v1.0) (Sixfortyfive)</description>
@@ -4673,7 +4673,7 @@
 		<ra_hash>d6cae47e928e55d52217dd80904e3ca9</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Pt) (v1.0) (Unknown)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Pt) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Pt) (v1.0) (Unknown)</description>
@@ -4681,7 +4681,7 @@
 		<ra_hash>19731c22e7f7b26e47f5d709afdf5059</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV (USA) (Ru) (v1.1) (bybyc9lc9l)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV (USA) (Ru) (v1.1) (bybyc9lc9l)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV (USA) (Ru) (v1.1) (bybyc9lc9l)</description>
@@ -4689,7 +4689,7 @@
 		<ra_hash>8e9a282ed591e115b23fb4dacb953970</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV - Purist (English Names) (v8.5) (GhaleonUnlimited)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV - Purist (English Names) (v8.5) (GhaleonUnlimited)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV - Purist (English Names) (v8.5) (GhaleonUnlimited)</description>
@@ -4697,7 +4697,7 @@
 		<ra_hash>140a311c7e62c003a6c559f9c5cf8fb1</ra_hash>
 		<url>https://retroachievements.org/game/50/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star IV/Phantasy Star IV - Purist (v8.5) (GhaleonUnlimited)">
+	<game name="Retail/Phantasy Star IV - The End of the Millennium/Phantasy Star IV - Purist (v8.5) (GhaleonUnlimited)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Phantasy Star IV - Purist (v8.5) (GhaleonUnlimited)</description>
@@ -4970,7 +4970,7 @@
 		<url>https://retroachievements.org/game/164/hashes</url>
 	</game>
 
-	<game name="Retail/QuackShot Starring Donald Duck/QuackShot Starring Donald Duck (World)">
+	<game name="Retail/QuackShot starring Donald Duck/QuackShot Starring Donald Duck (World)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>QuackShot Starring Donald Duck (World)</description>
@@ -4978,7 +4978,7 @@
 		<ra_hash>a184d044b122b73026b8f4f8fb6bc528</ra_hash>
 		<url>https://retroachievements.org/game/218/hashes</url>
 	</game>
-	<game name="Retail/QuackShot Starring Donald Duck/QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)">
+	<game name="Retail/QuackShot starring Donald Duck/QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>QuackShot Starring Donald Duck (World) (Fr) (v1.0) (Terminus)</description>
@@ -4986,7 +4986,7 @@
 		<ra_hash>768400efa2ed2eed0cd84b940e812458</ra_hash>
 		<url>https://retroachievements.org/game/218/hashes</url>
 	</game>
-	<game name="Retail/QuackShot Starring Donald Duck/QuackShot Starring Donald Duck (World) (Rev A)">
+	<game name="Retail/QuackShot starring Donald Duck/QuackShot Starring Donald Duck (World) (Rev A)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>QuackShot Starring Donald Duck (World) (Rev A)</description>
@@ -4994,7 +4994,7 @@
 		<ra_hash>ade4e47b0fbd329acaf36efc4f8d637d</ra_hash>
 		<url>https://retroachievements.org/game/218/hashes</url>
 	</game>
-	<game name="Retail/QuackShot Starring Donald Duck/QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO)">
+	<game name="Retail/QuackShot starring Donald Duck/QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>QuackShot Starring Donald Duck (World) (Ru) (v1.0) (DrMefistO)</description>
@@ -5038,7 +5038,7 @@
 		<url>https://retroachievements.org/game/287/hashes</url>
 	</game>
 
-	<game name="Retail/Ranger X/Ranger X (Europe)">
+	<game name="Retail/Ranger-X/Ranger X (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ranger X (Europe)</description>
@@ -5046,7 +5046,7 @@
 		<ra_hash>5f78d072f7e67972227d992d966a4879</ra_hash>
 		<url>https://retroachievements.org/game/556/hashes</url>
 	</game>
-	<game name="Retail/Ranger X/Ranger X (USA)">
+	<game name="Retail/Ranger-X/Ranger X (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ranger X (USA)</description>
@@ -5082,7 +5082,7 @@
 		<url>https://retroachievements.org/game/4410/hashes</url>
 	</game>
 
-	<game name="Retail/Revenge of Shinobi, The/Revenge of Shinobi, The (Japan, USA) (En)">
+	<game name="Retail/The Revenge of Shinobi/Revenge of Shinobi, The (Japan, USA) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Revenge of Shinobi, The (Japan, USA) (En)</description>
@@ -5090,7 +5090,7 @@
 		<ra_hash>c296021f74ab1192ed7e1865cdebc972</ra_hash>
 		<url>https://retroachievements.org/game/94/hashes</url>
 	</game>
-	<game name="Retail/Revenge of Shinobi, The/Revenge of Shinobi, The (USA, Europe)">
+	<game name="Retail/The Revenge of Shinobi/Revenge of Shinobi, The (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Revenge of Shinobi, The (USA, Europe)</description>
@@ -5098,7 +5098,7 @@
 		<ra_hash>b7eeed1bd8420ce1d895b2ca46a0643a</ra_hash>
 		<url>https://retroachievements.org/game/94/hashes</url>
 	</game>
-	<game name="Retail/Revenge of Shinobi, The/Revenge of Shinobi, The (USA, Europe) (Rev A)">
+	<game name="Retail/The Revenge of Shinobi/Revenge of Shinobi, The (USA, Europe) (Rev A)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Revenge of Shinobi, The (USA, Europe) (Rev A)</description>
@@ -5250,7 +5250,7 @@
 		<ra_hash>c0e18a6fbf4e6debd51d0e4d05cca73e</ra_hash>
 		<url>https://retroachievements.org/game/4418/hashes</url>
 	</game>
-	<game name="Retail/Rock 'n' Roll Racing/Rock n' Roll Racing (USA)">
+	<game name="Retail/Rock n' Roll Racing/Rock n' Roll Racing (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Rock n' Roll Racing (USA)</description>
@@ -5258,7 +5258,7 @@
 		<ra_hash>530c58317b5626fa15b77adab0aacc9d</ra_hash>
 		<url>https://retroachievements.org/game/4418/hashes</url>
 	</game>
-	<game name="Retail/Rock 'n' Roll Racing/Rock n' Roll Racing (USA) (Ru) (Shedevr)">
+	<game name="Retail/Rock n' Roll Racing/Rock n' Roll Racing (USA) (Ru) (Shedevr)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Rock n' Roll Racing (USA) (Ru) (Shedevr)</description>
@@ -5439,7 +5439,7 @@
 		<ra_hash>a817e01d52a8ee1fd8c9dc0502c000c9</ra_hash>
 		<url>https://retroachievements.org/game/118/hashes</url>
 	</game>
-	<game name="Retail/Scooby Doo Mystery/Scooby-Doo Mystery (USA)">
+	<game name="Retail/Scooby-Doo Mystery/Scooby-Doo Mystery (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Scooby-Doo Mystery (USA)</description>
@@ -5465,7 +5465,7 @@
 		<ra_hash>2cf04c3c4e8504a48136112caf9d51ae</ra_hash>
 		<url>https://retroachievements.org/game/4467/hashes</url>
 	</game>
-	<game name="Retail/SD Valis/Syd of Valis (USA)">
+	<game name="Retail/Syd of Valis/Syd of Valis (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Syd of Valis (USA)</description>
@@ -5473,7 +5473,7 @@
 		<ra_hash>a81d327574d49aab69c2a6fe4cdc893a</ra_hash>
 		<url>https://retroachievements.org/game/4467/hashes</url>
 	</game>
-	<game name="Retail/SD Valis/Syd of Valis (USA) (Fr) (v0.90) (AsmoDeath)">
+	<game name="Retail/Syd of Valis/Syd of Valis (USA) (Fr) (v0.90) (AsmoDeath)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Syd of Valis (USA) (Fr) (v0.90) (AsmoDeath)</description>
@@ -5915,7 +5915,7 @@
 		<url>https://retroachievements.org/game/6312/hashes</url>
 	</game>
 
-	<game name="Retail/Sonic &amp; Knuckles + Sonic The Hedgehog 3/Sonic &amp; Knuckles + Sonic The Hedgehog 3 (Japan) (En) (Lock-on Combination)">
+	<game name="Retail/Sonic 3 &amp; Knuckles/Sonic &amp; Knuckles + Sonic The Hedgehog 3 (Japan) (En) (Lock-on Combination)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic &amp; Knuckles + Sonic The Hedgehog 3 (Japan) (En) (Lock-on Combination)</description>
@@ -5923,7 +5923,7 @@
 		<ra_hash>cfcc692427348e58682230a27d9e365d</ra_hash>
 		<url>https://retroachievements.org/game/4874/hashes</url>
 	</game>
-	<game name="Retail/Sonic &amp; Knuckles + Sonic The Hedgehog 3/Sonic &amp; Knuckles + Sonic The Hedgehog 3 (USA) (Lock-on Combination)">
+	<game name="Retail/Sonic 3 &amp; Knuckles/Sonic &amp; Knuckles + Sonic The Hedgehog 3 (USA) (Lock-on Combination)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic &amp; Knuckles + Sonic The Hedgehog 3 (USA) (Lock-on Combination)</description>
@@ -5968,7 +5968,7 @@
 		<url>https://retroachievements.org/game/22103/hashes</url>
 	</game>
 
-	<game name="Retail/Sonic The Hedgehog/Sonic 1 - Boomed (QoL Fix) (VAdaPEGA)">
+	<game name="Retail/Sonic the Hedgehog/Sonic 1 - Boomed (QoL Fix) (VAdaPEGA)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic 1 - Boomed (QoL Fix) (VAdaPEGA)</description>
@@ -5976,7 +5976,7 @@
 		<ra_hash>4382459fead8b3790199b68fd3b0fc76</ra_hash>
 		<url>https://retroachievements.org/game/1/hashes</url>
 	</game>
-	<game name="Retail/Sonic 1 - Boomed/Sonic The Hedgehog (USA, Europe)">
+	<game name="Retail/Sonic the Hedgehog/Sonic The Hedgehog (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog (USA, Europe)</description>
@@ -5984,7 +5984,7 @@
 		<ra_hash>1bc674be034e43c96b86487ac69d9293</ra_hash>
 		<url>https://retroachievements.org/game/1/hashes</url>
 	</game>
-	<game name="Retail/Sonic 1 - Boomed/Sonic The Hedgehog (USA, Europe) (Es) (v1.1) (Max1323)">
+	<game name="Retail/Sonic the Hedgehog/Sonic The Hedgehog (USA, Europe) (Es) (v1.1) (Max1323)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic The Hedgehog (USA, Europe) (Es) (v1.1) (Max1323)</description>
@@ -5992,7 +5992,7 @@
 		<ra_hash>4bc7004a33043e50f7a440e037d3f328</ra_hash>
 		<url>https://retroachievements.org/game/1/hashes</url>
 	</game>
-	<game name="Retail/Sonic 1 - Boomed/Sonic The Hedgehog (USA, Europe) (Ru) (NewGame)">
+	<game name="Retail/Sonic the Hedgehog/Sonic The Hedgehog (USA, Europe) (Ru) (NewGame)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic The Hedgehog (USA, Europe) (Ru) (NewGame)</description>
@@ -6244,7 +6244,7 @@
 		<url>https://retroachievements.org/game/14403/hashes</url>
 	</game>
 
-	<game name="Retail/Sonic The Hedgehog 3/Sonic 3 (Europe)">
+	<game name="Retail/Sonic the Hedgehog 3/Sonic 3 (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic 3 (Europe)</description>
@@ -6252,7 +6252,7 @@
 		<ra_hash>ab74fc7f42ce9b4a8f760d12cae69a2a</ra_hash>
 		<url>https://retroachievements.org/game/21/hashes</url>
 	</game>
-	<game name="Retail/Sonic 3/Sonic The Hedgehog 3 (USA)">
+	<game name="Retail/Sonic the Hedgehog 3/Sonic The Hedgehog 3 (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog 3 (USA)</description>
@@ -6260,7 +6260,7 @@
 		<ra_hash>d724ea4dd417fe330c9dcfd955c596b2</ra_hash>
 		<url>https://retroachievements.org/game/21/hashes</url>
 	</game>
-	<game name="Retail/Sonic 3/Sonic the Hedgehog 3 (USA) (Ru) (NewGame)">
+	<game name="Retail/Sonic the Hedgehog 3/Sonic the Hedgehog 3 (USA) (Ru) (NewGame)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Sonic the Hedgehog 3 (USA) (Ru) (NewGame)</description>
@@ -6533,7 +6533,7 @@
 		<url>https://retroachievements.org/game/8445/hashes</url>
 	</game>
 
-	<game name="Retail/Sonic The Hedgehog 2/Sonic The Hedgehog 2 (World)">
+	<game name="Retail/Sonic the Hedgehog 2/Sonic The Hedgehog 2 (World)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog 2 (World)</description>
@@ -6541,7 +6541,7 @@
 		<ra_hash>8e2c29a1e65111fe2078359e685e7943</ra_hash>
 		<url>https://retroachievements.org/game/10/hashes</url>
 	</game>
-	<game name="Retail/Sonic The Hedgehog 2/Sonic The Hedgehog 2 (World) (Rev A)">
+	<game name="Retail/Sonic the Hedgehog 2/Sonic The Hedgehog 2 (World) (Rev A)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Sonic The Hedgehog 2 (World) (Rev A)</description>
@@ -6789,7 +6789,7 @@
 		<url>https://retroachievements.org/game/1404/hashes</url>
 	</game>
 
-	<game name="Retail/Street Fighter II' - Special Champion Edition/Street Fighter 2 Remastered Edition (v1.0) (Pyron)">
+	<game name="Retail/Street Fighter II - Special Champion Edition/Street Fighter 2 Remastered Edition (v1.0) (Pyron)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Street Fighter 2 Remastered Edition (v1.0) (Pyron)</description>
@@ -6797,7 +6797,7 @@
 		<ra_hash>2d24e59db6939e0a320310e4004f8097</ra_hash>
 		<url>https://retroachievements.org/game/10229/hashes</url>
 	</game>
-	<game name="Retail/Street Fighter 2 Remastered Edition/Street Fighter 2 Remastered Edition (v1.0) (Pyron) (MD+) (PepilloPEV)">
+	<game name="Retail/Street Fighter II - Special Champion Edition/Street Fighter 2 Remastered Edition (v1.0) (Pyron) (MD+) (PepilloPEV)">
 		<category></category>
 		<source>No-Intro, mdplus, RAPatches</source>
 		<description>Street Fighter 2 Remastered Edition (v1.0) (Pyron) (MD+) (PepilloPEV)</description>
@@ -6805,7 +6805,7 @@
 		<ra_hash>3c0e3f3459f28ce45db81cf3b99fdaae</ra_hash>
 		<url>https://retroachievements.org/game/10229/hashes</url>
 	</game>
-	<game name="Retail/Street Fighter 2 Remastered Edition/Street Fighter II' - Special Champion Edition (Europe)">
+	<game name="Retail/Street Fighter II - Special Champion Edition/Street Fighter II' - Special Champion Edition (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Street Fighter II' - Special Champion Edition (Europe)</description>
@@ -6813,7 +6813,7 @@
 		<ra_hash>a04172760031920dd7c37c1080457fa0</ra_hash>
 		<url>https://retroachievements.org/game/10229/hashes</url>
 	</game>
-	<game name="Retail/Street Fighter 2 Remastered Edition/Street Fighter II' - Special Champion Edition (USA)">
+	<game name="Retail/Street Fighter II - Special Champion Edition/Street Fighter II' - Special Champion Edition (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Street Fighter II' - Special Champion Edition (USA)</description>
@@ -7144,7 +7144,7 @@
 		<url>https://retroachievements.org/game/32906/hashes</url>
 	</game>
 
-	<game name="Retail/Super Street Fighter II/Super Street Fighter II (Europe)">
+	<game name="Retail/Super Street Fighter II - The New Challengers/Super Street Fighter II (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Street Fighter II (Europe)</description>
@@ -7152,7 +7152,7 @@
 		<ra_hash>4890fe7dbbed12d7db1ef029ca7d930a</ra_hash>
 		<url>https://retroachievements.org/game/52/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II/Super Street Fighter II (USA)">
+	<game name="Retail/Super Street Fighter II - The New Challengers/Super Street Fighter II (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Street Fighter II (USA)</description>
@@ -7160,7 +7160,7 @@
 		<ra_hash>75950e3aa9357a21715ffe2fa51a454c</ra_hash>
 		<url>https://retroachievements.org/game/52/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II/Super Street Fighter II (USA) (Pt) (v1.1) (Renix Traducoes)">
+	<game name="Retail/Super Street Fighter II - The New Challengers/Super Street Fighter II (USA) (Pt) (v1.1) (Renix Traducoes)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Street Fighter II (USA) (Pt) (v1.1) (Renix Traducoes)</description>
@@ -7168,7 +7168,7 @@
 		<ra_hash>7ef204b138e02e8663ed2a5b8bff449d</ra_hash>
 		<url>https://retroachievements.org/game/52/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II/Super Street Fighter II - The New Challengers (Arcade Edition) (Aeronius, BillyTime! Games, dolsilwa, Lord Hiryu, Stephane Dellongeville)">
+	<game name="Retail/Super Street Fighter II - The New Challengers/Super Street Fighter II - The New Challengers (Arcade Edition) (Aeronius, BillyTime! Games, dolsilwa, Lord Hiryu, Stephane Dellongeville)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Super Street Fighter II - The New Challengers (Arcade Edition) (Aeronius, BillyTime! Games, dolsilwa, Lord Hiryu, Stephane Dellongeville)</description>
@@ -7176,7 +7176,7 @@
 		<ra_hash>b3642e0aa274080d014d11a0d12d5d83</ra_hash>
 		<url>https://retroachievements.org/game/52/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II/Super Street Fighter II - The New Challengers (Arcade Edition) (Aeronius, BillyTime! Games, dolsilwa, Lord Hiryu, Stephane Dellongeville) (MD+) (infinest)">
+	<game name="Retail/Super Street Fighter II - The New Challengers/Super Street Fighter II - The New Challengers (Arcade Edition) (Aeronius, BillyTime! Games, dolsilwa, Lord Hiryu, Stephane Dellongeville) (MD+) (infinest)">
 		<category></category>
 		<source>No-Intro, mdplus, RAPatches</source>
 		<description>Super Street Fighter II - The New Challengers (Arcade Edition) (Aeronius, BillyTime! Games, dolsilwa, Lord Hiryu, Stephane Dellongeville) (MD+) (infinest)</description>
@@ -7184,7 +7184,7 @@
 		<ra_hash>480f84b2d3b07d27d3eab418013dfd84</ra_hash>
 		<url>https://retroachievements.org/game/52/hashes</url>
 	</game>
-	<game name="Retail/Super Street Fighter II/Super Street Fighter II - The New Challengers (Japan)">
+	<game name="Retail/Super Street Fighter II - The New Challengers/Super Street Fighter II - The New Challengers (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Street Fighter II - The New Challengers (Japan)</description>
@@ -7282,7 +7282,7 @@
 		<url>https://retroachievements.org/game/811/hashes</url>
 	</game>
 
-	<game name="Retail/Taz in Escape from Mars/Taz in Escape from Mars (Europe)">
+	<game name="Retail/Taz in Escape From Mars/Taz in Escape from Mars (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Taz in Escape from Mars (Europe)</description>
@@ -7290,7 +7290,7 @@
 		<ra_hash>0cca15206dd1e2eb619d699f2e3f32b5</ra_hash>
 		<url>https://retroachievements.org/game/4249/hashes</url>
 	</game>
-	<game name="Retail/Taz in Escape from Mars/Taz in Escape from Mars (USA)">
+	<game name="Retail/Taz in Escape From Mars/Taz in Escape from Mars (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Taz in Escape from Mars (USA)</description>
@@ -7325,7 +7325,7 @@
 		<ra_hash>d55083fb5a014db1c8692e1545309fc7</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Hero Turtles - The Hyperstone Heist/Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)">
+	<game name="Retail/Teenage Mutant Ninja Turtles - The Hyperstone Heist/Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Teenage Mutant Hero Turtles - The Hyperstone Heist (Europe) (Ru) (v1.0) (NewGame)</description>
@@ -7333,7 +7333,7 @@
 		<ra_hash>8ceb57cd66031c30e86698975d99893d</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Hero Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - Return of the Shredder (Japan)">
+	<game name="Retail/Teenage Mutant Ninja Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - Return of the Shredder (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Teenage Mutant Ninja Turtles - Return of the Shredder (Japan)</description>
@@ -7341,7 +7341,7 @@
 		<ra_hash>8d30e09b0988709472e6750bfd1744ee</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Hero Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
+	<game name="Retail/Teenage Mutant Ninja Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)</description>
@@ -7349,7 +7349,7 @@
 		<ra_hash>30ede62c8efe3e046e5409758b091eb6</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Hero Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown)">
+	<game name="Retail/Teenage Mutant Ninja Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (De) (v0.99) (Unknown)</description>
@@ -7357,7 +7357,7 @@
 		<ra_hash>5ff6046c2a265ddbad9f244ac393c584</ra_hash>
 		<url>https://retroachievements.org/game/282/hashes</url>
 	</game>
-	<game name="Retail/Teenage Mutant Hero Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown)">
+	<game name="Retail/Teenage Mutant Ninja Turtles - The Hyperstone Heist/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Ru) (v1.0) (Unknown)</description>
@@ -7393,7 +7393,7 @@
 		<url>https://retroachievements.org/game/2855/hashes</url>
 	</game>
 
-	<game name="Retail/Terminator, The/Terminator, The (USA)">
+	<game name="Retail/The Terminator/Terminator, The (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Terminator, The (USA)</description>
@@ -7401,7 +7401,7 @@
 		<ra_hash>de0e4f5e3c45a42959defc1de97a79ff</ra_hash>
 		<url>https://retroachievements.org/game/544/hashes</url>
 	</game>
-	<game name="Retail/Terminator, The/Terminator, The (USA) (Es) (v1.0) (Wave)">
+	<game name="Retail/The Terminator/Terminator, The (USA) (Es) (v1.0) (Wave)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Terminator, The (USA) (Es) (v1.0) (Wave)</description>
@@ -7708,7 +7708,7 @@
 		<ra_hash>fc0671e09a03e6ca6481f34eb5e2114e</ra_hash>
 		<url>https://retroachievements.org/game/140/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica na Terra dos Monstros/Wonder Boy in Monster World (USA, Europe)">
+	<game name="Retail/Wonder Boy in Monster World/Wonder Boy in Monster World (USA, Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wonder Boy in Monster World (USA, Europe)</description>
@@ -7716,7 +7716,7 @@
 		<ra_hash>945335637611a0951595fae0994f4303</ra_hash>
 		<url>https://retroachievements.org/game/140/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica na Terra dos Monstros/Wonder Boy in Monster World (USA, Europe) (It) (v1.04) (Di Somma Michele)">
+	<game name="Retail/Wonder Boy in Monster World/Wonder Boy in Monster World (USA, Europe) (It) (v1.04) (Di Somma Michele)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wonder Boy in Monster World (USA, Europe) (It) (v1.04) (Di Somma Michele)</description>
@@ -7724,7 +7724,7 @@
 		<ra_hash>b70b955663fcab099bc3ce4d4dd67777</ra_hash>
 		<url>https://retroachievements.org/game/140/hashes</url>
 	</game>
-	<game name="Retail/Turma da Monica na Terra dos Monstros/Wonder Boy in Monster World (USA, Europe) (Pt) (L.T de Melo)">
+	<game name="Retail/Wonder Boy in Monster World/Wonder Boy in Monster World (USA, Europe) (Pt) (L.T de Melo)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Wonder Boy in Monster World (USA, Europe) (Pt) (L.T de Melo)</description>
@@ -7777,7 +7777,7 @@
 		<url>https://retroachievements.org/game/13421/hashes</url>
 	</game>
 
-	<game name="Retail/Ultimate QIX/Ultimate QIX (USA)">
+	<game name="Retail/Ultimate Qix/Ultimate QIX (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Ultimate QIX (USA)</description>
@@ -7785,7 +7785,7 @@
 		<ra_hash>2de20c45e4d643b7eb96cfba59626a04</ra_hash>
 		<url>https://retroachievements.org/game/619/hashes</url>
 	</game>
-	<game name="Retail/Ultimate QIX/Volfied (Japan)">
+	<game name="Retail/Ultimate Qix/Volfied (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Volfied (Japan)</description>
@@ -8005,7 +8005,7 @@
 		<url>https://retroachievements.org/game/138/hashes</url>
 	</game>
 
-	<game name="Retail/Wiz 'N' Liz/Wiz 'N' Liz (USA)">
+	<game name="Retail/Wiz 'n' Liz - The Frantic Wabbit Wescue/Wiz 'N' Liz (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wiz 'N' Liz (USA)</description>
@@ -8013,7 +8013,7 @@
 		<ra_hash>01c9742b0a83a7c135f9ed6948dc7576</ra_hash>
 		<url>https://retroachievements.org/game/4509/hashes</url>
 	</game>
-	<game name="Retail/Wiz 'N' Liz/Wiz 'n' Liz - The Frantic Wabbit Wescue (Europe)">
+	<game name="Retail/Wiz 'n' Liz - The Frantic Wabbit Wescue/Wiz 'n' Liz - The Frantic Wabbit Wescue (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Wiz 'n' Liz - The Frantic Wabbit Wescue (Europe)</description>
@@ -8040,7 +8040,7 @@
 		<url>https://retroachievements.org/game/262/hashes</url>
 	</game>
 
-	<game name="Retail/World of Illusion Starring Mickey Mouse and Donald Duck/World of Illusion Starring Mickey Mouse and Donald Duck (Europe)">
+	<game name="Retail/World of Illusion starring Mickey Mouse and Donald Duck/World of Illusion Starring Mickey Mouse and Donald Duck (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>World of Illusion Starring Mickey Mouse and Donald Duck (Europe)</description>
@@ -8048,7 +8048,7 @@
 		<ra_hash>c6ba2aa696d90bbcc21aec786877fcee</ra_hash>
 		<url>https://retroachievements.org/game/40/hashes</url>
 	</game>
-	<game name="Retail/World of Illusion Starring Mickey Mouse and Donald Duck/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (En)">
+	<game name="Retail/World of Illusion starring Mickey Mouse and Donald Duck/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (En)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (En)</description>
@@ -8056,7 +8056,7 @@
 		<ra_hash>c2c5a4b990ce72f98b7b7f236e66c022</ra_hash>
 		<url>https://retroachievements.org/game/40/hashes</url>
 	</game>
-	<game name="Retail/World of Illusion Starring Mickey Mouse and Donald Duck/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (Fr) (v0.98) (beta Generation)">
+	<game name="Retail/World of Illusion starring Mickey Mouse and Donald Duck/World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (Fr) (v0.98) (beta Generation)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (Fr) (v0.98) (beta Generation)</description>
@@ -8170,7 +8170,7 @@
 		<url>https://retroachievements.org/game/611/hashes</url>
 	</game>
 
-	<game name="Retail/Yuu Yuu Hakusho - Makyou Toitsusen/Yu Yu Hakusho - Makyou Toitsusen (Japan)">
+	<game name="Retail/Yuu Yuu Hakusho - Makyo Toitsusen/Yu Yu Hakusho - Makyou Toitsusen (Japan)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Yu Yu Hakusho - Makyou Toitsusen (Japan)</description>
@@ -8178,7 +8178,7 @@
 		<ra_hash>8130283788f82677ec583b7f627dbf0c</ra_hash>
 		<url>https://retroachievements.org/game/4521/hashes</url>
 	</game>
-	<game name="Retail/Yu Yu Hakusho - Makyou Toitsusen/Yuu Yuu Hakusho - Makyou Toitsusen (Japan) (En) (MIJET)">
+	<game name="Retail/Yuu Yuu Hakusho - Makyo Toitsusen/Yuu Yuu Hakusho - Makyou Toitsusen (Japan) (En) (MIJET)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
 		<description>Yuu Yuu Hakusho - Makyou Toitsusen (Japan) (En) (MIJET)</description>
@@ -8186,7 +8186,7 @@
 		<ra_hash>0178d80a25f00b84f1bf15ae365beae0</ra_hash>
 		<url>https://retroachievements.org/game/4521/hashes</url>
 	</game>
-	<game name="Retail/Yu Yu Hakusho - Makyou Toitsusen/YuYu Hakusho - Sunset Fighters (Brazil)">
+	<game name="Retail/Yuu Yuu Hakusho - Makyo Toitsusen/YuYu Hakusho - Sunset Fighters (Brazil)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>YuYu Hakusho - Sunset Fighters (Brazil)</description>
@@ -8237,7 +8237,7 @@
 		<ra_hash>f34c4d65295980bbf7c1c0dde433b154</ra_hash>
 		<url>https://retroachievements.org/game/407/hashes</url>
 	</game>
-	<game name="Retail/Zombies/Zombies Ate My Neighbors (USA)">
+	<game name="Retail/Zombies Ate My Neighbors/Zombies Ate My Neighbors (USA)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Zombies Ate My Neighbors (USA)</description>

@@ -5,8 +5,8 @@
 		<name>RA - Interton VC 4000</name>
 		<description>Interton VC 4000</description>
 		<category>Subfolders</category>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/74-vc-4000/games</url>
 		<titlecount>37</titlecount>
@@ -112,7 +112,7 @@
 		<url>https://retroachievements.org/game/21631/hashes</url>
 	</game>
 
-	<game name="Retail/Electronic Pinball/Electronic Pinball (Europe)">
+	<game name="Retail/Pinball/Electronic Pinball (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Electronic Pinball (Europe)</description>
@@ -120,7 +120,7 @@
 		<ra_hash>095a5a904d18ec38e158b4b99c32ce11</ra_hash>
 		<url>https://retroachievements.org/game/21652/hashes</url>
 	</game>
-	<game name="Retail/Electronic Pinball/Pinball (Europe)">
+	<game name="Retail/Pinball/Pinball (Europe)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Pinball (Europe)</description>
