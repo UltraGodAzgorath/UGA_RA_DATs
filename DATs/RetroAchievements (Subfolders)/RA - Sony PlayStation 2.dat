@@ -572,7 +572,7 @@
 		<category></category>
 		<source>Redump</source>
 		<description>Atelier Iris 2 - The Azoth of Destiny (USA)</description>
-		<disk name="Atelier Iris 2 - The Azoth of Destiny (USA).chd" sha1="000"/>
+		<disk name="Atelier Iris 2 - The Azoth of Destiny (USA).chd" sha1="5c26b55bd01405a7360c22a0cd65d977873caba4"/>
 		<ra_hash>5e53ff21f390693b02b85f6248bfaa78</ra_hash>
 		<url>https://retroachievements.org/game/19228/hashes</url>
 	</machine>
@@ -6698,7 +6698,7 @@
 		<category></category>
 		<source>Redump</source>
 		<description>Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA)</description>
-		<disk name="Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA).chd" sha1="000"/>
+		<disk name="Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA).chd" sha1="854b91fa5a168a24d93b18bc4d8b4281fcef3d39"/>
 		<ra_hash>5f3bd8b84409960c32e79a82f883422e</ra_hash>
 		<url>https://retroachievements.org/game/20709/hashes</url>
 	</machine>
@@ -10350,7 +10350,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2)</description>
-		<disk name="Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2).chd" sha1="000"/>
+		<disk name="Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2).chd" sha1="fd1f37cebfa72f0f5c32e14215e8eaf8f8ce2174"/>
 		<ra_hash>883fffb88048cc94cedd6a24f1cfcefd</ra_hash>
 		<url>https://retroachievements.org/game/3142/hashes</url>
 	</machine>

@@ -300,7 +300,7 @@
 		<category></category>
 		<source>CleanCPC</source>
 		<description>Deathsville (1986) (Bubblebus Software)</description>
-		<rom name="Deathsville (1986) (Bubblebus Software).dsk" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Deathsville (1986) (Bubblebus Software).dsk" size="184417" crc="B0DD3611" md5="40600de299c188e53df186a4e831a092" sha1="aebded625339049cc5520bbff095de18863b9d12"/>
 		<ra_hash>40600de299c188e53df186a4e831a092</ra_hash>
 		<url>https://retroachievements.org/game/38353/hashes</url>
 	</game>

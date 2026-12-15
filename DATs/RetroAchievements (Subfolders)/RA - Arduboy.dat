@@ -573,7 +573,7 @@
 		<category></category>
 		<source>Lost Level Archive</source>
 		<description>Lighthouse Rescue (World) (v1.3) (Frank Van De Ven)</description>
-		<rom name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven).hex" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven).hex" size="78698" crc="EC9B991A" md5="80d40935da9a8bb3aa3ec36058f79670" sha1="f0ef6e5b512466fff99743c39158e20612bbdacf"/>
 		<ra_hash>3247e1d09bc08e8aedc8b780f07facf5</ra_hash>
 		<url>https://retroachievements.org/game/43956/hashes</url>
 	</game>

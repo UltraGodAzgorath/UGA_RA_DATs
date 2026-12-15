@@ -6515,7 +6515,7 @@
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Mr. Driller A - Fushigi na Pacteria (Japan)</description>
-		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan).gba" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan).gba" size="8388608" crc="529F06A4" md5="d7f4cb6aea9409acf23e2eae5a697c5e" sha1="ccfb5f3051b4d3bdec38f0085f2a585ecf249f20"/>
 		<ra_hash>d7f4cb6aea9409acf23e2eae5a697c5e</ra_hash>
 		<url>https://retroachievements.org/game/27750/hashes</url>
 	</game>
@@ -6523,7 +6523,7 @@
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International)</description>
-		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International).gba" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International).gba" size="8388608" crc="BE6BF727" md5="3c1061b284c5550f0ad27421716c7a62" sha1="04746ac86140a09995ca228c2f02392b02b06c7c"/>
 		<ra_hash>3c1061b284c5550f0ad27421716c7a62</ra_hash>
 		<url>https://retroachievements.org/game/27750/hashes</url>
 	</game>
@@ -6531,7 +6531,7 @@
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA)</description>
-		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA).gba" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA).gba" size="8388608" crc="13A30CB8" md5="c5dc62a439014502eb073959c7207a16" sha1="0fed3bf9a3802d629c56bf5a914a1bc421c9d099"/>
 		<ra_hash>c5dc62a439014502eb073959c7207a16</ra_hash>
 		<url>https://retroachievements.org/game/27750/hashes</url>
 	</game>

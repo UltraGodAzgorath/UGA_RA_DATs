@@ -9108,7 +9108,7 @@
 		<category></category>
 		<source>No-Intro, RAPatches, rhdn</source>
 		<description>Lode Runner - Miku Runner (v1.00) (monakaK)</description>
-		<rom name="Lode Runner - Miku Runner (v1.00) (monakaK).nes" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Lode Runner - Miku Runner (v1.00) (monakaK).nes" size="24592" crc="BAB35A7A" md5="25171d2b08dd34a452cc892dfa0f7eac" sha1="9467c7976cea14544aa6b786e7824bf989dd5989"/>
 		<ra_hash>1785c477adb0a0114e8708101c54887b</ra_hash>
 		<url>https://retroachievements.org/game/36992/hashes</url>
 	</game>

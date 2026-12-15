@@ -7978,7 +7978,7 @@
 		<category></category>
 		<source>Redump, RAPatches</source>
 		<description>Rockman (Japan) (En) (v1.0) (AfroJackx)</description>
-		<disk name="Rockman (Japan) (En) (v1.0) (AfroJackx).chd" sha1="000"/>
+		<disk name="Rockman (Japan) (En) (v1.0) (AfroJackx).chd" sha1="ae4cfe5e2dd0c787cdeb9278b860f81b674c13df"/>
 		<ra_hash>88c8c3cbec500d4ea9313f0df0faef23</ra_hash>
 		<url>https://retroachievements.org/game/8331/hashes</url>
 	</machine>
@@ -8229,9 +8229,9 @@
 		<source>Redump, RAPatches</source>
 		<description>Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)</description>
 		<rom name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood).m3u" size="166" crc="D2937658" md5="a8dee992fd7021f1ff8a067661f68b4e" sha1="6080364e69aad06c1a4f10d0261d524f634eeab8"/>
-		<disk name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood) (Disc 1).chd" sha1="000"/>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood) (Disc 1).chd" sha1="a8d35aa2abb69b19144747ba0f0506eccbf10cee"/>
 		<ra_hash>9d6e09b26d86bdbadb5e82b74985b0db</ra_hash>
-		<disk name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood) (Disc 2).chd" sha1="000"/>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood) (Disc 2).chd" sha1="e12ddff035e1bf09f36b6a5f8b60085d4e8cb152"/>
 		<ra_hash>ff3b91d043b2ad555dbce322b84fdbc7</ra_hash>
 		<url>https://retroachievements.org/game/18237/hashes</url>
 	</machine>

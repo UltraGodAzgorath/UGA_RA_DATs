@@ -3044,7 +3044,7 @@
 		<category></category>
 		<source>itchio</source>
 		<description>Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl)</description>
-		<rom name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl).gbc" size="000" crc="000" md5="000" sha1="000"/>
+		<rom name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="2F5BB31C" md5="bd95c7aa1dcaefbb2e4823f60f95e406" sha1="6040026e7314ab226058268267ece1111de34789"/>
 		<ra_hash>bd95c7aa1dcaefbb2e4823f60f95e406</ra_hash>
 		<url>https://retroachievements.org/game/49619/hashes</url>
 	</game>
