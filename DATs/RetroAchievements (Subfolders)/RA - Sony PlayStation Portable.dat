@@ -2951,11 +2951,11 @@
 		<url>https://retroachievements.org/game/18185/hashes</url>
 	</machine>
 
-	<machine name="Retail/Planetarian - Chiisa na Hoshi no Yume/Planetarian - Chiisa na Hoshi no Yume (Japan) (v1.00 or v2.00) (En) (v1.0) (ShinjiGR)">
+	<machine name="Retail/Planetarian - Chiisa na Hoshi no Yume/Planetarian - Chiisa na Hoshi no Yume (Japan) (v2.00) (En) (v1.0) (ShinjiGR)">
 		<category>PSP</category>
 		<source>Redump, rhdn, RAPatches</source>
-		<description>Planetarian - Chiisa na Hoshi no Yume (Japan) (v1.00 or v2.00) (En) (v1.0) (ShinjiGR)</description>
-		<disk name="Planetarian - Chiisa na Hoshi no Yume (Japan) (v1.00 or v2.00) (En) (v1.0) (ShinjiGR).chd" sha1="554b512e649b7220581d97e088c63b3eeec0e69e"/>
+		<description>Planetarian - Chiisa na Hoshi no Yume (Japan) (v2.00) (En) (v1.0) (ShinjiGR)</description>
+		<disk name="Planetarian - Chiisa na Hoshi no Yume (Japan) (v2.00) (En) (v1.0) (ShinjiGR).chd" sha1="554b512e649b7220581d97e088c63b3eeec0e69e"/>
 		<ra_hash>951ca50d673abd38ba7b61e0284aa7dc</ra_hash>
 		<url>https://retroachievements.org/game/24908/hashes</url>
 	</machine>
