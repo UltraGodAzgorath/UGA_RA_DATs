@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
-		<titlecount>973</titlecount>
-		<hashcount>1266</hashcount>
+		<titlecount>976</titlecount>
+		<hashcount>1269</hashcount>
 	</header>
 
 	<machine name="007 - Agent Under Fire (USA)" cloneof="007 - Agent Under Fire (USA) (Widescreen + 60fps Driving) (v1.0) (Souzooka)">
@@ -698,6 +698,16 @@
 		<disk name="Atelier Iris - Eternal Mana (USA).chd" sha1="11a01f38e843157fab03a47d4f9ff10f7e205491"/>
 		<ra_hash>59d098c343ad54735d33779bd49e13e8</ra_hash>
 		<url>https://retroachievements.org/game/19227/hashes</url>
+	</machine>
+
+	<machine name="Atelier Iris 2 - The Azoth of Destiny (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Atelier Iris 2 - The Azoth of Destiny (USA)</description>
+		<release name="Atelier Iris 2 - The Azoth of Destiny (USA)" region="USA"/>
+		<disk name="Atelier Iris 2 - The Azoth of Destiny (USA).chd" sha1="5c26b55bd01405a7360c22a0cd65d977873caba4"/>
+		<ra_hash>5e53ff21f390693b02b85f6248bfaa78</ra_hash>
+		<url>https://retroachievements.org/game/19228/hashes</url>
 	</machine>
 
 	<machine name="ATV Offroad Fury (USA) (v3.01)">
@@ -8051,6 +8061,16 @@
 		<url>https://retroachievements.org/game/20707/hashes</url>
 	</machine>
 
+	<machine name="Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA)</description>
+		<release name="Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA)" region="USA"/>
+		<disk name="Nickelodeon Jimmy Neutron - Boy Genius - Jet Fusion (USA).chd" sha1="854b91fa5a168a24d93b18bc4d8b4281fcef3d39"/>
+		<ra_hash>5f3bd8b84409960c32e79a82f883422e</ra_hash>
+		<url>https://retroachievements.org/game/20709/hashes</url>
+	</machine>
+
 	<machine name="Nickelodeon Rugrats - Royal Ransom (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -12409,6 +12429,15 @@
 		<release name="Valkyrie Profile 2 - Silmeria (USA)" region="USA"/>
 		<disk name="Valkyrie Profile 2 - Silmeria (USA).chd" sha1="e99f7421f6776c821e2e38474bb172f8403e8a62"/>
 		<ra_hash>d2d5be92e9009530db18ed11fadbaa11</ra_hash>
+		<url>https://retroachievements.org/game/3142/hashes</url>
+	</machine>
+	<machine name="Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2)" cloneof="Valkyrie Profile 2 - Silmeria (USA)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2)</description>
+		<release name="Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2)" region="Portugal"/>
+		<disk name="Valkyrie Profile 2 - Silmeria (USA) (Pt) (v1.0) (trulio2).chd" sha1="fd1f37cebfa72f0f5c32e14215e8eaf8f8ce2174"/>
+		<ra_hash>883fffb88048cc94cedd6a24f1cfcefd</ra_hash>
 		<url>https://retroachievements.org/game/3142/hashes</url>
 	</machine>
 

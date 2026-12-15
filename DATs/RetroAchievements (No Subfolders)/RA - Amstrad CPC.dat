@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Amstrad CPC</name>
 		<description>Amstrad CPC</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/37-amstrad-cpc/games</url>
-		<titlecount>131</titlecount>
-		<hashcount>141</hashcount>
+		<titlecount>132</titlecount>
+		<hashcount>142</hashcount>
 	</header>
 
 	<game name="3D Grand Prix (1985) (Amsoft)">
@@ -319,6 +319,16 @@
 		<rom name="Chibi Akuma's Episode 1 Invasion (2018) (Keith Sear) (v1.666) (Side B).dsk" size="194816" crc="3D75A099" md5="86143c5822123310b13e41bfef9ec045" sha1="b7ecc916afe1e3cb28058edeb6fc8e855cf85db3"/>
 		<ra_hash>86143c5822123310b13e41bfef9ec045</ra_hash>
 		<url>https://retroachievements.org/game/6925/hashes</url>
+	</game>
+
+	<game name="Deathsville (1986) (Bubblebus Software)">
+		<category>Retail</category>
+		<source>CleanCPC</source>
+		<description>Deathsville (1986) (Bubblebus Software)</description>
+		<release name="Deathsville (1986) (Bubblebus Software)" region="World"/>
+		<rom name="Deathsville (1986) (Bubblebus Software).dsk" size="184417" crc="B0DD3611" md5="40600de299c188e53df186a4e831a092" sha1="aebded625339049cc5520bbff095de18863b9d12"/>
+		<ra_hash>40600de299c188e53df186a4e831a092</ra_hash>
+		<url>https://retroachievements.org/game/38353/hashes</url>
 	</game>
 
 	<game name="Dizzy - The Ultimate Cartoon Adventure (1987) (Codemasters)">

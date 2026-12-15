@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Game Boy Color</name>
 		<description>Nintendo Game Boy Color</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/6-game-boy-color/games</url>
-		<titlecount>623</titlecount>
-		<hashcount>623</hashcount>
+		<titlecount>624</titlecount>
+		<hashcount>624</hashcount>
 	</header>
 
 	<game name="007 - The World Is Not Enough (USA, Europe)">
@@ -3705,11 +3705,19 @@
 
 	<game name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
-		<source>Unknown</source>
+		<source>itchio, Lost Level Archive</source>
 		<description>Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)</description>
 		<release name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)" region="World"/>
 		<rom name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="431E32C0" md5="3ab1c7333497a3ebab4de48c3c4a33ad" sha1="d89d8fdbdeccaa960043ea871d26535d304f7c09"/>
 		<ra_hash>3ab1c7333497a3ebab4de48c3c4a33ad</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio</source>
+		<description>Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="2F5BB31C" md5="bd95c7aa1dcaefbb2e4823f60f95e406" sha1="6040026e7314ab226058268267ece1111de34789"/>
+		<ra_hash>bd95c7aa1dcaefbb2e4823f60f95e406</ra_hash>
 		<url>https://retroachievements.org/game/49619/hashes</url>
 	</game>
 

@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Entertainment System</name>
 		<description>Nintendo Entertainment System</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/7-nintendo-entertainment-system/games</url>
-		<titlecount>2001</titlecount>
-		<hashcount>2001</hashcount>
+		<titlecount>2002</titlecount>
+		<hashcount>2002</hashcount>
 	</header>
 
 	<game name="10-Yard Fight (USA, Europe)">
@@ -10057,6 +10057,16 @@
 		<rom name="Lode Runner (USA).nes" size="24592" crc="84A33320" md5="392242ff845659690d875c685d6fb77c" sha1="0c7d5688df5dd94c70622d5fc8849e435d103d9e"/>
 		<ra_hash>befd5d05eb33f984994230546c2bcfa3</ra_hash>
 		<url>https://retroachievements.org/game/1481/hashes</url>
+	</game>
+
+	<game name="Lode Runner - Miku Runner (v1.00) (monakaK)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches, rhdn</source>
+		<description>Lode Runner - Miku Runner (v1.00) (monakaK)</description>
+		<release name="Lode Runner - Miku Runner (v1.00) (monakaK)" region="World"/>
+		<rom name="Lode Runner - Miku Runner (v1.00) (monakaK).nes" size="24592" crc="BAB35A7A" md5="25171d2b08dd34a452cc892dfa0f7eac" sha1="9467c7976cea14544aa6b786e7824bf989dd5989"/>
+		<ra_hash>1785c477adb0a0114e8708101c54887b</ra_hash>
+		<url>https://retroachievements.org/game/36992/hashes</url>
 	</game>
 
 	<game name="Lone Ranger, The (USA)">

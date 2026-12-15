@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Microsoft MSX</name>
 		<description>Microsoft MSX</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/29-microsoft-msx/games</url>
 		<titlecount>210</titlecount>
@@ -763,7 +763,7 @@
 		<url>https://retroachievements.org/game/32486/hashes</url>
 	</game>
 
-	<game name="King Kong 2 - Yomigaeru Densetsu (Japan)" cloneof="King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok)">
+	<game name="King Kong 2 - Yomigaeru Densetsu (Japan)" cloneof="King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>King Kong 2 - Yomigaeru Densetsu (Japan)</description>
@@ -772,12 +772,12 @@
 		<ra_hash>a7bc0525d6367fe9b32eb568a14133e7</ra_hash>
 		<url>https://retroachievements.org/game/25625/hashes</url>
 	</game>
-	<game name="King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok)">
+	<game name="King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
-		<description>King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok)</description>
-		<release name="King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok)" region="English"/>
-		<rom name="King Kong 2 - Yomigaeru Densetu (Japan) (En) (v1.0) (Imanok).rom" size="131072" crc="7E73DD51" md5="63d47b222f8e54a69d7702daee2e9cb3" sha1="e178917d1974ac85fd58cb93b936eb9a6f44ba0d"/>
+		<description>King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok)</description>
+		<release name="King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok)" region="English"/>
+		<rom name="King Kong 2 - Yomigaeru Densetsu (Japan) (En) (v1.0) (Imanok).rom" size="131072" crc="7E73DD51" md5="63d47b222f8e54a69d7702daee2e9cb3" sha1="e178917d1974ac85fd58cb93b936eb9a6f44ba0d"/>
 		<ra_hash>63d47b222f8e54a69d7702daee2e9cb3</ra_hash>
 		<url>https://retroachievements.org/game/25625/hashes</url>
 	</game>

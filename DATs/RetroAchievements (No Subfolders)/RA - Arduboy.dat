@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Arduboy</name>
 		<description>Arduboy</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/71-arduboy/games</url>
-		<titlecount>106</titlecount>
-		<hashcount>110</hashcount>
+		<titlecount>107</titlecount>
+		<hashcount>111</hashcount>
 	</header>
 
 	<game name="1944 (World) (Erwin's Collection)">
@@ -625,6 +625,16 @@
 		<rom name="Lagunita (World).hex" size="79528" crc="E2F959B1" md5="709f59324e547e4806b7f0dbc2250cfc" sha1="c429b033285a90fba2cfd32c4d02d3218aa03928"/>
 		<ra_hash>0898dc4c50f290dc09530a266696ca4a</ra_hash>
 		<url>https://retroachievements.org/game/9218/hashes</url>
+	</game>
+
+	<game name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven)">
+		<category>Retail</category>
+		<source>Lost Level Archive</source>
+		<description>Lighthouse Rescue (World) (v1.3) (Frank Van De Ven)</description>
+		<release name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven)" region="World"/>
+		<rom name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven).hex" size="78698" crc="EC9B991A" md5="80d40935da9a8bb3aa3ec36058f79670" sha1="f0ef6e5b512466fff99743c39158e20612bbdacf"/>
+		<ra_hash>3247e1d09bc08e8aedc8b780f07facf5</ra_hash>
+		<url>https://retroachievements.org/game/43956/hashes</url>
 	</game>
 
 	<game name="LongCat (World)">

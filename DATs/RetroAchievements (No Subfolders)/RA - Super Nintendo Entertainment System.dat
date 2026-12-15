@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Super Nintendo Entertainment System</name>
 		<description>Super Nintendo Entertainment System</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/3-snes/games</url>
-		<titlecount>2000</titlecount>
-		<hashcount>2000</hashcount>
+		<titlecount>2002</titlecount>
+		<hashcount>2002</hashcount>
 	</header>
 
 	<game name="16 BIT XMAS 2011 - Christmas Craze (World) (Aftermarket) (Unl)">
@@ -5311,6 +5311,16 @@
 		<rom name="Fushigi no Dungeon 2 - Fuurai no Shiren (Japan) (Rev 1) (NP).sfc" size="4194304" crc="824AA6B5" md5="6cdd5607e78d7f240ea7aa85565c97c2" sha1="19e206b3aded81f47afc1608aa4e452f425244f1"/>
 		<ra_hash>6cdd5607e78d7f240ea7aa85565c97c2</ra_hash>
 		<url>https://retroachievements.org/game/2899/hashes</url>
+	</game>
+
+	<game name="Futebol Brasileiro 96 (Brazil) (Pirate) (Points Glitch Fix) (v1.0) (Souzooka)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Futebol Brasileiro 96 (Brazil) (Pirate) (Points Glitch Fix) (v1.0) (Souzooka)</description>
+		<release name="Futebol Brasileiro 96 (Brazil) (Pirate) (Points Glitch Fix) (v1.0) (Souzooka)" region="Brazil"/>
+		<rom name="Futebol Brasileiro 96 (Brazil) (Pirate) (Points Glitch Fix) (v1.0) (Souzooka).sfc" size="2097152" crc="C288DDB3" md5="c24a761554ab70061322e2d0f5177343" sha1="dc1252758fe8a82e89499dfea006a4165b48c10c"/>
+		<ra_hash>c24a761554ab70061322e2d0f5177343</ra_hash>
+		<url>https://retroachievements.org/game/16444/hashes</url>
 	</game>
 
 	<game name="G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) (En) (DynamicDesigns) (1.0)">
@@ -16346,16 +16356,15 @@
 		<url>https://retroachievements.org/game/14648/hashes</url>
 	</game>
 
-	<game name="Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun)">
-		<category>Specialty Subset</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun)</description>
-		<release name="Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun)" region="World"/>
-		<rom name="Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun).sfc" size="524288" crc="8BDC48DC" md5="5b2c2e7e4f3eca3bd8bb76eab35f3116" sha1="6a2bdc4cd9eac98ce6a12ab6cab4f660cbd492fa"/>
-		<ra_hash>5b2c2e7e4f3eca3bd8bb76eab35f3116</ra_hash>
-		<url>https://retroachievements.org/game/34233/hashes</url>
+	<game name="Super Mario World (Europe) (Rev 1)" cloneof="Super Mario World (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Super Mario World (Europe) (Rev 1)</description>
+		<release name="Super Mario World (Europe) (Rev 1)" region="Europe"/>
+		<rom name="Super Mario World (Europe) (Rev 1).sfc" size="524288" crc="B47F5F20" md5="7bb0487eacdb78d6635e89d797e5ab74" sha1="46bf36be1c3a2ce9de7581323370bd2d891ad5a1"/>
+		<ra_hash>7bb0487eacdb78d6635e89d797e5ab74</ra_hash>
+		<url>https://retroachievements.org/game/228/hashes</url>
 	</game>
-
 	<game name="Super Mario World (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -16399,6 +16408,16 @@
 		<rom name="Super Mario World - Super Mario Bros. 4 (Japan).sfc" size="524288" crc="0EC0DDAC" md5="4e4f8f4cfdaabffdde20c8053202d4f0" sha1="f977afabf24ed269d86366209a460450bbc37e76"/>
 		<ra_hash>4e4f8f4cfdaabffdde20c8053202d4f0</ra_hash>
 		<url>https://retroachievements.org/game/228/hashes</url>
+	</game>
+
+	<game name="Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun)">
+		<category>Specialty Subset</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun)</description>
+		<release name="Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun)" region="World"/>
+		<rom name="Super Mario World (Specialty Subset - Sub 90-Minute 96 Exit Speedrun).sfc" size="524288" crc="8BDC48DC" md5="5b2c2e7e4f3eca3bd8bb76eab35f3116" sha1="6a2bdc4cd9eac98ce6a12ab6cab4f660cbd492fa"/>
+		<ra_hash>5b2c2e7e4f3eca3bd8bb76eab35f3116</ra_hash>
+		<url>https://retroachievements.org/game/34233/hashes</url>
 	</game>
 
 	<game name="Super Mario World 2 - Yoshi's Island (USA)" cloneof="Super Mario World 2 - Yoshi's Island (USA) (Rev 1)">

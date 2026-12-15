@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Dreamcast</name>
 		<description>Sega Dreamcast</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/40-dreamcast/games</url>
-		<titlecount>183</titlecount>
-		<hashcount>235</hashcount>
+		<titlecount>182</titlecount>
+		<hashcount>234</hashcount>
 	</header>
 
 	<machine name="18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)" cloneof="18 Wheeler - American Pro Trucker (USA)">
@@ -1596,15 +1596,6 @@
 		<release name="Sonic Adventure (USA) (En,Ja,Fr,De,Es) (Rev A)" region="Spain"/>
 		<disk name="Sonic Adventure (USA) (En,Ja,Fr,De,Es) (Rev A).chd" sha1="987dd1d3be181f22d67cf91495b65d7e962079b0"/>
 		<ra_hash>cb73faf2595353269a7846a034517420</ra_hash>
-		<url>https://retroachievements.org/game/3416/hashes</url>
-	</machine>
-	<machine name="Sonic Adventure DC-HD (No Widescreen)" cloneof="Sonic Adventure (USA) (En,Ja,Fr,De,Es) (Rev A)">
-		<category>Retail</category>
-		<source>Redump, RAPatches</source>
-		<description>Sonic Adventure DC-HD (No Widescreen)</description>
-		<release name="Sonic Adventure DC-HD (No Widescreen)" region="World"/>
-		<disk name="Sonic Adventure DC-HD (No Widescreen).chd" sha1="f7d43c8d7dfc35623d350e555230de71d1649c1a"/>
-		<ra_hash>c09140970e7b797dcac7e8a79319eb54</ra_hash>
 		<url>https://retroachievements.org/game/3416/hashes</url>
 	</machine>
 

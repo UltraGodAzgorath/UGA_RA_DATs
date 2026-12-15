@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation</name>
 		<description>Sony PlayStation</description>
-		<version>20261213</version>
-		<date>13 December 2026</date>
+		<version>20261215</version>
+		<date>15 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/12-playstation/games</url>
 		<titlecount>931</titlecount>
-		<hashcount>1472</hashcount>
+		<hashcount>1476</hashcount>
 	</header>
 
 	<machine name="...Iru! (Japan) (En) (v1.0) (SnowyAria)">
@@ -9081,7 +9081,16 @@
 		<url>https://retroachievements.org/game/16578/hashes</url>
 	</machine>
 
-	<machine name="Rockman (Japan)">
+	<machine name="Rockman (Japan) (En) (v1.0) (AfroJackx)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Rockman (Japan) (En) (v1.0) (AfroJackx)</description>
+		<release name="Rockman (Japan) (En) (v1.0) (AfroJackx)" region="English"/>
+		<disk name="Rockman (Japan) (En) (v1.0) (AfroJackx).chd" sha1="ae4cfe5e2dd0c787cdeb9278b860f81b674c13df"/>
+		<ra_hash>88c8c3cbec500d4ea9313f0df0faef23</ra_hash>
+		<url>https://retroachievements.org/game/8331/hashes</url>
+	</machine>
+	<machine name="Rockman (Japan)" cloneof="Rockman (Japan) (En) (v1.0) (AfroJackx)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Rockman (Japan)</description>
@@ -9350,19 +9359,19 @@
 		<url>https://retroachievements.org/game/18824/hashes</url>
 	</machine>
 
-	<machine name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)">
+	<machine name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
-		<description>Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)</description>
-		<release name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)" region="English"/>
-		<rom name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood).m3u" size="166" crc="F3BB9387" md5="a6425df97566f118bc2f353142d81418" sha1="22c17edb876e70866829aac0f28ef7ee63c8f86d"/>
-		<disk name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood) (Disc 1).chd" sha1="87dcb87c8d131e12ee4f0c8d8dca69712195ea73"/>
-		<ra_hash>0a1aa9ca707e20e651b33eab21f75c61</ra_hash>
-		<disk name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood) (Disc 2).chd" sha1="52dec9f7ffae2a76bc20a05e9346a1b4b4955972"/>
-		<ra_hash>7cf9fae4f8c44cf0da21c4b602311802</ra_hash>
+		<description>Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)</description>
+		<release name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)" region="English"/>
+		<rom name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood).m3u" size="166" crc="D2937658" md5="a8dee992fd7021f1ff8a067661f68b4e" sha1="6080364e69aad06c1a4f10d0261d524f634eeab8"/>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood) (Disc 1).chd" sha1="a8d35aa2abb69b19144747ba0f0506eccbf10cee"/>
+		<ra_hash>9d6e09b26d86bdbadb5e82b74985b0db</ra_hash>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood) (Disc 2).chd" sha1="e12ddff035e1bf09f36b6a5f8b60085d4e8cb152"/>
+		<ra_hash>ff3b91d043b2ad555dbce322b84fdbc7</ra_hash>
 		<url>https://retroachievements.org/game/18237/hashes</url>
 	</machine>
-	<machine name="Serial Experiments Lain (Japan)" cloneof="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)">
+	<machine name="Serial Experiments Lain (Japan)" cloneof="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Serial Experiments Lain (Japan)</description>
@@ -9374,7 +9383,7 @@
 		<ra_hash>010806de86c6468da36ce4dd9bd83b18</ra_hash>
 		<url>https://retroachievements.org/game/18237/hashes</url>
 	</machine>
-	<machine name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)" cloneof="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)">
+	<machine name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)" cloneof="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
 		<description>Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv)</description>
@@ -9383,6 +9392,17 @@
 		<ra_hash>6174103153fe588027171d3692b41389</ra_hash>
 		<disk name="Serial Experiments Lain (Japan) (En) (v1.0) (carlosrhv) (Disc 2).chd" sha1="7981486de1705547cd8411e4d43afa5264f65443"/>
 		<ra_hash>b7051b24f7c9ede944bca05b3a5da345</ra_hash>
+		<url>https://retroachievements.org/game/18237/hashes</url>
+	</machine>
+	<machine name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)" cloneof="Serial Experiments Lain (Japan) (En) (v2.1) (carlosrhv, viiwestwood)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood)</description>
+		<rom name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood).m3u" size="166" crc="F3BB9387" md5="a6425df97566f118bc2f353142d81418" sha1="22c17edb876e70866829aac0f28ef7ee63c8f86d"/>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood) (Disc 1).chd" sha1="87dcb87c8d131e12ee4f0c8d8dca69712195ea73"/>
+		<ra_hash>0a1aa9ca707e20e651b33eab21f75c61</ra_hash>
+		<disk name="Serial Experiments Lain (Japan) (En) (v2.0) (carlosrhv, viiwestwood) (Disc 2).chd" sha1="52dec9f7ffae2a76bc20a05e9346a1b4b4955972"/>
+		<ra_hash>7cf9fae4f8c44cf0da21c4b602311802</ra_hash>
 		<url>https://retroachievements.org/game/18237/hashes</url>
 	</machine>
 
