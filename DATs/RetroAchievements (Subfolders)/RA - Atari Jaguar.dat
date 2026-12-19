@@ -5,19 +5,19 @@
 		<name>RA - Atari Jaguar</name>
 		<description>Atari Jaguar</description>
 		<category>Subfolders</category>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/17-atari-jaguar/games</url>
 		<titlecount>24</titlecount>
 		<hashcount>24</hashcount>
 	</header>
 
-	<game name="Homebrew/Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket)">
+	<game name="Homebrew/Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket) (Unl)">
 		<category></category>
 		<source>Lost Level Archive</source>
-		<description>Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket)</description>
-		<rom name="Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket).j64" size="4194304" crc="D47BB973" md5="4d18fba4b15fda9e5ed96f4f18427a2d" sha1="e09c3447e61791f514ffddec1cd47d1fcb7f1fa8"/>
+		<description>Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket) (Unl)</description>
+		<rom name="Alice's Mom's Rescue (World) (En,Fr,De,Es,It) (Aftermarket) (Unl).j64" size="4194304" crc="D47BB973" md5="4d18fba4b15fda9e5ed96f4f18427a2d" sha1="e09c3447e61791f514ffddec1cd47d1fcb7f1fa8"/>
 		<ra_hash>4d18fba4b15fda9e5ed96f4f18427a2d</ra_hash>
 		<url>https://retroachievements.org/game/24630/hashes</url>
 	</game>
@@ -94,11 +94,11 @@
 		<url>https://retroachievements.org/game/16888/hashes</url>
 	</game>
 
-	<game name="Retail/Flip Out! (World) (Fix)">
+	<game name="Retail/Flip Out! (World)">
 		<category></category>
 		<source>No-Intro</source>
-		<description>Flip Out! (World) (Fix)</description>
-		<rom name="Flip Out! (World) (Fix).j64" size="4194304" crc="FAE31DD0" md5="c43b914dde64b514e137852f56b415b1" sha1="61d4db841c090ae3104eb20b6087160ff80e7a12"/>
+		<description>Flip Out! (World)</description>
+		<rom name="Flip Out! (World).j64" size="4194304" crc="FAE31DD0" md5="c43b914dde64b514e137852f56b415b1" sha1="61d4db841c090ae3104eb20b6087160ff80e7a12"/>
 		<ra_hash>c43b914dde64b514e137852f56b415b1</ra_hash>
 		<url>https://retroachievements.org/game/19558/hashes</url>
 	</game>
@@ -121,11 +121,11 @@
 		<url>https://retroachievements.org/game/8150/hashes</url>
 	</game>
 
-	<game name="Homebrew/OSMOZYS (World) (Demo) (Aftermarket)">
+	<game name="Homebrew/OSMOZYS (World) (Demo) (Aftermarket) (Unl)">
 		<category></category>
 		<source>No-Intro</source>
-		<description>OSMOZYS (World) (Demo) (Aftermarket)</description>
-		<rom name="OSMOZYS (World) (Demo) (Aftermarket).j64" size="2097152" crc="3463527F" md5="985bd1236c3c416381240fb537e86536" sha1="d9626311fe481b1bdb22de9b750e122061412a20"/>
+		<description>OSMOZYS (World) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="OSMOZYS (World) (Demo) (Aftermarket) (Unl).j64" size="2097152" crc="3463527F" md5="985bd1236c3c416381240fb537e86536" sha1="d9626311fe481b1bdb22de9b750e122061412a20"/>
 		<ra_hash>985bd1236c3c416381240fb537e86536</ra_hash>
 		<url>https://retroachievements.org/game/20427/hashes</url>
 	</game>

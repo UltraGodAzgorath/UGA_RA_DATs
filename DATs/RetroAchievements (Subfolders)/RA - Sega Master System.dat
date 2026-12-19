@@ -5,8 +5,8 @@
 		<name>RA - Sega Master System</name>
 		<description>Sega Master System</description>
 		<category>Subfolders</category>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/11-master-system/games</url>
 		<titlecount>242</titlecount>
@@ -45,19 +45,19 @@
 		<ra_hash>8d3df8d20e5beb5682c44bc2e2da16fa</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0)</description>
-		<rom name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0).sms" size="195674" crc="944BED08" md5="f69a7b54835381e7a91333c4d78a51f2" sha1="de4a12603bc721551caeced7fa83ca3a46130697"/>
+		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0) (Unknown)</description>
+		<rom name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (Fr) (v1.0) (Unknown).sms" size="195674" crc="944BED08" md5="f69a7b54835381e7a91333c4d78a51f2" sha1="de4a12603bc721551caeced7fa83ca3a46130697"/>
 		<ra_hash>f69a7b54835381e7a91333c4d78a51f2</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
-	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0)">
+	<game name="Retail/Alex Kidd in Miracle World/Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0)</description>
-		<rom name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0).sms" size="258486" crc="5BCD77ED" md5="e53f30ba87d1efeb8c5652e2d29737cb" sha1="7ca11ce9aff9c14e1ad61fcf17caa91237f34935"/>
+		<description>Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0) (Unknown)</description>
+		<rom name="Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1) (It) (v1.0) (Unknown).sms" size="258486" crc="5BCD77ED" md5="e53f30ba87d1efeb8c5652e2d29737cb" sha1="7ca11ce9aff9c14e1ad61fcf17caa91237f34935"/>
 		<ra_hash>e53f30ba87d1efeb8c5652e2d29737cb</ra_hash>
 		<url>https://retroachievements.org/game/9998/hashes</url>
 	</game>
@@ -1032,11 +1032,11 @@
 		<ra_hash>6ae8f011701608ae8b765a26eb0b7ce1</ra_hash>
 		<url>https://retroachievements.org/game/10011/hashes</url>
 	</game>
-	<game name="Retail/Kenseiden/Kenseiden (USA, Europe, Brazil) (Fr)">
+	<game name="Retail/Kenseiden/Kenseiden (USA, Europe, Brazil) (Fr) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Kenseiden (USA, Europe, Brazil) (Fr)</description>
-		<rom name="Kenseiden (USA, Europe, Brazil) (Fr).sms" size="262144" crc="A28218FE" md5="64218d035be5988fb5ef023b70955ac3" sha1="51605e388a4860f2faaa8df4d09bc4daafd36d1d"/>
+		<description>Kenseiden (USA, Europe, Brazil) (Fr) (v1.0) (Unknown)</description>
+		<rom name="Kenseiden (USA, Europe, Brazil) (Fr) (v1.0) (Unknown).sms" size="262144" crc="A28218FE" md5="64218d035be5988fb5ef023b70955ac3" sha1="51605e388a4860f2faaa8df4d09bc4daafd36d1d"/>
 		<ra_hash>64218d035be5988fb5ef023b70955ac3</ra_hash>
 		<url>https://retroachievements.org/game/10011/hashes</url>
 	</game>
@@ -1137,11 +1137,11 @@
 		<ra_hash>653f10042a5ee5854ccf971456641a4d</ra_hash>
 		<url>https://retroachievements.org/game/10714/hashes</url>
 	</game>
-	<game name="Retail/The Lucky Dime Caper starring Donald Duck/Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt)">
+	<game name="Retail/The Lucky Dime Caper starring Donald Duck/Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt)</description>
-		<rom name="Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt).sms" size="262144" crc="D79E51A8" md5="7de76abf927d6fec98d46e28de054e36" sha1="65a94f09a278b74052ae1cea009b0f97d6c4e8a8"/>
+		<description>Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt) (v1.0) (Unknown)</description>
+		<rom name="Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (Pt) (v1.0) (Unknown).sms" size="262144" crc="D79E51A8" md5="7de76abf927d6fec98d46e28de054e36" sha1="65a94f09a278b74052ae1cea009b0f97d6c4e8a8"/>
 		<ra_hash>7de76abf927d6fec98d46e28de054e36</ra_hash>
 		<url>https://retroachievements.org/game/10714/hashes</url>
 	</game>
@@ -1393,11 +1393,11 @@
 		<ra_hash>5ba9114edea5deb5282fd9ad7d4b2d62</ra_hash>
 		<url>https://retroachievements.org/game/9999/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star/Phantasy Star (USA, Europe) (En) (SMS Power) (1.02)">
+	<game name="Retail/Phantasy Star/Phantasy Star (USA, Europe) (En) (v1.02) (SMS Power)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Phantasy Star (USA, Europe) (En) (SMS Power) (1.02)</description>
-		<rom name="Phantasy Star (USA, Europe) (En) (SMS Power) (1.02).sms" size="524288" crc="70E89681" md5="a0f614f26e99633493e3a3339bc85586" sha1="82067c389b26f65f5a1106a9894a0b19dd3c54f9"/>
+		<description>Phantasy Star (USA, Europe) (En) (v1.02) (SMS Power)</description>
+		<rom name="Phantasy Star (USA, Europe) (En) (v1.02) (SMS Power).sms" size="524288" crc="70E89681" md5="a0f614f26e99633493e3a3339bc85586" sha1="82067c389b26f65f5a1106a9894a0b19dd3c54f9"/>
 		<ra_hash>a0f614f26e99633493e3a3339bc85586</ra_hash>
 		<url>https://retroachievements.org/game/9999/hashes</url>
 	</game>
@@ -1409,11 +1409,11 @@
 		<ra_hash>1110938df80f4e44c8213d7f85cfb5e6</ra_hash>
 		<url>https://retroachievements.org/game/9999/hashes</url>
 	</game>
-	<game name="Retail/Phantasy Star/Phantasy Star (USA, Europe) (Ru) (Chief-Net) (1.02)">
+	<game name="Retail/Phantasy Star/Phantasy Star (USA, Europe) (Ru) (v1.02) (Chief-Net)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Phantasy Star (USA, Europe) (Ru) (Chief-Net) (1.02)</description>
-		<rom name="Phantasy Star (USA, Europe) (Ru) (Chief-Net) (1.02).sms" size="524288" crc="73CE0028" md5="5ecb5172f7b1b88da6221fb2f8da6ba6" sha1="527c43c2913a4102a05fd52ca9dff5dda1db36b3"/>
+		<description>Phantasy Star (USA, Europe) (Ru) (v1.02) (Chief-Net)</description>
+		<rom name="Phantasy Star (USA, Europe) (Ru) (v1.02) (Chief-Net).sms" size="524288" crc="73CE0028" md5="5ecb5172f7b1b88da6221fb2f8da6ba6" sha1="527c43c2913a4102a05fd52ca9dff5dda1db36b3"/>
 		<ra_hash>5ecb5172f7b1b88da6221fb2f8da6ba6</ra_hash>
 		<url>https://retroachievements.org/game/9999/hashes</url>
 	</game>
@@ -1974,11 +1974,11 @@
 		<ra_hash>c7e1464e9ac0805f08ae7151796f69da</ra_hash>
 		<url>https://retroachievements.org/game/10007/hashes</url>
 	</game>
-	<game name="Retail/Wonder Boy III - The Dragon's Trap/Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr)">
+	<game name="Retail/Wonder Boy III - The Dragon's Trap/Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr) (v1.0) (Unknown)">
 		<category></category>
 		<source>No-Intro, RAPatches</source>
-		<description>Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr)</description>
-		<rom name="Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr).sms" size="262144" crc="79EC738B" md5="3f780a4b30384578c27157dbf5c21713" sha1="d7fc428a33487ff581a1135c16ebb034991bb1ec"/>
+		<description>Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr) (v1.0) (Unknown)</description>
+		<rom name="Wonder Boy III - The Dragon's Trap (USA, Europe, Korea) (Fr) (v1.0) (Unknown).sms" size="262144" crc="79EC738B" md5="3f780a4b30384578c27157dbf5c21713" sha1="d7fc428a33487ff581a1135c16ebb034991bb1ec"/>
 		<ra_hash>3f780a4b30384578c27157dbf5c21713</ra_hash>
 		<url>https://retroachievements.org/game/10007/hashes</url>
 	</game>

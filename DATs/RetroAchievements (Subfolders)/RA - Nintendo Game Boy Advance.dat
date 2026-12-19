@@ -5,8 +5,8 @@
 		<name>RA - Nintendo Game Boy Advance</name>
 		<description>Nintendo Game Boy Advance</description>
 		<category>Subfolders</category>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/5-game-boy-advance/games</url>
 		<titlecount>1265</titlecount>
@@ -348,14 +348,6 @@
 		<description>Astro Boy - Omega Factor (USA) (En,Ja,Fr,De,Es,It)</description>
 		<rom name="Astro Boy - Omega Factor (USA) (En,Ja,Fr,De,Es,It).gba" size="8388608" crc="E8619031" md5="c518725055083f6096f3268cf608acda" sha1="4d652c24979dd7a08ee683b32d1d8986a5511a87"/>
 		<ra_hash>c518725055083f6096f3268cf608acda</ra_hash>
-		<url>https://retroachievements.org/game/2203/hashes</url>
-	</game>
-	<game name="Retail/Astro Boy - Omega Factor/Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan)">
-		<category>GBA</category>
-		<source>No-Intro</source>
-		<description>Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan)</description>
-		<rom name="Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan).gba" size="8388608" crc="E2D94B0D" md5="0e24f5e435b0cf651017103de24f4f92" sha1="ca16dc4044b9ae98a26c826bb3cc19a7e8315315"/>
-		<ra_hash>0e24f5e435b0cf651017103de24f4f92</ra_hash>
 		<url>https://retroachievements.org/game/2203/hashes</url>
 	</game>
 
@@ -745,11 +737,11 @@
 		<url>https://retroachievements.org/game/2170/hashes</url>
 	</game>
 
-	<game name="Homebrew/bloxorz">
+	<game name="Homebrew/Bloxorz (World) (v1.1) (Aftermarket) (Nostabyte Interactive)">
 		<category>GBA</category>
 		<source>itchio, Lost Level Archive</source>
-		<description>bloxorz</description>
-		<rom name="bloxorz.gba" size="1595012" crc="6FBBBEEC" md5="d5efc4f3cf51f68dc41a2199d610c930" sha1="671e0272701eee6265ec1323746adba9bc290121"/>
+		<description>Bloxorz (World) (v1.1) (Aftermarket) (Nostabyte Interactive)</description>
+		<rom name="Bloxorz (World) (v1.1) (Aftermarket) (Nostabyte Interactive).gba" size="1595012" crc="6FBBBEEC" md5="d5efc4f3cf51f68dc41a2199d610c930" sha1="671e0272701eee6265ec1323746adba9bc290121"/>
 		<ra_hash>d5efc4f3cf51f68dc41a2199d610c930</ra_hash>
 		<url>https://retroachievements.org/game/38188/hashes</url>
 	</game>
@@ -853,11 +845,11 @@
 		<ra_hash>79aef9bbe1378adfbd688cd66e11a7be</ra_hash>
 		<url>https://retroachievements.org/game/509/hashes</url>
 	</game>
-	<game name="Retail/Bomberman Tournament/Bomberman Tournament (USA, Europe) (Pt) (v1.2)">
+	<game name="Retail/Bomberman Tournament/Bomberman Tournament (USA, Europe) (Pt) (v1.2) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Bomberman Tournament (USA, Europe) (Pt) (v1.2)</description>
-		<rom name="Bomberman Tournament (USA, Europe) (Pt) (v1.2).gba" size="4194304" crc="CB7FD74B" md5="a6ec2db8299b370ac44abe0e3d4828b2" sha1="cec8cc04b36d40dfb30be81f88ecc5d418137a54"/>
+		<description>Bomberman Tournament (USA, Europe) (Pt) (v1.2) (Unknown)</description>
+		<rom name="Bomberman Tournament (USA, Europe) (Pt) (v1.2) (Unknown).gba" size="4194304" crc="CB7FD74B" md5="a6ec2db8299b370ac44abe0e3d4828b2" sha1="cec8cc04b36d40dfb30be81f88ecc5d418137a54"/>
 		<ra_hash>a6ec2db8299b370ac44abe0e3d4828b2</ra_hash>
 		<url>https://retroachievements.org/game/509/hashes</url>
 	</game>
@@ -1153,15 +1145,6 @@
 		<url>https://retroachievements.org/game/18655/hashes</url>
 	</game>
 
-	<game name="Specialty Subset/Castlevania - Aria of Sorrow (Specialty Subset - NOSOUL-NOUSE)">
-		<category>GBA</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Castlevania - Aria of Sorrow (Specialty Subset - NOSOUL-NOUSE)</description>
-		<rom name="Castlevania - Aria of Sorrow (Specialty Subset - NOSOUL-NOUSE).gba" size="6623712" crc="0C768A76" md5="6dab829c8637ddd3408a97c083605c93" sha1="de908e8c670862ff8b231c41ff0a9d1429dbf46a"/>
-		<ra_hash>6dab829c8637ddd3408a97c083605c93</ra_hash>
-		<url>https://retroachievements.org/game/22865/hashes</url>
-	</game>
-
 	<game name="Retail/Castlevania - Aria of Sorrow/Castlevania - Aria of Sorrow (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
@@ -1178,11 +1161,11 @@
 		<ra_hash>e336cebcd53e38b9a59c159189c0c1b4</ra_hash>
 		<url>https://retroachievements.org/game/510/hashes</url>
 	</game>
-	<game name="Retail/Castlevania - Aria of Sorrow/Castlevania - Aria of Sorrow (USA) (Pt) (Castlevania Men)">
+	<game name="Retail/Castlevania - Aria of Sorrow/Castlevania - Aria of Sorrow (USA) (Pt) (v20040704) (Castlevania Men)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Castlevania - Aria of Sorrow (USA) (Pt) (Castlevania Men)</description>
-		<rom name="Castlevania - Aria of Sorrow (USA) (Pt) (Castlevania Men).gba" size="8388608" crc="5DBA4B6C" md5="861d080a4f5a69855dc834ecb1486d5b" sha1="1f20e207b7d896223580842f594c2da1e0350757"/>
+		<description>Castlevania - Aria of Sorrow (USA) (Pt) (v20040704) (Castlevania Men)</description>
+		<rom name="Castlevania - Aria of Sorrow (USA) (Pt) (v20040704) (Castlevania Men).gba" size="8388608" crc="5DBA4B6C" md5="861d080a4f5a69855dc834ecb1486d5b" sha1="1f20e207b7d896223580842f594c2da1e0350757"/>
 		<ra_hash>861d080a4f5a69855dc834ecb1486d5b</ra_hash>
 		<url>https://retroachievements.org/game/510/hashes</url>
 	</game>
@@ -1194,11 +1177,11 @@
 		<ra_hash>0a0e22c53235394ad0dc70bc2a8ab142</ra_hash>
 		<url>https://retroachievements.org/game/510/hashes</url>
 	</game>
-	<game name="Retail/Castlevania - Aria of Sorrow/Castlevania - Aria of Sorrow (USA) (Ru) (Shedevr)">
+	<game name="Retail/Castlevania - Aria of Sorrow/Castlevania - Aria of Sorrow (USA) (Ru) (v1.0) (Shedevr)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Castlevania - Aria of Sorrow (USA) (Ru) (Shedevr)</description>
-		<rom name="Castlevania - Aria of Sorrow (USA) (Ru) (Shedevr).gba" size="8388608" crc="590767A8" md5="b67bcb68fddda85af1251cc79e347274" sha1="095170567c58d2eaedea21b66043f53d5ed94078"/>
+		<description>Castlevania - Aria of Sorrow (USA) (Ru) (v1.0) (Shedevr)</description>
+		<rom name="Castlevania - Aria of Sorrow (USA) (Ru) (v1.0) (Shedevr).gba" size="8388608" crc="590767A8" md5="b67bcb68fddda85af1251cc79e347274" sha1="095170567c58d2eaedea21b66043f53d5ed94078"/>
 		<ra_hash>b67bcb68fddda85af1251cc79e347274</ra_hash>
 		<url>https://retroachievements.org/game/510/hashes</url>
 	</game>
@@ -1382,11 +1365,11 @@
 		<url>https://retroachievements.org/game/16209/hashes</url>
 	</game>
 
-	<game name="Homebrew/Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee)">
+	<game name="Homebrew/Celeste Classic 2 (World) (Aftermarket) (Unl)">
 		<category>GBA</category>
 		<source>No-Intro</source>
-		<description>Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee)</description>
-		<rom name="Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee).gba" size="4506328" crc="069607D0" md5="c54284810931820a1b3e9e86b7aac6f1" sha1="19dc1dd4e53722dc64cd1e7f97847b4cabf2f658"/>
+		<description>Celeste Classic 2 (World) (Aftermarket) (Unl)</description>
+		<rom name="Celeste Classic 2 (World) (Aftermarket) (Unl).gba" size="4506328" crc="069607D0" md5="c54284810931820a1b3e9e86b7aac6f1" sha1="19dc1dd4e53722dc64cd1e7f97847b4cabf2f658"/>
 		<ra_hash>c54284810931820a1b3e9e86b7aac6f1</ra_hash>
 		<url>https://retroachievements.org/game/34096/hashes</url>
 	</game>
@@ -1609,29 +1592,21 @@
 
 	<game name="Retail/Classic NES Series - Metroid/Classic NES Series - Metroid (USA, Europe)">
 		<category>GBA</category>
-		<source>No-Intro</source>
+		<source>No-Intro, deprecated</source>
 		<description>Classic NES Series - Metroid (USA, Europe)</description>
-		<rom name="Classic NES Series - Metroid (USA, Europe).gba" size="1048576" crc="9A243B9B" md5="7aa3d0f0c73456c7500f1628767eceb7" sha1="838da11f879e2fa3ffdef95e1c6d5a54246c1846"/>
-		<ra_hash>7aa3d0f0c73456c7500f1628767eceb7</ra_hash>
+		<rom name="Classic NES Series - Metroid (USA, Europe).gba" size="4194304" crc="B2A153C3" md5="5d9da9584ee479f0f096963ba713710e" sha1="0b44eccd4503ba27a4cda11d03a11e4b3fd5d6bc"/>
+		<ra_hash>5d9da9584ee479f0f096963ba713710e</ra_hash>
 		<url>https://retroachievements.org/game/18464/hashes</url>
 	</game>
 	<game name="Retail/Classic NES Series - Metroid/Classic NES Series - Metroid (USA, Europe) (Alt)">
 		<category>GBA</category>
-		<source>No-Intro, deprecated</source>
+		<source>No-Intro</source>
 		<description>Classic NES Series - Metroid (USA, Europe) (Alt)</description>
-		<rom name="Classic NES Series - Metroid (USA, Europe) (Alt).gba" size="4194304" crc="B2A153C3" md5="5d9da9584ee479f0f096963ba713710e" sha1="0b44eccd4503ba27a4cda11d03a11e4b3fd5d6bc"/>
-		<ra_hash>5d9da9584ee479f0f096963ba713710e</ra_hash>
+		<rom name="Classic NES Series - Metroid (USA, Europe) (Alt).gba" size="1048576" crc="9A243B9B" md5="7aa3d0f0c73456c7500f1628767eceb7" sha1="838da11f879e2fa3ffdef95e1c6d5a54246c1846"/>
+		<ra_hash>7aa3d0f0c73456c7500f1628767eceb7</ra_hash>
 		<url>https://retroachievements.org/game/18464/hashes</url>
 	</game>
 
-	<game name="Retail/Classic NES Series - Super Mario Bros/Classic NES Series - Super Mario Bros. (USA, Europe)">
-		<category>GBA</category>
-		<source>No-Intro</source>
-		<description>Classic NES Series - Super Mario Bros. (USA, Europe)</description>
-		<rom name="Classic NES Series - Super Mario Bros. (USA, Europe).gba" size="1048576" crc="F7129225" md5="97e977d6bb8b2e45a5ad6952dd9a5481" sha1="8ca35864ae33c9462dd66ceff1fac5a79e2e0a6f"/>
-		<ra_hash>97e977d6bb8b2e45a5ad6952dd9a5481</ra_hash>
-		<url>https://retroachievements.org/game/3201/hashes</url>
-	</game>
 	<game name="Retail/Classic NES Series - Super Mario Bros/Classic NES Series - Super Mario Bros. (USA, Europe) (Alt)">
 		<category>GBA</category>
 		<source>No-Intro, deprecated</source>
@@ -1640,54 +1615,62 @@
 		<ra_hash>23b2efcd1fab512d615f99a2d1a11d00</ra_hash>
 		<url>https://retroachievements.org/game/3201/hashes</url>
 	</game>
-	<game name="Retail/Classic NES Series - Super Mario Bros/Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1)">
+	<game name="Retail/Classic NES Series - Super Mario Bros/Classic NES Series - Super Mario Bros. (USA, Europe) (Alt)">
 		<category>GBA</category>
 		<source>No-Intro</source>
-		<description>Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1)</description>
-		<rom name="Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1).gba" size="1048576" crc="CD2604DD" md5="af76bcb446cfc602c856a1e03c6bcf38" sha1="f08b1f60e41fc2080c50c65ea2b2af912661ed99"/>
-		<ra_hash>af76bcb446cfc602c856a1e03c6bcf38</ra_hash>
+		<description>Classic NES Series - Super Mario Bros. (USA, Europe) (Alt)</description>
+		<rom name="Classic NES Series - Super Mario Bros. (USA, Europe) (Alt).gba" size="1048576" crc="F7129225" md5="97e977d6bb8b2e45a5ad6952dd9a5481" sha1="8ca35864ae33c9462dd66ceff1fac5a79e2e0a6f"/>
+		<ra_hash>97e977d6bb8b2e45a5ad6952dd9a5481</ra_hash>
 		<url>https://retroachievements.org/game/3201/hashes</url>
 	</game>
-	<game name="Retail/Classic NES Series - Super Mario Bros/Famicom Mini 01 - Super Mario Bros. (Japan) (Rev 1) (Alt)">
+	<game name="Retail/Classic NES Series - Super Mario Bros/Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1)">
 		<category>GBA</category>
 		<source>No-Intro, deprecated</source>
-		<description>Famicom Mini 01 - Super Mario Bros. (Japan) (Rev 1) (Alt)</description>
-		<rom name="Famicom Mini 01 - Super Mario Bros. (Japan) (Rev 1) (Alt).gba" size="4194304" crc="5848884C" md5="0c9accc7b0525d01c304b320f31fdd12" sha1="28a4f19e566a5a9ae3470045e99a3f03e786244e"/>
+		<description>Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1)</description>
+		<rom name="Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1).gba" size="4194304" crc="5848884C" md5="0c9accc7b0525d01c304b320f31fdd12" sha1="28a4f19e566a5a9ae3470045e99a3f03e786244e"/>
 		<ra_hash>0c9accc7b0525d01c304b320f31fdd12</ra_hash>
+		<url>https://retroachievements.org/game/3201/hashes</url>
+	</game>
+	<game name="Retail/Classic NES Series - Super Mario Bros/Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1) (Alt)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1) (Alt)</description>
+		<rom name="Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1) (Alt).gba" size="1048576" crc="CD2604DD" md5="af76bcb446cfc602c856a1e03c6bcf38" sha1="f08b1f60e41fc2080c50c65ea2b2af912661ed99"/>
+		<ra_hash>af76bcb446cfc602c856a1e03c6bcf38</ra_hash>
 		<url>https://retroachievements.org/game/3201/hashes</url>
 	</game>
 
 	<game name="Retail/Classic NES Series - The Legend of Zelda/Classic NES Series - The Legend of Zelda (USA, Europe)">
 		<category>GBA</category>
-		<source>No-Intro</source>
+		<source>No-Intro, deprecated</source>
 		<description>Classic NES Series - The Legend of Zelda (USA, Europe)</description>
-		<rom name="Classic NES Series - The Legend of Zelda (USA, Europe).gba" size="1048576" crc="6D49CABF" md5="df78967cea5f519d6477fe68edbfbb77" sha1="28aac26365bf41ba84e67f97e98d15c4678cb99d"/>
-		<ra_hash>df78967cea5f519d6477fe68edbfbb77</ra_hash>
+		<rom name="Classic NES Series - The Legend of Zelda (USA, Europe).gba" size="4194304" crc="68B1B7A8" md5="588203bd9de678a55a9f1707931302f2" sha1="d47be5a160fc8e7b9f789ad7ba8867ef65b4d448"/>
+		<ra_hash>588203bd9de678a55a9f1707931302f2</ra_hash>
 		<url>https://retroachievements.org/game/748/hashes</url>
 	</game>
 	<game name="Retail/Classic NES Series - The Legend of Zelda/Classic NES Series - The Legend of Zelda (USA, Europe) (Alt)">
 		<category>GBA</category>
-		<source>No-Intro, deprecated</source>
+		<source>No-Intro</source>
 		<description>Classic NES Series - The Legend of Zelda (USA, Europe) (Alt)</description>
-		<rom name="Classic NES Series - The Legend of Zelda (USA, Europe) (Alt).gba" size="4194304" crc="68B1B7A8" md5="588203bd9de678a55a9f1707931302f2" sha1="d47be5a160fc8e7b9f789ad7ba8867ef65b4d448"/>
-		<ra_hash>588203bd9de678a55a9f1707931302f2</ra_hash>
+		<rom name="Classic NES Series - The Legend of Zelda (USA, Europe) (Alt).gba" size="1048576" crc="6D49CABF" md5="df78967cea5f519d6477fe68edbfbb77" sha1="28aac26365bf41ba84e67f97e98d15c4678cb99d"/>
+		<ra_hash>df78967cea5f519d6477fe68edbfbb77</ra_hash>
 		<url>https://retroachievements.org/game/748/hashes</url>
 	</game>
 
 	<game name="Retail/Classic NES Series - Zelda II - The Adventure of Link/Classic NES Series - Zelda II - The Adventure of Link (USA, Europe)">
 		<category>GBA</category>
-		<source>No-Intro</source>
+		<source>No-Intro, deprecated</source>
 		<description>Classic NES Series - Zelda II - The Adventure of Link (USA, Europe)</description>
-		<rom name="Classic NES Series - Zelda II - The Adventure of Link (USA, Europe).gba" size="1048576" crc="0B6CA48A" md5="c0a26ae6d6bc38e07f87c9a860de8586" sha1="22ea42ad9a99a6bc0fcba8721cf8f484f68c3bf7"/>
-		<ra_hash>c0a26ae6d6bc38e07f87c9a860de8586</ra_hash>
+		<rom name="Classic NES Series - Zelda II - The Adventure of Link (USA, Europe).gba" size="4194304" crc="F2DC3B09" md5="9a18bdc223e591dad8d251e62f755d6e" sha1="ab608fc378cd0f8fb905b1b8d5b85400ee00ccfb"/>
+		<ra_hash>9a18bdc223e591dad8d251e62f755d6e</ra_hash>
 		<url>https://retroachievements.org/game/749/hashes</url>
 	</game>
 	<game name="Retail/Classic NES Series - Zelda II - The Adventure of Link/Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Alt)">
 		<category>GBA</category>
-		<source>No-Intro, deprecated</source>
+		<source>No-Intro</source>
 		<description>Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Alt)</description>
-		<rom name="Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Alt).gba" size="4194304" crc="F2DC3B09" md5="9a18bdc223e591dad8d251e62f755d6e" sha1="ab608fc378cd0f8fb905b1b8d5b85400ee00ccfb"/>
-		<ra_hash>9a18bdc223e591dad8d251e62f755d6e</ra_hash>
+		<rom name="Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Alt).gba" size="1048576" crc="0B6CA48A" md5="c0a26ae6d6bc38e07f87c9a860de8586" sha1="22ea42ad9a99a6bc0fcba8721cf8f484f68c3bf7"/>
+		<ra_hash>c0a26ae6d6bc38e07f87c9a860de8586</ra_hash>
 		<url>https://retroachievements.org/game/749/hashes</url>
 	</game>
 
@@ -1741,11 +1724,11 @@
 		<ra_hash>3f6b9bce0fde0bf0395b697e5b91b0d8</ra_hash>
 		<url>https://retroachievements.org/game/2424/hashes</url>
 	</game>
-	<game name="Retail/Contra Advance - The Alien Wars EX/Contra Advance - The Alien Wars EX (USA) (Zh)">
+	<game name="Retail/Contra Advance - The Alien Wars EX/Contra Advance - The Alien Wars EX (USA) (Zh) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Contra Advance - The Alien Wars EX (USA) (Zh)</description>
-		<rom name="Contra Advance - The Alien Wars EX (USA) (Zh).gba" size="4194304" crc="769B7942" md5="0860a674599a5a07df8e7bdc116ee088" sha1="f75542aabd8e39257ed71ca8984735cc816926f7"/>
+		<description>Contra Advance - The Alien Wars EX (USA) (Zh) (v1.0) (Unknown)</description>
+		<rom name="Contra Advance - The Alien Wars EX (USA) (Zh) (v1.0) (Unknown).gba" size="4194304" crc="769B7942" md5="0860a674599a5a07df8e7bdc116ee088" sha1="f75542aabd8e39257ed71ca8984735cc816926f7"/>
 		<ra_hash>0860a674599a5a07df8e7bdc116ee088</ra_hash>
 		<url>https://retroachievements.org/game/2424/hashes</url>
 	</game>
@@ -1800,11 +1783,11 @@
 		<ra_hash>32d74527bfe723470c2c5406c325fb59</ra_hash>
 		<url>https://retroachievements.org/game/526/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot - The Huge Adventure/Crash Bandicoot - The Huge Adventure (USA) (Ru)">
+	<game name="Retail/Crash Bandicoot - The Huge Adventure/Crash Bandicoot - The Huge Adventure (USA) (Ru) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Crash Bandicoot - The Huge Adventure (USA) (Ru)</description>
-		<rom name="Crash Bandicoot - The Huge Adventure (USA) (Ru).gba" size="8388608" crc="C82A37CF" md5="e86b1d8e27c86eca96e1466462999b13" sha1="3aa5d11173ab58d5dc84765ef3e1a06c1fd3eef0"/>
+		<description>Crash Bandicoot - The Huge Adventure (USA) (Ru) (v1.0) (Unknown)</description>
+		<rom name="Crash Bandicoot - The Huge Adventure (USA) (Ru) (v1.0) (Unknown).gba" size="8388608" crc="C82A37CF" md5="e86b1d8e27c86eca96e1466462999b13" sha1="3aa5d11173ab58d5dc84765ef3e1a06c1fd3eef0"/>
 		<ra_hash>e86b1d8e27c86eca96e1466462999b13</ra_hash>
 		<url>https://retroachievements.org/game/526/hashes</url>
 	</game>
@@ -1867,11 +1850,11 @@
 		<ra_hash>15e37fb594c2dfe85b8b7ba3b7e565bd</ra_hash>
 		<url>https://retroachievements.org/game/3618/hashes</url>
 	</game>
-	<game name="Retail/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Fusion (Europe) (Ru) (Pirate)">
+	<game name="Retail/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Fusion (Europe) (Ru) (v1.0) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Crash Bandicoot Fusion (Europe) (Ru) (Pirate)</description>
-		<rom name="Crash Bandicoot Fusion (Europe) (Ru) (Pirate).gba" size="16777216" crc="F6C3AE4C" md5="d62a474cc5635bb4b9e8604eae677444" sha1="beecac9f691d5fa64848ae292eaeafb3f7c49230"/>
+		<description>Crash Bandicoot Fusion (Europe) (Ru) (v1.0) (Pirate)</description>
+		<rom name="Crash Bandicoot Fusion (Europe) (Ru) (v1.0) (Pirate).gba" size="16777216" crc="F6C3AE4C" md5="d62a474cc5635bb4b9e8604eae677444" sha1="beecac9f691d5fa64848ae292eaeafb3f7c49230"/>
 		<ra_hash>d62a474cc5635bb4b9e8604eae677444</ra_hash>
 		<url>https://retroachievements.org/game/3618/hashes</url>
 	</game>
@@ -2169,11 +2152,11 @@
 		<url>https://retroachievements.org/game/6670/hashes</url>
 	</game>
 
-	<game name="Homebrew/Discrete Orange (v1.0)">
+	<game name="Homebrew/Discrete Orange (World) (Incube8 Games) (Aftermarket) (Unl)">
 		<category>GBA</category>
 		<source>No-Intro, itchio</source>
-		<description>Discrete Orange (v1.0)</description>
-		<rom name="Discrete Orange (v1.0).gba" size="1936132" crc="E3128528" md5="0b05bbe610ecf21530aade82f4246fc0" sha1="c0b61d210e53ef57de9a813bc11b869c64de3ab6"/>
+		<description>Discrete Orange (World) (Incube8 Games) (Aftermarket) (Unl)</description>
+		<rom name="Discrete Orange (World) (Incube8 Games) (Aftermarket) (Unl).gba" size="1936132" crc="E3128528" md5="0b05bbe610ecf21530aade82f4246fc0" sha1="c0b61d210e53ef57de9a813bc11b869c64de3ab6"/>
 		<ra_hash>0b05bbe610ecf21530aade82f4246fc0</ra_hash>
 		<url>https://retroachievements.org/game/30462/hashes</url>
 	</game>
@@ -2618,11 +2601,11 @@
 		<ra_hash>dfca43fb18b5ee86b3ecab2631862d6f</ra_hash>
 		<url>https://retroachievements.org/game/3701/hashes</url>
 	</game>
-	<game name="Retail/Duke Nukem Advance/Duke Nukem Advance (USA) (Ru) (Pirate)">
+	<game name="Retail/Duke Nukem Advance/Duke Nukem Advance (USA) (Ru) (v1.0) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Duke Nukem Advance (USA) (Ru) (Pirate)</description>
-		<rom name="Duke Nukem Advance (USA) (Ru) (Pirate).gba" size="8388608" crc="70E7F2C2" md5="f806d204d3fc819d794fb23d3483b475" sha1="a1d019aa2e032c33c398b7d2ef9a03ca42716e25"/>
+		<description>Duke Nukem Advance (USA) (Ru) (v1.0) (Pirate)</description>
+		<rom name="Duke Nukem Advance (USA) (Ru) (v1.0) (Pirate).gba" size="8388608" crc="70E7F2C2" md5="f806d204d3fc819d794fb23d3483b475" sha1="a1d019aa2e032c33c398b7d2ef9a03ca42716e25"/>
 		<ra_hash>f806d204d3fc819d794fb23d3483b475</ra_hash>
 		<url>https://retroachievements.org/game/3701/hashes</url>
 	</game>
@@ -3396,6 +3379,15 @@
 		<url>https://retroachievements.org/game/24138/hashes</url>
 	</game>
 
+	<game name="Retail/Gadget Racers (USA)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Gadget Racers (USA)</description>
+		<rom name="Gadget Racers (USA).gba" size="4194304" crc="95DD156A" md5="484128abb48b33871c909403c90b9b04" sha1="bef8444d0730b61e55883cc3edf754f884f7df61"/>
+		<ra_hash>484128abb48b33871c909403c90b9b04</ra_hash>
+		<url>https://retroachievements.org/game/6875/hashes</url>
+	</game>
+
 	<game name="Retail/Game &amp; Watch Gallery 4 (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
@@ -3849,11 +3841,11 @@
 		<ra_hash>b8b5a4167330fc447b9fc435ec189d51</ra_hash>
 		<url>https://retroachievements.org/game/767/hashes</url>
 	</game>
-	<game name="Retail/Golden Sun/Golden Sun (USA, Europe) (Pt)">
+	<game name="Retail/Golden Sun/Golden Sun (USA, Europe) (Pt) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Golden Sun (USA, Europe) (Pt)</description>
-		<rom name="Golden Sun (USA, Europe) (Pt).gba" size="8954150" crc="E872C931" md5="3ea4d35785f67c1eaadcdb313e0d4d63" sha1="b51b9a427eb1f314888501f98994188734862ab1"/>
+		<description>Golden Sun (USA, Europe) (Pt) (v1.0) (Unknown)</description>
+		<rom name="Golden Sun (USA, Europe) (Pt) (v1.0) (Unknown).gba" size="8954150" crc="E872C931" md5="3ea4d35785f67c1eaadcdb313e0d4d63" sha1="b51b9a427eb1f314888501f98994188734862ab1"/>
 		<ra_hash>3ea4d35785f67c1eaadcdb313e0d4d63</ra_hash>
 		<url>https://retroachievements.org/game/767/hashes</url>
 	</game>
@@ -4984,19 +4976,19 @@
 		<ra_hash>a104896da0047abe8bee2a6e3f4c7290</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)">
+	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (Pt) (ZMC) (v1.0)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)</description>
-		<rom name="Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0).gba" size="16777216" crc="06964B7C" md5="dcd84f2cd26e40cfbc4c332677774473" sha1="6838e0405c1be5d867d84e019d1f131a366b07ad"/>
+		<description>Legend of Zelda, The - The Minish Cap (USA) (Pt) (ZMC) (v1.0)</description>
+		<rom name="Legend of Zelda, The - The Minish Cap (USA) (Pt) (ZMC) (v1.0).gba" size="16777216" crc="06964B7C" md5="dcd84f2cd26e40cfbc4c332677774473" sha1="6838e0405c1be5d867d84e019d1f131a366b07ad"/>
 		<ra_hash>dcd84f2cd26e40cfbc4c332677774473</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
-	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (Ru)">
+	<game name="Retail/The Legend of Zelda - The Minish Cap/Legend of Zelda, The - The Minish Cap (USA) (Ru) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Legend of Zelda, The - The Minish Cap (USA) (Ru)</description>
-		<rom name="Legend of Zelda, The - The Minish Cap (USA) (Ru).gba" size="16777216" crc="54FB0139" md5="3cded5508b03afb52b41dfbe9955628b" sha1="b1085bbd3aaabb90e3dfbd45b23d569cac355844"/>
+		<description>Legend of Zelda, The - The Minish Cap (USA) (Ru) (v1.0) (Unknown)</description>
+		<rom name="Legend of Zelda, The - The Minish Cap (USA) (Ru) (v1.0) (Unknown).gba" size="16777216" crc="54FB0139" md5="3cded5508b03afb52b41dfbe9955628b" sha1="b1085bbd3aaabb90e3dfbd45b23d569cac355844"/>
 		<ra_hash>3cded5508b03afb52b41dfbe9955628b</ra_hash>
 		<url>https://retroachievements.org/game/559/hashes</url>
 	</game>
@@ -5184,11 +5176,11 @@
 		<ra_hash>9029326a45e051b43e1480d8f1cb9136</ra_hash>
 		<url>https://retroachievements.org/game/6738/hashes</url>
 	</game>
-	<game name="Retail/Love Hina Advance - Shukufuku no Kane wa Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad)">
+	<game name="Retail/Love Hina Advance - Shukufuku no Kane wa Naru Kana/Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (v1.0) (pockettrad)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad)</description>
-		<rom name="Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad).gba" size="8388608" crc="9EBAF6CB" md5="9893ecef0083de3f7235359ce29b7a73" sha1="3448f06dc2665ea7f8079bf16241e2a851b6e869"/>
+		<description>Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (v1.0) (pockettrad)</description>
+		<rom name="Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (v1.0) (pockettrad).gba" size="8388608" crc="9EBAF6CB" md5="9893ecef0083de3f7235359ce29b7a73" sha1="3448f06dc2665ea7f8079bf16241e2a851b6e869"/>
 		<ra_hash>9893ecef0083de3f7235359ce29b7a73</ra_hash>
 		<url>https://retroachievements.org/game/6738/hashes</url>
 	</game>
@@ -5668,28 +5660,11 @@
 		<url>https://retroachievements.org/game/2179/hashes</url>
 	</game>
 
-	<game name="Retail/Mega Man Battle Network 5 - Team Colonel/Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)">
-		<category>GBA</category>
-		<source>No-Intro</source>
-		<description>Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)</description>
-		<rom name="Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console).gba" size="8388608" crc="78DD4EDC" md5="759281beed4bfa975262fd49028efebb" sha1="c715f1d01e016ad6890ebc8ec90120bc3b146a7e"/>
-		<ra_hash>759281beed4bfa975262fd49028efebb</ra_hash>
-		<url>https://retroachievements.org/game/778/hashes</url>
-	</game>
-	<game name="Retail/Mega Man Battle Network 5 - Team Colonel/Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)">
-		<category>GBA</category>
-		<source>No-Intro</source>
-		<description>Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)</description>
-		<rom name="Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console).gba" size="8388608" crc="5247772C" md5="a32d78cb1d76eb097760417f232b4b76" sha1="061c291b29629d5ce44011d2d83931f2e35044ed"/>
-		<ra_hash>a32d78cb1d76eb097760417f232b4b76</ra_hash>
-		<url>https://retroachievements.org/game/778/hashes</url>
-	</game>
-
-	<game name="Retail/Mega Man Battle Network/Mega Man Battle Network (Europe) (Pt) (TransFac)">
+	<game name="Retail/Mega Man Battle Network/Mega Man Battle Network (Europe) (Pt) (v1.0) (TransFac)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Mega Man Battle Network (Europe) (Pt) (TransFac)</description>
-		<rom name="Mega Man Battle Network (Europe) (Pt) (TransFac).gba" size="8388608" crc="421FDA79" md5="1854b8c89dc9bf9794cb9eee676325c6" sha1="8ac99796e985e44b06181c98ee2342c0cc7a66a2"/>
+		<description>Mega Man Battle Network (Europe) (Pt) (v1.0) (TransFac)</description>
+		<rom name="Mega Man Battle Network (Europe) (Pt) (v1.0) (TransFac).gba" size="8388608" crc="421FDA79" md5="1854b8c89dc9bf9794cb9eee676325c6" sha1="8ac99796e985e44b06181c98ee2342c0cc7a66a2"/>
 		<ra_hash>1854b8c89dc9bf9794cb9eee676325c6</ra_hash>
 		<url>https://retroachievements.org/game/575/hashes</url>
 	</game>
@@ -5743,20 +5718,20 @@
 		<ra_hash>d5e6ffc50aa0cc058af5cd954f8da5bf</ra_hash>
 		<url>https://retroachievements.org/game/782/hashes</url>
 	</game>
-	<game name="Retail/Mega Man Zero/Mega Man Zero (USA) (Pt)">
-		<category>GBA</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Mega Man Zero (USA) (Pt)</description>
-		<rom name="Mega Man Zero (USA) (Pt).gba" size="8388608" crc="30410964" md5="b77b443ca057606d452b4de745aa895c" sha1="494370a7355401e6fbd6e91471cb2b5b241ee2c0"/>
-		<ra_hash>b77b443ca057606d452b4de745aa895c</ra_hash>
-		<url>https://retroachievements.org/game/782/hashes</url>
-	</game>
 	<game name="Retail/Mega Man Zero/Mega Man Zero (USA) (Pt) (v1.0) (Trans-Center)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mega Man Zero (USA) (Pt) (v1.0) (Trans-Center)</description>
 		<rom name="Mega Man Zero (USA) (Pt) (v1.0) (Trans-Center).gba" size="8388608" crc="A14DF616" md5="b3924cc91ef58cce41bb6f2849acd9c7" sha1="dc9871fb5062c35f530ada53d08e36dc8c1f7f90"/>
 		<ra_hash>b3924cc91ef58cce41bb6f2849acd9c7</ra_hash>
+		<url>https://retroachievements.org/game/782/hashes</url>
+	</game>
+	<game name="Retail/Mega Man Zero/Mega Man Zero (USA) (Pt) (v1.0) (Unknown)">
+		<category>GBA</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Mega Man Zero (USA) (Pt) (v1.0) (Unknown)</description>
+		<rom name="Mega Man Zero (USA) (Pt) (v1.0) (Unknown).gba" size="8388608" crc="30410964" md5="b77b443ca057606d452b4de745aa895c" sha1="494370a7355401e6fbd6e91471cb2b5b241ee2c0"/>
+		<ra_hash>b77b443ca057606d452b4de745aa895c</ra_hash>
 		<url>https://retroachievements.org/game/782/hashes</url>
 	</game>
 	<game name="Retail/Mega Man Zero/Mega Man Zero (USA) (Restoration) (Final) (SCD)">
@@ -5959,6 +5934,23 @@
 		<url>https://retroachievements.org/game/777/hashes</url>
 	</game>
 
+	<game name="Retail/Mega Man Battle Network 5 - Team Colonel/Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)</description>
+		<rom name="Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console).gba" size="8388608" crc="5247772C" md5="a32d78cb1d76eb097760417f232b4b76" sha1="061c291b29629d5ce44011d2d83931f2e35044ed"/>
+		<ra_hash>a32d78cb1d76eb097760417f232b4b76</ra_hash>
+		<url>https://retroachievements.org/game/778/hashes</url>
+	</game>
+	<game name="Retail/Mega Man Battle Network 5 - Team Colonel/Megaman - Battle Network 5 - Team Colonel (USA) (Virtual Console)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Megaman - Battle Network 5 - Team Colonel (USA) (Virtual Console)</description>
+		<rom name="Megaman - Battle Network 5 - Team Colonel (USA) (Virtual Console).gba" size="8388608" crc="78DD4EDC" md5="759281beed4bfa975262fd49028efebb" sha1="c715f1d01e016ad6890ebc8ec90120bc3b146a7e"/>
+		<ra_hash>759281beed4bfa975262fd49028efebb</ra_hash>
+		<url>https://retroachievements.org/game/778/hashes</url>
+	</game>
+
 	<game name="Retail/Mega Man Battle Network 5 - Team Protoman/Megaman - Battle Network 5 - Team Protoman (Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
@@ -6027,11 +6019,11 @@
 		<ra_hash>6838eb5df807a0f3299ad76066d59d26</ra_hash>
 		<url>https://retroachievements.org/game/514/hashes</url>
 	</game>
-	<game name="Retail/Metal Slug Advance/Metal Slug Advance (USA) (Pl)">
+	<game name="Retail/Metal Slug Advance/Metal Slug Advance (USA) (Pl) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Metal Slug Advance (USA) (Pl)</description>
-		<rom name="Metal Slug Advance (USA) (Pl).gba" size="8388608" crc="7FC40852" md5="6eb8b130138582dc68e5e280606ec847" sha1="b7aaa91eb68b98045dcc19d58a6292b5760a54e3"/>
+		<description>Metal Slug Advance (USA) (Pl) (v1.0) (Unknown)</description>
+		<rom name="Metal Slug Advance (USA) (Pl) (v1.0) (Unknown).gba" size="8388608" crc="7FC40852" md5="6eb8b130138582dc68e5e280606ec847" sha1="b7aaa91eb68b98045dcc19d58a6292b5760a54e3"/>
 		<ra_hash>6eb8b130138582dc68e5e280606ec847</ra_hash>
 		<url>https://retroachievements.org/game/514/hashes</url>
 	</game>
@@ -6043,11 +6035,11 @@
 		<ra_hash>eecc817eaa0ff2184fe7e1c25956d930</ra_hash>
 		<url>https://retroachievements.org/game/514/hashes</url>
 	</game>
-	<game name="Retail/Metal Slug Advance/Metal Slug Advance (USA) (Ru) (MagicGame)">
+	<game name="Retail/Metal Slug Advance/Metal Slug Advance (USA) (Ru) (v1.0) (MagicGame)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Metal Slug Advance (USA) (Ru) (MagicGame)</description>
-		<rom name="Metal Slug Advance (USA) (Ru) (MagicGame).gba" size="8388608" crc="23E12058" md5="7a98d4e8bcdd6fb3d3cda248be382683" sha1="9ac4f6e7a2b3f03ef90d300c9d1f9699e44b5f52"/>
+		<description>Metal Slug Advance (USA) (Ru) (v1.0) (MagicGame)</description>
+		<rom name="Metal Slug Advance (USA) (Ru) (v1.0) (MagicGame).gba" size="8388608" crc="23E12058" md5="7a98d4e8bcdd6fb3d3cda248be382683" sha1="9ac4f6e7a2b3f03ef90d300c9d1f9699e44b5f52"/>
 		<ra_hash>7a98d4e8bcdd6fb3d3cda248be382683</ra_hash>
 		<url>https://retroachievements.org/game/514/hashes</url>
 	</game>
@@ -6199,20 +6191,20 @@
 		<ra_hash>af5040fc0f579800151ee2a683e2e5b5</ra_hash>
 		<url>https://retroachievements.org/game/785/hashes</url>
 	</game>
-	<game name="Retail/Metroid Fusion/Metroid Fusion (USA) (Pt)">
+	<game name="Retail/Metroid Fusion/Metroid Fusion (USA) (Pt) (v0.70) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Metroid Fusion (USA) (Pt)</description>
-		<rom name="Metroid Fusion (USA) (Pt).gba" size="8388608" crc="F9235E53" md5="292f62b5392455b8137b38a230f9b259" sha1="b5201f68897b3e4500c94bc4112f23c11862aa28"/>
-		<ra_hash>292f62b5392455b8137b38a230f9b259</ra_hash>
+		<description>Metroid Fusion (USA) (Pt) (v0.70) (Unknown)</description>
+		<rom name="Metroid Fusion (USA) (Pt) (v0.70) (Unknown).gba" size="8388608" crc="D8F19992" md5="36eaa1d0f159979b8ec01151b55ac138" sha1="2396d98b34e774e18838f52f9ce288ae35c8836a"/>
+		<ra_hash>36eaa1d0f159979b8ec01151b55ac138</ra_hash>
 		<url>https://retroachievements.org/game/785/hashes</url>
 	</game>
-	<game name="Retail/Metroid Fusion/Metroid Fusion (USA) (Pt) (v0.70) (UnKnOwN)">
+	<game name="Retail/Metroid Fusion/Metroid Fusion (USA) (Pt) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Metroid Fusion (USA) (Pt) (v0.70) (UnKnOwN)</description>
-		<rom name="Metroid Fusion (USA) (Pt) (v0.70) (UnKnOwN).gba" size="8388608" crc="D8F19992" md5="36eaa1d0f159979b8ec01151b55ac138" sha1="2396d98b34e774e18838f52f9ce288ae35c8836a"/>
-		<ra_hash>36eaa1d0f159979b8ec01151b55ac138</ra_hash>
+		<description>Metroid Fusion (USA) (Pt) (v1.0) (Unknown)</description>
+		<rom name="Metroid Fusion (USA) (Pt) (v1.0) (Unknown).gba" size="8388608" crc="F9235E53" md5="292f62b5392455b8137b38a230f9b259" sha1="b5201f68897b3e4500c94bc4112f23c11862aa28"/>
+		<ra_hash>292f62b5392455b8137b38a230f9b259</ra_hash>
 		<url>https://retroachievements.org/game/785/hashes</url>
 	</game>
 	<game name="Retail/Metroid Fusion/Metroid Fusion (USA) (Pt) (v1.2) (Solid One)">
@@ -6419,11 +6411,11 @@
 		<ra_hash>f41e36204356974c94fabf7d144dd32a</ra_hash>
 		<url>https://retroachievements.org/game/2595/hashes</url>
 	</game>
-	<game name="Retail/Mother 1+2/Mother 1+2 (Japan) (En)">
+	<game name="Retail/Mother 1+2/Mother 1+2 (Japan) (En) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Mother 1+2 (Japan) (En)</description>
-		<rom name="Mother 1+2 (Japan) (En).gba" size="16777216" crc="73CA289A" md5="546762eec62ff6b1afa1bfbb934ce24f" sha1="5aac579cfddbb9f63dfe5dccc9db5da5fbe04fef"/>
+		<description>Mother 1+2 (Japan) (En) (v1.0) (Unknown)</description>
+		<rom name="Mother 1+2 (Japan) (En) (v1.0) (Unknown).gba" size="16777216" crc="73CA289A" md5="546762eec62ff6b1afa1bfbb934ce24f" sha1="5aac579cfddbb9f63dfe5dccc9db5da5fbe04fef"/>
 		<ra_hash>546762eec62ff6b1afa1bfbb934ce24f</ra_hash>
 		<url>https://retroachievements.org/game/2595/hashes</url>
 	</game>
@@ -6765,6 +6757,15 @@
 		<url>https://retroachievements.org/game/30145/hashes</url>
 	</game>
 
+	<game name="Specialty Subset/NOUSE">
+		<category>GBA</category>
+		<source>No-Intro, RAPatches</source>
+		<description>NOUSE</description>
+		<rom name="NOUSE).gba" size="6623712" crc="0C768A76" md5="6dab829c8637ddd3408a97c083605c93" sha1="de908e8c670862ff8b231c41ff0a9d1429dbf46a"/>
+		<ra_hash>6dab829c8637ddd3408a97c083605c93</ra_hash>
+		<url>https://retroachievements.org/game/22865/hashes</url>
+	</game>
+
 	<game name="Retail/Oddworld - Munch's Oddysee (USA, Europe)">
 		<category>GBA</category>
 		<source>No-Intro</source>
@@ -6949,11 +6950,11 @@
 		<url>https://retroachievements.org/game/9284/hashes</url>
 	</game>
 
-	<game name="Homebrew/PixelPup">
+	<game name="Homebrew/Pixel Pup (World) (v1.1.5) (Aftermarket) (Unl)">
 		<category>GBA</category>
 		<source>No-Intro, itchio</source>
-		<description>PixelPup</description>
-		<rom name="PixelPup.gba" size="12061064" crc="77970C29" md5="78f5cc71299fdcc2815311d2b003454a" sha1="65f8566eb10edb033b86e204ecb28c47c8f5f321"/>
+		<description>Pixel Pup (World) (v1.1.5) (Aftermarket) (Unl)</description>
+		<rom name="Pixel Pup (World) (v1.1.5) (Aftermarket) (Unl).gba" size="12061064" crc="77970C29" md5="78f5cc71299fdcc2815311d2b003454a" sha1="65f8566eb10edb033b86e204ecb28c47c8f5f321"/>
 		<ra_hash>78f5cc71299fdcc2815311d2b003454a</ra_hash>
 		<url>https://retroachievements.org/game/42809/hashes</url>
 	</game>
@@ -7016,11 +7017,11 @@
 		<ra_hash>a943a52c790b966be2ed3140f46cd27f</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA) (Pt) (v1.0)">
+	<game name="Retail/Pokémon Ruby Version/Pokemon - Ruby Version (USA) (Pt) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pokemon - Ruby Version (USA) (Pt) (v1.0)</description>
-		<rom name="Pokemon - Ruby Version (USA) (Pt) (v1.0).gba" size="16777216" crc="24C7A450" md5="7088f5789736f6fcedc687b385033003" sha1="90f1464f77c57b4eef45ee07df140d402162eee3"/>
+		<description>Pokemon - Ruby Version (USA) (Pt) (v1.0) (Unknown)</description>
+		<rom name="Pokemon - Ruby Version (USA) (Pt) (v1.0) (Unknown).gba" size="16777216" crc="24C7A450" md5="7088f5789736f6fcedc687b385033003" sha1="90f1464f77c57b4eef45ee07df140d402162eee3"/>
 		<ra_hash>7088f5789736f6fcedc687b385033003</ra_hash>
 		<url>https://retroachievements.org/game/790/hashes</url>
 	</game>
@@ -7816,11 +7817,11 @@
 		<url>https://retroachievements.org/game/37577/hashes</url>
 	</game>
 
-	<game name="Specialty Subset/Pokemon Emerald Version (Specialty Subset - Mudkip Solo Run)">
+	<game name="Specialty Subset/Pokemon Emerald Version (Specialty Subset - Mudkip vs. The World (ft. Castform))">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pokemon Emerald Version (Specialty Subset - Mudkip Solo Run)</description>
-		<rom name="Pokemon Emerald Version (Specialty Subset - Mudkip Solo Run).gba" size="16777216" crc="640971A1" md5="f82d897b10ec0729d515637b0e009dd8" sha1="d08fdfc36cae03ce007b7c1c5b0945c20a3f9f5f"/>
+		<description>Pokemon Emerald Version (Specialty Subset - Mudkip vs. The World (ft. Castform))</description>
+		<rom name="Pokemon Emerald Version (Specialty Subset - Mudkip vs. The World (ft. Castform)).gba" size="16777216" crc="640971A1" md5="f82d897b10ec0729d515637b0e009dd8" sha1="d08fdfc36cae03ce007b7c1c5b0945c20a3f9f5f"/>
 		<ra_hash>f82d897b10ec0729d515637b0e009dd8</ra_hash>
 		<url>https://retroachievements.org/game/22853/hashes</url>
 	</game>
@@ -8025,20 +8026,20 @@
 		<url>https://retroachievements.org/game/14655/hashes</url>
 	</game>
 
-	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru)">
+	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru)</description>
-		<rom name="Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru).gba" size="33554432" crc="30B51258" md5="d3fa079587d3f1180491f49b0b6a60c9" sha1="45097715d4adce40676f090fdfc0e6097d83279c"/>
-		<ra_hash>d3fa079587d3f1180491f49b0b6a60c9</ra_hash>
+		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Pirate)</description>
+		<rom name="Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Pirate).gba" size="33554432" crc="080E0168" md5="dd694bf96b08fb92a7450d991aae9afc" sha1="23042b497d191719f40e0c86bf7c5d43e4910cd5"/>
+		<ra_hash>dd694bf96b08fb92a7450d991aae9afc</ra_hash>
 		<url>https://retroachievements.org/game/2816/hashes</url>
 	</game>
-	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate)">
+	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate)</description>
-		<rom name="Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate).gba" size="33554432" crc="080E0168" md5="dd694bf96b08fb92a7450d991aae9afc" sha1="23042b497d191719f40e0c86bf7c5d43e4910cd5"/>
-		<ra_hash>dd694bf96b08fb92a7450d991aae9afc</ra_hash>
+		<description>Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Unknown)</description>
+		<rom name="Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Unknown).gba" size="33554432" crc="30B51258" md5="d3fa079587d3f1180491f49b0b6a60c9" sha1="45097715d4adce40676f090fdfc0e6097d83279c"/>
+		<ra_hash>d3fa079587d3f1180491f49b0b6a60c9</ra_hash>
 		<url>https://retroachievements.org/game/2816/hashes</url>
 	</game>
 	<game name="Retail/Pokémon Mystery Dungeon - Red Rescue Team/Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia)">
@@ -8786,11 +8787,11 @@
 		<ra_hash>25f183b62b93c288ddd7fd9ce632fa58</ra_hash>
 		<url>https://retroachievements.org/game/527/hashes</url>
 	</game>
-	<game name="Retail/Shaman King - Master of Spirits/Shaman King - Master of Spirits (Europe) (Zh) (v1.0)">
+	<game name="Retail/Shaman King - Master of Spirits/Shaman King - Master of Spirits (Europe) (Zh) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shaman King - Master of Spirits (Europe) (Zh) (v1.0)</description>
-		<rom name="Shaman King - Master of Spirits (Europe) (Zh) (v1.0).gba" size="16777216" crc="4B34AE8F" md5="24f2c9254a964f7faf52c5327dff3bba" sha1="83de1eb119ed29fb21f16570d8785b133e2cda14"/>
+		<description>Shaman King - Master of Spirits (Europe) (Zh) (v1.0) (Unknown)</description>
+		<rom name="Shaman King - Master of Spirits (Europe) (Zh) (v1.0) (Unknown).gba" size="16777216" crc="4B34AE8F" md5="24f2c9254a964f7faf52c5327dff3bba" sha1="83de1eb119ed29fb21f16570d8785b133e2cda14"/>
 		<ra_hash>24f2c9254a964f7faf52c5327dff3bba</ra_hash>
 		<url>https://retroachievements.org/game/527/hashes</url>
 	</game>
@@ -8802,11 +8803,11 @@
 		<ra_hash>1c92edbad07a372ee382d16cf624dc4b</ra_hash>
 		<url>https://retroachievements.org/game/527/hashes</url>
 	</game>
-	<game name="Retail/Shaman King - Master of Spirits/Shaman King - Master of Spirits (USA) (Pt) (Ninho)">
+	<game name="Retail/Shaman King - Master of Spirits/Shaman King - Master of Spirits (USA) (Pt) (v1.0) (Ninho)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shaman King - Master of Spirits (USA) (Pt) (Ninho)</description>
-		<rom name="Shaman King - Master of Spirits (USA) (Pt) (Ninho).gba" size="16777216" crc="A00A8A6D" md5="9eaaa2135dfa603521392a199439427d" sha1="c558d97eda10f90566e59e6ba0f7232445e9efbf"/>
+		<description>Shaman King - Master of Spirits (USA) (Pt) (v1.0) (Ninho)</description>
+		<rom name="Shaman King - Master of Spirits (USA) (Pt) (v1.0) (Ninho).gba" size="16777216" crc="A00A8A6D" md5="9eaaa2135dfa603521392a199439427d" sha1="c558d97eda10f90566e59e6ba0f7232445e9efbf"/>
 		<ra_hash>9eaaa2135dfa603521392a199439427d</ra_hash>
 		<url>https://retroachievements.org/game/527/hashes</url>
 	</game>
@@ -8818,11 +8819,11 @@
 		<ra_hash>a38bdde0d59df2e4ed96fb514c236954</ra_hash>
 		<url>https://retroachievements.org/game/527/hashes</url>
 	</game>
-	<game name="Retail/Shaman King - Master of Spirits/Shaman King - Master of Spirits (USA) (Ru)">
+	<game name="Retail/Shaman King - Master of Spirits/Shaman King - Master of Spirits (USA) (Ru) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Shaman King - Master of Spirits (USA) (Ru)</description>
-		<rom name="Shaman King - Master of Spirits (USA) (Ru).gba" size="16791956" crc="B06B6EB5" md5="3f170590d44f17e35d8d3384f6392e52" sha1="4d09c5159126e956f38a5a559a03e0429887eebe"/>
+		<description>Shaman King - Master of Spirits (USA) (Ru) (v1.0) (Unknown)</description>
+		<rom name="Shaman King - Master of Spirits (USA) (Ru) (v1.0) (Unknown).gba" size="16791956" crc="B06B6EB5" md5="3f170590d44f17e35d8d3384f6392e52" sha1="4d09c5159126e956f38a5a559a03e0429887eebe"/>
 		<ra_hash>3f170590d44f17e35d8d3384f6392e52</ra_hash>
 		<url>https://retroachievements.org/game/527/hashes</url>
 	</game>
@@ -9224,11 +9225,11 @@
 		<ra_hash>49ecc8ef1988e7ae81fbda1b4cf71eed</ra_hash>
 		<url>https://retroachievements.org/game/793/hashes</url>
 	</game>
-	<game name="Retail/Sonic Advance/Sonic Advance (USA) (Ru) (Pirate)">
+	<game name="Retail/Sonic Advance/Sonic Advance (USA) (Ru) (v1.0) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Sonic Advance (USA) (Ru) (Pirate)</description>
-		<rom name="Sonic Advance (USA) (Ru) (Pirate).gba" size="8388608" crc="8797EB9C" md5="6198e2ff8b6cc5ee96704e2f3e44f0e4" sha1="3061c2b6abab9c01c8dfc11247d5734e42775b87"/>
+		<description>Sonic Advance (USA) (Ru) (v1.0) (Pirate)</description>
+		<rom name="Sonic Advance (USA) (Ru) (v1.0) (Pirate).gba" size="8388608" crc="8797EB9C" md5="6198e2ff8b6cc5ee96704e2f3e44f0e4" sha1="3061c2b6abab9c01c8dfc11247d5734e42775b87"/>
 		<ra_hash>6198e2ff8b6cc5ee96704e2f3e44f0e4</ra_hash>
 		<url>https://retroachievements.org/game/793/hashes</url>
 	</game>
@@ -9257,11 +9258,11 @@
 		<ra_hash>3fb865c5f142a8fc1f82105bfc6b8935</ra_hash>
 		<url>https://retroachievements.org/game/557/hashes</url>
 	</game>
-	<game name="Retail/Sonic Advance 2/Sonic Advance 2 (USA) (Ru)">
+	<game name="Retail/Sonic Advance 2/Sonic Advance 2 (USA) (Ru) (v1.0) (Unknown)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Sonic Advance 2 (USA) (Ru)</description>
-		<rom name="Sonic Advance 2 (USA) (Ru).gba" size="16777216" crc="0154B1A2" md5="0aa17178edfbd1dea1b3e18826b367b3" sha1="7f5ddfbc81135d332c5f7319b2b4f3817a044609"/>
+		<description>Sonic Advance 2 (USA) (Ru) (v1.0) (Unknown)</description>
+		<rom name="Sonic Advance 2 (USA) (Ru) (v1.0) (Unknown).gba" size="16777216" crc="0154B1A2" md5="0aa17178edfbd1dea1b3e18826b367b3" sha1="7f5ddfbc81135d332c5f7319b2b4f3817a044609"/>
 		<ra_hash>0aa17178edfbd1dea1b3e18826b367b3</ra_hash>
 		<url>https://retroachievements.org/game/557/hashes</url>
 	</game>
@@ -9586,11 +9587,11 @@
 		<ra_hash>b7236bf34d66ead26ba5b6c1cb16c5f0</ra_hash>
 		<url>https://retroachievements.org/game/796/hashes</url>
 	</game>
-	<game name="Retail/Spyro 2 - Season of Flame/Spyro 2 - Season of Flame (Europe) (Ru) (Pirate)">
+	<game name="Retail/Spyro 2 - Season of Flame/Spyro 2 - Season of Flame (Europe) (Ru) (v1.0) (Pirate)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Spyro 2 - Season of Flame (Europe) (Ru) (Pirate)</description>
-		<rom name="Spyro 2 - Season of Flame (Europe) (Ru) (Pirate).gba" size="8388608" crc="D3B0BAA4" md5="97109a5bdfaf19926135edb84876888e" sha1="20a8c39a688f87a5f8db8551f809bf75028f3fcb"/>
+		<description>Spyro 2 - Season of Flame (Europe) (Ru) (v1.0) (Pirate)</description>
+		<rom name="Spyro 2 - Season of Flame (Europe) (Ru) (v1.0) (Pirate).gba" size="8388608" crc="D3B0BAA4" md5="97109a5bdfaf19926135edb84876888e" sha1="20a8c39a688f87a5f8db8551f809bf75028f3fcb"/>
 		<ra_hash>97109a5bdfaf19926135edb84876888e</ra_hash>
 		<url>https://retroachievements.org/game/796/hashes</url>
 	</game>
@@ -9722,11 +9723,11 @@
 		<url>https://retroachievements.org/game/14466/hashes</url>
 	</game>
 
-	<game name="Homebrew/suika-cart">
+	<game name="Homebrew/Suika (World) (Aftermarket) (NugKnows)">
 		<category>GBA</category>
 		<source>itchio, Lost Level Archive</source>
-		<description>suika-cart</description>
-		<rom name="suika-cart.gba" size="65536" crc="F64DE0F8" md5="ec2d1418fb94e9566af9c7d61f11ffe4" sha1="5cba856e07944697e21882ebe932ccb74a8e8c30"/>
+		<description>Suika (World) (Aftermarket) (NugKnows)</description>
+		<rom name="Suika (World) (Aftermarket) (NugKnows).gba" size="65536" crc="F64DE0F8" md5="ec2d1418fb94e9566af9c7d61f11ffe4" sha1="5cba856e07944697e21882ebe932ccb74a8e8c30"/>
 		<ra_hash>ec2d1418fb94e9566af9c7d61f11ffe4</ra_hash>
 		<url>https://retroachievements.org/game/46643/hashes</url>
 	</game>
@@ -9954,11 +9955,11 @@
 		<ra_hash>ef32f93816b6dbcf788f08faf1e71450</ra_hash>
 		<url>https://retroachievements.org/game/6236/hashes</url>
 	</game>
-	<game name="Retail/Super Robot Wars J/Super Robot Taisen J (Japan) (En) (Aerie)">
+	<game name="Retail/Super Robot Wars J/Super Robot Taisen J (Japan) (En) (v1.0) (Aerie)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Super Robot Taisen J (Japan) (En) (Aerie)</description>
-		<rom name="Super Robot Taisen J (Japan) (En) (Aerie).gba" size="16777216" crc="3B3CD715" md5="6caff32286c768d3bf9f7986d535ef7b" sha1="0ef65670fec4f655536d15b7a954a1deda192855"/>
+		<description>Super Robot Taisen J (Japan) (En) (v1.0) (Aerie)</description>
+		<rom name="Super Robot Taisen J (Japan) (En) (v1.0) (Aerie).gba" size="16777216" crc="3B3CD715" md5="6caff32286c768d3bf9f7986d535ef7b" sha1="0ef65670fec4f655536d15b7a954a1deda192855"/>
 		<ra_hash>6caff32286c768d3bf9f7986d535ef7b</ra_hash>
 		<url>https://retroachievements.org/game/6236/hashes</url>
 	</game>
@@ -10484,11 +10485,11 @@
 		<ra_hash>5fe47355a33e3fabec2a1607af88a404</ra_hash>
 		<url>https://retroachievements.org/game/800/hashes</url>
 	</game>
-	<game name="Retail/Wario Land 4/Wario Land 4 (USA, Europe) (Fr) (Pocket Traduction)">
+	<game name="Retail/Wario Land 4/Wario Land 4 (USA, Europe) (Fr) (v1.0) (Pocket Traduction)">
 		<category>GBA</category>
 		<source>No-Intro, RAPatches</source>
-		<description>Wario Land 4 (USA, Europe) (Fr) (Pocket Traduction)</description>
-		<rom name="Wario Land 4 (USA, Europe) (Fr) (Pocket Traduction).gba" size="8388608" crc="EECF95AB" md5="7fd9140d1985df814eb543de6330454a" sha1="2822d11df0a4b7ab992ed5507047a9581743ebf6"/>
+		<description>Wario Land 4 (USA, Europe) (Fr) (v1.0) (Pocket Traduction)</description>
+		<rom name="Wario Land 4 (USA, Europe) (Fr) (v1.0) (Pocket Traduction).gba" size="8388608" crc="EECF95AB" md5="7fd9140d1985df814eb543de6330454a" sha1="2822d11df0a4b7ab992ed5507047a9581743ebf6"/>
 		<ra_hash>7fd9140d1985df814eb543de6330454a</ra_hash>
 		<url>https://retroachievements.org/game/800/hashes</url>
 	</game>
@@ -10527,11 +10528,11 @@
 		<url>https://retroachievements.org/game/17910/hashes</url>
 	</game>
 
-	<game name="Retail/WarioWare, Inc. - Mega Microgame$!/WarioWare, Inc. - Mega Microgame_! (USA)">
+	<game name="Retail/WarioWare, Inc. - Mega Microgame$!/WarioWare, Inc. - Mega Microgame$! (USA)">
 		<category>GBA</category>
 		<source>No-Intro</source>
-		<description>WarioWare, Inc. - Mega Microgame_! (USA)</description>
-		<rom name="WarioWare, Inc. - Mega Microgame_! (USA).gba" size="8388608" crc="785D8B8C" md5="a2d26dc774cec9a0b47388a5dd727b03" sha1="3f556448d290fa5406d6ed367fee16cc02387ad3"/>
+		<description>WarioWare, Inc. - Mega Microgame$! (USA)</description>
+		<rom name="WarioWare, Inc. - Mega Microgame$! (USA).gba" size="8388608" crc="785D8B8C" md5="a2d26dc774cec9a0b47388a5dd727b03" sha1="3f556448d290fa5406d6ed367fee16cc02387ad3"/>
 		<ra_hash>a2d26dc774cec9a0b47388a5dd727b03</ra_hash>
 		<url>https://retroachievements.org/game/802/hashes</url>
 	</game>

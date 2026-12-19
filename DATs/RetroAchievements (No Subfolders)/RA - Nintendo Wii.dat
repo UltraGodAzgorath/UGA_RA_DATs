@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Wii</name>
 		<description>Nintendo Wii</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/19-wii/games</url>
-		<titlecount>410</titlecount>
-		<hashcount>410</hashcount>
+		<titlecount>411</titlecount>
+		<hashcount>411</hashcount>
 	</header>
 
 	<game name="3D Pixel Racing (USA) (WiiWare)">
@@ -790,15 +790,15 @@
 		<url>https://retroachievements.org/game/35231/hashes</url>
 	</game>
 
-	<game name="de Blob (USA) (En,Fr,Es)">
+	<game name="De Blob (USA) (En,Fr,Es)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>de Blob (USA) (En,Fr,Es)</description>
-		<release name="de Blob (USA) (En,Fr,Es)" region="USA"/>
-		<release name="de Blob (USA) (En,Fr,Es)" region="France"/>
-		<release name="de Blob (USA) (En,Fr,Es)" region="Spain"/>
-		<release name="de Blob (USA) (En,Fr,Es)" region="English"/>
-		<rom name="de Blob (USA) (En,Fr,Es).rvz" size="1785903904" crc="D81B4B57" md5="0c6da315237e2f929a0a908ccca189f3" sha1="a27b53fa96796fb6dcd441875a24c26fc4e22d8c"/>
+		<description>De Blob (USA) (En,Fr,Es)</description>
+		<release name="De Blob (USA) (En,Fr,Es)" region="USA"/>
+		<release name="De Blob (USA) (En,Fr,Es)" region="France"/>
+		<release name="De Blob (USA) (En,Fr,Es)" region="Spain"/>
+		<release name="De Blob (USA) (En,Fr,Es)" region="English"/>
+		<rom name="De Blob (USA) (En,Fr,Es).rvz" size="1785903904" crc="D81B4B57" md5="0c6da315237e2f929a0a908ccca189f3" sha1="a27b53fa96796fb6dcd441875a24c26fc4e22d8c"/>
 		<ra_hash>cce8ed6e4be24ae004bd1d59fc372bc3</ra_hash>
 		<url>https://retroachievements.org/game/34822/hashes</url>
 	</game>
@@ -2031,12 +2031,12 @@
 		<url>https://retroachievements.org/game/38087/hashes</url>
 	</game>
 
-	<game name="La-Mulana (USA) (WiiWare) (Subset - Glitch Showcase)">
+	<game name="La-Mulana (USA) (WiiWare) (Exclusive Subset - Glitch Showcase)">
 		<category>Exclusive Subset</category>
 		<source>No-Intro, RAPatches</source>
-		<description>La-Mulana (USA) (WiiWare) (Subset - Glitch Showcase)</description>
-		<release name="La-Mulana (USA) (WiiWare) (Subset - Glitch Showcase)" region="USA"/>
-		<rom name="La-Mulana (USA) (WiiWare) [Subset - Glitch Showcase].wad" size="44983104" crc="8075BCD5" md5="1c5590f800ebf19629c407f68c4aab85" sha1="2eb20c7c1b17f22ada74bd7f1b4e607904e6c81d"/>
+		<description>La-Mulana (USA) (WiiWare) (Exclusive Subset - Glitch Showcase)</description>
+		<release name="La-Mulana (USA) (WiiWare) (Exclusive Subset - Glitch Showcase)" region="USA"/>
+		<rom name="La-Mulana (USA) (WiiWare) (Exclusive Subset - Glitch Showcase).wad" size="44983104" crc="8075BCD5" md5="1c5590f800ebf19629c407f68c4aab85" sha1="2eb20c7c1b17f22ada74bd7f1b4e607904e6c81d"/>
 		<ra_hash>344f7deda4a66adc8cdc348018e74e95</ra_hash>
 		<url>https://retroachievements.org/game/38550/hashes</url>
 	</game>
@@ -2368,28 +2368,27 @@
 		<url>https://retroachievements.org/game/35126/hashes</url>
 	</game>
 
-	<game name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)">
+	<game name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)</description>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Europe"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="France"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Germany"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Italy"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Spain"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Netherlands"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Japan"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="Korea"/>
-		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)" region="English"/>
-		<rom name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko).rvz" size="2935044924" crc="BE5C0A3E" md5="1afcc4f2bf04f7c1066a18792c7b4637" sha1="8ea1ccbeb23276fc3efef9fbb2af0861751b2cba"/>
+		<description>Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="Europe"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="France"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="Germany"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="Italy"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="Spain"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="Netherlands"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)" region="English"/>
+		<rom name="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl).rvz" size="2935044924" crc="BE5C0A3E" md5="1afcc4f2bf04f7c1066a18792c7b4637" sha1="8ea1ccbeb23276fc3efef9fbb2af0861751b2cba"/>
 		<ra_hash>717e552d333e86e0495c2a1f10d9cb7f</ra_hash>
 		<url>https://retroachievements.org/game/35127/hashes</url>
 	</game>
-	<game name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)" cloneof="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)">
+	<game name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)" cloneof="Mario &amp; Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It,Nl)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)</description>
 		<release name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)" region="USA"/>
+		<release name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es)" region="Japan"/>
 		<rom name="Mario &amp; Sonic at the Olympic Winter Games (USA) (En,Ja,Fr,Es).rvz" size="2927254456" crc="42873FCD" md5="3477927994b60fdb80a799e4854d0678" sha1="8a87bac1e44cf0bcba96793fce8e05006b6841b3"/>
 		<ra_hash>67e58aa36abe18acaf00cafa171da4f6</ra_hash>
 		<url>https://retroachievements.org/game/35127/hashes</url>
@@ -3033,36 +3032,6 @@
 		<url>https://retroachievements.org/game/95/hashes</url>
 	</game>
 
-	<game name="Newer Holiday Special SMNP07 EURv1 (KMNP07)">
-		<category>Hack</category>
-		<source>Redump, RAPatches</source>
-		<description>Newer Holiday Special SMNP07 EURv1 (KMNP07)</description>
-		<release name="Newer Holiday Special SMNP07 EURv1 (KMNP07)" region="World"/>
-		<rom name="Newer Holiday Special SMNP07 EURv1 [KMNP07].rvz" size="250147948" crc="AAF129A7" md5="dcc9abdf4a16297846fa86a4ee18a518" sha1="ae5a4e3dd0859ca0501680fabff3b0bb7f45e7c6"/>
-		<ra_hash>24bb803c45b793c7436e8a8a47d37993</ra_hash>
-		<url>https://retroachievements.org/game/39044/hashes</url>
-	</game>
-
-	<game name="Newer SMBW Falling Leaf EURv1 (KMWP03)">
-		<category>Hack</category>
-		<source>No-Intro, Lost Level Archive</source>
-		<description>Newer SMBW Falling Leaf EURv1 (KMWP03)</description>
-		<release name="Newer SMBW Falling Leaf EURv1 (KMWP03)" region="World"/>
-		<rom name="Newer SMBW Falling Leaf EURv1 [KMWP03].rvz" size="373707508" crc="03C6D194" md5="f14e4412e795e4bb73ac65840b47f345" sha1="21260b63c841c0c09b88531ef1b6b09b22d06e00"/>
-		<ra_hash>6cd07978f0764b61395d136250c0488b</ra_hash>
-		<url>https://retroachievements.org/game/39043/hashes</url>
-	</game>
-
-	<game name="Newer Summer Sun SMNP06 EURv1 (KMNP06)">
-		<category>Hack</category>
-		<source>Redump, RAPatches</source>
-		<description>Newer Summer Sun SMNP06 EURv1 (KMNP06)</description>
-		<release name="Newer Summer Sun SMNP06 EURv1 (KMNP06)" region="World"/>
-		<rom name="Newer Summer Sun SMNP06 EURv1 [KMNP06].rvz" size="279665044" crc="D3795C89" md5="da11d4bee01c4414987b52559420e943" sha1="c56256693f1f5674821d298c1071914bce8d6385"/>
-		<ra_hash>622f727fa6d8a71476d20799b88e1fc6</ra_hash>
-		<url>https://retroachievements.org/game/39045/hashes</url>
-	</game>
-
 	<game name="Nickelodeon SpongeBob SquigglePants (USA) (En,Fr,Es)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -3136,6 +3105,36 @@
 		<rom name="North American Hunting Extravaganza (USA).rvz" size="269007576" crc="B89D8555" md5="5b5337c2553ee253f526243a7fcc93ba" sha1="fff4a6f7cd71f740d384638219b6ef89c8fa8c91"/>
 		<ra_hash>8656baf61f6db16e15a6ab8c1aa0173f</ra_hash>
 		<url>https://retroachievements.org/game/37236/hashes</url>
+	</game>
+
+	<game name="NSMB - Newer - Falling Leaf (v1.12) (Newer Team, Skawo, Treeki)">
+		<category>Hack</category>
+		<source>No-Intro, Lost Level Archive</source>
+		<description>NSMB - Newer - Falling Leaf (v1.12) (Newer Team, Skawo, Treeki)</description>
+		<release name="NSMB - Newer - Falling Leaf (v1.12) (Newer Team, Skawo, Treeki)" region="World"/>
+		<rom name="NSMB - Newer - Falling Leaf (v1.12) (Newer Team, Skawo, Treeki).rvz" size="373707508" crc="03C6D194" md5="f14e4412e795e4bb73ac65840b47f345" sha1="21260b63c841c0c09b88531ef1b6b09b22d06e00"/>
+		<ra_hash>6cd07978f0764b61395d136250c0488b</ra_hash>
+		<url>https://retroachievements.org/game/39043/hashes</url>
+	</game>
+
+	<game name="NSMB - Newer - Holiday Special (v1.12) (Newer Team, Skawo, Treeki)">
+		<category>Hack</category>
+		<source>Redump, RAPatches</source>
+		<description>NSMB - Newer - Holiday Special (v1.12) (Newer Team, Skawo, Treeki)</description>
+		<release name="NSMB - Newer - Holiday Special (v1.12) (Newer Team, Skawo, Treeki)" region="World"/>
+		<rom name="NSMB - Newer - Holiday Special (v1.12) (Newer Team, Skawo, Treeki).rvz" size="250147948" crc="AAF129A7" md5="dcc9abdf4a16297846fa86a4ee18a518" sha1="ae5a4e3dd0859ca0501680fabff3b0bb7f45e7c6"/>
+		<ra_hash>24bb803c45b793c7436e8a8a47d37993</ra_hash>
+		<url>https://retroachievements.org/game/39044/hashes</url>
+	</game>
+
+	<game name="NSMB - Newer - Summer Sun (v1.12) (Newer Team, Skawo, Treeki)">
+		<category>Hack</category>
+		<source>Redump, RAPatches</source>
+		<description>NSMB - Newer - Summer Sun (v1.12) (Newer Team, Skawo, Treeki)</description>
+		<release name="NSMB - Newer - Summer Sun (v1.12) (Newer Team, Skawo, Treeki)" region="World"/>
+		<rom name="NSMB - Newer - Summer Sun (v1.12) (Newer Team, Skawo, Treeki).rvz" size="279665044" crc="D3795C89" md5="da11d4bee01c4414987b52559420e943" sha1="c56256693f1f5674821d298c1071914bce8d6385"/>
+		<ra_hash>622f727fa6d8a71476d20799b88e1fc6</ra_hash>
+		<url>https://retroachievements.org/game/39045/hashes</url>
 	</game>
 
 	<game name="NSMB - Newer Super Mario Bros. Wii (v1.3) (Newer Team)">
@@ -3312,6 +3311,22 @@
 		<url>https://retroachievements.org/game/38162/hashes</url>
 	</game>
 
+	<game name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)</description>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="Australia"/>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It).rvz" size="1231462824" crc="9EF91AE0" md5="a9e27d38c2eba9b5c7a330ff3202ddfd" sha1="4021ca5c2db3b57ee2e27dd4767543be4c8e5dc1"/>
+		<ra_hash>92f97169c34f79d1923463fb2a4f02a2</ra_hash>
+		<url>https://retroachievements.org/game/34641/hashes</url>
+	</game>
+
 	<game name="Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v1.03) (Specialagentape)" cloneof="Pokemon Fushigi no Dungeon - Ikuzo! Arashi no Boukendan (Japan) (En) (v2.01) (Specialagentape)">
 		<category>Retail</category>
 		<source>No-Intro, rhdn, RAPatches</source>
@@ -3343,7 +3358,7 @@
 		<category>Retail</category>
 		<source>No-Intro, rhdn, RAPatches</source>
 		<description>Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v1.03) (Specialagentape)</description>
-		<rom name="Pokémon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v1.03) (Specialagentape).wad" size="30311936" crc="24D7684E" md5="ca30dc6129124513e3c0231fb997008d" sha1="3e02cf853624d002e275ff7faf7691ab582e167e"/>
+		<rom name="Pokemon Fushigi no Dungeon - Susume! Hono no Bokendan (Japan) (En) (v1.03) (Specialagentape).wad" size="30311936" crc="24D7684E" md5="ca30dc6129124513e3c0231fb997008d" sha1="3e02cf853624d002e275ff7faf7691ab582e167e"/>
 		<ra_hash>58e96f7bd24f9d12cd3ca9d255ae1a7c</ra_hash>
 		<url>https://retroachievements.org/game/35259/hashes</url>
 	</game>
@@ -4061,12 +4076,12 @@
 		<ra_hash>4e0d0d2f2c5d3c13d758b027bbcc059f</ra_hash>
 		<url>https://retroachievements.org/game/189/hashes</url>
 	</game>
-	<game name="Super Mario Galaxy (USA) (En,Fr,Es) (PtBr)" cloneof="Super Mario Galaxy (USA) (En,Fr,Es)">
+	<game name="Super Mario Galaxy (USA) (Pt) (v1.0) (Wii Mod Brasil)" cloneof="Super Mario Galaxy (USA) (En,Fr,Es)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
-		<description>Super Mario Galaxy (USA) (En,Fr,Es) (PtBr)</description>
-		<release name="Super Mario Galaxy (USA) (En,Fr,Es) (PtBr)" region="Brazil"/>
-		<rom name="Super Mario Galaxy (USA) (En,Fr,Es) (PtBr).rvz" size="3423255640" crc="FADCF363" md5="27409f721ff955fe90ca200fccf7de00" sha1="545990e7371842078eadcf11b5020c200312acb5"/>
+		<description>Super Mario Galaxy (USA) (Pt) (v1.0) (Wii Mod Brasil)</description>
+		<release name="Super Mario Galaxy (USA) (Pt) (v1.0) (Wii Mod Brasil)" region="Portugal"/>
+		<rom name="Super Mario Galaxy (USA) (Pt) (v1.0) (Wii Mod Brasil).rvz" size="3423255640" crc="FADCF363" md5="27409f721ff955fe90ca200fccf7de00" sha1="545990e7371842078eadcf11b5020c200312acb5"/>
 		<ra_hash>b9319e8d546e79041fc04ea99b9a71e8</ra_hash>
 		<url>https://retroachievements.org/game/189/hashes</url>
 	</game>

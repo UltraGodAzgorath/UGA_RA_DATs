@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo 64</name>
 		<description>Nintendo 64</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/2-nintendo-64/games</url>
-		<titlecount>846</titlecount>
-		<hashcount>846</hashcount>
+		<titlecount>847</titlecount>
+		<hashcount>847</hashcount>
 	</header>
 
 	<game name="007 - Goldfinger (Hack) (Various)">
@@ -1277,6 +1277,16 @@
 		<rom name="Goemon's Great Adventure (USA).z64" size="16777216" crc="52D418E1" md5="29bc5c1a24d3979d376ad421000ac9cb" sha1="9f9e860816f9e2a68bb5f4f56086e0c7450c64d7"/>
 		<ra_hash>29BC5C1A24D3979D376AD421000AC9CB</ra_hash>
 		<url>https://retroachievements.org/game/10198/hashes</url>
+	</game>
+
+	<game name="Gauntlet Legends (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Gauntlet Legends (USA)</description>
+		<release name="Gauntlet Legends (USA)" region="USA"/>
+		<rom name="Gauntlet Legends (USA).z64" size="16777216" crc="64765E82" md5="9cb963e8b71f18568f78ec1af120362e" sha1="0489dcce749c6a5102681d288ed0616a4b94e99d"/>
+		<ra_hash>9CB963E8B71F18568F78EC1AF120362E</ra_hash>
+		<url>https://retroachievements.org/game/10268/hashes</url>
 	</game>
 
 	<game name="Getter Love!! - Cho Renai Party Game Tanjou (Japan)" cloneof="Getter Love!! - Cho Renai Party Game Tanjou (Japan) (En) (v1.03 - Controller Pak E) (ozidual)">

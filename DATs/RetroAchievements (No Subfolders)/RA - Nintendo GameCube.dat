@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Nintendo GameCube</name>
 		<description>Nintendo GameCube</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/16-gamecube/games</url>
 		<titlecount>286</titlecount>
@@ -1117,7 +1117,7 @@
 		<source>Lost Level Archive</source>
 		<description>Mario Kart - Double Dash!! Plus (v3.3) (That1loser4)</description>
 		<release name="Mario Kart - Double Dash!! Plus (v3.3) (That1loser4)" region="World"/>
-		<rom name="Mario Kart - Double Dash!! Plus (v3.3) (That1loser4).iso" size="1074593792" crc="E3ACCEE4" md5="5d3a850ff6d41a7d2b8eec3d67acfd00" sha1="cf71db16c4babe77a34918c70fe20114029edabf"/>
+		<rom name="Mario Kart - Double Dash!! Plus (v3.3) (That1loser4).rvz" size="773941096" crc="EA3F68DA" md5="99b7e46dfe52e0c0f40e3f4b8b693a42" sha1="06154d50e01dbfb5c2094711fcba101c9b772474"/>
 		<ra_hash>eac6965e4b579397917a72ca108b8a90</ra_hash>
 		<url>https://retroachievements.org/game/30150/hashes</url>
 	</game>
@@ -2711,7 +2711,7 @@
 		<source>Redump, Lost Level Archive</source>
 		<description>Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo)</description>
 		<release name="Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo)" region="World"/>
-		<rom name="Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo).iso" size="1459978240" crc="71854687" md5="017e39c03eec76c1060da2b582b0fecb" sha1="2e708476871ea6422ac887c09bcd75cc4f48a173"/>
+		<rom name="Super Monkey Ball 2 - Stardust (v1.2.3) (Nambo).rvz" size="876125172" crc="60A70344" md5="1509c5b7dbf6f73cc80e558f8b1a935c" sha1="7d55577d3a1d6899e1fb8083b39d3172ee0f5acf"/>
 		<ra_hash>de8630c452d26b78b4fc24edda4e8c67</ra_hash>
 		<url>https://retroachievements.org/game/37999/hashes</url>
 	</game>

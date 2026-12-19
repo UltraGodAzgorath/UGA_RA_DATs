@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Atari Lynx</name>
 		<description>Atari Lynx</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/13-atari-lynx/games</url>
 		<titlecount>42</titlecount>
@@ -279,7 +279,7 @@
 		<description>Pac-Land (USA, Europe)</description>
 		<release name="Pac-Land (USA, Europe)" region="USA"/>
 		<release name="Pac-Land (USA, Europe)" region="Europe"/>
-		<rom name="Pac-Land (USA, Europe).lyx" size="131072" crc="AA50DD22" md5="0a14754b351b4f11a1359e252b8eb992" sha1="58b57835703e3145a54e1c0ada38c9218bf4cd3d"/>
+		<rom name="Pac-Land (USA, Europe).lnx" size="131072" crc="AA50DD22" md5="0a14754b351b4f11a1359e252b8eb992" sha1="58b57835703e3145a54e1c0ada38c9218bf4cd3d"/>
 		<ra_hash>0a14754b351b4f11a1359e252b8eb992</ra_hash>
 		<url>https://retroachievements.org/game/10600/hashes</url>
 	</game>

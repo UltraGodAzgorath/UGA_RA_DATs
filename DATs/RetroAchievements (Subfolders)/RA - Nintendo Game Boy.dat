@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Game Boy</name>
 		<description>Nintendo Game Boy</description>
 		<category>Subfolders</category>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/4-game-boy/games</url>
-		<titlecount>769</titlecount>
-		<hashcount>769</hashcount>
+		<titlecount>770</titlecount>
+		<hashcount>770</hashcount>
 	</header>
 
 	<game name="Homebrew/204863 - A P.T. Silent Hills Demake (World) (Aftermarket) (GB Studio) (Jonshaw01)">
@@ -5547,6 +5547,15 @@
 		<rom name="Spider-Man 2 (USA, Europe).gb" size="131072" crc="13DD233F" md5="506ccd75db221acbf26f1681f3c97efd" sha1="9d85634232053a52b8d3bbca0f613337fcab32a8"/>
 		<ra_hash>506ccd75db221acbf26f1681f3c97efd</ra_hash>
 		<url>https://retroachievements.org/game/5602/hashes</url>
+	</game>
+
+	<game name="Retail/Spirou (Europe) (En,Fr,De,Es) (SGB Enhanced)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Spirou (Europe) (En,Fr,De,Es) (SGB Enhanced)</description>
+		<rom name="Spirou (Europe) (En,Fr,De,Es) (SGB Enhanced).gb" size="262144" crc="735B29E2" md5="5aa012cf540a5267d6adea6659764441" sha1="5eef57753b7faae2b9710e38be30662b0b77383a"/>
+		<ra_hash>5aa012cf540a5267d6adea6659764441</ra_hash>
+		<url>https://retroachievements.org/game/36563/hashes</url>
 	</game>
 
 	<game name="Retail/Spot - The Cool Adventure (USA)">

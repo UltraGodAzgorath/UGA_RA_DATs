@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
-		<titlecount>976</titlecount>
-		<hashcount>1269</hashcount>
+		<titlecount>977</titlecount>
+		<hashcount>1273</hashcount>
 	</header>
 
 	<machine name="007 - Agent Under Fire (USA)" cloneof="007 - Agent Under Fire (USA) (Widescreen + 60fps Driving) (v1.0) (Souzooka)">
@@ -167,7 +167,7 @@
 		<source>Lost Level Archive</source>
 		<description>3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil)</description>
 		<release name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil)" region="Europe"/>
-		<disk name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil).chd" sha1="3dcff9490cb9742a85c19bdb0a91e31e23bc0e89"/>
+		<disk name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil).iso" sha1="3dcff9490cb9742a85c19bdb0a91e31e23bc0e89"/>
 		<ra_hash>ba6fde711330ec4be8f2e071c16b4b79</ra_hash>
 		<url>https://retroachievements.org/game/38130/hashes</url>
 	</machine>
@@ -528,6 +528,14 @@
 		<release name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica)" region="English"/>
 		<disk name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica).chd" sha1="bffe163b4c657c7c1153ec4f1262270a6c9a20f1"/>
 		<ra_hash>ca8b0bdfaae31b50c59fa4b51a1447e1</ra_hash>
+		<url>https://retroachievements.org/game/19038/hashes</url>
+	</machine>
+	<machine name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.01) (Project Metafalica)" cloneof="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.01) (Project Metafalica)</description>
+		<disk name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.01) (Project Metafalica).chd" sha1="fd3e02843a86fb19d8aec839129cb7861c1c4bc4"/>
+		<ra_hash>3cb982975554151bf0f760fdfbd912c5</ra_hash>
 		<url>https://retroachievements.org/game/19038/hashes</url>
 	</machine>
 	<machine name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2.0) (v2.0RC1) (Project Metafalica)" cloneof="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica)">
@@ -1985,7 +1993,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech)</description>
 		<release name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech)" region="USA"/>
-		<disk name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech).chd" sha1="650f79c444217ce02d6df69ac9338cabafc98dea"/>
+		<disk name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech).iso" sha1="650f79c444217ce02d6df69ac9338cabafc98dea"/>
 		<ra_hash>b175aaa69685050775f09c510a83c05d</ra_hash>
 		<url>https://retroachievements.org/game/1304/hashes</url>
 	</machine>
@@ -2272,7 +2280,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus)</description>
 		<release name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus)" region="USA"/>
-		<disk name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus).chd" sha1="8154ec234bd24b8ee31ff0a972ad5d7203d15a2e"/>
+		<disk name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus).iso" sha1="8154ec234bd24b8ee31ff0a972ad5d7203d15a2e"/>
 		<ra_hash>899559e002b683988ed412bfac4488e7</ra_hash>
 		<url>https://retroachievements.org/game/20503/hashes</url>
 	</machine>
@@ -4212,16 +4220,6 @@
 		<url>https://retroachievements.org/game/20570/hashes</url>
 	</machine>
 
-	<machine name="Formula One 06 (Subset - Multiplayer)">
-		<category>Subset</category>
-		<source>Redump, RAPatches</source>
-		<description>Formula One 06 (Subset - Multiplayer)</description>
-		<release name="Formula One 06 (Subset - Multiplayer)" region="World"/>
-		<disk name="Formula One 06 (Subset - Multiplayer).chd" sha1="8f079e21075369ba4f9d8d065187d877f587f577"/>
-		<ra_hash>dc887349207b424d13c33e2e34a64f9a</ra_hash>
-		<url>https://retroachievements.org/game/32724/hashes</url>
-	</machine>
-
 	<machine name="Formula One 06 (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -4238,6 +4236,16 @@
 		<disk name="Formula One 06 (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi).chd" sha1="d8f587fe40f4250749d15345e1838290e1e743e2"/>
 		<ra_hash>f8af97e751bd392c6bb575f070ec7d8a</ra_hash>
 		<url>https://retroachievements.org/game/25864/hashes</url>
+	</machine>
+
+	<machine name="Formula One 06 (Subset - Multiplayer)">
+		<category>Subset</category>
+		<source>Redump, RAPatches</source>
+		<description>Formula One 06 (Subset - Multiplayer)</description>
+		<release name="Formula One 06 (Subset - Multiplayer)" region="World"/>
+		<disk name="Formula One 06 (Subset - Multiplayer).chd" sha1="8f079e21075369ba4f9d8d065187d877f587f577"/>
+		<ra_hash>dc887349207b424d13c33e2e34a64f9a</ra_hash>
+		<url>https://retroachievements.org/game/32724/hashes</url>
 	</machine>
 
 	<machine name="Freedom Fighters (USA)">
@@ -5029,14 +5037,6 @@
 		<url>https://retroachievements.org/game/20619/hashes</url>
 	</machine>
 
-	<machine name="Guitar Hero II (Alt) (Exclusive Subset - Expert Full Combos)" cloneof="Guitar Hero II (Exclusive Subset - Expert Full Combos)">
-		<category>Exclusive Subset</category>
-		<source>Redump, RAPatches</source>
-		<description>Guitar Hero II (Alt) (Exclusive Subset - Expert Full Combos)</description>
-		<disk name="Guitar Hero II (Alt) (Exclusive Subset - Expert Full Combos).chd" sha1="f7096f8c1a98b5b58b9e75e0c93dd4a650f5f983"/>
-		<ra_hash>38fc17670c3b4ac98f41b17e60f5f102</ra_hash>
-		<url>https://retroachievements.org/game/25607/hashes</url>
-	</machine>
 	<machine name="Guitar Hero II (Exclusive Subset - Expert Full Combos)">
 		<category>Exclusive Subset</category>
 		<source>Redump, RAPatches</source>
@@ -5044,6 +5044,14 @@
 		<release name="Guitar Hero II (Exclusive Subset - Expert Full Combos)" region="World"/>
 		<disk name="Guitar Hero II (Exclusive Subset - Expert Full Combos).chd" sha1="cfaed5a791a8475663f717b0516e5bc5771d9bed"/>
 		<ra_hash>ae2e8e31651ddd0eca1606e9edb91928</ra_hash>
+		<url>https://retroachievements.org/game/25607/hashes</url>
+	</machine>
+	<machine name="Guitar Hero II (Exclusive Subset - Expert Full Combos) (Alt)" cloneof="Guitar Hero II (Exclusive Subset - Expert Full Combos)">
+		<category>Exclusive Subset</category>
+		<source>Redump, RAPatches</source>
+		<description>Guitar Hero II (Exclusive Subset - Expert Full Combos) (Alt)</description>
+		<disk name="Guitar Hero II (Exclusive Subset - Expert Full Combos) (Alt).chd" sha1="f7096f8c1a98b5b58b9e75e0c93dd4a650f5f983"/>
+		<ra_hash>38fc17670c3b4ac98f41b17e60f5f102</ra_hash>
 		<url>https://retroachievements.org/game/25607/hashes</url>
 	</machine>
 
@@ -6402,12 +6410,12 @@
 		<url>https://retroachievements.org/game/2780/hashes</url>
 	</machine>
 
-	<machine name="Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Specialty Subset - Proud Level 1)">
+	<machine name="Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Legacy Patch) (Specialty Subset - Proud Level 1)">
 		<category>Specialty Subset</category>
 		<source>Redump, RAPatches, Lost Level Archive</source>
-		<description>Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Specialty Subset - Proud Level 1)</description>
-		<release name="Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Specialty Subset - Proud Level 1)" region="English"/>
-		<disk name="Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Specialty Subset - Proud Level 1).chd" sha1="0df1e335ada1c0aee949fbb25ad4abc81e763c86"/>
+		<description>Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Legacy Patch) (Specialty Subset - Proud Level 1)</description>
+		<release name="Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Legacy Patch) (Specialty Subset - Proud Level 1)" region="English"/>
+		<disk name="Kingdom Hearts - Final Mix (Japan) (En) (2025-05-09) (Crazycatz00) (Legacy Patch) (Specialty Subset - Proud Level 1).chd" sha1="0df1e335ada1c0aee949fbb25ad4abc81e763c86"/>
 		<ra_hash>7c1cc2b248d9f7d809bb6d0759b22379</ra_hash>
 		<url>https://retroachievements.org/game/20736/hashes</url>
 	</machine>
@@ -6557,7 +6565,7 @@
 		<description>Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)</description>
 		<release name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)" region="USA"/>
 		<release name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)" region="60FPS"/>
-		<disk name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki).chd" sha1="7556ff2e972d14dc67097e16ec72db4fe50c34e4"/>
+		<disk name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki).iso" sha1="7556ff2e972d14dc67097e16ec72db4fe50c34e4"/>
 		<ra_hash>302be53406eb148556f392033f8b5ea0</ra_hash>
 		<url>https://retroachievements.org/game/19341/hashes</url>
 	</machine>
@@ -8430,6 +8438,39 @@
 		<url>https://retroachievements.org/game/21180/hashes</url>
 	</machine>
 
+	<machine name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" cloneof="Operative, The - No One Lives Forever (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<disk name="Operative, The - No One Lives Forever (Europe) (En,Fr,De,Es,It).chd" sha1="27f5bb30c76404d631f77f6614b1aaadf9fa8a6e"/>
+		<ra_hash>c473a63d8c94423b4b998acb9e5fb44d</ra_hash>
+		<url>https://retroachievements.org/game/19132/hashes</url>
+	</machine>
+	<machine name="Operative, The - No One Lives Forever (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Operative, The - No One Lives Forever (USA)</description>
+		<release name="Operative, The - No One Lives Forever (USA)" region="USA"/>
+		<disk name="Operative, The - No One Lives Forever (USA).chd" sha1="e5b167e700aa651b4cbc8c84747791cfae8cb201"/>
+		<ra_hash>580ca17896813f2a8ff1fa777f5d885c</ra_hash>
+		<url>https://retroachievements.org/game/19132/hashes</url>
+	</machine>
+	<machine name="Operative, The - No One Lives Forever (USA) (Ru) (v1.0) (Fargus)" cloneof="Operative, The - No One Lives Forever (USA)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Operative, The - No One Lives Forever (USA) (Ru) (v1.0) (Fargus)</description>
+		<release name="Operative, The - No One Lives Forever (USA) (Ru) (v1.0) (Fargus)" region="Russia"/>
+		<disk name="Operative, The - No One Lives Forever (USA) (Ru) (v1.0) (Fargus).chd" sha1="605d3f91cf84572d7bbe52228d5c02fe3f8f1a06"/>
+		<ra_hash>dd9113553c358eba1b7c321e79743c2e</ra_hash>
+		<url>https://retroachievements.org/game/19132/hashes</url>
+	</machine>
+
 	<machine name="Ougon Kishi Garo (Japan)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -8486,7 +8527,7 @@
 		<source>Redump</source>
 		<description>Pac-Man World 2 (USA) (v1.00)</description>
 		<release name="Pac-Man World 2 (USA) (v1.00)" region="USA"/>
-		<disk name="Pac-Man World 2 (USA) (v1.00).chd" sha1="70f66810a3b32e1aeb6f567db6f5aa6b8a9e4911"/>
+		<disk name="Pac-Man World 2 (USA) (v1.00).iso" sha1="70f66810a3b32e1aeb6f567db6f5aa6b8a9e4911"/>
 		<ra_hash>8ffd544a22cc814fd340cae387d18eb1</ra_hash>
 		<url>https://retroachievements.org/game/19097/hashes</url>
 	</machine>
@@ -8496,7 +8537,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus)</description>
 		<release name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus)" region="USA"/>
-		<disk name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus).chd" sha1="ce707e9389ee07c5797016f9d6761df3489ffe31"/>
+		<disk name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus).iso" sha1="ce707e9389ee07c5797016f9d6761df3489ffe31"/>
 		<ra_hash>9b5097430c36b2a2da8d51bdf4d72ca7</ra_hash>
 		<url>https://retroachievements.org/game/19890/hashes</url>
 	</machine>
@@ -9358,6 +9399,16 @@
 		<url>https://retroachievements.org/game/19030/hashes</url>
 	</machine>
 
+	<machine name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)">
+		<category>Hack</category>
+		<source>Unknown</source>
+		<description>Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)</description>
+		<release name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)" region="World"/>
+		<disk name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez).chd" sha1="3bf8818b678ae817a88ea92663bb95563d25a27f"/>
+		<ra_hash>6fe6223ff284f492737a21f784437185</ra_hash>
+		<url>https://retroachievements.org/game/44529/hashes</url>
+	</machine>
+
 	<machine name="Resident Evil 4 (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -9378,22 +9429,12 @@
 		<url>https://retroachievements.org/game/20466/hashes</url>
 	</machine>
 
-	<machine name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)">
-		<category>Hack</category>
-		<source>Unknown</source>
-		<description>Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)</description>
-		<release name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)" region="World"/>
-		<disk name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez).chd" sha1="3bf8818b678ae817a88ea92663bb95563d25a27f"/>
-		<ra_hash>6fe6223ff284f492737a21f784437185</ra_hash>
-		<url>https://retroachievements.org/game/44529/hashes</url>
-	</machine>
-
-	<machine name="Resident Evil 4 - The True Face of Hell (Hack)">
+	<machine name="Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes)">
 		<category>Hack</category>
 		<source>Lost Level Archive</source>
-		<description>Resident Evil 4 - The True Face of Hell (Hack)</description>
-		<release name="Resident Evil 4 - The True Face of Hell (Hack)" region="World"/>
-		<disk name="Resident Evil 4 - The True Face of Hell (Hack).chd" sha1="42db498a5b58344b8c747f0dfc102d673ce75047"/>
+		<description>Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes)</description>
+		<release name="Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes)" region="World"/>
+		<disk name="Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes).chd" sha1="9d601c378f3d2b1583210bc2f8031744fcb1ef43"/>
 		<ra_hash>b9f17c768a24ababdfe1a9c14cde5aae</ra_hash>
 		<url>https://retroachievements.org/game/45256/hashes</url>
 	</machine>
@@ -12162,7 +12203,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats)</description>
 		<release name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats)" region="USA"/>
-		<disk name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats).chd" sha1="3caa5a64104a5d6f09598343e76fbfcb2a38949b"/>
+		<disk name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats).iso" sha1="3caa5a64104a5d6f09598343e76fbfcb2a38949b"/>
 		<ra_hash>feb843b86e4c80e7527c9fbe45e9c803</ra_hash>
 		<url>https://retroachievements.org/game/25644/hashes</url>
 	</machine>
@@ -12192,7 +12233,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats)</description>
 		<release name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats)" region="USA"/>
-		<disk name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats).chd" sha1="0e884503607bc9e95448d65d1e4a02deabaaeff7"/>
+		<disk name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats).iso" sha1="0e884503607bc9e95448d65d1e4a02deabaaeff7"/>
 		<ra_hash>155709c03073b3c65419a5c2be28f0bb</ra_hash>
 		<url>https://retroachievements.org/game/21437/hashes</url>
 	</machine>

@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Atari 2600</name>
 		<description>Atari 2600</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/25-atari-2600/games</url>
 		<titlecount>212</titlecount>
@@ -107,13 +107,13 @@
 		<url>https://retroachievements.org/game/29580/hashes</url>
 	</game>
 
-	<game name="Air-Sea Battle _ Target Fun (Japan, USA) (En)">
+	<game name="Air-Sea Battle ~ Target Fun (Japan, USA) (En)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Air-Sea Battle _ Target Fun (Japan, USA) (En)</description>
-		<release name="Air-Sea Battle _ Target Fun (Japan, USA) (En)" region="USA"/>
-		<release name="Air-Sea Battle _ Target Fun (Japan, USA) (En)" region="English"/>
-		<rom name="Air-Sea Battle _ Target Fun (Japan, USA) (En).a26" size="2048" crc="1FC6C0F1" md5="16cb43492987d2f32b423817cdaaf7c4" sha1="a746fdc82b336a9d499bf17f50b41e0193ba595e"/>
+		<description>Air-Sea Battle ~ Target Fun (Japan, USA) (En)</description>
+		<release name="Air-Sea Battle ~ Target Fun (Japan, USA) (En)" region="USA"/>
+		<release name="Air-Sea Battle ~ Target Fun (Japan, USA) (En)" region="English"/>
+		<rom name="Air-Sea Battle ~ Target Fun (Japan, USA) (En).a26" size="2048" crc="1FC6C0F1" md5="16cb43492987d2f32b423817cdaaf7c4" sha1="a746fdc82b336a9d499bf17f50b41e0193ba595e"/>
 		<ra_hash>16cb43492987d2f32b423817cdaaf7c4</ra_hash>
 		<url>https://retroachievements.org/game/13100/hashes</url>
 	</game>
@@ -372,13 +372,13 @@
 		<url>https://retroachievements.org/game/12912/hashes</url>
 	</game>
 
-	<game name="Breakout _ Breakaway IV (Japan, USA) (En)">
+	<game name="Breakout ~ Breakaway IV (Japan, USA) (En)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Breakout _ Breakaway IV (Japan, USA) (En)</description>
-		<release name="Breakout _ Breakaway IV (Japan, USA) (En)" region="USA"/>
-		<release name="Breakout _ Breakaway IV (Japan, USA) (En)" region="English"/>
-		<rom name="Breakout _ Breakaway IV (Japan, USA) (En).a26" size="2048" crc="3037638C" md5="f34f08e5eb96e500e851a80be3277a56" sha1="8d473b87b70e26890268e6c417c0bb7f01e402eb"/>
+		<description>Breakout ~ Breakaway IV (Japan, USA) (En)</description>
+		<release name="Breakout ~ Breakaway IV (Japan, USA) (En)" region="USA"/>
+		<release name="Breakout ~ Breakaway IV (Japan, USA) (En)" region="English"/>
+		<rom name="Breakout ~ Breakaway IV (Japan, USA) (En).a26" size="2048" crc="3037638C" md5="f34f08e5eb96e500e851a80be3277a56" sha1="8d473b87b70e26890268e6c417c0bb7f01e402eb"/>
 		<ra_hash>f34f08e5eb96e500e851a80be3277a56</ra_hash>
 		<url>https://retroachievements.org/game/13830/hashes</url>
 	</game>
@@ -413,22 +413,23 @@
 		<url>https://retroachievements.org/game/13027/hashes</url>
 	</game>
 
-	<game name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)">
+	<game name="Carrot Kingdom (World) (Rev B) (NTSC) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro</source>
-		<description>Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)</description>
-		<release name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)" region="USA"/>
-		<rom name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella).a26" size="32768" crc="7F177E4C" md5="e60ddaf73ee51ecba7dd22219faede50" sha1="5988b25bc64f2c9791c85982acae546c3af29c37"/>
+		<description>Carrot Kingdom (World) (Rev B) (NTSC) (Aftermarket) (Unl)</description>
+		<release name="Carrot Kingdom (World) (Rev B) (NTSC) (Aftermarket) (Unl)" region="USA"/>
+		<release name="Carrot Kingdom (World) (Rev B) (NTSC) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Carrot Kingdom (World) (Rev B) (NTSC) (Aftermarket) (Unl).a26" size="32768" crc="7F177E4C" md5="e60ddaf73ee51ecba7dd22219faede50" sha1="5988b25bc64f2c9791c85982acae546c3af29c37"/>
 		<ra_hash>e60ddaf73ee51ecba7dd22219faede50</ra_hash>
 		<url>https://retroachievements.org/game/37913/hashes</url>
 	</game>
 
-	<game name="Casino _ Poker Plus (USA)">
+	<game name="Casino ~ Poker Plus (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Casino _ Poker Plus (USA)</description>
-		<release name="Casino _ Poker Plus (USA)" region="USA"/>
-		<rom name="Casino _ Poker Plus (USA).a26" size="4096" crc="420B8248" md5="b816296311019ab69a21cb9e9e235d12" sha1="08598101e38756916613f37581ef1b61c719016f"/>
+		<description>Casino ~ Poker Plus (USA)</description>
+		<release name="Casino ~ Poker Plus (USA)" region="USA"/>
+		<rom name="Casino ~ Poker Plus (USA).a26" size="4096" crc="420B8248" md5="b816296311019ab69a21cb9e9e235d12" sha1="08598101e38756916613f37581ef1b61c719016f"/>
 		<ra_hash>b816296311019ab69a21cb9e9e235d12</ra_hash>
 		<url>https://retroachievements.org/game/32882/hashes</url>
 	</game>
@@ -504,12 +505,12 @@
 		<url>https://retroachievements.org/game/13058/hashes</url>
 	</game>
 
-	<game name="Combat _ Tank-Plus (USA)">
+	<game name="Combat ~ Tank-Plus (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Combat _ Tank-Plus (USA)</description>
-		<release name="Combat _ Tank-Plus (USA)" region="USA"/>
-		<rom name="Combat _ Tank-Plus (USA).a26" size="2048" crc="9C326A97" md5="4c8832ed387bbafc055320c05205bc08" sha1="ce7580059e8b41cb4a1e734c9b35ce3774bf777a"/>
+		<description>Combat ~ Tank-Plus (USA)</description>
+		<release name="Combat ~ Tank-Plus (USA)" region="USA"/>
+		<rom name="Combat ~ Tank-Plus (USA).a26" size="2048" crc="9C326A97" md5="4c8832ed387bbafc055320c05205bc08" sha1="ce7580059e8b41cb4a1e734c9b35ce3774bf777a"/>
 		<ra_hash>4c8832ed387bbafc055320c05205bc08</ra_hash>
 		<url>https://retroachievements.org/game/14062/hashes</url>
 	</game>
@@ -953,12 +954,12 @@
 		<url>https://retroachievements.org/game/11776/hashes</url>
 	</game>
 
-	<game name="Hangman _ Spelling (USA)">
+	<game name="Hangman ~ Spelling (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Hangman _ Spelling (USA)</description>
-		<release name="Hangman _ Spelling (USA)" region="USA"/>
-		<rom name="Hangman _ Spelling (USA).a26" size="4096" crc="C2BCC789" md5="f16c709df0a6c52f47ff52b9d95b7d8d" sha1="561bccf508e162bc70c42d85c170cf0d1d4691a3"/>
+		<description>Hangman ~ Spelling (USA)</description>
+		<release name="Hangman ~ Spelling (USA)" region="USA"/>
+		<rom name="Hangman ~ Spelling (USA).a26" size="4096" crc="C2BCC789" md5="f16c709df0a6c52f47ff52b9d95b7d8d" sha1="561bccf508e162bc70c42d85c170cf0d1d4691a3"/>
 		<ra_hash>f16c709df0a6c52f47ff52b9d95b7d8d</ra_hash>
 		<url>https://retroachievements.org/game/13332/hashes</url>
 	</game>
@@ -973,12 +974,12 @@
 		<url>https://retroachievements.org/game/16348/hashes</url>
 	</game>
 
-	<game name="Human Cannonball _ Cannon Man (USA)">
+	<game name="Human Cannonball ~ Cannon Man (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Human Cannonball _ Cannon Man (USA)</description>
-		<release name="Human Cannonball _ Cannon Man (USA)" region="USA"/>
-		<rom name="Human Cannonball _ Cannon Man (USA).a26" size="2048" crc="F05A41E1" md5="7972e5101fa548b952d852db24ad6060" sha1="d4b0b2aa379893356c72414ee0065a3a91cf9f97"/>
+		<description>Human Cannonball ~ Cannon Man (USA)</description>
+		<release name="Human Cannonball ~ Cannon Man (USA)" region="USA"/>
+		<rom name="Human Cannonball ~ Cannon Man (USA).a26" size="2048" crc="F05A41E1" md5="7972e5101fa548b952d852db24ad6060" sha1="d4b0b2aa379893356c72414ee0065a3a91cf9f97"/>
 		<ra_hash>7972e5101fa548b952d852db24ad6060</ra_hash>
 		<url>https://retroachievements.org/game/14426/hashes</url>
 	</game>
@@ -993,12 +994,12 @@
 		<url>https://retroachievements.org/game/13209/hashes</url>
 	</game>
 
-	<game name="Indy 500 _ Race (USA)">
+	<game name="Indy 500 ~ Race (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Indy 500 _ Race (USA)</description>
-		<release name="Indy 500 _ Race (USA)" region="USA"/>
-		<rom name="Indy 500 _ Race (USA).a26" size="2048" crc="B43DA2A3" md5="c5301f549d0722049bb0add6b10d1e09" sha1="620ab88d63cdd3f8ce67deac00a22257c7205c8b"/>
+		<description>Indy 500 ~ Race (USA)</description>
+		<release name="Indy 500 ~ Race (USA)" region="USA"/>
+		<rom name="Indy 500 ~ Race (USA).a26" size="2048" crc="B43DA2A3" md5="c5301f549d0722049bb0add6b10d1e09" sha1="620ab88d63cdd3f8ce67deac00a22257c7205c8b"/>
 		<ra_hash>c5301f549d0722049bb0add6b10d1e09</ra_hash>
 		<url>https://retroachievements.org/game/13314/hashes</url>
 	</game>
@@ -1203,12 +1204,12 @@
 		<url>https://retroachievements.org/game/11779/hashes</url>
 	</game>
 
-	<game name="Maze Craze - A Game of Cops 'n Robbers _ Maze Mania - A Game of Cops 'n Robbers (USA)">
+	<game name="Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Maze Craze - A Game of Cops 'n Robbers _ Maze Mania - A Game of Cops 'n Robbers (USA)</description>
-		<release name="Maze Craze - A Game of Cops 'n Robbers _ Maze Mania - A Game of Cops 'n Robbers (USA)" region="USA"/>
-		<rom name="Maze Craze - A Game of Cops 'n Robbers _ Maze Mania - A Game of Cops 'n Robbers (USA).a26" size="4096" crc="0098E428" md5="f825c538481f9a7a46d1e9bc06200aaf" sha1="aba25089d87cd6fee8d206b880baa5d938aae255"/>
+		<description>Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA)</description>
+		<release name="Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA)" region="USA"/>
+		<rom name="Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA).a26" size="4096" crc="0098E428" md5="f825c538481f9a7a46d1e9bc06200aaf" sha1="aba25089d87cd6fee8d206b880baa5d938aae255"/>
 		<ra_hash>f825c538481f9a7a46d1e9bc06200aaf</ra_hash>
 		<url>https://retroachievements.org/game/14367/hashes</url>
 	</game>
@@ -1493,12 +1494,13 @@
 		<url>https://retroachievements.org/game/12765/hashes</url>
 	</game>
 
-	<game name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)">
+	<game name="Princess Rescue (World) (NTSC) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro</source>
-		<description>Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)</description>
-		<release name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)" region="USA"/>
-		<rom name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry).a26" size="32768" crc="560DAC0C" md5="104468e44898b8e9fa4a1500fde8d4cb" sha1="58aa6bba1d0d26c1287135fc9237b684a984b6be"/>
+		<description>Princess Rescue (World) (NTSC) (Aftermarket) (Unl)</description>
+		<release name="Princess Rescue (World) (NTSC) (Aftermarket) (Unl)" region="USA"/>
+		<release name="Princess Rescue (World) (NTSC) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Princess Rescue (World) (NTSC) (Aftermarket) (Unl).a26" size="32768" crc="560DAC0C" md5="104468e44898b8e9fa4a1500fde8d4cb" sha1="58aa6bba1d0d26c1287135fc9237b684a984b6be"/>
 		<ra_hash>104468e44898b8e9fa4a1500fde8d4cb</ra_hash>
 		<url>https://retroachievements.org/game/11695/hashes</url>
 	</game>
@@ -1718,12 +1720,12 @@
 		<url>https://retroachievements.org/game/26387/hashes</url>
 	</game>
 
-	<game name="Slot Machine _ Slots (USA)">
+	<game name="Slot Machine ~ Slots (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Slot Machine _ Slots (USA)</description>
-		<release name="Slot Machine _ Slots (USA)" region="USA"/>
-		<rom name="Slot Machine _ Slots (USA).a26" size="2048" crc="CB378D95" md5="f90b5da189f24d7e1a2117d8c8abc952" sha1="7239d1c64f3dfc2a1613be325cce13803dd2baa5"/>
+		<description>Slot Machine ~ Slots (USA)</description>
+		<release name="Slot Machine ~ Slots (USA)" region="USA"/>
+		<rom name="Slot Machine ~ Slots (USA).a26" size="2048" crc="CB378D95" md5="f90b5da189f24d7e1a2117d8c8abc952" sha1="7239d1c64f3dfc2a1613be325cce13803dd2baa5"/>
 		<ra_hash>f90b5da189f24d7e1a2117d8c8abc952</ra_hash>
 		<url>https://retroachievements.org/game/13333/hashes</url>
 	</game>
@@ -2147,12 +2149,12 @@
 		<url>https://retroachievements.org/game/11715/hashes</url>
 	</game>
 
-	<game name="Video Pinball _ Arcade Pinball (USA)">
+	<game name="Video Pinball ~ Arcade Pinball (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Video Pinball _ Arcade Pinball (USA)</description>
-		<release name="Video Pinball _ Arcade Pinball (USA)" region="USA"/>
-		<rom name="Video Pinball _ Arcade Pinball (USA).a26" size="4096" crc="10D95426" md5="107cc025334211e6d29da0b6be46aec7" sha1="2c16c1a6374c8e22275d152d93dd31ffba26271f"/>
+		<description>Video Pinball ~ Arcade Pinball (USA)</description>
+		<release name="Video Pinball ~ Arcade Pinball (USA)" region="USA"/>
+		<rom name="Video Pinball ~ Arcade Pinball (USA).a26" size="4096" crc="10D95426" md5="107cc025334211e6d29da0b6be46aec7" sha1="2c16c1a6374c8e22275d152d93dd31ffba26271f"/>
 		<ra_hash>107cc025334211e6d29da0b6be46aec7</ra_hash>
 		<url>https://retroachievements.org/game/13062/hashes</url>
 	</game>
@@ -2254,12 +2256,13 @@
 		<url>https://retroachievements.org/game/13025/hashes</url>
 	</game>
 
-	<game name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry)">
+	<game name="Zippy the Porcupine (World) (v2.0) (NTSC) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>No-Intro</source>
-		<description>Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry)</description>
-		<release name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry)" region="USA"/>
-		<rom name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Unl) (Chris Spry).a26" size="65536" crc="D57D3189" md5="457b03cd48ff6d895795ef043c6b0f1e" sha1="cbe88e316b471a6476f284df8634d5b646b4bdc5"/>
+		<description>Zippy the Porcupine (World) (v2.0) (NTSC) (Aftermarket) (Unl)</description>
+		<release name="Zippy the Porcupine (World) (v2.0) (NTSC) (Aftermarket) (Unl)" region="USA"/>
+		<release name="Zippy the Porcupine (World) (v2.0) (NTSC) (Aftermarket) (Unl)" region="World"/>
+		<rom name="Zippy the Porcupine (World) (v2.0) (NTSC) (Aftermarket) (Unl).a26" size="65536" crc="D57D3189" md5="457b03cd48ff6d895795ef043c6b0f1e" sha1="cbe88e316b471a6476f284df8634d5b646b4bdc5"/>
 		<ra_hash>457b03cd48ff6d895795ef043c6b0f1e</ra_hash>
 		<url>https://retroachievements.org/game/11803/hashes</url>
 	</game>

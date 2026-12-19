@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - SNK Neo Geo Pocket</name>
 		<description>SNK Neo Geo Pocket</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/14-neo-geo-pocket/games</url>
 		<titlecount>43</titlecount>
@@ -93,21 +93,21 @@
 		<url>https://retroachievements.org/game/13712/hashes</url>
 	</game>
 
-	<game name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)">
+	<game name="Dark Arms - Beast Buster 1999 (World) (En,Ja)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)</description>
-		<release name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)" region="World"/>
-		<release name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)" region="English"/>
-		<rom name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt).ngc" size="2097152" crc="77CAA548" md5="4fb30b1b905ed1f975efb9a8fceb9a62" sha1="c32afc4348a1adbf9f6855b658b5eb5767e7ebcd"/>
+		<description>Dark Arms - Beast Buster 1999 (World) (En,Ja)</description>
+		<release name="Dark Arms - Beast Buster 1999 (World) (En,Ja)" region="World"/>
+		<release name="Dark Arms - Beast Buster 1999 (World) (En,Ja)" region="English"/>
+		<rom name="Dark Arms - Beast Buster 1999 (World) (En,Ja).ngc" size="2097152" crc="77CAA548" md5="4fb30b1b905ed1f975efb9a8fceb9a62" sha1="c32afc4348a1adbf9f6855b658b5eb5767e7ebcd"/>
 		<ra_hash>4fb30b1b905ed1f975efb9a8fceb9a62</ra_hash>
 		<url>https://retroachievements.org/game/10297/hashes</url>
 	</game>
-	<game name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt) (2)" cloneof="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)">
+	<game name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)" cloneof="Dark Arms - Beast Buster 1999 (World) (En,Ja)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt) (2)</description>
-		<rom name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt) (2).ngc" size="2097152" crc="6F353F34" md5="fe0e58d34d650ae5174ca03d3efc67b0" sha1="727d8100fa7c4a39a6be9133bd903b868b4cc834"/>
+		<description>Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt)</description>
+		<rom name="Dark Arms - Beast Buster 1999 (World) (En,Ja) (Alt).ngc" size="2097152" crc="6F353F34" md5="fe0e58d34d650ae5174ca03d3efc67b0" sha1="727d8100fa7c4a39a6be9133bd903b868b4cc834"/>
 		<ra_hash>fe0e58d34d650ae5174ca03d3efc67b0</ra_hash>
 		<url>https://retroachievements.org/game/10297/hashes</url>
 	</game>
@@ -415,12 +415,12 @@
 		<url>https://retroachievements.org/game/14624/hashes</url>
 	</game>
 
-	<game name="Rockman - Battle &amp; Fighters (Japan)" cloneof="Rockman - Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max)">
+	<game name="Rockman - Battle &amp; Fighters (Japan) (Alt)" cloneof="Rockman - Battle &amp; Fighters (Japan) (En) (v0.9) (marc_max)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Rockman - Battle &amp; Fighters (Japan)</description>
-		<release name="Rockman - Battle &amp; Fighters (Japan)" region="Japan"/>
-		<rom name="Rockman - Battle &amp; Fighters (Japan).ngc" size="2097152" crc="3C010642" md5="1ca3a6b4e23c51bdab70182c3406e73d" sha1="7aabe4ce0a81c959625f1a9e254c144893f0e16a"/>
+		<description>Rockman - Battle &amp; Fighters (Japan) (Alt)</description>
+		<release name="Rockman - Battle &amp; Fighters (Japan) (Alt)" region="Japan"/>
+		<rom name="Rockman - Battle &amp; Fighters (Japan) (Alt).ngc" size="2097152" crc="3C010642" md5="1ca3a6b4e23c51bdab70182c3406e73d" sha1="7aabe4ce0a81c959625f1a9e254c144893f0e16a"/>
 		<ra_hash>1ca3a6b4e23c51bdab70182c3406e73d</ra_hash>
 		<url>https://retroachievements.org/game/12895/hashes</url>
 	</game>

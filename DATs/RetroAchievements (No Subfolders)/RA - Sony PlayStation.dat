@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Sony PlayStation</name>
 		<description>Sony PlayStation</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/12-playstation/games</url>
 		<titlecount>931</titlecount>
@@ -2289,6 +2289,16 @@
 		<url>https://retroachievements.org/game/38652/hashes</url>
 	</machine>
 
+	<machine name="CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai)">
+		<category>Hack</category>
+		<source>Redump, Lost Level Archive</source>
+		<description>CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai)</description>
+		<release name="CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai)" region="World"/>
+		<disk name="CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai).chd" sha1="b9451955d3591d0d083fa7c4b6c1aa83d0957017"/>
+		<ra_hash>c33fc4bfebf4fdddeaf745413848f184</ra_hash>
+		<url>https://retroachievements.org/game/41175/hashes</url>
+	</machine>
+
 	<machine name="CTR - Nightmare Fueled (v1.0) (LoloTheSamurai)">
 		<category>Hack</category>
 		<source>Redump, RAPatches</source>
@@ -3951,20 +3961,19 @@
 		<url>https://retroachievements.org/game/17526/hashes</url>
 	</machine>
 
-	<machine name="Final Fantasy IX (USA, Canada) (Rev 1)">
+	<machine name="Final Fantasy IX (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Final Fantasy IX (USA, Canada) (Rev 1)</description>
-		<release name="Final Fantasy IX (USA, Canada) (Rev 1)" region="USA"/>
-		<release name="Final Fantasy IX (USA, Canada) (Rev 1)" region="Canada"/>
-		<rom name="Final Fantasy IX (USA, Canada) (Rev 1).m3u" size="212" crc="B44CD90F" md5="6b3f541609de0cad13eb70f53266c678" sha1="55e2d91f2d3d58b878abe23b025bcef512d6c5ff"/>
-		<disk name="Final Fantasy IX (USA, Canada) (Disc 1) (Rev 1).chd" sha1="aa95b490a84e95c18d8ac127ea6ab98ebe3d8d7f"/>
+		<description>Final Fantasy IX (USA)</description>
+		<release name="Final Fantasy IX (USA)" region="USA"/>
+		<rom name="Final Fantasy IX (USA).m3u" size="148" crc="65CBB3FE" md5="ac9de96d99cf68adea769893b3189f25" sha1="6ed3c786b871fffc9db4e6e09545ffb35e6180a8"/>
+		<disk name="Final Fantasy IX (USA) (Disc 1).chd" sha1="aa95b490a84e95c18d8ac127ea6ab98ebe3d8d7f"/>
 		<ra_hash>1fe564ab22981a9f4a90da91e75d2156</ra_hash>
-		<disk name="Final Fantasy IX (USA, Canada) (Disc 2) (Rev 1).chd" sha1="3c7c71f6e0d37b31e26a2955d9f1f3ae3d61e95c"/>
+		<disk name="Final Fantasy IX (USA) (Disc 2).chd" sha1="3c7c71f6e0d37b31e26a2955d9f1f3ae3d61e95c"/>
 		<ra_hash>4ce1b8fde3b3c89d43e5ffa3aa126703</ra_hash>
-		<disk name="Final Fantasy IX (USA, Canada) (Disc 3) (Rev 1).chd" sha1="66dd04783469215b1074552a222239da2ae21665"/>
+		<disk name="Final Fantasy IX (USA) (Disc 3).chd" sha1="66dd04783469215b1074552a222239da2ae21665"/>
 		<ra_hash>fb8dfe0d788eaacd3047c446f98ae1e8</ra_hash>
-		<disk name="Final Fantasy IX (USA, Canada) (Disc 4) (Rev 1).chd" sha1="ef8760c71d408d7492f8269f28ef9f5dbce02cef"/>
+		<disk name="Final Fantasy IX (USA) (Disc 4).chd" sha1="ef8760c71d408d7492f8269f28ef9f5dbce02cef"/>
 		<ra_hash>5f600c1ce3adf2f3d9962af655734a57</ra_hash>
 		<url>https://retroachievements.org/game/11247/hashes</url>
 	</machine>
@@ -5970,16 +5979,6 @@
 		<disk name="Loaded (USA) (En,Fr).chd" sha1="727bafe2c941a53ce7c52380aade32369017c664"/>
 		<ra_hash>09d9b76b0d6818beb33d8554b5759e26</ra_hash>
 		<url>https://retroachievements.org/game/14378/hashes</url>
-	</machine>
-
-	<machine name="lolo gp 2, and pancho">
-		<category>Hack</category>
-		<source>Redump, Lost Level Archive</source>
-		<description>lolo gp 2, and pancho</description>
-		<release name="lolo gp 2, and pancho" region="World"/>
-		<disk name="lolo gp 2, and pancho.chd" sha1="b9451955d3591d0d083fa7c4b6c1aa83d0957017"/>
-		<ra_hash>c33fc4bfebf4fdddeaf745413848f184</ra_hash>
-		<url>https://retroachievements.org/game/41175/hashes</url>
 	</machine>
 
 	<machine name="Looney Tunes - Sheep Raider (USA) (En,Fr,Es,Pt)">
@@ -9002,10 +9001,10 @@
 		<source>Redump, RAPatches</source>
 		<description>RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria)</description>
 		<release name="RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria)" region="English"/>
-		<rom name="RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria).m3u" size="161" crc="28FFD577" md5="a776f8571d3b563582feb3a7d74d679b" sha1="ded93c1a4b141e4d31e37c5b3c20d844ec3f2f7a"/>
+		<rom name="RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria).m3u" size="146" crc="9E315D5B" md5="bf8fe46d54701805ad81cd3cd398ce03" sha1="28bf510f77c7a885e14c60dea88fd22bb211d1b1"/>
 		<disk name="RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria) (Disc 1).chd" sha1="73fe611a808336661fb22f0950a4d3b0bcdced89"/>
 		<ra_hash>ca180596fedf9f983c1cd01b2791d055</ra_hash>
-		<disk name="RMJ - The Mystery Hospital (Japan) (Disc 2) (Fears Behind) (En) (v1.0) (SnowyAria).chd" sha1="a700471956f5f4449560cc4d994e6ba369e0342d"/>
+		<disk name="RMJ - The Mystery Hospital (Japan) (En) (v1.0) (SnowyAria) (Disc 2).chd" sha1="a700471956f5f4449560cc4d994e6ba369e0342d"/>
 		<ra_hash>8f23ce8731602f6d21704f53ae6070fd</ra_hash>
 		<url>https://retroachievements.org/game/18575/hashes</url>
 	</machine>
@@ -12189,7 +12188,7 @@
 		<ra_hash>c08deb15d35b23519bb78dc56db0462c</ra_hash>
 		<url>https://retroachievements.org/game/16707/hashes</url>
 	</machine>
-	<machine name="You Don't Know Jack (Germany)" cloneof="You Don't Know Jack (USA)">
+	<machine name="You Don't Know Jack (Germany)" cloneof="You Don't Know Jack (USA) (Disc 1)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>You Don't Know Jack (Germany)</description>

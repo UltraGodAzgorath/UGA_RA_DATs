@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - NEC TurboGrafx-16</name>
 		<description>NEC TurboGrafx-16</description>
-		<version>20261215</version>
-		<date>15 December 2026</date>
+		<version>20261219</version>
+		<date>19 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/8-pc-engine-turbografx-16/games</url>
 		<titlecount>142</titlecount>
@@ -60,12 +60,12 @@
 		<url>https://retroachievements.org/game/2270/hashes</url>
 	</game>
 
-	<game name="Aldynes - The Misson Code for Rage Crisis (Japan) (En)">
+	<game name="Aldynes - The Misson Code for Rage Crisis (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Aldynes - The Misson Code for Rage Crisis (Japan) (En)</description>
-		<release name="Aldynes - The Misson Code for Rage Crisis (Japan) (En)" region="English"/>
-		<rom name="Aldynes - The Misson Code for Rage Crisis (Japan) (En).sgx" size="1048576" crc="4C2126B0" md5="8ce21667658ef9c025ad007f65147c6d" sha1="d876248ee1b80ad11633fd4be8aa21a187b52193"/>
+		<description>Aldynes - The Misson Code for Rage Crisis (Japan)</description>
+		<release name="Aldynes - The Misson Code for Rage Crisis (Japan)" region="Japan"/>
+		<rom name="Aldynes - The Misson Code for Rage Crisis (Japan).sgx" size="1048576" crc="4C2126B0" md5="8ce21667658ef9c025ad007f65147c6d" sha1="d876248ee1b80ad11633fd4be8aa21a187b52193"/>
 		<ra_hash>8ce21667658ef9c025ad007f65147c6d</ra_hash>
 		<url>https://retroachievements.org/game/14312/hashes</url>
 	</game>
@@ -390,12 +390,12 @@
 		<url>https://retroachievements.org/game/2286/hashes</url>
 	</game>
 
-	<game name="Cyber Dodge (Japan) (En)">
+	<game name="Cyber Dodge (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Cyber Dodge (Japan) (En)</description>
-		<release name="Cyber Dodge (Japan) (En)" region="English"/>
-		<rom name="Cyber Dodge (Japan) (En).pce" size="524288" crc="B5326B16" md5="cbc880d19c5a996d58d8a8d9c468d31b" sha1="fd6e6ed4f8124a6db42dcddd34d08beacbb6dd52"/>
+		<description>Cyber Dodge (Japan)</description>
+		<release name="Cyber Dodge (Japan)" region="Japan"/>
+		<rom name="Cyber Dodge (Japan).pce" size="524288" crc="B5326B16" md5="cbc880d19c5a996d58d8a8d9c468d31b" sha1="fd6e6ed4f8124a6db42dcddd34d08beacbb6dd52"/>
 		<ra_hash>cbc880d19c5a996d58d8a8d9c468d31b</ra_hash>
 		<url>https://retroachievements.org/game/22751/hashes</url>
 	</game>
@@ -410,12 +410,12 @@
 		<url>https://retroachievements.org/game/2287/hashes</url>
 	</game>
 
-	<game name="Daimakaimura (Japan) (En)">
+	<game name="Daimakaimura (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Daimakaimura (Japan) (En)</description>
-		<release name="Daimakaimura (Japan) (En)" region="English"/>
-		<rom name="Daimakaimura (Japan) (En).sgx" size="1048576" crc="B486A8ED" md5="6d9ff6f70608166c88fd2553d44ca17a" sha1="cab9e4a1a8b6da07cc2c5cc35949928199a417ee"/>
+		<description>Daimakaimura (Japan)</description>
+		<release name="Daimakaimura (Japan)" region="Japan"/>
+		<rom name="Daimakaimura (Japan).sgx" size="1048576" crc="B486A8ED" md5="6d9ff6f70608166c88fd2553d44ca17a" sha1="cab9e4a1a8b6da07cc2c5cc35949928199a417ee"/>
 		<ra_hash>6d9ff6f70608166c88fd2553d44ca17a</ra_hash>
 		<url>https://retroachievements.org/game/9212/hashes</url>
 	</game>
@@ -507,12 +507,12 @@
 		<url>https://retroachievements.org/game/12821/hashes</url>
 	</game>
 
-	<game name="Digital Champ - Battle Boxing (Japan)">
+	<game name="Digital Champ (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
-		<description>Digital Champ - Battle Boxing (Japan)</description>
-		<release name="Digital Champ - Battle Boxing (Japan)" region="Japan"/>
-		<rom name="Digital Champ - Battle Boxing (Japan).pce" size="262144" crc="17BA3032" md5="ac5290f448ee230ff9337b437557af52" sha1="e0af39b67be8c5086795b3dca95f469624aca428"/>
+		<description>Digital Champ (Japan)</description>
+		<release name="Digital Champ (Japan)" region="Japan"/>
+		<rom name="Digital Champ (Japan).pce" size="262144" crc="17BA3032" md5="ac5290f448ee230ff9337b437557af52" sha1="e0af39b67be8c5086795b3dca95f469624aca428"/>
 		<ra_hash>ac5290f448ee230ff9337b437557af52</ra_hash>
 		<url>https://retroachievements.org/game/22753/hashes</url>
 	</game>
@@ -1153,6 +1153,16 @@
 		<url>https://retroachievements.org/game/2176/hashes</url>
 	</game>
 
+	<game name="Niko Niko Pun (Japan)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Niko Niko Pun (Japan)</description>
+		<release name="Niko Niko Pun (Japan)" region="Japan"/>
+		<rom name="Niko Niko Pun (Japan).pce" size="524288" crc="82DEF9EE" md5="29c04086539f0e7b2a3b251e2290dc51" sha1="75226e0baa8df8179e40c3e5c398a42650506a12"/>
+		<ra_hash>29c04086539f0e7b2a3b251e2290dc51</ra_hash>
+		<url>https://retroachievements.org/game/22789/hashes</url>
+	</game>
+
 	<game name="Ninja Ryuukenden (Japan)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -1199,16 +1209,6 @@
 		<rom name="Ninja Warriors, The (Japan).pce" size="393216" crc="96E0CD9D" md5="cd67ad6c5e69636c63d5cda218471738" sha1="27f30fa4eb12856bd21279e96d1764bba531432f"/>
 		<ra_hash>cd67ad6c5e69636c63d5cda218471738</ra_hash>
 		<url>https://retroachievements.org/game/8716/hashes</url>
-	</game>
-
-	<game name="Okaasan to Issho - Niko Niko Pun (Japan)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Okaasan to Issho - Niko Niko Pun (Japan)</description>
-		<release name="Okaasan to Issho - Niko Niko Pun (Japan)" region="Japan"/>
-		<rom name="Okaasan to Issho - Niko Niko Pun (Japan).pce" size="524288" crc="82DEF9EE" md5="29c04086539f0e7b2a3b251e2290dc51" sha1="75226e0baa8df8179e40c3e5c398a42650506a12"/>
-		<ra_hash>29c04086539f0e7b2a3b251e2290dc51</ra_hash>
-		<url>https://retroachievements.org/game/22789/hashes</url>
 	</game>
 
 	<game name="Ordyne (USA)">
