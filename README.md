@@ -1,4 +1,7 @@
 <img width="1536" height="1024" alt="e7b5cc58-20f3-4b03-86f8-84c942b1e54d" src="https://github.com/user-attachments/assets/1426faf2-374c-4e49-b438-cc8a9588e23b" />
+Download the DATs: https://github.com/UltraGodAzgorath/UGA_RA_DATs/archive/refs/heads/main.zip
+Discord server: https://discord.gg/9DzD2umrKe
+RomVault quick guide: https://pleasuredome.miraheze.org/wiki/RomVault#Quick_Guide
 
 Hey Everyone.
 
