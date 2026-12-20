@@ -5,12 +5,12 @@
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
 		<category>Subfolders</category>
-		<version>20261219</version>
-		<date>19 December 2026</date>
+		<version>20261220</version>
+		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
-		<titlecount>977</titlecount>
-		<hashcount>1273</hashcount>
+		<titlecount>978</titlecount>
+		<hashcount>1275</hashcount>
 	</header>
 
 	<machine name="Retail/007 - Agent Under Fire/007 - Agent Under Fire (USA)">
@@ -689,11 +689,11 @@
 		<url>https://retroachievements.org/game/20924/hashes</url>
 	</machine>
 
-	<machine name="Retail/Battle Stadium D.O.N (Japan)">
+	<machine name="Retail/Battle Stadium D.O.N (Japan) (En) (Lord Izen) (v20230906)">
 		<category></category>
 		<source>Redump</source>
-		<description>Battle Stadium D.O.N (Japan)</description>
-		<disk name="Battle Stadium D.O.N (Japan).chd" sha1="6b2f067e9035e6bf913dca023b89842346b99cd6"/>
+		<description>Battle Stadium D.O.N (Japan) (En) (Lord Izen) (v20230906)</description>
+		<disk name="Battle Stadium D.O.N (Japan) (En) (Lord Izen) (v20230906).chd" sha1="95ae73ebb4e0989867e8cfd406dede560a1d900f"/>
 		<ra_hash>8ec0fc1bddd847a7a78be6ebced09d59</ra_hash>
 		<url>https://retroachievements.org/game/20780/hashes</url>
 	</machine>
@@ -725,11 +725,11 @@
 		<url>https://retroachievements.org/game/9371/hashes</url>
 	</machine>
 
-	<machine name="Retail/Berserk - Millennium Falcon-hen - Seima Senki no Shou (Japan)">
+	<machine name="Retail/Berserk - Millennium Falcon Arc - Falcon of the Millenium Empire - Chapter of the Holy Demon War (Japan) (En) (Wesker90) (v1.1)">
 		<category></category>
 		<source>Redump</source>
-		<description>Berserk - Millennium Falcon-hen - Seima Senki no Shou (Japan)</description>
-		<disk name="Berserk - Millennium Falcon-hen - Seima Senki no Shou (Japan).chd" sha1="19fa318866645425bbd7129d4168d11a921d8687"/>
+		<description>Berserk - Millennium Falcon Arc - Falcon of the Millenium Empire - Chapter of the Holy Demon War (Japan) (En) (Wesker90) (v1.1)</description>
+		<disk name="Berserk - Millennium Falcon Arc - Falcon of the Millenium Empire - Chapter of the Holy Demon War (Japan) (En) (Wesker90) (v1.1).chd" sha1="69dae3e4c9ee4214075f13d19f6ad409fb19e52f"/>
 		<ra_hash>40570e6ea11fb2062a092a6fc1f5681c</ra_hash>
 		<url>https://retroachievements.org/game/20643/hashes</url>
 	</machine>
@@ -4806,6 +4806,15 @@
 		<url>https://retroachievements.org/game/20583/hashes</url>
 	</machine>
 
+	<machine name="Retail/Hulk (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Hulk (USA)</description>
+		<disk name="Hulk (USA).chd" sha1="3fcb4133fea7b4b24bbef7bea458a84aeea9815e"/>
+		<ra_hash>7892dd2e17d4a0f538d0425eac558e25</ra_hash>
+		<url>https://retroachievements.org/game/21001/hashes</url>
+	</machine>
+
 	<machine name="Retail/Hyper Street Fighter II - The Anniversary Edition (Europe)">
 		<category></category>
 		<source>Redump</source>
@@ -4877,11 +4886,11 @@
 		<url>https://retroachievements.org/game/21002/hashes</url>
 	</machine>
 
-	<machine name="Retail/Initial D - Special Stage (Japan) (v2.00)">
+	<machine name="Retail/Initial D - Special Stage (Japan) (En) (Alexvgz) (v1.3)">
 		<category></category>
 		<source>Redump</source>
-		<description>Initial D - Special Stage (Japan) (v2.00)</description>
-		<disk name="Initial D - Special Stage (Japan) (v2.00).chd" sha1="af8e43bd6f6fa1dce1e989b13c146bd90cb4a6e6"/>
+		<description>Initial D - Special Stage (Japan) (En) (Alexvgz) (v1.3)</description>
+		<disk name="Initial D - Special Stage (Japan) (En) (Alexvgz) (v1.3).chd" sha1="4f6acfd809add5c5a7c4207f4aefcfdfd1079008"/>
 		<ra_hash>a2b798a28f3f43c0da693cce2efbd414</ra_hash>
 		<url>https://retroachievements.org/game/24419/hashes</url>
 	</machine>
@@ -8142,12 +8151,20 @@
 		<url>https://retroachievements.org/game/34492/hashes</url>
 	</machine>
 
-	<machine name="Retail/Saru! Get You! Million Monkeys (Japan)">
+	<machine name="Retail/Saru! Get You! Million Monkeys/Saru! Get You! Million Monkeys (Japan)">
 		<category></category>
 		<source>Redump</source>
 		<description>Saru! Get You! Million Monkeys (Japan)</description>
 		<disk name="Saru! Get You! Million Monkeys (Japan).chd" sha1="a6ca57b7f87ab72b0255c2c7a254db5e1633588d"/>
 		<ra_hash>4e692bea4a855133df05ebe2150d485b</ra_hash>
+		<url>https://retroachievements.org/game/20778/hashes</url>
+	</machine>
+	<machine name="Retail/Saru! Get You! Million Monkeys/Saru! Get You! Million Monkeys (Japan) (Zh - Simplified) (v1.18) (He Ben Gui Mao)">
+		<category></category>
+		<source>Redump, Lost Level Archive</source>
+		<description>Saru! Get You! Million Monkeys (Japan) (Zh - Simplified) (v1.18) (He Ben Gui Mao)</description>
+		<disk name="Saru! Get You! Million Monkeys (Japan) (Zh - Simplified) (v1.18) (He Ben Gui Mao).chd" sha1="751e5f90cb927d6a2e6a3460a71f61d688a72cd3"/>
+		<ra_hash>67d87d5735c74d2920224b7b6fdf585a</ra_hash>
 		<url>https://retroachievements.org/game/20778/hashes</url>
 	</machine>
 

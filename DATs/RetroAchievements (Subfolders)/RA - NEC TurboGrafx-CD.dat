@@ -5,8 +5,8 @@
 		<name>RA - NEC TurboGrafx-CD</name>
 		<description>NEC TurboGrafx-CD</description>
 		<category>Subfolders</category>
-		<version>20261219</version>
-		<date>19 December 2026</date>
+		<version>20261220</version>
+		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/76-pc-engine-cd-turbografx-cd/games</url>
 		<titlecount>82</titlecount>
@@ -31,11 +31,11 @@
 		<url>https://retroachievements.org/game/16978/hashes</url>
 	</machine>
 
-	<machine name="Retail/Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT)">
+	<machine name="Retail/Castlevania - Rondo of Blood (Japan) (En) (Burnt Lasagna &amp; Cubanraul) (v1.03)">
 		<category></category>
 		<source>Redump</source>
-		<description>Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT)</description>
-		<disk name="Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT).chd" sha1="92cdfc558162e75781345808ebf8e6095a05eb18"/>
+		<description>Castlevania - Rondo of Blood (Japan) (En) (Burnt Lasagna &amp; Cubanraul) (v1.03)</description>
+		<disk name="Castlevania - Rondo of Blood (Japan) (En) (Burnt Lasagna &amp; Cubanraul) (v1.03).chd" sha1="c6a131d1adfa434dec930ae7c48119064f72247b"/>
 		<ra_hash>dc5a0e432c9e8a9ab9f514b729b574f3</ra_hash>
 		<url>https://retroachievements.org/game/4855/hashes</url>
 	</machine>
@@ -565,11 +565,11 @@
 		<url>https://retroachievements.org/game/8864/hashes</url>
 	</machine>
 
-	<machine name="Retail/Rainbow Islands - The Story of Bubble Bobble 2 (Japan)">
+	<machine name="Retail/Rainbow Islands - The Story of Bubble Bobble 2 (Japan) (En) (Rainbow Islands CS Collection)">
 		<category></category>
 		<source>Redump</source>
-		<description>Rainbow Islands - The Story of Bubble Bobble 2 (Japan)</description>
-		<disk name="Rainbow Islands - The Story of Bubble Bobble 2 (Japan).chd" sha1="16e2dce75ebcec6fbe174fa4381d5d30cd62886f"/>
+		<description>Rainbow Islands - The Story of Bubble Bobble 2 (Japan) (En) (Rainbow Islands CS Collection)</description>
+		<disk name="Rainbow Islands - The Story of Bubble Bobble 2 (Japan) (En) (Rainbow Islands CS Collection).chd" sha1="1cdc661c55c83d204e043ec13688de74305c4f65"/>
 		<ra_hash>b5987e7d26bfbe11220fa95360c9b64e</ra_hash>
 		<url>https://retroachievements.org/game/13197/hashes</url>
 	</machine>
@@ -654,11 +654,11 @@
 		<url>https://retroachievements.org/game/14028/hashes</url>
 	</machine>
 
-	<machine name="Retail/Startling Odyssey II - Maryuu Sensou (Japan)">
+	<machine name="Retail/Startling Odyssey II - Maryuu Sensou (Japan) (En) (TruMisery) (v20100331)">
 		<category></category>
 		<source>Redump</source>
-		<description>Startling Odyssey II - Maryuu Sensou (Japan)</description>
-		<disk name="Startling Odyssey II - Maryuu Sensou (Japan).chd" sha1="50dc22963b3373414fd7abe3e311cb1e5ea27db8"/>
+		<description>Startling Odyssey II - Maryuu Sensou (Japan) (En) (TruMisery) (v20100331)</description>
+		<disk name="Startling Odyssey II - Maryuu Sensou (Japan) (En) (TruMisery) (v20100331).chd" sha1="cdbd9f69c7b8a6b5560448c3ef328c9d09874ad4"/>
 		<ra_hash>8f8783064f8e97d0ebf437c00aad39fa</ra_hash>
 		<url>https://retroachievements.org/game/16985/hashes</url>
 	</machine>

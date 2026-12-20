@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Sega Saturn</name>
 		<description>Sega Saturn</description>
-		<version>20261219</version>
-		<date>19 December 2026</date>
+		<version>20261220</version>
+		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/39-saturn/games</url>
 		<titlecount>208</titlecount>
@@ -71,12 +71,12 @@
 		<url>https://retroachievements.org/game/14959/hashes</url>
 	</machine>
 
-	<machine name="Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan)">
+	<machine name="Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan) (En) (KoolFiller) (v1.0) (Official arcade translation)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan)</description>
-		<release name="Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan)" region="Japan"/>
-		<disk name="Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan).chd" sha1="9acb4aa73af2b9bc9bd39931a95db86739f51edb"/>
+		<description>Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan) (En) (KoolFiller) (v1.0) (Official arcade translation)</description>
+		<release name="Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan) (En) (KoolFiller) (v1.0) (Official arcade translation)" region="Japan"/>
+		<disk name="Arcade Gears Vol. 1 - Pu-Li-Ru-La (Japan) (En) (KoolFiller) (v1.0) (Official arcade translation).chd" sha1="c8609be6e3d6aeb5646e03b8a150f7964e2dae53"/>
 		<ra_hash>8216a52286458bbadba9f6ee56a4d22a</ra_hash>
 		<url>https://retroachievements.org/game/17707/hashes</url>
 	</machine>
@@ -121,12 +121,12 @@
 		<url>https://retroachievements.org/game/24912/hashes</url>
 	</machine>
 
-	<machine name="Baroque (Japan)">
+	<machine name="Baroque (Japan) (En) (Plissken) (v1.0.1)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Baroque (Japan)</description>
-		<release name="Baroque (Japan)" region="Japan"/>
-		<disk name="Baroque (Japan).chd" sha1="bb6e5b1b55b7781e1d338f1995f8fd0ccb88478b"/>
+		<description>Baroque (Japan) (En) (Plissken) (v1.0.1)</description>
+		<release name="Baroque (Japan) (En) (Plissken) (v1.0.1)" region="Japan"/>
+		<disk name="Baroque (Japan) (En) (Plissken) (v1.0.1).chd" sha1="3148afd16694f9d5eb47d32a638fb401942ea8f2"/>
 		<ra_hash>9a61a47419b731e3d867da69be3b33e2</ra_hash>
 		<url>https://retroachievements.org/game/14534/hashes</url>
 	</machine>
@@ -151,12 +151,12 @@
 		<url>https://retroachievements.org/game/15441/hashes</url>
 	</machine>
 
-	<machine name="Blast Wind (Japan)">
+	<machine name="Blast Wind (Japan) (En) (CF) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Blast Wind (Japan)</description>
-		<release name="Blast Wind (Japan)" region="Japan"/>
-		<disk name="Blast Wind (Japan).chd" sha1="e60c7cbc0e74f16dee836444a38634ff02aab1ac"/>
+		<description>Blast Wind (Japan) (En) (CF) (v1.0)</description>
+		<release name="Blast Wind (Japan) (En) (CF) (v1.0)" region="Japan"/>
+		<disk name="Blast Wind (Japan) (En) (CF) (v1.0).chd" sha1="ad0413979aaa060aaa3f54cea41ebde0103392c3"/>
 		<ra_hash>b9c8a2a842636bb211fe114d4fc27344</ra_hash>
 		<url>https://retroachievements.org/game/14576/hashes</url>
 	</machine>
@@ -380,11 +380,11 @@
 		<url>https://retroachievements.org/game/14555/hashes</url>
 	</machine>
 
-	<machine name="Dead or Alive (Japan) (2M)" cloneof="Dead or Alive (Japan) (Rev A) (10M)">
+	<machine name="Dead or Alive (Japan) (1M) (En) (ExxistanceDC) (v1.01)" cloneof="Dead or Alive (Japan) (Rev A) (10M)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Dead or Alive (Japan) (2M)</description>
-		<disk name="Dead or Alive (Japan) (2M).chd" sha1="29dc4c3a3f6d16f75d06451c41aa6ede4b1c03a3"/>
+		<description>Dead or Alive (Japan) (1M) (En) (ExxistanceDC) (v1.01)</description>
+		<disk name="Dead or Alive (Japan) (1M) (En) (ExxistanceDC) (v1.01).chd" sha1="0487f2e76070d9135d420d597c914c69da4fa1f2"/>
 		<ra_hash>f7b95a01fb1e635b0bfec4665930303c</ra_hash>
 		<url>https://retroachievements.org/game/7786/hashes</url>
 	</machine>
@@ -591,13 +591,13 @@
 		<url>https://retroachievements.org/game/25898/hashes</url>
 	</machine>
 
-	<machine name="Dungeons &amp; Dragons Collection (Japan)">
+	<machine name="Dungeons &amp; Dragons Collection (Japan) (En) (Lirinica) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Dungeons &amp; Dragons Collection (Japan)</description>
-		<release name="Dungeons &amp; Dragons Collection (Japan)" region="Japan"/>
-		<rom name="Dungeons &amp; Dragons Collection (Japan).m3u" size="142" crc="BA463CBC" md5="54db91c7311a7189189a70442f872914" sha1="0e55a56fd16ace1ba231ee55a6999fcf4606214a"/>
-		<disk name="Dungeons &amp; Dragons Collection (Japan) (Disc 1) (Tower of Doom).chd" sha1="1e45e4ae801fd2babc7368f235ddc0f6f9067a13"/>
+		<description>Dungeons &amp; Dragons Collection (Japan) (En) (Lirinica) (v1.0)</description>
+		<release name="Dungeons &amp; Dragons Collection (Japan) (En) (Lirinica) (v1.0)" region="Japan"/>
+		<rom name="Dungeons &amp; Dragons Collection (Japan) (En) (Lirinica) (v1.0).m3u" size="165" crc="58B52C56" md5="ffd310970f2bec7e16efcd784132eb7b" sha1="500380b1f67ffa66b895af4574bbf42ef97a3c7f"/>
+		<disk name="Dungeons &amp; Dragons Collection (Japan) (Disc 1) (Tower of Doom) (En) (Lirinica) (v1.0).chd" sha1="15b6e54ac04ee4c1a9a6a3ddc9918ceb385b9d85"/>
 		<ra_hash>3618f3f480bb57da26bfbeeb7e53bb6f</ra_hash>
 		<disk name="Dungeons &amp; Dragons Collection (Japan) (Disc 2) (Shadow over Mystara).chd" sha1="adb5e68f9d58089d28fcf93ce53dc5ec0993f9e0"/>
 		<ra_hash>7f0b418fd552bdb37040634183bffb86</ra_hash>
@@ -851,12 +851,12 @@
 		<url>https://retroachievements.org/game/25747/hashes</url>
 	</machine>
 
-	<machine name="Jung Rhythm (Japan)">
+	<machine name="Jung Rhythm (Japan) (En) (Derek Pascarella) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Jung Rhythm (Japan)</description>
-		<release name="Jung Rhythm (Japan)" region="Japan"/>
-		<disk name="Jung Rhythm (Japan).chd" sha1="7207eab8ea699d9247f3f9f9eff6f7094a155f52"/>
+		<description>Jung Rhythm (Japan) (En) (Derek Pascarella) (v1.0)</description>
+		<release name="Jung Rhythm (Japan) (En) (Derek Pascarella) (v1.0)" region="Japan"/>
+		<disk name="Jung Rhythm (Japan) (En) (Derek Pascarella) (v1.0).chd" sha1="cdb1c0451ae60a77601a5bc650c75b202cb0b471"/>
 		<ra_hash>04452f6dcccfcfc6ccdf3be31109454a</ra_hash>
 		<url>https://retroachievements.org/game/25340/hashes</url>
 	</machine>
@@ -890,12 +890,12 @@
 		<url>https://retroachievements.org/game/33996/hashes</url>
 	</machine>
 
-	<machine name="Kyuutenkai (Japan)">
+	<machine name="Fantastic Pinball (Japan) (En) (ShivaSaturn) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Kyuutenkai (Japan)</description>
-		<release name="Kyuutenkai (Japan)" region="Japan"/>
-		<disk name="Kyuutenkai (Japan).chd" sha1="1e8b41f4b8fd24058898576af24480381458383b"/>
+		<description>Fantastic Pinball (Japan) (En) (ShivaSaturn) (v1.0)</description>
+		<release name="Fantastic Pinball (Japan) (En) (ShivaSaturn) (v1.0)" region="Japan"/>
+		<disk name="Fantastic Pinball (Japan) (En) (ShivaSaturn) (v1.0).chd" sha1="1a2d2511912459fea9683020860429ce0fbcb7fd"/>
 		<ra_hash>f6843d9de6ec670e9ab4ee64b44874ce</ra_hash>
 		<url>https://retroachievements.org/game/18531/hashes</url>
 	</machine>
@@ -982,12 +982,12 @@
 		<url>https://retroachievements.org/game/18648/hashes</url>
 	</machine>
 
-	<machine name="Lupin Sansei - Pyramid no Kenja (Japan)">
+	<machine name="Lupin Sansei - Pyramid no Kenja (Japan) (En) (Vermillion Desserts) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Lupin Sansei - Pyramid no Kenja (Japan)</description>
-		<release name="Lupin Sansei - Pyramid no Kenja (Japan)" region="Japan"/>
-		<disk name="Lupin Sansei - Pyramid no Kenja (Japan).chd" sha1="9bb97982151542c28a4a04d10e0d173fbf1c0831"/>
+		<description>Lupin Sansei - Pyramid no Kenja (Japan) (En) (Vermillion Desserts) (v1.0)</description>
+		<release name="Lupin Sansei - Pyramid no Kenja (Japan) (En) (Vermillion Desserts) (v1.0)" region="Japan"/>
+		<disk name="Lupin Sansei - Pyramid no Kenja (Japan) (En) (Vermillion Desserts) (v1.0).chd" sha1="2dca3741f357ae6cd7fa090fe83937a93fba346a"/>
 		<ra_hash>742e8eaa9328b8b34b3ed87ac99b210e</ra_hash>
 		<url>https://retroachievements.org/game/20465/hashes</url>
 	</machine>
@@ -1173,12 +1173,12 @@
 		<url>https://retroachievements.org/game/14527/hashes</url>
 	</machine>
 
-	<machine name="Ninpen Manmaru (Japan)">
+	<machine name="Ninja Penguin Manmaru (Japan) (En) (Alex Kid &amp; Darkfalzx &amp; Simon Fang) (v2022-01-20b)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Ninpen Manmaru (Japan)</description>
-		<release name="Ninpen Manmaru (Japan)" region="Japan"/>
-		<disk name="Ninpen Manmaru (Japan).chd" sha1="2fcdfb9a91acd2dc58739fc1e340a469bb2c42ef"/>
+		<description>Ninja Penguin Manmaru (Japan) (En) (Alex Kid &amp; Darkfalzx &amp; Simon Fang) (v2022-01-20b)</description>
+		<release name="Ninja Penguin Manmaru (Japan) (En) (Alex Kid &amp; Darkfalzx &amp; Simon Fang) (v2022-01-20b)" region="Japan"/>
+		<disk name="Ninja Penguin Manmaru (Japan) (En) (Alex Kid &amp; Darkfalzx &amp; Simon Fang) (v2022-01-20b).chd" sha1="0a5bc12797620250a250df2a5d342b1bfbbab91f"/>
 		<ra_hash>fff772c6765bb91e9cf4972871a02e85</ra_hash>
 		<url>https://retroachievements.org/game/25007/hashes</url>
 	</machine>
@@ -1408,12 +1408,12 @@
 		<url>https://retroachievements.org/game/3718/hashes</url>
 	</machine>
 
-	<machine name="Rabbit (Japan)">
+	<machine name="Rabbit (Japan) (En) (Derek Pascarella) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Rabbit (Japan)</description>
-		<release name="Rabbit (Japan)" region="Japan"/>
-		<disk name="Rabbit (Japan).chd" sha1="1f8125c308cf01a696877a1014d1c000f5c97785"/>
+		<description>Rabbit (Japan) (En) (Derek Pascarella) (v1.0)</description>
+		<release name="Rabbit (Japan) (En) (Derek Pascarella) (v1.0)" region="Japan"/>
+		<disk name="Rabbit (Japan) (En) (Derek Pascarella) (v1.0).chd" sha1="2125f8246861e1a8ec7c53de3ff3f909f1f2256b"/>
 		<ra_hash>1ef4318232c4a1b6b23baf805c1f4f94</ra_hash>
 		<url>https://retroachievements.org/game/8031/hashes</url>
 	</machine>
@@ -1458,15 +1458,15 @@
 		<url>https://retroachievements.org/game/18273/hashes</url>
 	</machine>
 
-	<machine name="Sakura Taisen (Japan)">
+	<machine name="Sakura Wars (Japan) (En) (Sakura Wars Translation Project) (v2.01)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Sakura Taisen (Japan)</description>
-		<release name="Sakura Taisen (Japan)" region="Japan"/>
-		<rom name="Sakura Taisen (Japan).m3u" size="82" crc="7422FBB6" md5="234c66713427d3905bbb4285a3f3adec" sha1="b1423cd44171934bbd0f87bd497b600a93918ee5"/>
-		<disk name="Sakura Taisen (Japan) (Disc 1) (6M).chd" sha1="b16f733c6e5b97bcb817d39700c691ae737fa276"/>
+		<description>Sakura Wars (Japan) (En) (Sakura Wars Translation Project) (v2.01)</description>
+		<release name="Sakura Wars (Japan) (En) (Sakura Wars Translation Project) (v2.01)" region="Japan"/>
+		<rom name="Sakura Wars (Japan) (En) (Sakura Wars Translation Project) (v2.01).m3u" size="162" crc="0B83C4B4" md5="14367df5818f15bfcabd969bb9a36c53" sha1="b28483771b47d0ea7c3194fe58996173c316c930"/>
+		<disk name="Sakura Wars (Japan) (Disc 1) (En) (Sakura Wars Translation Project) (v2.01).chd" sha1="5e2538451af8c26134ddf808aaf0bbc75253453b"/>
 		<ra_hash>c4db9d08d56d1fbf78322852775d4818</ra_hash>
-		<disk name="Sakura Taisen (Japan) (Disc 2) (6M).chd" sha1="085dc2570ec081f081473318e43b7e4bbfcef27f"/>
+		<disk name="Sakura Wars (Japan) (Disc 2) (En) (Sakura Wars Translation Project) (v2.01).chd" sha1="769667d420eb781af92e2953e50eba00d50defd4"/>
 		<ra_hash>c306c094d0177459b31f411cd4cd44a9</ra_hash>
 		<url>https://retroachievements.org/game/16546/hashes</url>
 	</machine>
@@ -1481,12 +1481,12 @@
 		<url>https://retroachievements.org/game/14510/hashes</url>
 	</machine>
 
-	<machine name="Saturn Bomberman Fight!! (Japan)">
+	<machine name="Bomberman Fight!! (Japan) (En) (Malenko &amp; Team) (v1.0)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Saturn Bomberman Fight!! (Japan)</description>
-		<release name="Saturn Bomberman Fight!! (Japan)" region="Japan"/>
-		<disk name="Saturn Bomberman Fight!! (Japan).chd" sha1="550fa16393ba0ff60224ff282924d3f134f17dc1"/>
+		<description>Bomberman Fight!! (Japan) (En) (Malenko &amp; Team) (v1.0)</description>
+		<release name="Bomberman Fight!! (Japan) (En) (Malenko &amp; Team) (v1.0)" region="Japan"/>
+		<disk name="Bomberman Fight!! (Japan) (En) (Malenko &amp; Team) (v1.0).chd" sha1="74dac338cdd47d44d1f759949cc0395adc509eed"/>
 		<ra_hash>2eab66e389cb02d4a0ddc78283bba1dc</ra_hash>
 		<url>https://retroachievements.org/game/6989/hashes</url>
 	</machine>
@@ -1805,12 +1805,12 @@
 		<url>https://retroachievements.org/game/10017/hashes</url>
 	</machine>
 
-	<machine name="Steamgear Mash (Japan) (1M)">
+	<machine name="Steamgear Mash (Japan) (1M) (En) (Suinevere Pendragon) (v1.10)">
 		<category>Retail</category>
 		<source>Redump</source>
-		<description>Steamgear Mash (Japan) (1M)</description>
-		<release name="Steamgear Mash (Japan) (1M)" region="Japan"/>
-		<disk name="Steamgear Mash (Japan) (1M).chd" sha1="fc4c7b0cfb5e42bb2a5ca7346c69575245b4f3f8"/>
+		<description>Steamgear Mash (Japan) (1M) (En) (Suinevere Pendragon) (v1.10)</description>
+		<release name="Steamgear Mash (Japan) (1M) (En) (Suinevere Pendragon) (v1.10)" region="Japan"/>
+		<disk name="Steamgear Mash (Japan) (1M) (En) (Suinevere Pendragon) (v1.10).chd" sha1="d5eceb30b452c2478f606b23ecdfa2a083165428"/>
 		<ra_hash>5e8640fe337d71d09523b0c3a14f7f0f</ra_hash>
 		<url>https://retroachievements.org/game/7429/hashes</url>
 	</machine>

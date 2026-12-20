@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Wii</name>
 		<description>Nintendo Wii</description>
 		<category>Subfolders</category>
-		<version>20261219</version>
-		<date>19 December 2026</date>
+		<version>20261220</version>
+		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/19-wii/games</url>
-		<titlecount>411</titlecount>
-		<hashcount>411</hashcount>
+		<titlecount>412</titlecount>
+		<hashcount>412</hashcount>
 	</header>
 
 	<game name="Retail/3D Pixel Racing (USA) (WiiWare)">
@@ -1778,6 +1778,15 @@
 		<rom name="Link's Crossbow Training (USA) (En,Fr,Es) (Rev 1).rvz" size="344773076" crc="A28FE2EC" md5="af2b7d74e0907d4354a21d4ad067d3ee" sha1="446575e8e6a3eaa9d325c3e2929d067a25b1ca62"/>
 		<ra_hash>ace72e3eb884479c378e6b4e87e5ef17</ra_hash>
 		<url>https://retroachievements.org/game/4071/hashes</url>
+	</game>
+
+	<game name="Retail/Little King's Story (USA) (En,Fr,Es)">
+		<category>Wii</category>
+		<source>Redump</source>
+		<description>Little King's Story (USA) (En,Fr,Es)</description>
+		<rom name="Little King's Story (USA) (En,Fr,Es).rvz" size="3175009404" crc="F6ABB1AA" md5="8705d2e240cd5c2904eac3db1ab98506" sha1="474e2fe35fc9c963fcdb7dfdd167f846fca16d6b"/>
+		<ra_hash>4a083541e3afb886567e06ca8d1b3271</ra_hash>
+		<url>https://retroachievements.org/game/37/hashes</url>
 	</game>
 
 	<game name="Retail/M&amp;M's Kart Racing (USA)">

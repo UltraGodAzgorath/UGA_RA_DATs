@@ -5,8 +5,8 @@
 		<name>RA - Nintendo DS</name>
 		<description>Nintendo DS</description>
 		<category>Subfolders</category>
-		<version>20261219</version>
-		<date>19 December 2026</date>
+		<version>20261220</version>
+		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/18-nintendo-ds/games</url>
 		<titlecount>887</titlecount>
@@ -665,11 +665,11 @@
 		<url>https://retroachievements.org/game/15522/hashes</url>
 	</game>
 
-	<game name="Retail/Blood of Bahamut (Japan)">
+	<game name="Retail/Blood of Bahamut (Japan) (En) (Aaron Tokunaga-Chmielowiec) (v1.07)">
 		<category></category>
 		<source>No-Intro</source>
-		<description>Blood of Bahamut (Japan)</description>
-		<rom name="Blood of Bahamut (Japan).nds" size="67108864" crc="1306A2ED" md5="2fb6b2deee666582a717e11a38e0862f" sha1="01d540c9cd250f4f29408962b2062116913aff33"/>
+		<description>Blood of Bahamut (Japan) (En) (Aaron Tokunaga-Chmielowiec) (v1.07)</description>
+		<rom name="Blood of Bahamut (Japan) (En) (Aaron Tokunaga-Chmielowiec) (v1.07).nds" size="67108864" crc="6DF95DE4" md5="f951a883d307ea7e0a12aff54971a7a9" sha1="7d77c4f200d2942c78386896ab4855c543a19783"/>
 		<ra_hash>4f61232e8bbe47536bee6bfb31e50275</ra_hash>
 		<url>https://retroachievements.org/game/2167/hashes</url>
 	</game>

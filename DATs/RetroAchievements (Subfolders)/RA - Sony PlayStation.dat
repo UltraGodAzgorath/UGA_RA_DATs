@@ -5,8 +5,8 @@
 		<name>RA - Sony PlayStation</name>
 		<description>Sony PlayStation</description>
 		<category>Subfolders</category>
-		<version>20261219</version>
-		<date>19 December 2026</date>
+		<version>20261220</version>
+		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/12-playstation/games</url>
 		<titlecount>931</titlecount>
@@ -85,14 +85,14 @@
 		<url>https://retroachievements.org/game/11312/hashes</url>
 	</machine>
 
-	<machine name="Retail/Ace Combat 3 - Electrosphere/Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1)">
+	<machine name="Retail/Ace Combat 3 - Electrosphere/Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1)">
 		<category></category>
 		<source>Redump</source>
-		<description>Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1)</description>
-		<rom name="Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1).m3u" size="130" crc="0FB1FA3F" md5="19f52250990a9670e3df33680ac45668" sha1="10da9af55f280c055a8fe7f4ffd14740fee3c7fe"/>
-		<disk name="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 1) (Rev 1).chd" sha1="2932b1ba9307840a6a561bd66819b169715a61dd"/>
+		<description>Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1)</description>
+		<rom name="Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1).m3u" size="188" crc="C84EAFC7" md5="dde45acc197543fc2d67f70a440ce0fe" sha1="56f939129c593dcd156babab61023bc2a3dd7c0c"/>
+		<disk name="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 1) (Rev 1) (En) (Load Word Team) (v1.1).chd" sha1="bcbb3d242b70b89aa8a88b310c70b1c82eb476f6"/>
 		<ra_hash>63e54a7f2936767384f873ca2cf351b6</ra_hash>
-		<disk name="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 2) (Rev 1).chd" sha1="5df1f20ab18c4473784613303f9077941f08b040"/>
+		<disk name="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 2) (Rev 1) (En) (Load Word Team) (v1.1).chd" sha1="4debb1bdbf7907eb21a2b513ef96960abbdd8ed5"/>
 		<ra_hash>34c17c453e473a495aba0ced0cb75c21</ra_hash>
 		<url>https://retroachievements.org/game/11308/hashes</url>
 	</machine>
@@ -674,11 +674,11 @@
 		<url>https://retroachievements.org/game/11351/hashes</url>
 	</machine>
 
-	<machine name="Retail/B. L. U. E. - Legend of Water (Japan)">
+	<machine name="Retail/B. L. U. E. - Legend of Water (Japan) (En) (Hilltop) (v1.1)">
 		<category></category>
 		<source>Redump</source>
-		<description>B. L. U. E. - Legend of Water (Japan)</description>
-		<disk name="B. L. U. E. - Legend of Water (Japan).chd" sha1="b45dda66e50dfee005d65b5efc5cbb4442e39017"/>
+		<description>B. L. U. E. - Legend of Water (Japan) (En) (Hilltop) (v1.1)</description>
+		<disk name="B. L. U. E. - Legend of Water (Japan) (En) (Hilltop) (v1.1).chd" sha1="9807ef57d39bdfa3f886d7ecd79e9c2149f0c31e"/>
 		<ra_hash>06fc1b24d320f7efff289b434306695d</ra_hash>
 		<url>https://retroachievements.org/game/21901/hashes</url>
 	</machine>
@@ -4243,11 +4243,11 @@
 		<url>https://retroachievements.org/game/14383/hashes</url>
 	</machine>
 
-	<machine name="Retail/Harmful Park (Japan)">
+	<machine name="Retail/Harmful Park (Japan) (En) (Hilltop) (v1.1)">
 		<category></category>
 		<source>Redump</source>
-		<description>Harmful Park (Japan)</description>
-		<disk name="Harmful Park (Japan).chd" sha1="a2fc4ed5939e490886299f456c94b08b40789140"/>
+		<description>Harmful Park (Japan) (En) (Hilltop) (v1.1)</description>
+		<disk name="Harmful Park (Japan) (En) (Hilltop) (v1.1).chd" sha1="ad65172067b17ee07806865152c0fa53e28e8d6c"/>
 		<ra_hash>329a28f8930b4f06fdeaf9de042d3359</ra_hash>
 		<url>https://retroachievements.org/game/2152/hashes</url>
 	</machine>
@@ -4556,11 +4556,11 @@
 		<url>https://retroachievements.org/game/8929/hashes</url>
 	</machine>
 
-	<machine name="Retail/iS - Internal Section (Japan)">
+	<machine name="Retail/iS - Internal Section (Japan) (En) (GameHacking.org) (v1.02)">
 		<category></category>
 		<source>Redump, RAPatches</source>
-		<description>iS - Internal Section (Japan)</description>
-		<disk name="iS - Internal Section (Japan).chd" sha1="5ede807693c12eb5790fb0ac2cc1eb7380389eda"/>
+		<description>iS - Internal Section (Japan) (En) (GameHacking.org) (v1.02)</description>
+		<disk name="iS - Internal Section (Japan) (En) (GameHacking.org) (v1.02).chd" sha1="d36ef626be951e761b42944b69fd412985739a33"/>
 		<ra_hash>aa3b44d1fdefc947cd2b5769efa8dbea</ra_hash>
 		<url>https://retroachievements.org/game/2160/hashes</url>
 	</machine>
@@ -4780,11 +4780,11 @@
 		<url>https://retroachievements.org/game/17630/hashes</url>
 	</machine>
 
-	<machine name="Retail/Kaze no Notam - Notam of Wind (Japan, Asia)">
+	<machine name="Retail/Kaze no Notam - Notam of Wind (Japan, Asia) (En) (Matizhill) (v1.0)">
 		<category></category>
 		<source>Redump</source>
-		<description>Kaze no Notam - Notam of Wind (Japan, Asia)</description>
-		<disk name="Kaze no Notam - Notam of Wind (Japan, Asia).chd" sha1="11f8015536be798541350ff85a7394942d88cc8f"/>
+		<description>Kaze no Notam - Notam of Wind (Japan, Asia) (En) (Matizhill) (v1.0)</description>
+		<disk name="Kaze no Notam - Notam of Wind (Japan, Asia) (En) (Matizhill) (v1.0).chd" sha1="c5abab851bed84878ae68ec5ae2efddab3d95c36"/>
 		<ra_hash>4e5427af6c182b649c674c2d4aef0785</ra_hash>
 		<url>https://retroachievements.org/game/20377/hashes</url>
 	</machine>
@@ -4861,11 +4861,11 @@
 		<url>https://retroachievements.org/game/18755/hashes</url>
 	</machine>
 
-	<machine name="Retail/King's Field (Japan)">
+	<machine name="Retail/King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix)">
 		<category></category>
 		<source>Redump</source>
-		<description>King's Field (Japan)</description>
-		<disk name="King's Field (Japan).chd" sha1="4fdc2b6455daff026751d4dacd20fb52452e8223"/>
+		<description>King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix)</description>
+		<disk name="King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix).chd" sha1="4fdc2b6455daff026751d4dacd20fb52452e8223"/>
 		<ra_hash>54efd85dda05c355545492ef7b69d51a</ra_hash>
 		<url>https://retroachievements.org/game/14050/hashes</url>
 	</machine>
@@ -4888,11 +4888,11 @@
 		<url>https://retroachievements.org/game/5721/hashes</url>
 	</machine>
 
-	<machine name="Demo/King's Field III - Pilot Style (Japan)">
+	<machine name="Demo/King's Field III - Pilot Style (Japan) (En) (John Osborne) (v1.0)">
 		<category></category>
 		<source>Redump</source>
-		<description>King's Field III - Pilot Style (Japan)</description>
-		<disk name="King's Field III - Pilot Style (Japan).chd" sha1="3c91e90c4ae0fb97adeae2255192b5803967414c"/>
+		<description>King's Field III - Pilot Style (Japan) (En) (John Osborne) (v1.0)</description>
+		<disk name="King's Field III - Pilot Style (Japan) (En) (John Osborne) (v1.0).chd" sha1="8e5e805c6402f95433a84cfb9d3adb0b180b555c"/>
 		<ra_hash>cb6a4d34a3801f12ff8c0ea82ff1476a</ra_hash>
 		<url>https://retroachievements.org/game/16378/hashes</url>
 	</machine>
@@ -6844,14 +6844,14 @@
 		<url>https://retroachievements.org/game/16176/hashes</url>
 	</machine>
 
-	<machine name="Retail/Policenauts (Japan)">
+	<machine name="Retail/Policenauts (Japan) (En) (JunkerHQ) (v1.01)">
 		<category></category>
 		<source>Redump</source>
-		<description>Policenauts (Japan)</description>
-		<rom name="Policenauts (Japan).m3u" size="68" crc="E5A96264" md5="704c5e76abf1d70b4e770f6bd557d9e5" sha1="1de4b84d0b71f40b2e2b8f38427bc43be10fdb01"/>
-		<disk name="Policenauts (Japan) (Disc 1).chd" sha1="c8bbbea27d5fc76941dd4801a12f0d2034127016"/>
+		<description>Policenauts (Japan) (En) (JunkerHQ) (v1.01)</description>
+		<rom name="Policenauts (Japan) (En) (JunkerHQ) (v1.01).m3u" size="116" crc="98B2E6EF" md5="7395ee40d97e2f29d08b357e1bf8ff4d" sha1="9f6f27c6d25a2cb96314293260da36d61f79e5d5"/>
+		<disk name="Policenauts (Japan) (Disc 1) (En) (JunkerHQ) (v1.01).chd" sha1="cc85714b498f3fbcfa2af5c9b8f58bd60c097931"/>
 		<ra_hash>77e9a68f2de28d958e17cf74a05189ef</ra_hash>
-		<disk name="Policenauts (Japan) (Disc 2).chd" sha1="f6ff26b3ea33fc3aec2303dcf659e5f102768b65"/>
+		<disk name="Policenauts (Japan) (Disc 2) (En) (JunkerHQ) (v1.01).chd" sha1="772c3d4a8b7800d5fdc7586d32fb643807fa3400"/>
 		<ra_hash>4d78be02d4fa2b5edcbd766aec822a81</ra_hash>
 		<url>https://retroachievements.org/game/14051/hashes</url>
 	</machine>
@@ -7482,11 +7482,11 @@
 		<url>https://retroachievements.org/game/13920/hashes</url>
 	</machine>
 
-	<machine name="Retail/Real Robots - Final Attack (Japan)">
+	<machine name="Retail/Real Robots - Final Attack (Japan) (En) (Aeon Genesis) (v1.00)">
 		<category></category>
 		<source>Redump</source>
-		<description>Real Robots - Final Attack (Japan)</description>
-		<disk name="Real Robots - Final Attack (Japan).chd" sha1="1d33c22892543ff22867b2242871db480ad62804"/>
+		<description>Real Robots - Final Attack (Japan) (En) (Aeon Genesis) (v1.00)</description>
+		<disk name="Real Robots - Final Attack (Japan) (En) (Aeon Genesis) (v1.00).chd" sha1="1b2e3f97fe44c83b6de060d4374c51c16e412fb0"/>
 		<ra_hash>9a74028fb0b309a8ebc94184c4ddd1d8</ra_hash>
 		<url>https://retroachievements.org/game/18967/hashes</url>
 	</machine>
@@ -7956,11 +7956,11 @@
 		<url>https://retroachievements.org/game/15919/hashes</url>
 	</machine>
 
-	<machine name="Retail/Robbit mon Dieu (Japan)">
+	<machine name="Retail/Robbit mon Dieu (Japan) (En) (washingtonxan) (v0.4)">
 		<category></category>
 		<source>Redump</source>
-		<description>Robbit mon Dieu (Japan)</description>
-		<disk name="Robbit mon Dieu (Japan).chd" sha1="755a9e1c6b7a6351fee8a0489e8e9c30bb1fc9c1"/>
+		<description>Robbit mon Dieu (Japan) (En) (washingtonxan) (v0.4)</description>
+		<disk name="Robbit mon Dieu (Japan) (En) (washingtonxan) (v0.4).chd" sha1="0e76f9bda970565ac8726a0c8e3844a9f61862ee"/>
 		<ra_hash>77eced46653ee9c19253802fc55774d7</ra_hash>
 		<url>https://retroachievements.org/game/21372/hashes</url>
 	</machine>
@@ -8000,47 +8000,47 @@
 		<url>https://retroachievements.org/game/5695/hashes</url>
 	</machine>
 
-	<machine name="Retail/Rockman 2 - Dr. Wily no Nazo (Japan)">
+	<machine name="Retail/Rockman 2 - Dr. Wily no Nazo (Japan) (En) (AfroJackX) (v0.3)">
 		<category></category>
 		<source>Redump</source>
-		<description>Rockman 2 - Dr. Wily no Nazo (Japan)</description>
-		<disk name="Rockman 2 - Dr. Wily no Nazo (Japan).chd" sha1="dc35bbf8d5fe724a2a4d9ef97f5b80e5253d0643"/>
+		<description>Rockman 2 - Dr. Wily no Nazo (Japan) (En) (AfroJackX) (v0.3)</description>
+		<disk name="Rockman 2 - Dr. Wily no Nazo (Japan) (En) (AfroJackX) (v0.3).chd" sha1="6d99f66d772fece0cef7ddd29ac6252f3dbcf198"/>
 		<ra_hash>d351a9e4780b8d261599ce5eccc80145</ra_hash>
 		<url>https://retroachievements.org/game/5103/hashes</url>
 	</machine>
 
-	<machine name="Retail/Rockman 3 - Dr. Wily no Saigo! (Japan)">
+	<machine name="Retail/Rockman 3 - Dr. Wily no Saigo! (Japan) (En) (AfroJackX) (v0.3)">
 		<category></category>
 		<source>Redump</source>
-		<description>Rockman 3 - Dr. Wily no Saigo! (Japan)</description>
-		<disk name="Rockman 3 - Dr. Wily no Saigo! (Japan).chd" sha1="dc59a0dd222ea526a085b11b2b6767d7dc7087ee"/>
+		<description>Rockman 3 - Dr. Wily no Saigo! (Japan) (En) (AfroJackX) (v0.3)</description>
+		<disk name="Rockman 3 - Dr. Wily no Saigo! (Japan) (En) (AfroJackX) (v0.3).chd" sha1="4b537718c0f85f12bc16bba3a7400aebec387b11"/>
 		<ra_hash>ed959a44bd61a2bb317268283ea8ce98</ra_hash>
 		<url>https://retroachievements.org/game/8295/hashes</url>
 	</machine>
 
-	<machine name="Retail/Rockman 4 - Aratanaru Yabou!! (Japan)">
+	<machine name="Retail/Megaman 4 - A New Ambition!! (Japan) (En) (AfroJackX) (v0.3)">
 		<category></category>
 		<source>Redump</source>
-		<description>Rockman 4 - Aratanaru Yabou!! (Japan)</description>
-		<disk name="Rockman 4 - Aratanaru Yabou!! (Japan).chd" sha1="69d74b9413c351747d65142a4d190601cbb7658b"/>
+		<description>Megaman 4 - A New Ambition!! (Japan) (En) (AfroJackX) (v0.3)</description>
+		<disk name="Megaman 4 - A New Ambition!! (Japan) (En) (AfroJackX) (v0.3).chd" sha1="5725123bcf0f4368c581da0d9e02c80623b48eb1"/>
 		<ra_hash>829460e73fecf76b2a99bba54bd93426</ra_hash>
 		<url>https://retroachievements.org/game/6807/hashes</url>
 	</machine>
 
-	<machine name="Retail/Rockman 5 - Blues no Wana! (Japan)">
+	<machine name="Retail/Megaman 5 - Proto Man's Trap! (Japan) (En) (AfroJackX) (v0.3)">
 		<category></category>
 		<source>Redump</source>
-		<description>Rockman 5 - Blues no Wana! (Japan)</description>
-		<disk name="Rockman 5 - Blues no Wana! (Japan).chd" sha1="16af5a027a53e314bf6f0e68c7a3f6f3529c66e5"/>
+		<description>Megaman 5 - Proto Man's Trap! (Japan) (En) (AfroJackX) (v0.3)</description>
+		<disk name="Megaman 5 - Proto Man's Trap! (Japan) (En) (AfroJackX) (v0.3).chd" sha1="140514aab2021d6011c8fa5f249d4d27cdcc6186"/>
 		<ra_hash>d2a95355ede1f0b1129134bbf204bd49</ra_hash>
 		<url>https://retroachievements.org/game/3784/hashes</url>
 	</machine>
 
-	<machine name="Retail/Rockman 6 - Shijou Saidai no Tatakai!! (Japan)">
+	<machine name="Retail/Megaman 6 - The Greatest Battle Ever!! (Japan) (En) (AfroJackX) (v0.3)">
 		<category></category>
 		<source>Redump</source>
-		<description>Rockman 6 - Shijou Saidai no Tatakai!! (Japan)</description>
-		<disk name="Rockman 6 - Shijou Saidai no Tatakai!! (Japan).chd" sha1="5b2a04ee7ea63ddce4f1c4628694aa9bdff7b384"/>
+		<description>Megaman 6 - The Greatest Battle Ever!! (Japan) (En) (AfroJackX) (v0.3)</description>
+		<disk name="Megaman 6 - The Greatest Battle Ever!! (Japan) (En) (AfroJackX) (v0.3).chd" sha1="a12e44d827aecedf3557aea1aeb3a8953365ee20"/>
 		<ra_hash>1105da76e969ea68bd0dabfab66a9727</ra_hash>
 		<url>https://retroachievements.org/game/3777/hashes</url>
 	</machine>
@@ -9260,11 +9260,11 @@
 		<url>https://retroachievements.org/game/17173/hashes</url>
 	</machine>
 
-	<machine name="Retail/Suzuki Bakuhatsu (Japan)">
+	<machine name="Retail/Suzuki Bakuhatsu (Japan) (En) (Kazetrigger) (v1.2)">
 		<category></category>
 		<source>Redump</source>
-		<description>Suzuki Bakuhatsu (Japan)</description>
-		<disk name="Suzuki Bakuhatsu (Japan).chd" sha1="5b30815043adc5c1a6ebf21fa03ec9122d03175b"/>
+		<description>Suzuki Bakuhatsu (Japan) (En) (Kazetrigger) (v1.2)</description>
+		<disk name="Suzuki Bakuhatsu (Japan) (En) (Kazetrigger) (v1.2).chd" sha1="a7df7cbd1709ef6bb6ce40ac277e4f2f64db5f6f"/>
 		<ra_hash>d5a2e2e59fd52cb08ccac936bdd8791e</ra_hash>
 		<url>https://retroachievements.org/game/21999/hashes</url>
 	</machine>
@@ -10469,11 +10469,11 @@
 		<url>https://retroachievements.org/game/25707/hashes</url>
 	</machine>
 
-	<machine name="Retail/Wonder Trek (Japan)">
+	<machine name="Retail/Wonder Trek (Japan) (En) (Chapu) (v1.0)">
 		<category></category>
 		<source>Redump</source>
-		<description>Wonder Trek (Japan)</description>
-		<disk name="Wonder Trek (Japan).chd" sha1="20ec593ade210d89cf9a0da3fd03c1ed9584f81f"/>
+		<description>Wonder Trek (Japan) (En) (Chapu) (v1.0)</description>
+		<disk name="Wonder Trek (Japan) (En) (Chapu) (v1.0).chd" sha1="7aee5c39e4618cf93fee4506d08f13416271e209"/>
 		<ra_hash>22c97c7196af50ba8a0831856088aa32</ra_hash>
 		<url>https://retroachievements.org/game/27056/hashes</url>
 	</machine>
