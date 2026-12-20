@@ -9,8 +9,8 @@
 		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/18-nintendo-ds/games</url>
-		<titlecount>887</titlecount>
-		<hashcount>887</hashcount>
+		<titlecount>888</titlecount>
+		<hashcount>888</hashcount>
 	</header>
 
 	<game name="Retail/1 vs 100 (USA)">
@@ -6998,12 +6998,20 @@
 		<url>https://retroachievements.org/game/14823/hashes</url>
 	</game>
 
-	<game name="Retail/Super Princess Peach (Europe) (En,Fr,De,Es,It)">
+	<game name="Retail/Super Princess Peach/Super Princess Peach (Europe) (En,Fr,De,Es,It)">
 		<category></category>
 		<source>No-Intro</source>
 		<description>Super Princess Peach (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Super Princess Peach (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="4AECE112" md5="771a8e925cef17ddbce3a3f7a246d141" sha1="ab7f9db93f7517d4c6db289ff2fed477e5bd0d0b"/>
 		<ra_hash>d68d66fa38112e6ab59518caf2aca179</ra_hash>
+		<url>https://retroachievements.org/game/9252/hashes</url>
+	</game>
+	<game name="Retail/Super Princess Peach/Super Princess Peach (Europe) (Ru)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Super Princess Peach (Europe) (Ru)</description>
+		<rom name="Super Princess Peach (Europe) (Ru).nds" size="28689032" crc="5A9B8DCF" md5="3d38053de54651594615eebf4359cf8b" sha1="e6692bd83ffeaf1dc74686cd611a1390f02f75ba"/>
+		<ra_hash>ea4572d853a77522aead47d533b83e2d</ra_hash>
 		<url>https://retroachievements.org/game/9252/hashes</url>
 	</game>
 

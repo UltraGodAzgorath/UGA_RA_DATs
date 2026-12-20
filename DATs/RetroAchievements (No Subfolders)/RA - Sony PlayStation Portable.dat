@@ -7,8 +7,8 @@
 		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/41-playstation-portable/games</url>
-		<titlecount>370</titlecount>
-		<hashcount>466</hashcount>
+		<titlecount>371</titlecount>
+		<hashcount>468</hashcount>
 	</header>
 
 	<machine name=".hack--Link (Japan) (En)">
@@ -2204,6 +2204,25 @@
 		<disk name="Hexyz Force (USA).chd" sha1="1565574c99cb7b3f1dee5a7c444bd1414c7965fe"/>
 		<ra_hash>9ca9181c192ea6c81b235869100e9096</ra_hash>
 		<url>https://retroachievements.org/game/2883/hashes</url>
+	</machine>
+
+	<machine name="Higurashi no Naku Koro ni - Jan (No Auto-Play) (En) (v1.0) (DrewM-Hax0r)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Higurashi no Naku Koro ni - Jan (No Auto-Play) (En) (v1.0) (DrewM-Hax0r)</description>
+		<release name="Higurashi no Naku Koro ni - Jan (No Auto-Play) (En) (v1.0) (DrewM-Hax0r)" region="English"/>
+		<disk name="Higurashi no Naku Koro ni - Jan (No Auto-Play) (En) (v1.0) (DrewM-Hax0r).chd" sha1="9c8ccd77bb9814a923e0ac51b02fdf553af8db09"/>
+		<ra_hash>f733b2afe6069106addb8b8a58d9bab1</ra_hash>
+		<url>https://retroachievements.org/game/36476/hashes</url>
+	</machine>
+	<machine name="Higurashi no Naku Koro ni - Jan (No Auto-Play) (Japan) (v1.0) (DrewM-Hax0r)" cloneof="Higurashi no Naku Koro ni - Jan (No Auto-Play) (En) (v1.0) (DrewM-Hax0r)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Higurashi no Naku Koro ni - Jan (No Auto-Play) (Japan) (v1.0) (DrewM-Hax0r)</description>
+		<release name="Higurashi no Naku Koro ni - Jan (No Auto-Play) (Japan) (v1.0) (DrewM-Hax0r)" region="Japan"/>
+		<disk name="Higurashi no Naku Koro ni - Jan (No Auto-Play) (Japan) (v1.0) (DrewM-Hax0r).chd" sha1="f81fcd27d43408a0edbfbccceb45ca38c487f185"/>
+		<ra_hash>4af5b7a2c05662dcf4e8794b446c9f9b</ra_hash>
+		<url>https://retroachievements.org/game/36476/hashes</url>
 	</machine>
 
 	<machine name="Hive Sweeper (Europe) (minis) (PSN)">

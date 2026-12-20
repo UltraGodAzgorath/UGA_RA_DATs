@@ -4865,7 +4865,7 @@
 		<category></category>
 		<source>Redump</source>
 		<description>King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix)</description>
-		<disk name="King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix).chd" sha1="4fdc2b6455daff026751d4dacd20fb52452e8223"/>
+		<disk name="King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix).chd" sha1="8252abb0884fb46a5dcd1ec316af8ef5b4d5fd86"/>
 		<ra_hash>54efd85dda05c355545492ef7b69d51a</ra_hash>
 		<url>https://retroachievements.org/game/14050/hashes</url>
 	</machine>

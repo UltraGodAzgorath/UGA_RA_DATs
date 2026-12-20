@@ -9,8 +9,8 @@
 		<date>20 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/2-nintendo-64/games</url>
-		<titlecount>847</titlecount>
-		<hashcount>847</hashcount>
+		<titlecount>848</titlecount>
+		<hashcount>848</hashcount>
 	</header>
 
 	<game name="Hack/007 - Goldfinger (Hack) (Various)">
@@ -353,6 +353,15 @@
 		<rom name="Banjo-Kazooie - New Horizons (v1.0) (Bynine Studio).z64" size="67108864" crc="CCB5058C" md5="d6bfe8baf97dc7663158e4c2daec78ed" sha1="42426c5dd44b61284c2364328185bb687ca7a992"/>
 		<ra_hash>d6bfe8baf97dc7663158e4c2daec78ed</ra_hash>
 		<url>https://retroachievements.org/game/31885/hashes</url>
+	</game>
+
+	<game name="Hack/Banjo-Kazooie - NightBear Before Christmas (v1.0) (Kurko Mods)">
+		<category>Nintendo 64</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Banjo-Kazooie - NightBear Before Christmas (v1.0) (Kurko Mods)</description>
+		<rom name="Banjo-Kazooie - NightBear Before Christmas (v1.0) (Kurko Mods).z64" size="67108864" crc="43D7324F" md5="a49ecbe187d499b5788f5116628db02b" sha1="eb3863ae260cc6b248aa3f69dc4f5d712799e09e"/>
+		<ra_hash>a49ecbe187d499b5788f5116628db02b</ra_hash>
+		<url>https://retroachievements.org/game/19487/hashes</url>
 	</game>
 
 	<game name="Hack/Banjo-Kazooie - Nostalgia 64 (v1.1) (Kurko Mods)">

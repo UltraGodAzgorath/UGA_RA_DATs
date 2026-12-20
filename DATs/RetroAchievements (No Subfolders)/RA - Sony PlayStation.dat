@@ -96,7 +96,7 @@
 		<source>Redump</source>
 		<description>Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1)</description>
 		<release name="Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1)" region="Japan"/>
-		<release name="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 1) (Rev 1) (En) (Load Word Team) (v1.1)" region="Asia"/>
+		<release name="Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1)" region="Asia"/>
 		<rom name="Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1).m3u" size="188" crc="C84EAFC7" md5="dde45acc197543fc2d67f70a440ce0fe" sha1="56f939129c593dcd156babab61023bc2a3dd7c0c"/>
 		<disk name="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 1) (Rev 1) (En) (Load Word Team) (v1.1).chd" sha1="bcbb3d242b70b89aa8a88b310c70b1c82eb476f6"/>
 		<ra_hash>63e54a7f2936767384f873ca2cf351b6</ra_hash>
@@ -104,7 +104,7 @@
 		<ra_hash>34c17c453e473a495aba0ced0cb75c21</ra_hash>
 		<url>https://retroachievements.org/game/11308/hashes</url>
 	</machine>
-	<machine name="Ace Combat 3 - Electrosphere (Japan, Asia) (Es) (v1.1) (Tio Victor)" cloneof="Ace Combat 3 - Electrosphere (Japan, Asia) (Disc 1) (Rev 1) (En) (Load Word Team) (v1.1)">
+	<machine name="Ace Combat 3 - Electrosphere (Japan, Asia) (Es) (v1.1) (Tio Victor)" cloneof="Ace Combat 3 - Electrosphere (Japan, Asia) (Rev 1) (En) (Load Word Team) (v1.1)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
 		<description>Ace Combat 3 - Electrosphere (Japan, Asia) (Es) (v1.1) (Tio Victor)</description>
@@ -5577,7 +5577,7 @@
 		<source>Redump</source>
 		<description>King's Field (Japan) (En) (John Osborne) (v1.0) (save bug fix)</description>
 		<release name="King&#x27;s Field (Japan) (En) (John Osborne) (v1.0) (save bug fix)" region="Japan"/>
-		<disk name="King&#x27;s Field (Japan) (En) (John Osborne) (v1.0) (save bug fix).chd" sha1="4fdc2b6455daff026751d4dacd20fb52452e8223"/>
+		<disk name="King&#x27;s Field (Japan) (En) (John Osborne) (v1.0) (save bug fix).chd" sha1="8252abb0884fb46a5dcd1ec316af8ef5b4d5fd86"/>
 		<ra_hash>54efd85dda05c355545492ef7b69d51a</ra_hash>
 		<url>https://retroachievements.org/game/14050/hashes</url>
 	</machine>

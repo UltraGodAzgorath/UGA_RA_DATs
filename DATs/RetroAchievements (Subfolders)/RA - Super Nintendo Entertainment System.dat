@@ -6616,19 +6616,19 @@
 		<url>https://retroachievements.org/game/3180/hashes</url>
 	</game>
 
-	<game name="Hack/Legacy/LEGACY_1.11">
+	<game name="Hack/Legacy/SMW - Legacy (Hack) (v1.11)">
 		<category>Super Nintendo</category>
 		<source>Unknown</source>
-		<description>LEGACY_1.11</description>
-		<rom name="LEGACY_1.11.sfc" size="4194304" crc="878913B6" md5="92a4309891caf4af31fe937405beed60" sha1="340d95a4251925bd4eeee41e02bec472d4484d98"/>
+		<description>SMW - Legacy (Hack) (v1.11)</description>
+		<rom name="SMW - Legacy (Hack) (v1.11).sfc" size="4194304" crc="878913B6" md5="92a4309891caf4af31fe937405beed60" sha1="340d95a4251925bd4eeee41e02bec472d4484d98"/>
 		<ra_hash>92a4309891caf4af31fe937405beed60</ra_hash>
 		<url>https://retroachievements.org/game/50074/hashes</url>
 	</game>
-	<game name="Hack/Legacy/LEGACY_PTBR_1.11">
+	<game name="Hack/Legacy/SMW - Legacy (Hack) (PtBr) (v1.11)">
 		<category>Super Nintendo</category>
 		<source>Unknown</source>
-		<description>LEGACY_PTBR_1.11</description>
-		<rom name="LEGACY_PTBR_1.11.sfc" size="4194304" crc="03E66E3E" md5="d9b623f2af20a0234f957a9ebf893041" sha1="ccf5deec5c9d4881b65268b96b7f2dbc2301284a"/>
+		<description>SMW - Legacy (Hack) (PtBr) (v1.11)</description>
+		<rom name="SMW - Legacy (Hack) (PtBr) (v1.11).sfc" size="4194304" crc="03E66E3E" md5="d9b623f2af20a0234f957a9ebf893041" sha1="ccf5deec5c9d4881b65268b96b7f2dbc2301284a"/>
 		<ra_hash>d9b623f2af20a0234f957a9ebf893041</ra_hash>
 		<url>https://retroachievements.org/game/50074/hashes</url>
 	</game>
@@ -7316,7 +7316,7 @@
 		<url>https://retroachievements.org/game/5504/hashes</url>
 	</game>
 
-	<game name="Retail/Mario &amp; Wario/Mario &amp; Wario (Japan) (Controller Hack) (v1.0) (KingMike)">
+	<game name="Retail/Mario to Wario/Mario &amp; Wario (Japan) (Controller Hack) (v1.0) (KingMike)">
 		<category>Super Nintendo</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Mario &amp; Wario (Japan) (Controller Hack) (v1.0) (KingMike)</description>
@@ -7324,7 +7324,7 @@
 		<ra_hash>8582a153318bafe2058533f8d2b46fd2</ra_hash>
 		<url>https://retroachievements.org/game/3225/hashes</url>
 	</game>
-	<game name="Retail/Mario &amp; Wario/Mario to Wario (Japan) (En)">
+	<game name="Retail/Mario to Wario/Mario to Wario (Japan) (En)">
 		<category>Super Nintendo</category>
 		<source>No-Intro</source>
 		<description>Mario to Wario (Japan) (En)</description>
