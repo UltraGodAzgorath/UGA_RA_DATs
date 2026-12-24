@@ -5,12 +5,12 @@
 		<name>RA - Nintendo GameCube</name>
 		<description>Nintendo GameCube</description>
 		<category>Subfolders</category>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/16-gamecube/games</url>
-		<titlecount>286</titlecount>
-		<hashcount>308</hashcount>
+		<titlecount>287</titlecount>
+		<hashcount>309</hashcount>
 	</header>
 
 	<game name="Retail/1080 Avalanche (USA)">
@@ -2297,6 +2297,15 @@
 		<rom name="Super Monkey Ball 2 - Super Monkey Ball Gaiden (v1.0) (Cutsman).rvz" size="716113640" crc="D9D0921B" md5="e4531654e3c8e16ca7230868defbab17" sha1="fa01a57054dd002f7fc709d0e706db6dfdc707ba"/>
 		<ra_hash>1d10070b4d082c04f3daa7f4c35b6177</ra_hash>
 		<url>https://retroachievements.org/game/38561/hashes</url>
+	</game>
+
+	<game name="Hack/Super Monkey Ball 2 - Winter Wonderland (v1.0) (Various Creators)">
+		<category></category>
+		<source>Redump, Lost Level Archive</source>
+		<description>Super Monkey Ball 2 - Winter Wonderland (v1.0) (Various Creators)</description>
+		<rom name="Super Monkey Ball 2 - Winter Wonderland (v1.0) (Various Creators).rvz" size="849385944" crc="4E60ACB0" md5="9ea459dea2ab48a2f2738f835d9e9069" sha1="3b571e229e9f4bd8968ba34e24282996407c566f"/>
+		<ra_hash>f2c84d097188ffc1d4f6e4b5a9c98d87</ra_hash>
+		<url>https://retroachievements.org/game/50018/hashes</url>
 	</game>
 
 	<game name="Hack/Super Monkey Ball - Fright Night">

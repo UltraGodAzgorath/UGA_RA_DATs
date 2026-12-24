@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Super Nintendo Entertainment System</name>
 		<description>Super Nintendo Entertainment System</description>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/3-snes/games</url>
-		<titlecount>2005</titlecount>
-		<hashcount>2005</hashcount>
+		<titlecount>2007</titlecount>
+		<hashcount>2007</hashcount>
 	</header>
 
 	<game name="16 BIT XMAS 2011 - Christmas Craze (World) (Aftermarket) (Unl)">
@@ -13337,6 +13337,24 @@
 		<rom name="SMW - Mario's Mystery Meat (Eminus).sfc" size="3145728" crc="836941D2" md5="c0d9749e2c3b0d0df6ed3ed20dd9af4c" sha1="a6908b69410b09b40a51c968eaedf11bbb88900b"/>
 		<ra_hash>c0d9749e2c3b0d0df6ed3ed20dd9af4c</ra_hash>
 		<url>https://retroachievements.org/game/3388/hashes</url>
+	</game>
+
+	<game name="SMW - Marios Christmas Adventure (v20241226) (Saphros)" cloneof="SMW - Marios Christmas Adventure 2 (v20251129) (Saphros)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>SMW - Marios Christmas Adventure (v20241226) (Saphros)</description>
+		<rom name="SMW - Marios Christmas Adventure (v20241226) (Saphros).sfc" size="4194304" crc="0257FA7F" md5="49e2b1dd51d02b2d8cddda34188204a3" sha1="3059bdb1ceae04ea1edb483da9001e43611772ed"/>
+		<ra_hash>49e2b1dd51d02b2d8cddda34188204a3</ra_hash>
+		<url>https://retroachievements.org/game/50080/hashes</url>
+	</game>
+	<game name="SMW - Marios Christmas Adventure 2 (v20251129) (Saphros)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>SMW - Marios Christmas Adventure 2 (v20251129) (Saphros)</description>
+		<release name="SMW - Marios Christmas Adventure 2 (v20251129) (Saphros)" region="World"/>
+		<rom name="SMW - Marios Christmas Adventure 2 (v20251129) (Saphros).sfc" size="4194304" crc="38FB5BFA" md5="de3c1cb6af6b0da2930f46e9267851cd" sha1="ff034bf999d70939753b78cb76f0346bec9ebdf3"/>
+		<ra_hash>de3c1cb6af6b0da2930f46e9267851cd</ra_hash>
+		<url>https://retroachievements.org/game/50080/hashes</url>
 	</game>
 
 	<game name="SMW - Marvel Quiz Quest (v2.0) (BillyTime! Games)" cloneof="SMW - Marvel Quiz Quest (v3.0) (BillyTime! Games)">

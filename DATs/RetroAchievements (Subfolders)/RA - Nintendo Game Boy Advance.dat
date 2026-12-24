@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Game Boy Advance</name>
 		<description>Nintendo Game Boy Advance</description>
 		<category>Subfolders</category>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/5-game-boy-advance/games</url>
-		<titlecount>1265</titlecount>
-		<hashcount>1265</hashcount>
+		<titlecount>1266</titlecount>
+		<hashcount>1266</hashcount>
 	</header>
 
 	<game name="Retail/007 - NightFire (USA, Europe) (En,Fr,De)">
@@ -4143,12 +4143,20 @@
 		<url>https://retroachievements.org/game/5077/hashes</url>
 	</game>
 
-	<game name="Retail/Guru Logic Champ (Japan)">
+	<game name="Retail/Guru Logic Champ/Guru Logic Champ (Japan)">
 		<category>GBA</category>
 		<source>No-Intro</source>
 		<description>Guru Logic Champ (Japan)</description>
 		<rom name="Guru Logic Champ (Japan).gba" size="4194304" crc="30D04AD9" md5="3a7de010d9d7bb209fe8c8670ed97fec" sha1="77588b6e802de57d1d826c4d43e4c3b0e3aebdae"/>
 		<ra_hash>3a7de010d9d7bb209fe8c8670ed97fec</ra_hash>
+		<url>https://retroachievements.org/game/7945/hashes</url>
+	</game>
+	<game name="Retail/Guru Logic Champ/Guru Logic Champ (Japan) (En) (v1.2) (brandnewscooby)">
+		<category>GBA</category>
+		<source>No-Intro</source>
+		<description>Guru Logic Champ (Japan) (En) (v1.2) (brandnewscooby)</description>
+		<rom name="Guru Logic Champ (Japan) (En) (v1.2) (brandnewscooby).gba" size="4194304" crc="1E7669D2" md5="ab1fc68b7f2ca9eb2d0206eff3348f07" sha1="7af03b5e98150d4675665bd4c55fbc293184b493"/>
+		<ra_hash>ab1fc68b7f2ca9eb2d0206eff3348f07</ra_hash>
 		<url>https://retroachievements.org/game/7945/hashes</url>
 	</game>
 

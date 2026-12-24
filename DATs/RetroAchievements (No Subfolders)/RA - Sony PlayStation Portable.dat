@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation Portable</name>
 		<description>Sony PlayStation Portable</description>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/41-playstation-portable/games</url>
-		<titlecount>371</titlecount>
-		<hashcount>468</hashcount>
+		<titlecount>373</titlecount>
+		<hashcount>474</hashcount>
 	</header>
 
 	<machine name=".hack--Link (Japan) (En)">
@@ -1311,6 +1311,16 @@
 		<disk name="Echochrome (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Ru).chd" sha1="11f654d51d07198e8b5aa033047f07a8111c8a57"/>
 		<ra_hash>062e79e900d2cdbfea6f98646cab9d26</ra_hash>
 		<url>https://retroachievements.org/game/2977/hashes</url>
+	</machine>
+
+	<machine name="Edge (USA) (minis) (PSN)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Edge (USA) (minis) (PSN)</description>
+		<release name="Edge (USA) (minis) (PSN)" region="USA"/>
+		<disk name="Edge (USA) (minis) (PSN).chd" sha1="828c6db277ea501e2bfc5c50a01c3d3cb167a4ea"/>
+		<ra_hash>9395f3c5d0e926542466183895f65136</ra_hash>
+		<url>https://retroachievements.org/game/29670/hashes</url>
 	</machine>
 
 	<machine name="Eiyuu Densetsu - Sora no Kiseki the 3rd (Japan) (v1.01)">
@@ -3648,6 +3658,49 @@
 		<disk name="Phantasy Star Portable (USA).chd" sha1="290251278e9b3266cedd55878cf76c855b28bc87"/>
 		<ra_hash>5c7de53c9d8fc8aa09ef258f57acb44b</ra_hash>
 		<url>https://retroachievements.org/game/3738/hashes</url>
+	</machine>
+
+	<machine name="Phantasy Star Portable 2 Infinity (Japan) (60fps + Right Analog Support)" cloneof="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Phantasy Star Portable 2 Infinity (Japan) (60fps + Right Analog Support)</description>
+		<release name="Phantasy Star Portable 2 Infinity (Japan) (60fps + Right Analog Support)" region="Japan"/>
+		<disk name="Phantasy Star Portable 2 Infinity (Japan) (60fps + Right Analog Support).chd" sha1="5fd8c25ba175869f745d39db52566f09f3853319"/>
+		<ra_hash>0387482f0a819a3109cd67c5a88e9b1c</ra_hash>
+		<url>https://retroachievements.org/game/18762/hashes</url>
+	</machine>
+	<machine name="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)">
+		<category>Retail</category>
+		<source>Redump, RAPatches, Lost Level Archive</source>
+		<description>Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)</description>
+		<release name="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)" region="English"/>
+		<disk name="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support).chd" sha1="327e778e87c6ef7afc6a212350f136b4f217b8c7"/>
+		<ra_hash>149862d676100ba4613e9d2983508d17</ra_hash>
+		<url>https://retroachievements.org/game/18762/hashes</url>
+	</machine>
+	<machine name="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu)" cloneof="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)">
+		<category>Retail</category>
+		<source>Lost Level Archive</source>
+		<description>Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu)</description>
+		<disk name="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu).chd" sha1="f0c40b0ffd62161918d746459f42b48d190c3c29"/>
+		<ra_hash>ea35726f9ca3ba51a33f2ecfe486b32e</ra_hash>
+		<url>https://retroachievements.org/game/18762/hashes</url>
+	</machine>
+	<machine name="Phantasy Star Portable 2 Infinity (Japan) (PSP) (PSN)" cloneof="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Phantasy Star Portable 2 Infinity (Japan) (PSP) (PSN)</description>
+		<disk name="Phantasy Star Portable 2 Infinity (Japan) (PSP) (PSN).chd" sha1="ab387be8edc0b4dd0f824bf690cc90aa04eeb669"/>
+		<ra_hash>ce3aef49b6d24fb1dc79f99824283229</ra_hash>
+		<url>https://retroachievements.org/game/18762/hashes</url>
+	</machine>
+	<machine name="Phantasy Star Portable 2 Infinity (Japan)" cloneof="Phantasy Star Portable 2 Infinity (Japan) (En) (v2.0) (Weyu) (60fps + Right Analog Support)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Phantasy Star Portable 2 Infinity (Japan)</description>
+		<disk name="Phantasy Star Portable 2 Infinity (Japan).chd" sha1="c133195cad138488908d1e739c62285a9de64a8d"/>
+		<ra_hash>23cfc8d7034f6a8c263e51c6704c78f2</ra_hash>
+		<url>https://retroachievements.org/game/18762/hashes</url>
 	</machine>
 
 	<machine name="Phantom Brave - The Hermuda Triangle (USA) (PSP) (PSN)">

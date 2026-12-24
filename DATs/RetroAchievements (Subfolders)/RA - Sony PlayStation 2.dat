@@ -5,12 +5,12 @@
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
 		<category>Subfolders</category>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
-		<titlecount>978</titlecount>
-		<hashcount>1275</hashcount>
+		<titlecount>984</titlecount>
+		<hashcount>1287</hashcount>
 	</header>
 
 	<machine name="Retail/007 - Agent Under Fire/007 - Agent Under Fire (USA)">
@@ -1218,6 +1218,23 @@
 		<disk name="Cel Damage Overdrive (Europe) (En,Fr,De,Es,It).chd" sha1="cb4ce70b5c3484602c9d1181df81239dae3afb0b"/>
 		<ra_hash>60b7760ac102ed8faf41e7bae5373837</ra_hash>
 		<url>https://retroachievements.org/game/21672/hashes</url>
+	</machine>
+
+	<machine name="Retail/ChainDive/Chain Dive (Japan)">
+		<category></category>
+		<source>Redump</source>
+		<description>Chain Dive (Japan)</description>
+		<disk name="Chain Dive (Japan).chd" sha1="57d8aeff68150ef29740ac82261ed5d25d2398b5"/>
+		<ra_hash>ecbc065fb19a2672d1aed0be9effff75</ra_hash>
+		<url>https://retroachievements.org/game/27503/hashes</url>
+	</machine>
+	<machine name="Retail/ChainDive/Chain Dive (Japan) (En) (v1.0) (Bar Transmitter51)">
+		<category></category>
+		<source>Redump, RAPatches</source>
+		<description>Chain Dive (Japan) (En) (v1.0) (Bar Transmitter51)</description>
+		<disk name="Chain Dive (Japan) (En) (v1.0) (Bar Transmitter51).chd" sha1="bb6d7bea55a1a5d667472b511d7ce9b716c6bc57"/>
+		<ra_hash>39860df0cf02eb415aa444c7a664c725</ra_hash>
+		<url>https://retroachievements.org/game/27503/hashes</url>
 	</machine>
 
 	<machine name="Retail/Champions - Return to Arms (USA)">
@@ -3250,6 +3267,55 @@
 		<disk name="Fate-Unlimited Codes (Japan).chd" sha1="15381d60172ae0687e9b06b0c742770c36761680"/>
 		<ra_hash>fd2c7e789dc7d9799722e018ae8097ee</ra_hash>
 		<url>https://retroachievements.org/game/21857/hashes</url>
+	</machine>
+
+	<machine name="Retail/FIFA 07/FIFA 07 (Europe) (En,Nl,Sv,No,Da)">
+		<category></category>
+		<source>Redump</source>
+		<description>FIFA 07 (Europe) (En,Nl,Sv,No,Da)</description>
+		<disk name="FIFA 07 (Europe) (En,Nl,Sv,No,Da).chd" sha1="a63c42fe95c9d412f28c4ec476d83a5f1ffe0aa6"/>
+		<ra_hash>119444fb991e688ee5c4c43a9a3651e1</ra_hash>
+		<url>https://retroachievements.org/game/26290/hashes</url>
+	</machine>
+	<machine name="Retail/FIFA 07/FIFA 07 (Europe) (En,Pl,Ru,Cs,Hu)">
+		<category></category>
+		<source>Redump</source>
+		<description>FIFA 07 (Europe) (En,Pl,Ru,Cs,Hu)</description>
+		<disk name="FIFA 07 (Europe) (En,Pl,Ru,Cs,Hu).chd" sha1="966b4bff93689e857c4be8fadb5b744f826f58fb"/>
+		<ra_hash>0e705ebe4b1ee27f6e0fdb36043c3d73</ra_hash>
+		<url>https://retroachievements.org/game/26290/hashes</url>
+	</machine>
+	<machine name="Retail/FIFA 07/FIFA 07 (Europe) (Es,Pt)">
+		<category></category>
+		<source>Redump</source>
+		<description>FIFA 07 (Europe) (Es,Pt)</description>
+		<disk name="FIFA 07 (Europe) (Es,Pt).chd" sha1="60555e4c9fe845df91f6419e6ff04c9e3046fc43"/>
+		<ra_hash>01f91048a4809d798059180dab1006f3</ra_hash>
+		<url>https://retroachievements.org/game/26290/hashes</url>
+	</machine>
+	<machine name="Retail/FIFA 07/FIFA 07 (Europe) (Fr,De,It)">
+		<category></category>
+		<source>Redump</source>
+		<description>FIFA 07 (Europe) (Fr,De,It)</description>
+		<disk name="FIFA 07 (Europe) (Fr,De,It).chd" sha1="41b357d66ec26e590af645b86babeab3c39b9526"/>
+		<ra_hash>4017462081779deb95eeb49aa41a3ce5</ra_hash>
+		<url>https://retroachievements.org/game/26290/hashes</url>
+	</machine>
+	<machine name="Retail/FIFA 07/FIFA 07 (Europe, Australia)">
+		<category></category>
+		<source>Redump</source>
+		<description>FIFA 07 (Europe, Australia)</description>
+		<disk name="FIFA 07 (Europe, Australia).chd" sha1="790b43a989786f60aace186866c051041360ee27"/>
+		<ra_hash>0e7398063508c5b7b975bcc702414965</ra_hash>
+		<url>https://retroachievements.org/game/26290/hashes</url>
+	</machine>
+	<machine name="Retail/FIFA 07/FIFA Soccer 07 (USA) (En,Es)">
+		<category></category>
+		<source>Redump</source>
+		<description>FIFA Soccer 07 (USA) (En,Es)</description>
+		<disk name="FIFA Soccer 07 (USA) (En,Es).chd" sha1="da24912a32b875fe296400996ecd2b074505e1f7"/>
+		<ra_hash>59a1b7ef5f9faa79f1bfb9f7c067a4d1</ra_hash>
+		<url>https://retroachievements.org/game/26290/hashes</url>
 	</machine>
 
 	<machine name="Retail/FIFA 14/FIFA 14 (Brazil) (En,Fr,Es)">
@@ -5821,6 +5887,15 @@
 		<disk name="Marvel vs. Capcom 2 - New Age of Heroes (USA).chd" sha1="13d105b121d5153d80c3a789a51f2aec25d59295"/>
 		<ra_hash>1b17bdb20032b6db6aaaefb02cee37a5</ra_hash>
 		<url>https://retroachievements.org/game/20657/hashes</url>
+	</machine>
+
+	<machine name="Retail/Matrix, The - Path of Neo (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Matrix, The - Path of Neo (USA)</description>
+		<disk name="Matrix, The - Path of Neo (USA).chd" sha1="bb825559dc33a4c3ae9f1523219acbd967db9e67"/>
+		<ra_hash>b5a1b32cbc7da81521741bbfed0d817f</ra_hash>
+		<url>https://retroachievements.org/game/20823/hashes</url>
 	</machine>
 
 	<machine name="Retail/Max Payne (USA) (Anti-Cheat) (Bartis1989)">
@@ -9039,6 +9114,15 @@
 		<url>https://retroachievements.org/game/21113/hashes</url>
 	</machine>
 
+	<machine name="Retail/Smuggler's Run 2 - Hostile Territory (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Smuggler's Run 2 - Hostile Territory (USA)</description>
+		<disk name="Smuggler's Run 2 - Hostile Territory (USA).chd" sha1="474e5891fb9e6975158af97739ce1581de75380b"/>
+		<ra_hash>b0703f0436f3de8515a2aee2f7b55426</ra_hash>
+		<url>https://retroachievements.org/game/21114/hashes</url>
+	</machine>
+
 	<machine name="Retail/SNK vs. Capcom - SVC Chaos (Europe)">
 		<category></category>
 		<source>Redump</source>
@@ -10216,6 +10300,23 @@
 		<disk name="Total Overdose - A Gunslinger's Tale in Mexico (USA) (En,Fr,Es) (60fps) (v1.0) (Souzooka).chd" sha1="c66bcc5f6348cb91d282f3c7d2299428948c0b4c"/>
 		<ra_hash>67ef91da5535fca2af56b5711f6faf11</ra_hash>
 		<url>https://retroachievements.org/game/20815/hashes</url>
+	</machine>
+
+	<machine name="Retail/Tourist Trophy/Tourist Trophy (USA)">
+		<category></category>
+		<source>Redump</source>
+		<description>Tourist Trophy (USA)</description>
+		<disk name="Tourist Trophy (USA).chd" sha1="a4b5776455a95a367b4c20b836aa05bd91cdd58c"/>
+		<ra_hash>edd572b763ec46cfbe0f3322ba277c7b</ra_hash>
+		<url>https://retroachievements.org/game/24612/hashes</url>
+	</machine>
+	<machine name="Retail/Tourist Trophy/Tourist Trophy - The Real Riding Simulator (Europe) (En,Fr,De,Es,It)">
+		<category></category>
+		<source>Redump</source>
+		<description>Tourist Trophy - The Real Riding Simulator (Europe) (En,Fr,De,Es,It)</description>
+		<disk name="Tourist Trophy - The Real Riding Simulator (Europe) (En,Fr,De,Es,It).chd" sha1="57598188d3759b588ab67c0a2c12f5c5f33c9a80"/>
+		<ra_hash>d9ff83688aa82e28d318f8ef01c7f7b8</ra_hash>
+		<url>https://retroachievements.org/game/24612/hashes</url>
 	</machine>
 
 	<machine name="Retail/Transformers (USA) (AntiCheat Patch) (v1.1) (Souzooka)">

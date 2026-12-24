@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Famicom Disk System</name>
 		<description>Nintendo Famicom Disk System</description>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/81-famicom-disk-system/games</url>
-		<titlecount>151</titlecount>
-		<hashcount>151</hashcount>
+		<titlecount>152</titlecount>
+		<hashcount>152</hashcount>
 	</header>
 
 	<game name="11 in 1 Ball Series (1992) (-) (AS) (p)">
@@ -228,19 +228,28 @@
 		<url>https://retroachievements.org/game/38974/hashes</url>
 	</game>
 
-	<game name="Clu Clu Land - Welcome to New Clu Clu Land" cloneof="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)">
+	<game name="Clu Clu Land (Japan) (En) (Disk Writer)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Clu Clu Land (Japan) (En) (Disk Writer)</description>
+		<release name="Clu Clu Land (Japan) (En) (Disk Writer)" region="English"/>
+		<rom name="Clu Clu Land (Japan) (En) (Disk Writer).fds" size="65500" crc="85E771B9" md5="a1802300b60961f7670f60acebc88842" sha1="dc1b3e6c0db8d1ad94c619c310f47a28b7adf884"/>
+		<ra_hash>a1802300b60961f7670f60acebc88842</ra_hash>
+		<url>https://retroachievements.org/game/14870/hashes</url>
+	</game>
+	<game name="Clu Clu Land - Welcome to New Clu Clu Land" cloneof="Clu Clu Land (Japan) (En) (Disk Writer)">
 		<category>Retail</category>
 		<source>Unknown</source>
 		<description>Clu Clu Land - Welcome to New Clu Clu Land</description>
+		<release name="Clu Clu Land - Welcome to New Clu Clu Land" region="World"/>
 		<rom name="Clu Clu Land - Welcome to New Clu Clu Land.fds" size="65516" crc="E588C55E" md5="1f1ea7c7f84e95bc9d2b7db11b151b1d" sha1="674a6c47610133138578d20379de4b129c32f8e4"/>
 		<ra_hash>e10a918293ac1be7cbcbf436e2ffd989</ra_hash>
 		<url>https://retroachievements.org/game/14870/hashes</url>
 	</game>
-	<game name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)">
+	<game name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)" cloneof="Clu Clu Land (Japan) (En) (Disk Writer)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)</description>
-		<release name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson)" region="World"/>
 		<rom name="New Clu Clu Land (FDS Conversion) (v1.1) (Morgan Johansson).nes" size="65552" crc="68FF1E95" md5="0c4f98ace862feb863717ec925dbc6d7" sha1="2ed576992a0a262a1658623a41d46a8c84d94496"/>
 		<ra_hash>aee23ed9fbfef07510aa9530ef42febf</ra_hash>
 		<url>https://retroachievements.org/game/14870/hashes</url>

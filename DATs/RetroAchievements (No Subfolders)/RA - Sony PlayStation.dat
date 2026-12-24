@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation</name>
 		<description>Sony PlayStation</description>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/12-playstation/games</url>
-		<titlecount>931</titlecount>
-		<hashcount>1476</hashcount>
+		<titlecount>932</titlecount>
+		<hashcount>1477</hashcount>
 	</header>
 
 	<machine name="...Iru! (Japan) (En) (v1.0) (SnowyAria)">
@@ -11704,6 +11704,16 @@
 		<disk name="WarCraft II - The Dark Saga (USA) (Ru) (RGR Studio).chd" sha1="0029e7a80cfd975109faee74598275f7775fde5a"/>
 		<ra_hash>f764216d111a179cde07708be20be683</ra_hash>
 		<url>https://retroachievements.org/game/11147/hashes</url>
+	</machine>
+
+	<machine name="Weakest Link, The (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Weakest Link, The (USA)</description>
+		<release name="Weakest Link, The (USA)" region="USA"/>
+		<disk name="Weakest Link, The (USA).chd" sha1="ac5534ad337b708a6a93258790e8f7ce95e1a1e6"/>
+		<ra_hash>9f10a2103ee6d39a680572d2632829cb</ra_hash>
+		<url>https://retroachievements.org/game/18069/hashes</url>
 	</machine>
 
 	<machine name="Welcome House (Japan) (En) (Alpha 05FEB2023) (nikita600)">

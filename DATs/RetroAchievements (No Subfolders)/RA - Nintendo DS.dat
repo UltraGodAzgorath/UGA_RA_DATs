@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo DS</name>
 		<description>Nintendo DS</description>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/18-nintendo-ds/games</url>
-		<titlecount>888</titlecount>
-		<hashcount>888</hashcount>
+		<titlecount>890</titlecount>
+		<hashcount>890</hashcount>
 	</header>
 
 	<game name="1 vs 100 (USA)">
@@ -5632,6 +5632,21 @@
 		<url>https://retroachievements.org/game/27561/hashes</url>
 	</game>
 
+	<game name="Neves (Europe) (En,Fr,De,Es,It)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Neves (Europe) (En,Fr,De,Es,It)</description>
+		<release name="Neves (Europe) (En,Fr,De,Es,It)" region="Europe"/>
+		<release name="Neves (Europe) (En,Fr,De,Es,It)" region="France"/>
+		<release name="Neves (Europe) (En,Fr,De,Es,It)" region="Germany"/>
+		<release name="Neves (Europe) (En,Fr,De,Es,It)" region="Italy"/>
+		<release name="Neves (Europe) (En,Fr,De,Es,It)" region="Spain"/>
+		<release name="Neves (Europe) (En,Fr,De,Es,It)" region="English"/>
+		<rom name="Neves (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="2EEE76EC" md5="d968cb6c33b3ce88fa34f0d23594e44d" sha1="25d4612d8e38ed71ef4d46108ad079cb125b980d"/>
+		<ra_hash>467287f2706754e8529412403aeeacb8</ra_hash>
+		<url>https://retroachievements.org/game/15714/hashes</url>
+	</game>
+
 	<game name="New Super Mario Bros. (Europe) (En,Fr,De,Es,It)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -7817,6 +7832,21 @@
 		<rom name="Rub Rabbits!, The (USA) (En,Ja,Fr,De,Es,It).nds" size="134217728" crc="2A92566B" md5="0eaacc206892dd2b7bbe5fe579f86b06" sha1="4d61d73a75261394bf30e0b70b1b4c0cca0f19d4"/>
 		<ra_hash>6522d16ee8064d4315ef221d3cc13583</ra_hash>
 		<url>https://retroachievements.org/game/21559/hashes</url>
+	</game>
+
+	<game name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)</description>
+		<release name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)" region="Europe"/>
+		<release name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)" region="France"/>
+		<release name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)" region="Germany"/>
+		<release name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)" region="Italy"/>
+		<release name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)" region="Spain"/>
+		<release name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1)" region="English"/>
+		<rom name="Runaway - The Dream of the Turtle (Europe) (En,Fr,De,Es,It) (Rev 1).nds" size="134217728" crc="79640DDE" md5="c4c48e082bb5f375a9f1f15afc9aaf04" sha1="fef2a49830789ff69b96df3cfe24466d8a493e18"/>
+		<ra_hash>86629ca8b1338db7cd7f9f67983d801d</ra_hash>
+		<url>https://retroachievements.org/game/38523/hashes</url>
 	</game>
 
 	<game name="Rune Factory - A Fantasy Harvest Moon (Europe) (En,Fr,De,Es,It)">

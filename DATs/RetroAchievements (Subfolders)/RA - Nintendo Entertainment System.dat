@@ -5,8 +5,8 @@
 		<name>RA - Nintendo Entertainment System</name>
 		<description>Nintendo Entertainment System</description>
 		<category>Subfolders</category>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/7-nintendo-entertainment-system/games</url>
 		<titlecount>2002</titlecount>
@@ -11696,14 +11696,6 @@
 		<ra_hash>2becf8af763509ccfc9f515dbb503433</ra_hash>
 		<url>https://retroachievements.org/game/1871/hashes</url>
 	</game>
-	<game name="Retail/Panic Restaurant/Wanpaku Kokkun no Gourmet World (Japan)">
-		<category></category>
-		<source>No-Intro</source>
-		<description>Wanpaku Kokkun no Gourmet World (Japan)</description>
-		<rom name="Wanpaku Kokkun no Gourmet World (Japan).nes" size="262160" crc="6ED1B405" md5="ece980ea03b0c1c2b0e83dd611a832a2" sha1="66f413d2e95c096ab9aa43f9f0559e3be27c58bf"/>
-		<ra_hash>b13b88ba50653822b399c8b8a1c40496</ra_hash>
-		<url>https://retroachievements.org/game/1871/hashes</url>
-	</game>
 
 	<game name="Retail/Paperboy (USA)">
 		<category></category>
@@ -15461,6 +15453,15 @@
 		<rom name="Terminator 2 - Judgment Day (USA).nes" size="262160" crc="425A8509" md5="fffb3cd054b16fcf452a25fecf8d73a8" sha1="77a704066e10a336475d072f4788638f946985b4"/>
 		<ra_hash>fe78b86e0578748b3671c3aeb4ad3d6b</ra_hash>
 		<url>https://retroachievements.org/game/2018/hashes</url>
+	</game>
+
+	<game name="Retail/Terminator, The (USA, Europe)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Terminator, The (USA, Europe)</description>
+		<rom name="Terminator, The (USA, Europe).nes" size="262160" crc="8B666C72" md5="0b644a48b28649c8ca5988fe9190cc7e" sha1="aa97b923de879b42dd70d00335c8196cff38d6a8"/>
+		<ra_hash>81bdec267b0a1793e2af6b4d9f236148</ra_hash>
+		<url>https://retroachievements.org/game/2019/hashes</url>
 	</game>
 
 	<game name="Retail/Tetris (BPS)/Tetris (Bulletproof) (Japan) (Rev 2)">

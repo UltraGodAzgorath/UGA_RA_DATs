@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Arcade</name>
 		<description>Arcade</description>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/27-arcade/games</url>
-		<titlecount>550</titlecount>
-		<hashcount>800</hashcount>
+		<titlecount>551</titlecount>
+		<hashcount>801</hashcount>
 	</header>
 
 	<game name="captcomm">
@@ -27460,6 +27460,77 @@
 		<driver status="preliminary"/>
 		<ra_hash>4f47983ac54499d795afd45260a1cffc</ra_hash>
 		<url>https://retroachievements.org/game/22359/hashes</url>
+	</game>
+
+	<game name="mok">
+		<category>Retail</category>
+		<source>mamesl</source>
+		<description>The Maze of the Kings (GDS-0022)</description>
+		<release name="mok" region="World"/>
+		<year>2002</year>
+		<manufacturer>Sega</manufacturer>
+		<biosset name="bios0" description="epr-21576e (Japan)"/>
+		<biosset name="bios1" description="epr-21576g (Japan)"/>
+		<biosset name="bios2" description="epr-21576h (Japan)"/>
+		<biosset name="bios3" description="epr-21578h (Export)"/>
+		<biosset name="bios4" description="epr-21578g (Export)"/>
+		<biosset name="bios5" description="epr-21578e (Export)"/>
+		<biosset name="bios6" description="epr-21577h (USA)"/>
+		<biosset name="bios7" description="epr-21577g (USA)"/>
+		<biosset name="bios8" description="epr-21577e (USA)"/>
+		<rom name="317-0333-com.pic" size="16384" crc="15fb7792" sha1="03932ba9b1738d5ab75b2a465cc3254e75f59f63"/>
+		<rom name="epr-21576e.ic27" size="2097152" crc="08c0add7" sha1="e7c1a7673cb2ccb21748ef44105e46d1bad7266d"/>
+		<rom name="epr-21576g.ic27" size="2097152" crc="d2a1c6bf" sha1="6d27d71aec4dfba98f66316ae74a1426d567698a"/>
+		<rom name="epr-21576h.ic27" size="2097152" crc="d4895685" sha1="91424d481ff99a8d3f4c45cea6d3f0eada049a6d"/>
+		<rom name="epr-21577e.ic27" size="2097152" crc="cf36e97b" sha1="b085305982e7572e58b03a9d35f17ae319c3bbc6"/>
+		<rom name="epr-21577g.ic27" size="2097152" crc="25f64af7" sha1="99f9e6cc0642319bd2da492611220540add573e8"/>
+		<rom name="epr-21577h.ic27" size="2097152" crc="fdf17452" sha1="5f3e4b677f0046ce690a4f096b0481e5dd8bb6e6"/>
+		<rom name="epr-21578e.ic27" size="2097152" crc="087f09a3" sha1="0418eb2cf9766f0b1b874a4e92528779e22c0a4a"/>
+		<rom name="epr-21578g.ic27" size="2097152" crc="55413214" sha1="bd2748365a9fc1821c9369aa7155d7c41c4df43e"/>
+		<rom name="epr-21578h.ic27" size="2097152" crc="7b452946" sha1="8e9f153bbada24b37066dc45b64a7bf0d4f26a9b"/>
+		<rom name="main_eeprom.bin" size="128" crc="fea29cbb" sha1="4099f1747aafa07db34f6e072cd9bfaa83bae10e"/>
+		<rom name="x76f100_eeprom.bin" size="132" crc="3ea24b6a" sha1="3a730ebcf56e0060fef6b1b02eb2eb7cfb7e61dc"/>
+		<disk name="gds-0022" sha1="ddd6bf6a93f44f04199b278149ded19b26cdcab4" region="gdrom"/>
+		<device_ref name="sh7091"/>
+		<device_ref name="timer"/>
+		<device_ref name="dc_g2if"/>
+		<device_ref name="arm7_le"/>
+		<device_ref name="maple_dc"/>
+		<device_ref name="screen"/>
+		<device_ref name="powervr2"/>
+		<device_ref name="speaker"/>
+		<device_ref name="aica"/>
+		<device_ref name="aicartc"/>
+		<device_ref name="93c46_16"/>
+		<device_ref name="mie"/>
+		<device_ref name="z80"/>
+		<device_ref name="mie_jvs"/>
+		<device_ref name="jvs13551"/>
+		<device_ref name="tmp90ph44"/>
+		<device_ref name="93c46_8"/>
+		<device_ref name="x76f100"/>
+		<device_ref name="m3comm"/>
+		<device_ref name="m68000"/>
+		<device_ref name="ram"/>
+		<device_ref name="nvram"/>
+		<device_ref name="segadimm"/>
+		<device_ref name="sh7091"/>
+		<device_ref name="pci_root"/>
+		<device_ref name="sega315_6154"/>
+		<device_ref name="ide_gdrom"/>
+		<device_ref name="idectrl32bm"/>
+		<device_ref name="ata_slot"/>
+		<device_ref name="gdrom"/>
+		<device_ref name="gdrom_image"/>
+		<device_ref name="cdda"/>
+		<device_ref name="ata_slot"/>
+		<device_ref name="pic16c622"/>
+		<device_ref name="24c01"/>
+		<device_ref name="24c01"/>
+		<device_ref name="93c46_8"/>
+		<driver status="preliminary"/>
+		<ra_hash>c2d9a2f40369d00d479f573eaa305ce3</ra_hash>
+		<url>https://retroachievements.org/game/22516/hashes</url>
 	</game>
 
 	<game name="dkrndmzr">

@@ -5,12 +5,12 @@
 		<name>RA - Nintendo 64</name>
 		<description>Nintendo 64</description>
 		<category>Subfolders</category>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/2-nintendo-64/games</url>
-		<titlecount>848</titlecount>
-		<hashcount>848</hashcount>
+		<titlecount>851</titlecount>
+		<hashcount>851</hashcount>
 	</header>
 
 	<game name="Hack/007 - Goldfinger (Hack) (Various)">
@@ -248,6 +248,15 @@
 		<url>https://retroachievements.org/game/10149/hashes</url>
 	</game>
 
+	<game name="Retail/Automobili Lamborghini (USA)">
+		<category>Nintendo 64</category>
+		<source>No-Intro</source>
+		<description>Automobili Lamborghini (USA)</description>
+		<rom name="Automobili Lamborghini (USA).z64" size="4194304" crc="A4374EAC" md5="ec39579f066a9714ff030d07dec3c9d3" sha1="78b36b48040426478011caef5e11884af2e80375"/>
+		<ra_hash>EC39579F066A9714FF030D07DEC3C9D3</ra_hash>
+		<url>https://retroachievements.org/game/10151/hashes</url>
+	</game>
+
 	<game name="Hack/Banjo Kazooie - The Corrupted Jiggies (v2.0) (Sorra1-Mods)">
 		<category>Nintendo 64</category>
 		<source>No-Intro, RAPatches</source>
@@ -407,6 +416,15 @@
 		<rom name="Banjo-Kazooie - The Gruntch (v1.2) (Kurko Mods).z64" size="67108864" crc="9A253727" md5="7a688e9898b6ee98dcf3904cf1094d04" sha1="7c50845e42c9b7b2be48bddc89d8d70be95c5324"/>
 		<ra_hash>7a688e9898b6ee98dcf3904cf1094d04</ra_hash>
 		<url>https://retroachievements.org/game/19490/hashes</url>
+	</game>
+
+	<game name="Hack/Banjo-Kazooie 4 - Quest for Kurkoins (v1.1) (Kurko Mods)">
+		<category>Nintendo 64</category>
+		<source>Unknown</source>
+		<description>Banjo-Kazooie 4 - Quest for Kurkoins (v1.1) (Kurko Mods)</description>
+		<rom name="Banjo-Kazooie 4 - Quest for Kurkoins (v1.1) (Kurko Mods).z64" size="67108864" crc="76DAF473" md5="1e4d9444d7fe87f7126d4aae9d20492e" sha1="4d0b2329154475826b70a6c0379f817de5484285"/>
+		<ra_hash>1e4d9444d7fe87f7126d4aae9d20492e</ra_hash>
+		<url>https://retroachievements.org/game/49971/hashes</url>
 	</game>
 
 	<game name="Hack/Banjo-Kazooie ft. Minecraft (v1.0) (FreeRunnerGuys)">
@@ -3527,6 +3545,15 @@
 		<rom name="Rampage 2 - Universal Tour (USA).z64" size="12582912" crc="7614EE0D" md5="8113d0ea2008402d4631f241f625d16b" sha1="36d1b741f6ea896b05ab7ceeac8b78684cbdac6b"/>
 		<ra_hash>8113D0EA2008402D4631F241F625D16B</ra_hash>
 		<url>https://retroachievements.org/game/10329/hashes</url>
+	</game>
+
+	<game name="Retail/Rat Attack! (USA)">
+		<category>Nintendo 64</category>
+		<source>No-Intro</source>
+		<description>Rat Attack! (USA)</description>
+		<rom name="Rat Attack! (USA).z64" size="8388608" crc="2315FEA7" md5="f661889fdf65ddcd212e9fb53b2c8f50" sha1="0682b6745832984f43652c0589e4ecf37f937790"/>
+		<ra_hash>f661889fdf65ddcd212e9fb53b2c8f50</ra_hash>
+		<url>https://retroachievements.org/game/12983/hashes</url>
 	</game>
 
 	<game name="Retail/Rayman 2 - The Great Escape (Europe) (En,Fr,De,Es,It)">

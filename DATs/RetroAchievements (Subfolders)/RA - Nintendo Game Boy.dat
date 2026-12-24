@@ -5,12 +5,12 @@
 		<name>RA - Nintendo Game Boy</name>
 		<description>Nintendo Game Boy</description>
 		<category>Subfolders</category>
-		<version>20261220</version>
-		<date>20 December 2026</date>
+		<version>20261224</version>
+		<date>24 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/4-game-boy/games</url>
-		<titlecount>770</titlecount>
-		<hashcount>770</hashcount>
+		<titlecount>772</titlecount>
+		<hashcount>772</hashcount>
 	</header>
 
 	<game name="Homebrew/204863 - A P.T. Silent Hills Demake (World) (Aftermarket) (GB Studio) (Jonshaw01)">
@@ -3017,6 +3017,23 @@
 		<rom name="Lucle (Japan, Europe) (En).gb" size="524288" crc="A3D5C8D7" md5="e1d28ce25a61b4f623c3c8013ce55b89" sha1="2fef16fac95ec4ffd252e9974eccfce538e5f797"/>
 		<ra_hash>e1d28ce25a61b4f623c3c8013ce55b89</ra_hash>
 		<url>https://retroachievements.org/game/4890/hashes</url>
+	</game>
+
+	<game name="Retail/X/Lunar Chase (USA) (Proto 2)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>Lunar Chase (USA) (Proto 2)</description>
+		<rom name="Lunar Chase (USA) (Proto 2).gb" size="262144" crc="67044675" md5="db24c76ac8d32cd23ce3a00519ba874f" sha1="f5e9ecd2f0d20b0d8d452a852c700a5223bdcb73"/>
+		<ra_hash>db24c76ac8d32cd23ce3a00519ba874f</ra_hash>
+		<url>https://retroachievements.org/game/16553/hashes</url>
+	</game>
+	<game name="Retail/X/X (Japan)">
+		<category></category>
+		<source>No-Intro</source>
+		<description>X (Japan)</description>
+		<rom name="X (Japan).gb" size="262144" crc="75E1D268" md5="988516a3d733132af304b1c6710a923a" sha1="c72f0b494ceba72db244266cb29e4d2b4d514263"/>
+		<ra_hash>988516a3d733132af304b1c6710a923a</ra_hash>
+		<url>https://retroachievements.org/game/16553/hashes</url>
 	</game>
 
 	<game name="Retail/Magic Knight Rayearth/Magic Knight Rayearth (Japan) (En) (v1.0) (LIPEMCO! Translations)">
