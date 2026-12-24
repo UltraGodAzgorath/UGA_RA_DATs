@@ -558,12 +558,12 @@
 		<url>https://retroachievements.org/game/10452/hashes</url>
 	</game>
 
-	<game name="BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)">
+	<game name="Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
-		<description>BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)</description>
-		<release name="BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)" region="World"/>
-		<rom name="BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods).z64" size="67108864" crc="57A9F6E7" md5="4f1698ced7ad211a7a848bfbbe3b0e16" sha1="e8e62efd2996c7003edc5a26b9f04cf465208f7b"/>
+		<description>Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)</description>
+		<release name="Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)" region="World"/>
+		<rom name="Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods).z64" size="67108864" crc="57A9F6E7" md5="4f1698ced7ad211a7a848bfbbe3b0e16" sha1="e8e62efd2996c7003edc5a26b9f04cf465208f7b"/>
 		<ra_hash>4f1698ced7ad211a7a848bfbbe3b0e16</ra_hash>
 		<url>https://retroachievements.org/game/37161/hashes</url>
 	</game>
