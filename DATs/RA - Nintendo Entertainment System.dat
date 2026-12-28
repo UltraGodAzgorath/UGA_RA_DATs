@@ -3,8 +3,8 @@
 	<header>
 		<name>RA - Nintendo Entertainment System</name>
 		<description>Nintendo Entertainment System</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/7-nintendo-entertainment-system/games</url>
 		<titlecount>2002</titlecount>
@@ -1509,32 +1509,6 @@
 		<rom name="Battle of Olympus, The (USA).nes" size="131088" crc="3CCD7FEC" md5="70154f4853e073acbffcf9f23c9b4042" sha1="1b1b4d1e0a67822c9f623f9d3888b5df13c9128f"/>
 		<ra_hash>fd643d07b01072a1376353bd37b1f8c6</ra_hash>
 		<url>https://retroachievements.org/game/1571/hashes</url>
-	</game>
-
-	<game name="Battle of Olympus, The (USA) (Item Randomizer) (v1.41) (clymax)" cloneof="Battle of Olympus, The (USA) (Item Randomizer) (v1.76) (clymax)">
-		<category>Hack</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Battle of Olympus, The (USA) (Item Randomizer) (v1.41) (clymax)</description>
-		<rom name="Battle of Olympus, The (USA) (Item Randomizer) (v1.41) (clymax).nes" size="262160" crc="D39BD614" md5="fec903f5e9994d0c33e612f63acc6e9b" sha1="3cd9d4eebe069a8ef4768b4d2803a7487ff62576"/>
-		<ra_hash>d615ed26e03f207e4e17385558433eef</ra_hash>
-		<url>https://retroachievements.org/game/27741/hashes</url>
-	</game>
-	<game name="Battle of Olympus, The (USA) (Item Randomizer) (v1.75) (clymax)" cloneof="Battle of Olympus, The (USA) (Item Randomizer) (v1.76) (clymax)">
-		<category>Hack</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Battle of Olympus, The (USA) (Item Randomizer) (v1.75) (clymax)</description>
-		<rom name="Battle of Olympus, The (USA) (Item Randomizer) (v1.75) (clymax).nes" size="262160" crc="EC55410B" md5="e6d626351c315dc9b4f69e30ac551f10" sha1="5575a893e0da20f8e1e2ea8923a787105a758197"/>
-		<ra_hash>8c3edf69ba966467b6f09b7445ccbd87</ra_hash>
-		<url>https://retroachievements.org/game/27741/hashes</url>
-	</game>
-	<game name="Battle of Olympus, The (USA) (Item Randomizer) (v1.76) (clymax)">
-		<category>Hack</category>
-		<source>No-Intro, RAPatches</source>
-		<description>Battle of Olympus, The (USA) (Item Randomizer) (v1.76) (clymax)</description>
-		<release name="Battle of Olympus, The (USA) (Item Randomizer) (v1.76) (clymax)" region="USA"/>
-		<rom name="Battle of Olympus, The (USA) (Item Randomizer) (v1.76) (clymax).nes" size="262160" crc="D8E48C2E" md5="1d56cf90d8643843c16a6b481219d41a" sha1="8b5b0e1b2f8512758e424f2ffe3e78977ec4c0be"/>
-		<ra_hash>2fc25d5e57fdb752870eb12dba243541</ra_hash>
-		<url>https://retroachievements.org/game/27741/hashes</url>
 	</game>
 
 	<game name="BattleCity (Japan)">
@@ -4499,7 +4473,7 @@
 		<url>https://retroachievements.org/game/1665/hashes</url>
 	</game>
 
-	<game name="Dragon Quest (Japan)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Quest (Japan)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dragon Quest (Japan)</description>
@@ -4508,7 +4482,7 @@
 		<ra_hash>77b5548ac3aa59fe11f8cfac750faede</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dragon Warrior (USA)</description>
@@ -4516,7 +4490,7 @@
 		<ra_hash>e8382f82570bc616b0bcc02c843c1b79</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (De) (v1.0) (Mephisto)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (De) (v1.0) (Mephisto)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Warrior (USA) (De) (v1.0) (Mephisto)</description>
@@ -4525,7 +4499,7 @@
 		<ra_hash>1c31f4299dde7cad533f85bdec8b2f9f</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (Es) (v1.02) (Crackowia)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (Es) (v1.02) (Crackowia)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Warrior (USA) (Es) (v1.02) (Crackowia)</description>
@@ -4534,7 +4508,7 @@
 		<ra_hash>fe6de71e47d7ebb24bb7b87ac70e461a</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (Fr) (Generation IX)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (Fr) (Generation IX)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Warrior (USA) (Fr) (Generation IX)</description>
@@ -4543,7 +4517,25 @@
 		<ra_hash>6e13d9cd0e650511e8fa03670f481cbd</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (PT-BR) (v1.0) (TeacherGus)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dragon Warrior (USA) (Id) (v1.8) (Hamikon)</description>
+		<release name="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)" region="USA"/>
+		<rom name="Dragon Warrior (USA) (Id) (v1.8) (Hamikon).nes" size="81936" crc="4141AD75" md5="abed0bb4c9a83b217cf96b68655350ff" sha1="586e6214e50d68a4bc7515dec9bb198c328f8537"/>
+		<ra_hash>370b1ddfe9504ac490f84155e985d3f1</ra_hash>
+		<url>https://retroachievements.org/game/1471/hashes</url>
+	</game>
+	<game name="Dragon Warrior (USA) (It) (v1.0f) (Jegriva)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Dragon Warrior (USA) (It) (v1.0f) (Jegriva)</description>
+		<release name="Dragon Warrior (USA) (It) (v1.0f) (Jegriva)" region="Italy"/>
+		<rom name="Dragon Warrior (USA) (It) (v1.0f) (Jegriva).nes" size="81936" crc="A8D26176" md5="4de55fd7eec8a90a5a3665e194495e61" sha1="3448c9354c4fef184f0f9a048778066d101ba912"/>
+		<ra_hash>302029fe941ea363969bf801685e4381</ra_hash>
+		<url>https://retroachievements.org/game/1471/hashes</url>
+	</game>
+	<game name="Dragon Warrior (USA) (PT-BR) (v1.0) (TeacherGus)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Warrior (USA) (PT-BR) (v1.0) (TeacherGus)</description>
@@ -4552,16 +4544,15 @@
 		<ra_hash>d4bcc21a88da3242bc5d6a21bc2f5f64</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)</description>
-		<release name="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)" region="USA"/>
 		<rom name="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith).nes" size="147600" crc="7FDDAE9B" md5="eea7fb94d38b613efe2dacd1057ac854" sha1="fa8e67defc85f3d393b6f2ea4fe6800fb41a5bbc"/>
 		<ra_hash>e9bdb8adbc6e6eeffd2eb14ef8969e40</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (Rev 1)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (Rev 1)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Dragon Warrior (USA) (Rev 1)</description>
@@ -4569,7 +4560,7 @@
 		<ra_hash>e0413c76f69f5aca4a1f5336b86851b6</ra_hash>
 		<url>https://retroachievements.org/game/1471/hashes</url>
 	</game>
-	<game name="Dragon Warrior (USA) (Sv) (v0.99) (General CoolNES Translations)" cloneof="Dragon Warrior (USA) (RE-Quest) (v1.3c) (Choppasmith)">
+	<game name="Dragon Warrior (USA) (Sv) (v0.99) (General CoolNES Translations)" cloneof="Dragon Warrior (USA) (Id) (v1.8) (Hamikon)">
 		<category>Retail</category>
 		<source>No-Intro, RAPatches</source>
 		<description>Dragon Warrior (USA) (Sv) (v0.99) (General CoolNES Translations)</description>
@@ -7168,6 +7159,15 @@
 		<description>Hello Kitty World (Japan) (En) (v1.0) (Suicidal Translations)</description>
 		<rom name="Hello Kitty World (Japan) (En) (v1.0) (Suicidal Translations).nes" size="131088" crc="BE8F66BA" md5="37dd240b5722dfdd1ed3c0bc795a5b15" sha1="ad2e7562437f2ce571001136d66ad8f8c6834402"/>
 		<ra_hash>4b49f04a3d2fef19ee9bb4188f6a8946</ra_hash>
+		<url>https://retroachievements.org/game/4629/hashes</url>
+	</game>
+	<game name="Hello Kitty World (Japan) (Fr) (v1.0) (Emulation-151,KS151)" cloneof="Hello Kitty World (Japan) (En) (v1.0) (Flake)">
+		<category>Retail</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Hello Kitty World (Japan) (Fr) (v1.0) (Emulation-151,KS151)</description>
+		<release name="Hello Kitty World (Japan) (Fr) (v1.0) (Emulation-151,KS151)" region="France"/>
+		<rom name="Hello Kitty World (Japan) (Fr) (v1.0) (Emulation-151,KS151).nes" size="131088" crc="9AF5DE55" md5="80692922762c1d34992d681ae8b1b61c" sha1="e37cffa5dd3cff286e70248edc1635996a02c265"/>
+		<ra_hash>745479df3b06f341791c1c51f719d176</ra_hash>
 		<url>https://retroachievements.org/game/4629/hashes</url>
 	</game>
 

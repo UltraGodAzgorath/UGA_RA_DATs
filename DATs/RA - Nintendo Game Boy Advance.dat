@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Game Boy Advance</name>
 		<description>Nintendo Game Boy Advance</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/5-game-boy-advance/games</url>
-		<titlecount>1266</titlecount>
-		<hashcount>1266</hashcount>
+		<titlecount>1268</titlecount>
+		<hashcount>1268</hashcount>
 	</header>
 
 	<game name="007 - NightFire (USA, Europe) (En,Fr,De)">
@@ -9317,6 +9317,16 @@
 		<url>https://retroachievements.org/game/33583/hashes</url>
 	</game>
 
+	<game name="Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches, github</source>
+		<description>Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays)</description>
+		<release name="Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays)" region="World"/>
+		<rom name="Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays).gba" size="16777216" crc="9DD7C03B" md5="87dd1aa6c9e79a6e674282a035ff7015" sha1="cbd71af65ee3dcd53280a6a12014bfb11e8f626a"/>
+		<ra_hash>87dd1aa6c9e79a6e674282a035ff7015</ra_hash>
+		<url>https://retroachievements.org/game/32565/hashes</url>
+	</game>
+
 	<game name="Pokemon Emerald - Maxie's Island (v1.4) (wiz1989)">
 		<category>Hack</category>
 		<source>No-Intro, pokecommunity, RAPatches</source>
@@ -9551,6 +9561,16 @@
 		<rom name="Pokemon FireRed - DarkViolet Version (v20220907) (ChaosRush).gba" size="16777216" crc="E65DA3AE" md5="a0f3b1a33c7a781297d5d2a6ec0a7b39" sha1="a16d394f59ae58d59ac1362f3d7e166418a6fc97"/>
 		<ra_hash>a0f3b1a33c7a781297d5d2a6ec0a7b39</ra_hash>
 		<url>https://retroachievements.org/game/2224/hashes</url>
+	</game>
+
+	<game name="Pokemon FireRed - Ghost Grey (v1.0.5) (JoeyZeed)">
+		<category>Hack</category>
+		<source>No-Intro, pokecommunity, RAPatches</source>
+		<description>Pokemon FireRed - Ghost Grey (v1.0.5) (JoeyZeed)</description>
+		<release name="Pokemon FireRed - Ghost Grey (v1.0.5) (JoeyZeed)" region="World"/>
+		<rom name="Pokemon FireRed - Ghost Grey (v1.0.5) (JoeyZeed).gba" size="33554432" crc="919BF820" md5="98caf43aa18aa6d701c56340b500b34c" sha1="fc52390b8cb831745620e1f0e02c34ba09406d55"/>
+		<ra_hash>98caf43aa18aa6d701c56340b500b34c</ra_hash>
+		<url>https://retroachievements.org/game/42804/hashes</url>
 	</game>
 
 	<game name="Pokemon FireRed - Hardcore Nuzlocke (v1.3) (Cnat)">

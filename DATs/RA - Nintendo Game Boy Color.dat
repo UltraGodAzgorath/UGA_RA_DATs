@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Game Boy Color</name>
 		<description>Nintendo Game Boy Color</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/6-game-boy-color/games</url>
-		<titlecount>624</titlecount>
-		<hashcount>624</hashcount>
+		<titlecount>632</titlecount>
+		<hashcount>632</hashcount>
 	</header>
 
 	<game name="007 - The World Is Not Enough (USA, Europe)">
@@ -3703,6 +3703,54 @@
 		<url>https://retroachievements.org/game/2500/hashes</url>
 	</game>
 
+	<game name="Of the World (World) (v1.2) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Of the World (World) (v1.2) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.2) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="B30E81D6" md5="3ace5d7688deb77dec5df4305098ca7a" sha1="91d21e82efa00b3939cb3b5dc2addcd96d06de59"/>
+		<ra_hash>3ace5d7688deb77dec5df4305098ca7a</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Of the World (World) (v1.3) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Of the World (World) (v1.3) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.3) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="2120998C" md5="ebc1ee83f627cd6e8a0c50b939e720c5" sha1="f257be0acb0fed68a76b6676e586c9ebf5c11a91"/>
+		<ra_hash>ebc1ee83f627cd6e8a0c50b939e720c5</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Of the World (World) (v1.5.2) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Of the World (World) (v1.5.2) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.5.2) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="0FA77D36" md5="3fbeae1569ea7c976a274e99f59cf02e" sha1="f2be4a74b60a2d67de6f11afd0dc1b37cccac49c"/>
+		<ra_hash>3fbeae1569ea7c976a274e99f59cf02e</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="B9A68CA3" md5="452151fd8768842f4067fd4237364666" sha1="a9d944895641852be7b149da48a49984f82aeeef"/>
+		<ra_hash>452151fd8768842f4067fd4237364666</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="D9817F2C" md5="aea797f57a359bd41e99a420090bf419" sha1="b4e86d811719b20c72359a6fb79f64431d962594"/>
+		<ra_hash>aea797f57a359bd41e99a420090bf419</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
+	<game name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl)" cloneof="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<category>Homebrew</category>
+		<source>itchio, Lost Level Archive</source>
+		<description>Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="62EE93A9" md5="caa4445a648425c2f777d7c734394b35" sha1="6e091aefa49a5a495892ca73eb61dd71d87a1fab"/>
+		<ra_hash>caa4445a648425c2f777d7c734394b35</ra_hash>
+		<url>https://retroachievements.org/game/49619/hashes</url>
+	</game>
 	<game name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
 		<category>Homebrew</category>
 		<source>itchio, Lost Level Archive</source>
@@ -4147,6 +4195,16 @@
 		<url>https://retroachievements.org/game/8685/hashes</url>
 	</game>
 
+	<game name="Pokemon Crystal - Legacy (v1.3.1) (TheSmithPlays)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Pokemon Crystal - Legacy (v1.3.1) (TheSmithPlays)</description>
+		<release name="Pokemon Crystal - Legacy (v1.3.1) (TheSmithPlays)" region="World"/>
+		<rom name="Pokemon Crystal - Legacy (v1.3.1) (TheSmithPlays).gbc" size="2097152" crc="12E97FB4" md5="8e04edb976363e2e1729ec3176f5b0bb" sha1="74a6727e4406c35bc2d4f81347a5c5fdb8970663"/>
+		<ra_hash>8e04edb976363e2e1729ec3176f5b0bb</ra_hash>
+		<url>https://retroachievements.org/game/31952/hashes</url>
+	</game>
+
 	<game name="Pokemon Crystal - Polished Crystal (v3.2.3) (Faithful) (Rangi)">
 		<category>Hack</category>
 		<source>No-Intro, RAPatches</source>
@@ -4239,6 +4297,14 @@
 		<release name="Pokemon Pinball Generations (v1.5) (RainbowDevs)" region="World"/>
 		<rom name="Pokemon Pinball Generations (v1.5) (RainbowDevs).gbc" size="2097152" crc="8B04A66F" md5="2eff5bdfc65a4d6419f2e9e7cd396339" sha1="11d113c1e6d51afa641bcbf5b149ef4035eeb914"/>
 		<ra_hash>2eff5bdfc65a4d6419f2e9e7cd396339</ra_hash>
+		<url>https://retroachievements.org/game/6081/hashes</url>
+	</game>
+	<game name="Pokemon Pinball Generations (v1.6) (RainbowDevs)" cloneof="Pokemon Pinball Generations (v1.5) (RainbowDevs)">
+		<category>Hack</category>
+		<source>No-Intro</source>
+		<description>Pokemon Pinball Generations (v1.6) (RainbowDevs)</description>
+		<rom name="Pokemon Pinball Generations (v1.6) (RainbowDevs).gbc" size="2097152" crc="52D22C3F" md5="b5e5e219ccc82c196542789c4282147d" sha1="9407074cc9b5a93d731a07e2d24b9ca06ecf17d7"/>
+		<ra_hash>b5e5e219ccc82c196542789c4282147d</ra_hash>
 		<url>https://retroachievements.org/game/6081/hashes</url>
 	</game>
 

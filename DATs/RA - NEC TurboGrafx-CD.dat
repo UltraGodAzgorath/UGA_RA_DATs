@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - NEC TurboGrafx-CD</name>
 		<description>NEC TurboGrafx-CD</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/76-pc-engine-cd-turbografx-cd/games</url>
-		<titlecount>82</titlecount>
-		<hashcount>89</hashcount>
+		<titlecount>85</titlecount>
+		<hashcount>91</hashcount>
 	</header>
 
 	<machine name="Advanced V.G. (Japan)">
@@ -492,6 +492,26 @@
 		<disk name="L-Dis (Japan).chd" sha1="51ae8a807e5561700f36ca9410f8611e0801e46e"/>
 		<ra_hash>1c2f4cd16cc7f711e5d0ab87fb96f2b0</ra_hash>
 		<url>https://retroachievements.org/game/8841/hashes</url>
+	</machine>
+
+	<machine name="Legend of Xanadu - Kaze no Densetsu Xanadu (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Legend of Xanadu - Kaze no Densetsu Xanadu (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes)</description>
+		<release name="Legend of Xanadu - Kaze no Densetsu Xanadu (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes)" region="English"/>
+		<disk name="Legend of Xanadu - Kaze no Densetsu Xanadu (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes).chd" sha1="9058beb6411f70fd60b8b82e8a7f113f37e718f0"/>
+		<ra_hash>90a3909224ff831d687986b6e9ed173e</ra_hash>
+		<url>https://retroachievements.org/game/4706/hashes</url>
+	</machine>
+
+	<machine name="Legend of Xanadu - Kaze no Densetsu Xanadu II (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Legend of Xanadu - Kaze no Densetsu Xanadu II (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes)</description>
+		<release name="Legend of Xanadu - Kaze no Densetsu Xanadu II (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes)" region="English"/>
+		<disk name="Legend of Xanadu - Kaze no Densetsu Xanadu II (Japan) (En) (1.0) (John Brandwood &amp; Samuel Innes).chd" sha1="ed09a183ed2f5dd778805577d7b589ba9d6cd045"/>
+		<ra_hash>19cf6fd25217d9777d525db207c4c0e9</ra_hash>
+		<url>https://retroachievements.org/game/8717/hashes</url>
 	</machine>
 
 	<machine name="Loom (USA)">

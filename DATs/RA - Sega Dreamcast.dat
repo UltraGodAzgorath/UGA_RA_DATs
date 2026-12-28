@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Dreamcast</name>
 		<description>Sega Dreamcast</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/40-dreamcast/games</url>
-		<titlecount>182</titlecount>
-		<hashcount>234</hashcount>
+		<titlecount>183</titlecount>
+		<hashcount>235</hashcount>
 	</header>
 
 	<machine name="18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)" cloneof="18 Wheeler - American Pro Trucker (USA)">
@@ -1004,7 +1004,7 @@
 		<url>https://retroachievements.org/game/25325/hashes</url>
 	</machine>
 
-	<machine name="Napple Tale - Arsia in Daydream (Japan)" cloneof="Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)">
+	<machine name="Napple Tale - Arsia in Daydream (Japan)" cloneof="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Napple Tale - Arsia in Daydream (Japan)</description>
@@ -1013,13 +1013,21 @@
 		<ra_hash>ccc1fbf342cd154dfb1b988f022a6620</ra_hash>
 		<url>https://retroachievements.org/game/3752/hashes</url>
 	</machine>
-	<machine name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)">
+	<machine name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)" cloneof="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)">
 		<category>Retail</category>
 		<source>Lost Level Archive</source>
 		<description>Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)</description>
-		<release name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin)" region="English"/>
 		<disk name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.0) (Cargodin).chd" sha1="5ccb9e90a23f8c3fcbcb47abb6efe914ffe8289c"/>
 		<ra_hash>d898bb2973932d35a7f8636dc40452c3</ra_hash>
+		<url>https://retroachievements.org/game/3752/hashes</url>
+	</machine>
+	<machine name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)">
+		<category>Retail</category>
+		<source>Lost Level Archive</source>
+		<description>Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)</description>
+		<release name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)" region="English"/>
+		<disk name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey).chd" sha1="3ac851a4cbcdade591aecca13ac8796203a6bea1"/>
+		<ra_hash>3879cb0b30e12ea53c9660f878904954</ra_hash>
 		<url>https://retroachievements.org/game/3752/hashes</url>
 	</machine>
 

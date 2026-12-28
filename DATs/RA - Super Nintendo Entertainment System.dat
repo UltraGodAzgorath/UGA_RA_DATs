@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Super Nintendo Entertainment System</name>
 		<description>Super Nintendo Entertainment System</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/3-snes/games</url>
-		<titlecount>2007</titlecount>
-		<hashcount>2007</hashcount>
+		<titlecount>2008</titlecount>
+		<hashcount>2008</hashcount>
 	</header>
 
 	<game name="16 BIT XMAS 2011 - Christmas Craze (World) (Aftermarket) (Unl)">
@@ -4981,6 +4981,16 @@
 		<url>https://retroachievements.org/game/352/hashes</url>
 	</game>
 
+	<game name="Final Fight Guy - Final Fight Uncut (v2.1.1) (En) (Greatfunky)">
+		<category>Hack</category>
+		<source>No-Intro, RAPatches</source>
+		<description>Final Fight Guy - Final Fight Uncut (v2.1.1) (En) (Greatfunky)</description>
+		<release name="Final Fight Guy - Final Fight Uncut (v2.1.1) (En) (Greatfunky)" region="English"/>
+		<rom name="Final Fight Guy - Final Fight Uncut (v2.1.1) (En) (Greatfunky).sfc" size="2097152" crc="BB64837E" md5="9470c7f8806490f1256b2031fba67730" sha1="4d9b32672cdd33940933ef8f4f32886f24df0a63"/>
+		<ra_hash>9470c7f8806490f1256b2031fba67730</ra_hash>
+		<url>https://retroachievements.org/game/49308/hashes</url>
+	</game>
+
 	<game name="Find 87 (USA) (v2.0) (Aftermarket) (ditnera)">
 		<category>Homebrew</category>
 		<source>itchio, Lost Level Archive</source>
@@ -7788,6 +7798,14 @@
 		<release name="Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.1) (Artemis)" region="USA"/>
 		<rom name="Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.1) (Artemis).sfc" size="4194304" crc="EF2FE777" md5="97998af661bfb8477737bfc83fc9dae8" sha1="fce047b563fabe3d9eded71f38643627b47c1a1d"/>
 		<ra_hash>97998af661bfb8477737bfc83fc9dae8</ra_hash>
+		<url>https://retroachievements.org/game/1005/hashes</url>
+	</game>
+	<game name="Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.2) (Artemis)" cloneof="Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.1) (Artemis)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.2) (Artemis)</description>
+		<rom name="Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.2) (Artemis).sfc" size="4194304" crc="1EA82F02" md5="29ebed63e2a3c5b168d3e588791c2044" sha1="a53d361a5fc2df2f151cbe505c278681b52852c0"/>
+		<ra_hash>29ebed63e2a3c5b168d3e588791c2044</ra_hash>
 		<url>https://retroachievements.org/game/1005/hashes</url>
 	</game>
 	<game name="Lufia II - Rise of the Sinistrals (USA) (Pt) (v1.00) (Dindo)" cloneof="Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.1) (Artemis)">
@@ -16456,18 +16474,6 @@
 		<url>https://retroachievements.org/game/34233/hashes</url>
 	</game>
 
-	<game name="Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)" cloneof="Super Mario World 2 - Yoshi's Island (USA) (Rev 1)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)</description>
-		<release name="Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)" region="Europe"/>
-		<release name="Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)" region="France"/>
-		<release name="Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)" region="Germany"/>
-		<release name="Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)" region="English"/>
-		<rom name="Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2).sfc" size="2097152" crc="E71B3E72" md5="8de2ee0b0bdbdde16aefedecfb837971" sha1="09402ff319d4517409f961b4012e5eeb1b89ac5c"/>
-		<ra_hash>8de2ee0b0bdbdde16aefedecfb837971</ra_hash>
-		<url>https://retroachievements.org/game/558/hashes</url>
-	</game>
 	<game name="Super Mario World 2 - Yoshi's Island (USA)" cloneof="Super Mario World 2 - Yoshi's Island (USA) (Rev 1)">
 		<category>Retail</category>
 		<source>No-Intro</source>

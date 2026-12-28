@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Genesis</name>
 		<description>Sega Genesis</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/1-mega-drive-genesis/games</url>
-		<titlecount>955</titlecount>
-		<hashcount>955</hashcount>
+		<titlecount>957</titlecount>
+		<hashcount>957</hashcount>
 	</header>
 
 	<game name="16Bit Rhythm Land (Japan) (En) (Aftermarket) (Unl)">
@@ -5902,6 +5902,16 @@
 		<url>https://retroachievements.org/game/4414/hashes</url>
 	</game>
 
+	<game name="Risk (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Risk (USA)</description>
+		<release name="Risk (USA)" region="USA"/>
+		<rom name="Risk (USA).md" size="524288" crc="80416D0D" md5="7a1ef516a2a741aefdaa543c3a7c472a" sha1="6f4bf5e1dc0de79e42934e5867641e1baadba0d9"/>
+		<ra_hash>7a1ef516a2a741aefdaa543c3a7c472a</ra_hash>
+		<url>https://retroachievements.org/game/4415/hashes</url>
+	</game>
+
 	<game name="Ristar (USA, Europe)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -8866,13 +8876,22 @@
 		<url>https://retroachievements.org/game/310/hashes</url>
 	</game>
 
-	<game name="Two Crude Dudes (Europe)">
+	<game name="Two Crude Dudes (Europe)" cloneof="Two Crude Dudes (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Two Crude Dudes (Europe)</description>
 		<release name="Two Crude Dudes (Europe)" region="Europe"/>
 		<rom name="Two Crude Dudes (Europe).md" size="1048576" crc="B6D90A10" md5="716c52cde8c209d3c3abd54b9d00d132" sha1="babf6ec6dac62e7563c4fe9cb278179dc4343ea4"/>
 		<ra_hash>716c52cde8c209d3c3abd54b9d00d132</ra_hash>
+		<url>https://retroachievements.org/game/265/hashes</url>
+	</game>
+	<game name="Two Crude Dudes (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Two Crude Dudes (USA)</description>
+		<release name="Two Crude Dudes (USA)" region="USA"/>
+		<rom name="Two Crude Dudes (USA).md" size="1048576" crc="721B5744" md5="36f90726fa2158885d5265bb4b50c8ee" sha1="e8c2faa0de6d370a889426b38538e75c264c4456"/>
+		<ra_hash>36f90726fa2158885d5265bb4b50c8ee</ra_hash>
 		<url>https://retroachievements.org/game/265/hashes</url>
 	</game>
 

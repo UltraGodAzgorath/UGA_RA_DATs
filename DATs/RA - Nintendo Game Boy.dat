@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Game Boy</name>
 		<description>Nintendo Game Boy</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/4-game-boy/games</url>
-		<titlecount>772</titlecount>
-		<hashcount>772</hashcount>
+		<titlecount>775</titlecount>
+		<hashcount>775</hashcount>
 	</header>
 
 	<game name="204863 - A P.T. Silent Hills Demake (World) (Aftermarket) (GB Studio) (Jonshaw01)">
@@ -1663,6 +1663,15 @@
 		<url>https://retroachievements.org/game/6438/hashes</url>
 	</game>
 
+	<game name="Donkey Kong (DX) (v1.0) (marcmax).gbx" cloneof="Donkey Kong (Japan, USA) (En) (SGB Enhanced)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Donkey Kong (DX) (v1.0) (marcmax).gbx</description>
+		<release name="Donkey Kong (DX) (v1.0) (marcmax).gbx" region="World"/>
+		<rom name="Donkey Kong (DX) (v1.0) (marcmax).gbx.gb" size="1048576" crc="F6D88EE0" md5="3fdd8c688bb6b3ac86d3565db0067268" sha1="bc5b97695161e18e8732c371ccc1600384a4e488"/>
+		<ra_hash>3fdd8c688bb6b3ac86d3565db0067268</ra_hash>
+		<url>https://retroachievements.org/game/692/hashes</url>
+	</game>
 	<game name="Donkey Kong (Japan, USA) (En) (SGB Enhanced)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -1677,7 +1686,6 @@
 		<category>Retail</category>
 		<source>No-Intro</source>
 		<description>Donkey Kong (World) (Rev 1) (SGB Enhanced)</description>
-		<release name="Donkey Kong (World) (Rev 1) (SGB Enhanced)" region="World"/>
 		<rom name="Donkey Kong (World) (Rev 1) (SGB Enhanced).gb" size="524288" crc="F777A5D8" md5="4859ec2b18c4fabf489eb570c1d7d326" sha1="397ad2ff25627b83e02c71b54c72bb4deb39e0c0"/>
 		<ra_hash>4859ec2b18c4fabf489eb570c1d7d326</ra_hash>
 		<url>https://retroachievements.org/game/692/hashes</url>
@@ -2250,6 +2258,26 @@
 		<rom name="Flooder (World) (v1.0) (Aftermarket) (obalfour).gbc" size="32768" crc="00090C8D" md5="b58acfd448cb0eb4732da50e3a5a8f5f" sha1="6529cc9e82960fdb90ae30f49a74cfbf32e76c15"/>
 		<ra_hash>b58acfd448cb0eb4732da50e3a5a8f5f</ra_hash>
 		<url>https://retroachievements.org/game/41239/hashes</url>
+	</game>
+
+	<game name="Foreman for Real (Japan) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Foreman for Real (Japan) (En)</description>
+		<release name="Foreman for Real (Japan) (En)" region="English"/>
+		<rom name="Foreman for Real (Japan) (En).gb" size="262144" crc="860EA816" md5="e273c01531adf757ce6b3bc6d17afec2" sha1="835b3208458e8ca1956e27a693fab036d4b25974"/>
+		<ra_hash>e273c01531adf757ce6b3bc6d17afec2</ra_hash>
+		<url>https://retroachievements.org/game/39170/hashes</url>
+	</game>
+	<game name="Foreman for Real (USA, Europe)" cloneof="Foreman for Real (Japan) (En)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Foreman for Real (USA, Europe)</description>
+		<release name="Foreman for Real (USA, Europe)" region="USA"/>
+		<release name="Foreman for Real (USA, Europe)" region="Europe"/>
+		<rom name="Foreman for Real (USA, Europe).gb" size="262144" crc="77083AE0" md5="f6c52e1dc73cffcbcbd9958008f6db06" sha1="7b088c7b3a0ad275d340ca27f64a99c1bd6c34e6"/>
+		<ra_hash>f6c52e1dc73cffcbcbd9958008f6db06</ra_hash>
+		<url>https://retroachievements.org/game/39170/hashes</url>
 	</game>
 
 	<game name="Fortified Zone (USA, Europe)">

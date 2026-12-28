@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Atari 2600</name>
 		<description>Atari 2600</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/25-atari-2600/games</url>
-		<titlecount>212</titlecount>
-		<hashcount>226</hashcount>
+		<titlecount>213</titlecount>
+		<hashcount>227</hashcount>
 	</header>
 
 	<game name="3-D Tic-Tac-Toe (Europe)" cloneof="3-D Tic-Tac-Toe (USA)">
@@ -463,6 +463,16 @@
 		<rom name="Championship Soccer (USA).a26" size="4096" crc="3F59BB60" md5="ace319dc4f76548659876741a6690d57" sha1="832283530f5dee332f29cf8c4854dd554f2030a0"/>
 		<ra_hash>ace319dc4f76548659876741a6690d57</ra_hash>
 		<url>https://retroachievements.org/game/33731/hashes</url>
+	</game>
+
+	<game name="Chase the Chuck Wagon (USA)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Chase the Chuck Wagon (USA)</description>
+		<release name="Chase the Chuck Wagon (USA)" region="USA"/>
+		<rom name="Chase the Chuck Wagon (USA).a26" size="4096" crc="63E4FC7F" md5="3e33ac10dcf2dff014bc1decf8a9aea4" sha1="872b2f9aa7edbcbb2368de0db3696c90998ff016"/>
+		<ra_hash>3e33ac10dcf2dff014bc1decf8a9aea4</ra_hash>
+		<url>https://retroachievements.org/game/13329/hashes</url>
 	</game>
 
 	<game name="Checkers (USA)">

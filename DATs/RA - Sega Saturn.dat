@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sega Saturn</name>
 		<description>Sega Saturn</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/39-saturn/games</url>
-		<titlecount>208</titlecount>
-		<hashcount>234</hashcount>
+		<titlecount>209</titlecount>
+		<hashcount>235</hashcount>
 	</header>
 
 	<machine name="Advanced V.G. (Japan)">
@@ -1823,6 +1823,16 @@
 		<disk name="Steep Slope Sliders (USA).chd" sha1="6cb35e762063afd73c8f697c0004a2a2c8e8e42b"/>
 		<ra_hash>a9fe1cc3159d653f9f7b1800e4e84890</ra_hash>
 		<url>https://retroachievements.org/game/6565/hashes</url>
+	</machine>
+
+	<machine name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure)">
+		<category>Homebrew</category>
+		<source>Lost Level Archive</source>
+		<description>Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure)</description>
+		<release name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure)" region="Japan"/>
+		<disk name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure).chd" sha1="f9784bf1f8a3abd2ab7e0ccd937d37d26f0df534"/>
+		<ra_hash>02D9D2F696E772BC44D932B1FD8B084A</ra_hash>
+		<url>https://retroachievements.org/game/49282/hashes</url>
 	</machine>
 
 	<machine name="Street Fighter - The Movie (USA)">

@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo Wii</name>
 		<description>Nintendo Wii</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/19-wii/games</url>
-		<titlecount>412</titlecount>
-		<hashcount>412</hashcount>
+		<titlecount>414</titlecount>
+		<hashcount>414</hashcount>
 	</header>
 
 	<game name="3D Pixel Racing (USA) (WiiWare)">
@@ -120,19 +120,28 @@
 		<url>https://retroachievements.org/game/34728/hashes</url>
 	</game>
 
-	<game name="Animal Crossing - City Folk (USA) (En,Fr,Es)">
+	<game name="Animal Crossing - City Folk (USA) (En,Fr,Es)" cloneof="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Animal Crossing - City Folk (USA) (En,Fr,Es)</description>
-		<release name="Animal Crossing - City Folk (USA) (En,Fr,Es)" region="USA"/>
-		<release name="Animal Crossing - City Folk (USA) (En,Fr,Es)" region="France"/>
-		<release name="Animal Crossing - City Folk (USA) (En,Fr,Es)" region="Spain"/>
-		<release name="Animal Crossing - City Folk (USA) (En,Fr,Es)" region="English"/>
 		<rom name="Animal Crossing - City Folk (USA) (En,Fr,Es).rvz" size="311342532" crc="3034FA92" md5="031c7756fd5211e6c3d07f1cb1b63aa5" sha1="2fba8c6564d9c90da968babb6deeafb676b2f379"/>
 		<ra_hash>8d742de1faad9215f3be8887e5cf3783</ra_hash>
 		<url>https://retroachievements.org/game/34566/hashes</url>
 	</game>
-	<game name="Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It)" cloneof="Animal Crossing - City Folk (USA) (En,Fr,Es)">
+	<game name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)</description>
+		<release name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)" region="USA"/>
+		<release name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)" region="France"/>
+		<release name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)" region="Spain"/>
+		<release name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)" region="Asia"/>
+		<release name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)" region="English"/>
+		<rom name="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1).rvz" size="311339268" crc="AABC470F" md5="80bd9ed2a971dad9b638e05d61274ab1" sha1="dbc7d28bf9658ed3c70beb42e076539c3f735a64"/>
+		<ra_hash>aacc76eff22469bad8d6b967cb772bf2</ra_hash>
+		<url>https://retroachievements.org/game/34566/hashes</url>
+	</game>
+	<game name="Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It)" cloneof="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It)</description>
@@ -143,7 +152,7 @@
 		<ra_hash>ca5a777aae147cdd5abfc37c55269f07</ra_hash>
 		<url>https://retroachievements.org/game/34566/hashes</url>
 	</game>
-	<game name="Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It) (Rev 1)" cloneof="Animal Crossing - City Folk (USA) (En,Fr,Es)">
+	<game name="Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It) (Rev 1)" cloneof="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It) (Rev 1)</description>
@@ -151,7 +160,7 @@
 		<ra_hash>03630eabddabdaf9289ef7113a9f1285</ra_hash>
 		<url>https://retroachievements.org/game/34566/hashes</url>
 	</game>
-	<game name="Machi e Ikou yo - Doubutsu no Mori (Japan) (Rev 1)" cloneof="Animal Crossing - City Folk (USA) (En,Fr,Es)">
+	<game name="Machi e Ikou yo - Doubutsu no Mori (Japan) (Rev 1)" cloneof="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Machi e Ikou yo - Doubutsu no Mori (Japan) (Rev 1)</description>
@@ -160,7 +169,7 @@
 		<ra_hash>65e95310e9abb346161213703975089d</ra_hash>
 		<url>https://retroachievements.org/game/34566/hashes</url>
 	</game>
-	<game name="Tauneuro Nolleogayo - Dongmurui Sup (Korea) (Rev 1)" cloneof="Animal Crossing - City Folk (USA) (En,Fr,Es)">
+	<game name="Tauneuro Nolleogayo - Dongmurui Sup (Korea) (Rev 1)" cloneof="Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Tauneuro Nolleogayo - Dongmurui Sup (Korea) (Rev 1)</description>
@@ -4006,6 +4015,18 @@
 		<rom name="Spider-Man - Shattered Dimensions (Europe) (En,Fr,De,Es,It).rvz" size="3053648032" crc="FCFD63E1" md5="db170f49a3b607a201ce7fb39a0ed722" sha1="478a831a479c61d0c31c9f4d21a5cf59288616e3"/>
 		<ra_hash>2b1237f7f156ac6380b9acc5dbd09943</ra_hash>
 		<url>https://retroachievements.org/game/34715/hashes</url>
+	</game>
+
+	<game name="Spider-Man - Web of Shadows (USA) (En,Fr)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Spider-Man - Web of Shadows (USA) (En,Fr)</description>
+		<release name="Spider-Man - Web of Shadows (USA) (En,Fr)" region="USA"/>
+		<release name="Spider-Man - Web of Shadows (USA) (En,Fr)" region="France"/>
+		<release name="Spider-Man - Web of Shadows (USA) (En,Fr)" region="English"/>
+		<rom name="Spider-Man - Web of Shadows (USA) (En,Fr).rvz" size="3825502212" crc="366EC24F" md5="1f3f9159ab65e68bc15f661e0d1b7c3e" sha1="77b9cf843960a8063ccc45821165c5667c0f1d4c"/>
+		<ra_hash>68f648beda46244bceb057ffaa3e4f1e</ra_hash>
+		<url>https://retroachievements.org/game/35315/hashes</url>
 	</game>
 
 	<game name="Spy Fox in Dry Cereal (Europe) (En,Fr,De,Nl)" cloneof="Spy Fox in Dry Cereal (USA)">

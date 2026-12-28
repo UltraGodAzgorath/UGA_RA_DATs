@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Sony PlayStation 2</name>
 		<description>Sony PlayStation 2</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/21-playstation-2/games</url>
 		<titlecount>984</titlecount>
-		<hashcount>1287</hashcount>
+		<hashcount>1293</hashcount>
 	</header>
 
 	<machine name="007 - Agent Under Fire (USA)" cloneof="007 - Agent Under Fire (USA) (Widescreen + 60fps Driving) (v1.0) (Souzooka)">
@@ -167,7 +167,7 @@
 		<source>Lost Level Archive</source>
 		<description>3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil)</description>
 		<release name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil)" region="Europe"/>
-		<disk name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil).iso" sha1="3dcff9490cb9742a85c19bdb0a91e31e23bc0e89"/>
+		<disk name="3D Pinball - Space Cadet (Europe) (v1.1) (Aftermarket) (headshot2017, TheScarletDevil).chd" sha1="3dcff9490cb9742a85c19bdb0a91e31e23bc0e89"/>
 		<ra_hash>ba6fde711330ec4be8f2e071c16b4b79</ra_hash>
 		<url>https://retroachievements.org/game/38130/hashes</url>
 	</machine>
@@ -2012,7 +2012,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech)</description>
 		<release name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech)" region="USA"/>
-		<disk name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech).iso" sha1="650f79c444217ce02d6df69ac9338cabafc98dea"/>
+		<disk name="Dark Cloud (USA) (Flapping Duster Fix) (v1.0) (cynTech).chd" sha1="650f79c444217ce02d6df69ac9338cabafc98dea"/>
 		<ra_hash>b175aaa69685050775f09c510a83c05d</ra_hash>
 		<url>https://retroachievements.org/game/1304/hashes</url>
 	</machine>
@@ -2037,7 +2037,7 @@
 		<url>https://retroachievements.org/game/19186/hashes</url>
 	</machine>
 
-	<machine name="Darkwatch (Europe, Australia) (50 FPS) (v1.0) (ASolidSnack)" cloneof="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)">
+	<machine name="Darkwatch (Europe, Australia) (50 FPS) (v1.0) (ASolidSnack)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
 		<description>Darkwatch (Europe, Australia) (50 FPS) (v1.0) (ASolidSnack)</description>
@@ -2047,7 +2047,7 @@
 		<ra_hash>6acfaa8e8d813c7fbfbb5079a944d3b2</ra_hash>
 		<url>https://retroachievements.org/game/19111/hashes</url>
 	</machine>
-	<machine name="Darkwatch (Europe, Australia) (En,Fr,De,Es,It)" cloneof="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)">
+	<machine name="Darkwatch (Europe, Australia) (En,Fr,De,Es,It)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Darkwatch (Europe, Australia) (En,Fr,De,Es,It)</description>
@@ -2060,7 +2060,23 @@
 		<ra_hash>0e21d37f63246c5a7bb32e074ce43f8b</ra_hash>
 		<url>https://retroachievements.org/game/19111/hashes</url>
 	</machine>
-	<machine name="Darkwatch (USA)" cloneof="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)">
+	<machine name="Darkwatch (Europe, Australia) (Widescreen, NTSC 60Hz mode) (v1.1) (ASolidSnack)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Darkwatch (Europe, Australia) (Widescreen, NTSC 60Hz mode) (v1.1) (ASolidSnack)</description>
+		<disk name="Darkwatch (Europe, Australia) (Widescreen, NTSC 60Hz mode) (v1.1) (ASolidSnack).chd" sha1="0e6032598676f2585116be60fb4b07434651c3c9"/>
+		<ra_hash>656a2f39abee25d8379f1e13d44e271f</ra_hash>
+		<url>https://retroachievements.org/game/19111/hashes</url>
+	</machine>
+	<machine name="Darkwatch (Europe, Australia) (Widescreen, NTSC 60Hz mode, 60 FPS) (v1.1) (ASolidSnack)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Darkwatch (Europe, Australia) (Widescreen, NTSC 60Hz mode, 60 FPS) (v1.1) (ASolidSnack)</description>
+		<disk name="Darkwatch (Europe, Australia) (Widescreen, NTSC 60Hz mode, 60 FPS) (v1.1) (ASolidSnack).chd" sha1="2fb5f2cb4466481861e45056f5636e93cdc42b61"/>
+		<ra_hash>7e05f2045ea16d77d93af3a8b11e9d26</ra_hash>
+		<url>https://retroachievements.org/game/19111/hashes</url>
+	</machine>
+	<machine name="Darkwatch (USA)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
 		<category>Retail</category>
 		<source>Redump</source>
 		<description>Darkwatch (USA)</description>
@@ -2068,14 +2084,31 @@
 		<ra_hash>00bead17cad153878fc25b8985187192</ra_hash>
 		<url>https://retroachievements.org/game/19111/hashes</url>
 	</machine>
-	<machine name="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)">
+	<machine name="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
 		<category>Retail</category>
 		<source>Redump, RAPatches</source>
 		<description>Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)</description>
-		<release name="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)" region="USA"/>
-		<release name="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack)" region="60FPS"/>
 		<disk name="Darkwatch (USA) (60 FPS) (v1.0) (ASolidSnack).chd" sha1="8b982571b4374b799e2e752c8965e48f364ec42c"/>
 		<ra_hash>b487d65114eea612510bc65d034892c5</ra_hash>
+		<url>https://retroachievements.org/game/19111/hashes</url>
+	</machine>
+	<machine name="Darkwatch (USA) (Widescreen) (v1.1) (ASolidSnack)" cloneof="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Darkwatch (USA) (Widescreen) (v1.1) (ASolidSnack)</description>
+		<disk name="Darkwatch (USA) (Widescreen) (v1.1) (ASolidSnack).chd" sha1="8876bc68494dd99bf3e3b1774f4e3d06ffbcc016"/>
+		<ra_hash>3397c7803407030f0e3bbacc40f27d57</ra_hash>
+		<url>https://retroachievements.org/game/19111/hashes</url>
+	</machine>
+	<machine name="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)</description>
+		<release name="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)" region="USA"/>
+		<release name="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)" region="60FPS"/>
+		<release name="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack)" region="Widescreen"/>
+		<disk name="Darkwatch (USA) (Widescreen, 60 FPS) (v1.1) (ASolidSnack).chd" sha1="5f1def29f7f02f70ccae7bc20fb4df62910ed254"/>
+		<ra_hash>19284a1cbe61e4fdcb018421785675fd</ra_hash>
 		<url>https://retroachievements.org/game/19111/hashes</url>
 	</machine>
 
@@ -2299,7 +2332,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus)</description>
 		<release name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus)" region="USA"/>
-		<disk name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus).iso" sha1="8154ec234bd24b8ee31ff0a972ad5d7203d15a2e"/>
+		<disk name="Devil May Cry 3 (USA) (Special Edition) (Subset - Bonus).chd" sha1="8154ec234bd24b8ee31ff0a972ad5d7203d15a2e"/>
 		<ra_hash>899559e002b683988ed412bfac4488e7</ra_hash>
 		<url>https://retroachievements.org/game/20503/hashes</url>
 	</machine>
@@ -4590,6 +4623,25 @@
 		<url>https://retroachievements.org/game/20463/hashes</url>
 	</machine>
 
+	<machine name="Gigantic Drive (Japan) (Undub) (Mugi)" cloneof="Robot Alchemic Drive (USA)">
+		<category>Retail</category>
+		<source>Redump, RAPatches</source>
+		<description>Gigantic Drive (Japan) (Undub) (Mugi)</description>
+		<release name="Gigantic Drive (Japan) (Undub) (Mugi)" region="Japan"/>
+		<disk name="Gigantic Drive (Japan) (Undub) (Mugi).chd" sha1="5901c2a71e41a8778184ae98a2736acab2077a8a"/>
+		<ra_hash>cf91cbbea721e2a87807e88d5857c4c8</ra_hash>
+		<url>https://retroachievements.org/game/19116/hashes</url>
+	</machine>
+	<machine name="Robot Alchemic Drive (USA)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Robot Alchemic Drive (USA)</description>
+		<release name="Robot Alchemic Drive (USA)" region="USA"/>
+		<disk name="Robot Alchemic Drive (USA).chd" sha1="ff29d5ef1e79d55a9393134283fa78f9952c8349"/>
+		<ra_hash>d248f7e8ff3945aa72c055fca8cb322b</ra_hash>
+		<url>https://retroachievements.org/game/19116/hashes</url>
+	</machine>
+
 	<machine name="Gitaroo Man (USA)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -6658,7 +6710,7 @@
 		<description>Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)</description>
 		<release name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)" region="USA"/>
 		<release name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki)" region="60FPS"/>
-		<disk name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki).iso" sha1="7556ff2e972d14dc67097e16ec72db4fe50c34e4"/>
+		<disk name="Tomb Raider Anniversary (USA) (60fps) (v1.0) (Homuki).chd" sha1="7556ff2e972d14dc67097e16ec72db4fe50c34e4"/>
 		<ra_hash>302be53406eb148556f392033f8b5ea0</ra_hash>
 		<url>https://retroachievements.org/game/19341/hashes</url>
 	</machine>
@@ -8630,7 +8682,7 @@
 		<source>Redump</source>
 		<description>Pac-Man World 2 (USA) (v1.00)</description>
 		<release name="Pac-Man World 2 (USA) (v1.00)" region="USA"/>
-		<disk name="Pac-Man World 2 (USA) (v1.00).iso" sha1="70f66810a3b32e1aeb6f567db6f5aa6b8a9e4911"/>
+		<disk name="Pac-Man World 2 (USA) (v1.00).chd" sha1="70f66810a3b32e1aeb6f567db6f5aa6b8a9e4911"/>
 		<ra_hash>8ffd544a22cc814fd340cae387d18eb1</ra_hash>
 		<url>https://retroachievements.org/game/19097/hashes</url>
 	</machine>
@@ -8640,7 +8692,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus)</description>
 		<release name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus)" region="USA"/>
-		<disk name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus).iso" sha1="ce707e9389ee07c5797016f9d6761df3489ffe31"/>
+		<disk name="Pac-Man World 2 (USA) (v2.00) (Exclusive Subset - Bonus).chd" sha1="ce707e9389ee07c5797016f9d6761df3489ffe31"/>
 		<ra_hash>9b5097430c36b2a2da8d51bdf4d72ca7</ra_hash>
 		<url>https://retroachievements.org/game/19890/hashes</url>
 	</machine>
@@ -9617,16 +9669,6 @@
 		<url>https://retroachievements.org/game/19233/hashes</url>
 	</machine>
 
-	<machine name="Robot Alchemic Drive (USA)">
-		<category>Retail</category>
-		<source>Redump</source>
-		<description>Robot Alchemic Drive (USA)</description>
-		<release name="Robot Alchemic Drive (USA)" region="USA"/>
-		<disk name="Robot Alchemic Drive (USA).chd" sha1="ff29d5ef1e79d55a9393134283fa78f9952c8349"/>
-		<ra_hash>d248f7e8ff3945aa72c055fca8cb322b</ra_hash>
-		<url>https://retroachievements.org/game/19116/hashes</url>
-	</machine>
-
 	<machine name="Rock Band (Europe, Australia) (En,Fr,De,Es,It)">
 		<category>Retail</category>
 		<source>Redump</source>
@@ -10568,6 +10610,14 @@
 		<release name="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r)" region="English"/>
 		<disk name="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r).chd" sha1="288173335779db8c6382a19aa48ef011d333986c"/>
 		<ra_hash>9d29f34a46e52ec1ff397eae4463cd3f</ra_hash>
+		<url>https://retroachievements.org/game/22634/hashes</url>
+	</machine>
+	<machine name="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (Mugi)" cloneof="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r)">
+		<category>Retail</category>
+		<source>Redump</source>
+		<description>Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (Mugi)</description>
+		<disk name="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (Mugi).chd" sha1="b9183e758b7d9722389db23cb27492dd4f3c4d0e"/>
+		<ra_hash>2c5072382d3c3c71f1343882ab69f306</ra_hash>
 		<url>https://retroachievements.org/game/22634/hashes</url>
 	</machine>
 	<machine name="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (Es) (v1.0) (Mr. Nobody)" cloneof="Simple 2000 Series Vol. 113 - The Tairyou Jigoku (Japan) (En) (v1.0) (DrewM-Hax0r)">
@@ -12325,7 +12375,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats)</description>
 		<release name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats)" region="USA"/>
-		<disk name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats).iso" sha1="3caa5a64104a5d6f09598343e76fbfcb2a38949b"/>
+		<disk name="Tony Hawk's Pro Skater 4 (USA) (v2.01) (Specialty Subset - Zero Stats).chd" sha1="3caa5a64104a5d6f09598343e76fbfcb2a38949b"/>
 		<ra_hash>feb843b86e4c80e7527c9fbe45e9c803</ra_hash>
 		<url>https://retroachievements.org/game/25644/hashes</url>
 	</machine>
@@ -12355,7 +12405,7 @@
 		<source>Redump, RAPatches</source>
 		<description>Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats)</description>
 		<release name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats)" region="USA"/>
-		<disk name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats).iso" sha1="0e884503607bc9e95448d65d1e4a02deabaaeff7"/>
+		<disk name="Tony Hawk's Underground (USA) (Specialty Subset - Zero Stats).chd" sha1="0e884503607bc9e95448d65d1e4a02deabaaeff7"/>
 		<ra_hash>155709c03073b3c65419a5c2be28f0bb</ra_hash>
 		<url>https://retroachievements.org/game/21437/hashes</url>
 	</machine>

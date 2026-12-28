@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo 64</name>
 		<description>Nintendo 64</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/2-nintendo-64/games</url>
-		<titlecount>851</titlecount>
-		<hashcount>851</hashcount>
+		<titlecount>850</titlecount>
+		<hashcount>850</hashcount>
 	</header>
 
 	<game name="007 - Goldfinger (Hack) (Various)">
@@ -7957,14 +7957,6 @@
 		<url>https://retroachievements.org/game/10519/hashes</url>
 	</game>
 
-	<game name="Turok 2 - Seeds of Evil (USA)" cloneof="Turok 2 - Seeds of Evil (USA) (Rev 1)">
-		<category>Retail</category>
-		<source>No-Intro</source>
-		<description>Turok 2 - Seeds of Evil (USA)</description>
-		<rom name="Turok 2 - Seeds of Evil (USA).z64" size="33554432" crc="FF5E7636" md5="fad4da8e17ce12f68cdf29180cdd4a90" sha1="fb0400f21e3f043939ab56500c7b12a3231006f1"/>
-		<ra_hash>FAD4DA8E17CE12F68CDF29180CDD4A90</ra_hash>
-		<url>https://retroachievements.org/game/10520/hashes</url>
-	</game>
 	<game name="Turok 2 - Seeds of Evil (USA) (Rev 1)">
 		<category>Retail</category>
 		<source>No-Intro</source>

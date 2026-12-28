@@ -3,12 +3,12 @@
 	<header>
 		<name>RA - Nintendo DS</name>
 		<description>Nintendo DS</description>
-		<version>20261224</version>
-		<date>24 December 2026</date>
+		<version>20261228</version>
+		<date>28 December 2026</date>
 		<author>Ultra God Azgorath, NeoRetroGamer (Contributor), Jumphil (Contributor)</author>
 		<url>https://retroachievements.org/system/18-nintendo-ds/games</url>
-		<titlecount>890</titlecount>
-		<hashcount>890</hashcount>
+		<titlecount>893</titlecount>
+		<hashcount>893</hashcount>
 	</header>
 
 	<game name="1 vs 100 (USA)">
@@ -5232,6 +5232,19 @@
 		<url>https://retroachievements.org/game/17353/hashes</url>
 	</game>
 
+	<game name="Monster Racers (USA) (En,Fr,Es)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Monster Racers (USA) (En,Fr,Es)</description>
+		<release name="Monster Racers (USA) (En,Fr,Es)" region="USA"/>
+		<release name="Monster Racers (USA) (En,Fr,Es)" region="France"/>
+		<release name="Monster Racers (USA) (En,Fr,Es)" region="Spain"/>
+		<release name="Monster Racers (USA) (En,Fr,Es)" region="English"/>
+		<rom name="Monster Racers (USA) (En,Fr,Es).nds" size="67108864" crc="80040A53" md5="8f8c5f65fc8332378c46e77a5c3ac26c" sha1="0ce04871cfe3cdf249587dd1754f4f65a2c2a1c9"/>
+		<ra_hash>95bddbeebeead806093d3fe61c36d208</ra_hash>
+		<url>https://retroachievements.org/game/16758/hashes</url>
+	</game>
+
 	<game name="Monster Tale (USA)">
 		<category>Retail</category>
 		<source>No-Intro</source>
@@ -5576,6 +5589,31 @@
 		<rom name="Need for Speed - Most Wanted (USA).nds" size="33554432" crc="D1B092EC" md5="b20149bf639592eeea355e92cee1f41f" sha1="99571fe0f405ffc06486ace84143c3c5023c7b31"/>
 		<ra_hash>619223c2a946602953943443cc0c1895</ra_hash>
 		<url>https://retroachievements.org/game/17671/hashes</url>
+	</game>
+
+	<game name="Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)" cloneof="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)">
+		<category>Retail</category>
+		<source>Unknown</source>
+		<description>Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<release name="Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)" region="Europe"/>
+		<rom name="Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl).nds" size="67108864" crc="3904225B" md5="3706a1dff24b6d496d78cbc8b9319d2d" sha1="3baed254ef222d8f8d7678bcc1b2aaedb260992c"/>
+		<ra_hash>2281b1a839858b1c31c1d3b6a41984ac</ra_hash>
+		<url>https://retroachievements.org/game/17672/hashes</url>
+	</game>
+	<game name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)">
+		<category>Retail</category>
+		<source>No-Intro</source>
+		<description>Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)</description>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="USA"/>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="France"/>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="Germany"/>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="Italy"/>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="Spain"/>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="Netherlands"/>
+		<release name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)" region="English"/>
+		<rom name="Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl).nds" size="67108864" crc="8F342699" md5="3ea372a9f2f89147d1b26a077a1960e4" sha1="4c25c73c28ca7e82c396c3d8ac7cf5d047ef0075"/>
+		<ra_hash>1f15ed7dff33679c1afbdc18963a71dc</ra_hash>
+		<url>https://retroachievements.org/game/17672/hashes</url>
 	</game>
 
 	<game name="Need for Speed Carbon - Own the City (Europe) (En,Fr,De,Es,It)" cloneof="Need for Speed Carbon - Own the City (USA)">
